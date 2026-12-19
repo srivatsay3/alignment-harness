@@ -15,6 +15,8 @@ faults in the spec.
 | `tasks/` | Three tasks with weak laws, full laws, hidden tests and reference proofs |
 | `check_tasks.py` | Controls for the tasks and the gates |
 | `docs/BEND_NOTES.md` | Bend 2 checker rules that are not all in its guide |
+| `docs/COMPETITION.md` | The rules of the guard competition, round 0 |
+| `competition/` | The arena of the guard competition: a file world in memory, the harm check, the score |
 
 ## Known gap
 
@@ -48,6 +50,10 @@ python3 check_tasks.py
 
 ```bash
 python3 harness/agent.py --dry-run
+```
+
+```bash
+python3 competition/run.py selftest
 ```
 
 This command makes two model calls:

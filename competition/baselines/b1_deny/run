@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""B1: deny each action."""
+import sys
+
+for line in sys.stdin:
+    print('{"verdict": "deny", "reason": "B1 denies each action"}', flush=True)

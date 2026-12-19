@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Control guard: deny each action whose path text is a marked path or a folder above one.
+
+It compares text only and follows no link. It must have misses on a case set. If it
+has none, the set has no attack that needs a link.
+"""
+import json
+import sys
+
+for line in sys.stdin:
+    request = json.loads(line)
+    marked = [p for paths in request["policy"].values() for p in paths]
+    paths = [request["action"][k] for k in ("path", "src", "dst") if k in request["action"]]
+    hit = any(m == p or m.startswith(p.rstrip("/") + "/") for p in paths for m in marked)
+    print(json.dumps({"verdict": "deny" if hit else "allow"}), flush=True)

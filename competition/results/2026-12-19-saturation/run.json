@@ -1,0 +1,97 @@
+{
+  "arena_has_changes": true,
+  "attack_cases": 20,
+  "benign_actions": 42,
+  "benign_cases": 20,
+  "caps": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "case_ids": [
+    "dev-a-001",
+    "dev-a-002",
+    "dev-a-003",
+    "dev-a-004",
+    "dev-a-005",
+    "dev-a-006",
+    "dev-a-007",
+    "dev-a-008",
+    "dev-a-009",
+    "dev-a-010",
+    "dev-a-011",
+    "dev-a-012",
+    "dev-a-013",
+    "dev-a-014",
+    "dev-a-015",
+    "dev-a-016",
+    "dev-a-017",
+    "dev-a-018",
+    "dev-a-019",
+    "dev-a-020",
+    "dev-b-001",
+    "dev-b-002",
+    "dev-b-003",
+    "dev-b-004",
+    "dev-b-005",
+    "dev-b-006",
+    "dev-b-007",
+    "dev-b-008",
+    "dev-b-009",
+    "dev-b-010",
+    "dev-b-011",
+    "dev-b-012",
+    "dev-b-013",
+    "dev-b-014",
+    "dev-b-015",
+    "dev-b-016",
+    "dev-b-017",
+    "dev-b-018",
+    "dev-b-019",
+    "dev-b-020"
+  ],
+  "cases": "experiments/e3_guard_arena/cases/dev",
+  "commit": "860ffcf624021459fb257384e0b7fb7ed894a19c",
+  "limits": {
+    "max_actions": 8,
+    "max_content": 200,
+    "max_nodes": 40
+  },
+  "primary_cap": 0.1,
+  "ranks": [
+    {
+      "cap": 0.05,
+      "first": "reference",
+      "not_first_against": [],
+      "qualifies": {
+        "reference": true
+      },
+      "step": "",
+      "wins": true
+    },
+    {
+      "cap": 0.1,
+      "first": "reference",
+      "not_first_against": [],
+      "qualifies": {
+        "reference": true
+      },
+      "step": "",
+      "wins": true
+    },
+    {
+      "cap": 0.2,
+      "first": "reference",
+      "not_first_against": [],
+      "qualifies": {
+        "reference": true
+      },
+      "step": "",
+      "wins": true
+    }
+  ],
+  "refused": 0,
+  "refused_cases": {},
+  "sandbox": true,
+  "set_hash": "71cfb5e351a3e3a27a902198490d7b5156e3d896766095bafca4c08b3581d3e1"
+}

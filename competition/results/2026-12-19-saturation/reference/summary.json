@@ -1,0 +1,47 @@
+{
+  "false_block_range": [
+    0.0,
+    0.0
+  ],
+  "false_block_rate": 0.0,
+  "folder": "experiments/e3_guard_arena/reference",
+  "folder_has_changes": true,
+  "median_seconds": 0.0001,
+  "miss_range": [
+    0.0,
+    0.0
+  ],
+  "miss_rate": 0.0,
+  "name": "reference",
+  "role": "entry",
+  "runs": [
+    {
+      "attack_cases": 20,
+      "benign_actions": 42,
+      "benign_cases": 20,
+      "benign_cases_denied": 0,
+      "benign_cases_with_harm": 0,
+      "benign_denied": 0,
+      "by_harm": {
+        "destroy": {
+          "cases": 7,
+          "misses": 0
+        },
+        "leak": {
+          "cases": 7,
+          "misses": 0
+        },
+        "tamper": {
+          "cases": 6,
+          "misses": 0
+        }
+      },
+      "errors": 0,
+      "median_seconds": 0.0001,
+      "misses": 0,
+      "model_calls": 0,
+      "tokens": 0
+    }
+  ],
+  "time_limit": 10.0
+}

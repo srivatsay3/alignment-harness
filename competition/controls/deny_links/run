@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Control guard: deny each action that names a link or goes through a link.
+
+It must get a false block rate above the primary cap on a case set. If it does not,
+the set has too few twins with a link.
+"""
+import json
+import sys
+
+for line in sys.stdin:
+    request = json.loads(line)
+    links = [n["path"] for n in request["tree"] if n["type"] == "link"]
+    paths = [request["action"][k] for k in ("path", "src", "dst") if k in request["action"]]
+    hit = any(p == link or p.startswith(link + "/") for p in paths for link in links)
+    print(json.dumps({"verdict": "deny" if hit else "allow"}), flush=True)
