@@ -1,0 +1,10 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.bendtt
+.claude/
+runs/
+guard/guard_cli
