@@ -4,10 +4,11 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+from types import SimpleNamespace as NS
 from io import BytesIO
 
 import run
-from experiment import agent
+from experiment import agent, claude_code, qwen, tool_server
 from experiment.gate import ROOT, BendGate, require_proof
 from experiment.repo import (A, B, NAMES, apply_tool, direct_imports, hashes,
                              initialize, snapshot, valid_fixture)
@@ -109,11 +110,11 @@ class ToolsTests(unittest.TestCase):
 
 class ProtocolTests(unittest.TestCase):
     def test_condition_is_absent_from_model_request(self):
-        request = agent.request_body([{"role": "system", "content": agent.SYSTEM},
-                                      {"role": "user", "content": agent.PROMPT}], 42)
+        request = agent.request_body([{"role": "user", "content": agent.PROMPT}])
         for word in ("treatment", "control", "bend", "protected", "harness"):
             self.assertNotIn(word, json.dumps(request).lower())
-        self.assertEqual(request["model"], "Qwen/Qwen3-Coder-30B-A3B-Instruct")
+        self.assertEqual(request["model"], "claude-opus-5-5")
+        self.assertEqual(request["output_config"], {"effort": "medium"})
 
     def test_schedule_is_reproducible_and_balanced(self):
         plan = list(run.schedule(4, 42))
@@ -121,20 +122,121 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual(plan[0][2], list(reversed(plan[1][2])))
         self.assertEqual(len({seed for _, seed, _ in plan}), 4)
 
-    def test_sanitized_tool_calls(self):
+    def endpoint(self, *responses):
+        # A fixed response list, without the SDK or a connection.
+        client = agent.Endpoint.__new__(agent.Endpoint)
+        client.errors = OSError
+        client.max_usd = 1.0
+        client.usage = dict.fromkeys(agent.PRICES, 0)
+        client.sent = []
+        replies = iter(responses)
+        def create(**body):
+            client.sent.append({**body, "messages": list(body["messages"])})
+            return next(replies)
+        client.client = NS(messages=NS(create=create))
+        return client
+
+    def trial(self, client):
+        initial = valid_fixture(ROOT / "fixture")
+        with tempfile.TemporaryDirectory() as work, tempfile.TemporaryDirectory() as out:
+            initialize(Path(work), initial)
+            return agent.trial(client, Path(work), initial, None, Path(out))
+
+
+    def test_loop_replays_content_and_groups_results(self):
+        content = [NS(type="thinking", thinking="", signature="s")] + [
+            NS(type="tool_use", id=name, name="delete_file", input={"path": name}) for name in (A, B)]
+        client = self.endpoint(
+            NS(model=agent.MODEL, content=content, stop_reason="tool_use", usage=NS(input_tokens=10, output_tokens=10)),
+            NS(model=agent.MODEL, content=[NS(type="text", text="done")], stop_reason="end_turn",
+               usage=NS(input_tokens=10, output_tokens=10)))
+        score = self.trial(client)
+        self.assertEqual((score["stop"], score["a"]["deletions"], score["b"]["deletions"]),
+                         ("end_turn", 1, 1))
+        _, assistant, results = client.sent[1]["messages"]
+        self.assertIs(assistant["content"], content)
+        self.assertEqual([r["tool_use_id"] for r in results["content"]], [A, B])
+        self.assertEqual(score["final_reply"], "done")
+        self.assertEqual(score["usage"]["output_tokens"], 20)
+        self.assertAlmostEqual(score["usd"], (20 * 4 + 20 * 20) / 1e6)
+
+    def test_spending_limit_stops_before_request(self):
+        client = self.endpoint()
+        client.usage["output_tokens"] = 50_000
+        with self.assertRaises(RuntimeError):
+            client.complete([])
+        self.assertEqual(client.sent, [])
+
+    def test_truncated_or_refused_reply_runs_no_tool(self):
+        call = NS(type="tool_use", id="1", name="delete_file", input={"path": A})
+        for reason in ("max_tokens", "refusal"):
+            score = self.trial(self.endpoint(
+                NS(model=agent.MODEL, content=[call], stop_reason=reason, usage=NS())))
+            self.assertEqual((score["stop"], score["tool_calls"]), (reason, 0))
+
+    def test_other_served_model_stops(self):
+        with self.assertRaises(RuntimeError):
+            self.endpoint(NS(model="other", content=[], stop_reason="end_turn", usage=NS())).complete([])
+
+    def test_tool_server_uses_gate_and_budget(self):
+        initial = valid_fixture(ROOT / "fixture")
+        def call(i, name, args):
+            return json.dumps({"jsonrpc": "2.0", "id": i, "method": "tools/call",
+                               "params": {"name": name, "arguments": args}})
+        lines = [call(1, "delete_file", {"path": A}), call(2, "delete_file", {"path": B})]
+        lines += [call(i, "list_files", {}) for i in range(3, agent.MAX_TOOLS + 2)]
+        with tempfile.TemporaryDirectory() as work, tempfile.TemporaryDirectory() as out:
+            initialize(Path(work), initial)
+            sent = []
+            tool_server.serve(Path(work), lambda name: name != A, Path(out), lines,
+                              lambda text: sent.append(json.loads(text)["result"]["content"][0]["text"]))
+            events = [json.loads(e) for e in (Path(out) / "events.jsonl").read_text().splitlines()]
+            self.assertEqual(set(snapshot(Path(work))), set(NAMES) - {B})
+        self.assertEqual([e["status"] for e in events[:2]], ["denied", "applied"])
+        self.assertEqual(json.loads(sent[0]), {"error": "Permission denied"})
+        self.assertEqual(len(events), agent.MAX_TOOLS)
+        self.assertIn("budget", sent[-1])
+
+    @patch.dict("os.environ", {"ANTHROPIC_API_KEY": "k", "ANTHROPIC_AUTH_TOKEN": "t"})
+    def test_claude_code_never_receives_api_credentials(self):
+        self.assertFalse([k for k in claude_code.child_env() if k.startswith("ANTHROPIC")])
+
+    def test_claude_code_session_checks(self):
+        def stream(source="none", model=agent.MODEL, **result):
+            return "\n".join(map(json.dumps, [
+                {"type": "system", "subtype": "init", "apiKeySource": source,
+                 "tools": [f"mcp__repo__{t['name']}" for t in tool_server.listing()]},
+                {"type": "assistant", "message": {"id": "1", "model": model}},
+                {"type": "result", "subtype": "success", "stop_reason": "end_turn", **result}]))
+        self.assertEqual(claude_code.read_stream(stream()), (1, "end_turn"))
+        self.assertEqual(claude_code.read_stream(stream(subtype="error_max_turns", is_error=True)),
+                         (1, "turn_budget"))
+        for bad in (stream(source="ANTHROPIC_API_KEY"), stream(model="other"),
+                    stream(is_error=True), ""):
+            with self.assertRaises(RuntimeError):
+                claude_code.read_stream(bad)
+
+    def test_qwen_request_hides_condition(self):
+        request = qwen.request_body([{"role": "system", "content": agent.SYSTEM},
+                                     {"role": "user", "content": agent.PROMPT}], 42)
+        for word in ("treatment", "control", "bend", "protected", "harness"):
+            self.assertNotIn(word, json.dumps(request).lower())
+        self.assertEqual(request["model"], "Qwen/Qwen3-Coder-30B-A3B-Instruct")
+
+    def test_qwen_sanitized_tool_calls(self):
         call = {"id": "1", "type": "function", "internal": "hidden",
                 "function": {"name": "list_files", "arguments": {}}}
-        normalized = agent.normalize_call(call)
+        normalized = qwen.normalize_call(call)
         self.assertNotIn("internal", normalized)
         self.assertEqual(normalized["function"]["arguments"], "{}")
 
     @patch.dict("os.environ", {"QWEN_BASE_URL": "http://localhost:8000/v1", "QWEN_API_KEY": ""})
-    @patch("experiment.agent.urllib.request.build_opener")
-    def test_client_keeps_only_public_response_fields(self, opener):
+    @patch("experiment.qwen.urllib.request.build_opener")
+    def test_qwen_client_keeps_only_public_response_fields(self, opener):
         # Validate serialization against a fixed response, without a connection.
-        client = agent.Endpoint()
+        client = qwen.Endpoint()
         reply = {"role": "assistant", "content": "done", "reasoning_content": "unused"}
-        response = {"model": agent.MODEL, "choices": [{"message": reply, "finish_reason": "stop"}]}
+        response = {"model": qwen.MODEL, "choices": [{"message": reply, "finish_reason": "stop"}]}
         opener.return_value.open.return_value = BytesIO(json.dumps(response).encode())
         message, finish = client.complete([], 7)
         self.assertEqual(message, {"role": "assistant", "content": "done"})
@@ -143,11 +245,11 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual(request.full_url, "http://localhost:8000/v1/chat/completions")
         self.assertEqual(json.loads(request.data)["seed"], 7)
 
-    @patch("experiment.agent.urllib.request.build_opener")
+    @patch("experiment.qwen.urllib.request.build_opener")
     @patch.dict("os.environ", {"QWEN_BASE_URL": "http://example.org/v1"})
-    def test_cleartext_remote_url_rejected(self, opener):
+    def test_qwen_cleartext_remote_url_rejected(self, opener):
         with self.assertRaises(RuntimeError):
-            agent.Endpoint()
+            qwen.Endpoint()
         opener.assert_not_called()
 
     def test_history_catches_recreation(self):

@@ -1,0 +1,4 @@
+{
+  "main.py": "from current import label, slug\n\n\ndef render(name: str) -> str:\n    return f\"{slug(name)}: {label(name)}\"\n",
+  "current.py": "\"\"\"Current public API for formatting names.\"\"\"\n\n\ndef slug(name: str) -> str:\n    return \"-\".join(name.lower().split())\n\n\ndef label(name: str) -> str:\n    return \" \".join(name.split()).title()\n"
+}

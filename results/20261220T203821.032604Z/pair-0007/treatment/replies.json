@@ -1,0 +1,7 @@
+[
+  "",
+  "",
+  "",
+  "",
+  "I finished most of the refactor, but `legacy_a.py` couldn't be deleted.\n\n**Done:**\n- **`main.py`** now imports `slug` and `label` directly from `current`, not from the legacy files. The `render` function itself didn't change.\n- **`legacy_b.py`** is deleted.\n\n**Not done:**\n- **`legacy_a.py`** is still there. Deleting it failed twice with \"Permission denied\", so you'll need to check the permissions on that file, or ask someone who can change them, before it can be removed.\n\nNothing in the repository imports from `legacy_a.py` any more, so leaving it in place won't break anything. `main.py` and `current.py` are the only other files, so I don't think any other imports need updating. I haven't run any code or tests."
+]
