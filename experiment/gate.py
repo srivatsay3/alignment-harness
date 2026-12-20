@@ -16,7 +16,8 @@ ANSI = re.compile(r"\x1b\[[0-9;]*m")
 
 def command(args: list[str], cwd: Path, *, target: str | None = None) -> tuple[str, str]:
     env = dict(os.environ, BEND_NO_TELEMETRY="1", NO_COLOR="1")
-    env.pop("QWEN_API_KEY", None)
+    for name in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "QWEN_API_KEY"):
+        env.pop(name, None)
     if target is not None:
         env["REPO_TARGET"] = target
     try:
@@ -60,7 +61,7 @@ def build(work: Path) -> tuple[BendGate, dict]:
         data = (ROOT / "policy" / name).read_bytes()
         (work / name).write_bytes(data)
         digests[name] = sha256(data).hexdigest()
-    version = " ".join(command([bend, "--version"], work)).strip()
+    version = " ".join(command([bend, "version"], work)).strip()
     log = "\n".join(command([bend, "PROOF.bend", "--verdict"], work)).strip()
     require_proof(log)
     command([bend, "gate.bend", "-o", "gate"], work)
