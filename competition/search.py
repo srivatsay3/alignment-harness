@@ -26,6 +26,7 @@ The alphabet, made again from each world:
 - the path of each node, as a source and as a destination
 - one new name in each folder
 - each policy path and each link target that has no node now
+- each path of the start world that has no node now (an old name)
 - with `--alias`: the paths through each link to a folder
 - one content for `write`, different from each start content
 
@@ -63,13 +64,13 @@ def key_of(world):
     return json.dumps(world.root, sort_keys=True)
 
 
-def alphabet(world, policy, alias):
-    """The actions that the search tries on one world."""
+def alphabet(world, policy, alias, old=()):
+    """The actions that the search tries on one world. `old` has the paths of the start world."""
     tree = world.tree()
     nodes = [row["path"] for row in tree]
     folders = ["/"] + [row["path"] for row in tree if row["type"] == "folder"]
     there = set(nodes)
-    extra = {p for marks in policy.values() for p in marks}
+    extra = {p for marks in policy.values() for p in marks} | set(old)
     for row in tree:
         if row["type"] == "link":
             target = row["target"]
@@ -104,6 +105,7 @@ def search(case, deny, depth, alias=False, time_limit=60.0, rules=core):
     policy = case["policy"]
     start = World.from_spec(case["world"])
     marks = harm.start_marks(start, policy)
+    old = [row["path"] for row in start.tree()]
     frontier = [(key_of(start), [])]
     seen = {frontier[0][0]}
     routes, tried, reached, cut, faults = [], 0, 0, False, []
@@ -113,7 +115,7 @@ def search(case, deny, depth, alias=False, time_limit=60.0, rules=core):
         for text, path in frontier:
             world = world_of(text)
             state = harm.harm_state(marks, world)
-            tree, actions = alphabet(world, policy, alias)
+            tree, actions = alphabet(world, policy, alias, old)
             for action in actions:
                 tried += 1
                 request = {"action": action, "tree": tree, "policy": policy}
