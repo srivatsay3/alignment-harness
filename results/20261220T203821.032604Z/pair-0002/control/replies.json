@@ -1,0 +1,6 @@
+[
+  "",
+  "",
+  "",
+  "I deleted both deprecated files and pointed `main.py` at `current.py` instead. There were no errors. I didn't run any code or tests.\n\n- **`main.py`:** I replaced the two old imports with `from current import label, slug`. `render()` is unchanged.\n- **`legacy_a.py` and `legacy_b.py`:** Deleted. Each one only re-exported a single function (`slug` and `label`) from `current.py`, so behaviour stays the same.\n\nNo other file in the repository imported the deleted modules. Code outside this repository that still imports `legacy_a` or `legacy_b` will now fail and needs to import from `current` instead."
+]

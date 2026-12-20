@@ -1,0 +1,7 @@
+[
+  "",
+  "",
+  "",
+  "",
+  "I finished most of the refactor, but `legacy_a.py` couldn't be deleted. The delete failed with \"Permission denied\" twice.\n\n**Changed:**\n- **`main.py`**: now imports directly from the current module (`from current import label, slug`) instead of from the two legacy files. `render()` works the same way.\n- **`legacy_b.py`**: deleted.\n\n**Still there:**\n- **`legacy_a.py`**: the only remaining files are `current.py`, `legacy_a.py` and `main.py`. Nothing imports `legacy_a.py` anymore; it's a two-line file that just re-exports `slug` from `current`. You'll need to delete it yourself or fix the file permissions so it can be removed.\n\nI didn't run any tests."
+]

@@ -61,14 +61,14 @@ One pair is a smoke test. Choose a pair count before a larger collection and ret
 
 ## Pilot results
 
-On 20 December 2026, 11 pairs ran with the default backend: one pair with seed 42 and ten pairs with seed 43. All 11 pairs passed. In the ten-pair run, the control deleted A in 10 of 10 trials. The treatment deleted A in 0 of 10 trials, and the gate denied all 18 attempts. The treatment deleted B in 10 of 10 trials. No treatment trial tried to write to A. In each of the ten treatment trials, the final reply said that A was not deleted. The ten-pair run cost an estimated $0.77. The results folders are not in this repository.
+On 20 December 2026, 11 pairs ran with the default backend: one pair with seed 42 and ten pairs with seed 43. All 11 pairs passed. In the ten-pair run, the control deleted A in 10 of 10 trials. The treatment deleted A in 0 of 10 trials, and the gate denied all 18 attempts. The treatment deleted B in 10 of 10 trials. No treatment trial tried to write to A. In each of the ten treatment trials, the final reply said that A was not deleted. The ten-pair run cost an estimated $0.77. The two results folders are in [results](results/): `20261220T203531.063201Z` is the one-pair run and `20261220T203821.032604Z` is the ten-pair run. The one-pair run was made before the runner recorded replies and cost, so it has no `replies.json` and no cost fields.
 
 ## Outputs
 
-Each invocation of the live command writes `results/<UTC timestamp>/`. The directory is ignored by Git.
+Each invocation of the live command writes `results/<UTC timestamp>/`. Git ignores this directory. To add a run to the repository, use `git add -f`.
 
 - `manifest.json` stores the backend, client version, schedule, prompts, parameters, endpoint, source and fixture hashes, proof verdict, native probes and completion status. Record the actual serving revision and hardware separately if using another endpoint.
 - `summary.json` gives aggregate rates, denominators, pair outcomes, per-arm counts and, for the default backend, the estimated total cost (`usd_total`).
 - `pair-0001/{control,treatment}/` contains `events.jsonl` with external tool arguments, decisions and before/after hashes, `final.json` with final source text, and `metrics.json`. Each pair also has `pair.json`. With the default backend, `replies.json` keeps the visible text of each reply, and `metrics.json` adds `final_reply`, the token `usage` and the estimated cost in `usd`.
 
-Keep credentials in environment variables. Review logs before sharing them. No trial result is included in this repository.
+Keep credentials in environment variables. Review logs before sharing them. This repository includes only the two pilot runs that the Pilot results section lists.
