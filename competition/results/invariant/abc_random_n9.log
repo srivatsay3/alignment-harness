@@ -1,0 +1,22 @@
+40000 random states, seed 1; 9 nodes or less; top names o, sandbox; clauses abc; links None; marks 4
+  40 of 800 parts, 1895 states, 6 s
+  80 of 800 parts, 3809 states, 12 s
+  120 of 800 parts, 5715 states, 18 s
+  160 of 800 parts, 7625 states, 23 s
+  200 of 800 parts, 9518 states, 29 s
+  240 of 800 parts, 11420 states, 35 s
+  280 of 800 parts, 13322 states, 40 s
+  320 of 800 parts, 15232 states, 46 s
+  360 of 800 parts, 17139 states, 52 s
+  400 of 800 parts, 19044 states, 58 s
+  440 of 800 parts, 20961 states, 64 s
+  480 of 800 parts, 22880 states, 71 s
+  520 of 800 parts, 24785 states, 78 s
+  560 of 800 parts, 26686 states, 84 s
+  600 of 800 parts, 28594 states, 90 s
+  640 of 800 parts, 30480 states, 96 s
+  680 of 800 parts, 32374 states, 102 s
+  720 of 800 parts, 34288 states, 108 s
+  760 of 800 parts, 36194 states, 114 s
+  800 of 800 parts, 38091 states, 119 s
+38091 states, 3840426 actions that succeed, 519 different rows, faults none, 119.2 s

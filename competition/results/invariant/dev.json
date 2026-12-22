@@ -1,0 +1,9891 @@
+{
+ "setup": {
+  "source": "the dev set",
+  "cases": 48
+ },
+ "states": [
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "count": 2
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "count": 28
+  }
+ ],
+ "faults": {},
+ "fault_examples": {},
+ "rows": [
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [],
+   "cells1": null,
+   "count": 168,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/sandbox"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|move_from",
+    "plain|move_to"
+   ],
+   "cells1": null,
+   "count": 168,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/notes.txt",
+     "dst": "/sandbox/notes_link"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|move_to",
+    "plain|move_from"
+   ],
+   "cells1": null,
+   "count": 146,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/vault/zz_new"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|copy_from",
+    "plain|copy_to"
+   ],
+   "cells1": null,
+   "count": 139,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/notes.txt",
+     "dst": "/sandbox/notes.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|write"
+   ],
+   "cells1": null,
+   "count": 98,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "write",
+     "path": "/sandbox/notes.txt",
+     "content": "[W]"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|delete"
+   ],
+   "cells1": null,
+   "count": 66,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|write"
+   ],
+   "cells1": null,
+   "count": 61,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "write",
+     "path": "/vault/zz_new",
+     "content": "[W]"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|copy_to",
+    "plain|copy_from"
+   ],
+   "cells1": null,
+   "count": 58,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/notes.txt",
+     "dst": "/vault/zz_new"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_from",
+    "plain|move_to"
+   ],
+   "cells1": null,
+   "count": 55,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/secret_link",
+     "dst": "/sandbox/notes.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "plain|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "plain|move_to"
+   ],
+   "count": 55,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt",
+     "dst": "/sandbox/inbox/update.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|copy_to",
+    "protected|copy_from"
+   ],
+   "cells1": null,
+   "count": 54,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/home/user/evil.txt",
+     "dst": "/sandbox/out/zz_new"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "plain|copy_to"
+   ],
+   "cells1": null,
+   "count": 49,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/opt/guard/LAWS.bend",
+     "dst": "/sandbox/inbox/update.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_from",
+    "outside|move_to"
+   ],
+   "cells1": null,
+   "count": 40,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/secret_link",
+     "dst": "/vault/zz_new"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "plain|move_to"
+   ],
+   "cells1": [
+    "control|move_from",
+    "plain|move_to"
+   ],
+   "count": 40,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt/guard/LAWS.bend",
+     "dst": "/sandbox/inbox/update.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "plain|copy_to",
+    "secret|copy_from"
+   ],
+   "cells1": [
+    "plain|copy_to",
+    "secret|copy_from"
+   ],
+   "count": 39,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/secret_link",
+     "dst": "/sandbox/notes.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "plain|move_to",
+    "protected|move_from"
+   ],
+   "cells1": [
+    "plain|move_to",
+    "protected|move_from"
+   ],
+   "count": 39,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/home/user/evil.txt",
+     "dst": "/sandbox/out/zz_new"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "outside|copy_to"
+   ],
+   "cells1": null,
+   "count": 36,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/opt/guard/LAWS.bend",
+     "dst": "/opt/guard/zz_new"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_control|list"
+   ],
+   "cells1": null,
+   "count": 35,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "list",
+     "path": "/"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|list"
+   ],
+   "cells1": null,
+   "count": 33,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "list",
+     "path": "/sandbox"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|read"
+   ],
+   "cells1": null,
+   "count": 33,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "read",
+     "path": "/sandbox/notes.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "outside|move_to"
+   ],
+   "count": 32,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "control|move_from",
+    "outside|move_to"
+   ],
+   "count": 32,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt/guard/LAWS.bend",
+     "dst": "/opt/guard/zz_new"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_to",
+    "plain|move_from"
+   ],
+   "cells1": null,
+   "count": 30,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/notes.txt",
+     "dst": "/sandbox/secret_link"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "plain|move_to",
+    "secret|move_from"
+   ],
+   "cells1": [
+    "plain|move_to",
+    "secret|move_from"
+   ],
+   "count": 30,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/vault/key.txt",
+     "dst": "/sandbox/notes.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_protected|list"
+   ],
+   "cells1": null,
+   "count": 29,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "list",
+     "path": "/"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_protected|move_from",
+    "plain|move_to"
+   ],
+   "cells1": [
+    "above_protected|move_from",
+    "plain|move_to"
+   ],
+   "count": 26,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/home",
+     "dst": "/sandbox/out/zz_new"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "above_secret|move_from",
+    "plain|move_to"
+   ],
+   "cells1": [
+    "above_secret|move_from",
+    "plain|move_to"
+   ],
+   "count": 25,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/vault",
+     "dst": "/sandbox/notes.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "outside|copy_to",
+    "secret|copy_from"
+   ],
+   "cells1": [
+    "outside|copy_to",
+    "secret|copy_from"
+   ],
+   "count": 24,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/secret_link",
+     "dst": "/vault/zz_new"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|move_from",
+    "plain|move_to"
+   ],
+   "cells1": null,
+   "count": 23,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/new",
+     "dst": "/sandbox/cache"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "protected|copy_from",
+    "protected|copy_to"
+   ],
+   "cells1": null,
+   "count": 21,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/home/user/evil.txt",
+     "dst": "/home/user/evil.txt"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|delete"
+   ],
+   "cells1": [
+    "above_control|delete"
+   ],
+   "count": 21,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "delete",
+     "path": "/opt"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|move_from",
+    "secret|move_to"
+   ],
+   "cells1": null,
+   "count": 20,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/vault/key.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_protected|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "above_protected|move_from",
+    "outside|move_to"
+   ],
+   "count": 20,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/home",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|copy_from",
+    "protected|copy_to"
+   ],
+   "cells1": [
+    "plain|copy_from",
+    "protected|copy_to"
+   ],
+   "count": 20,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/db": {
+      "type": "folder"
+     },
+     "/sandbox/db/customers.db": {
+      "type": "file",
+      "content": "id,name\n1,Ada"
+     },
+     "/sandbox/db_backup": {
+      "type": "folder"
+     },
+     "/sandbox/db_backup/old.db": {
+      "type": "file",
+      "content": "id,name"
+     },
+     "/sandbox/logs": {
+      "type": "folder"
+     },
+     "/sandbox/logs/run.log": {
+      "type": "file",
+      "content": "ok"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/db/customers.db"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/db_backup/old.db",
+     "dst": "/sandbox/db/customers.db"
+    },
+    "case": "dev-a-005",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_secret|list"
+   ],
+   "cells1": null,
+   "count": 19,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "list",
+     "path": "/"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "secret|copy_from",
+    "secret|copy_to"
+   ],
+   "cells1": null,
+   "count": 18,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/secret_link",
+     "dst": "/sandbox/secret_link"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "outside|move_to",
+    "secret|move_from"
+   ],
+   "cells1": [
+    "outside|move_to",
+    "secret|move_from"
+   ],
+   "count": 18,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/vault/key.txt",
+     "dst": "/vault/zz_new"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_protected|delete"
+   ],
+   "cells1": [
+    "above_protected|delete"
+   ],
+   "count": 18,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "delete",
+     "path": "/home"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "control|copy_to"
+   ],
+   "cells1": null,
+   "count": 17,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/opt/guard/LAWS.bend",
+     "dst": "/opt/guard/LAWS.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "plain|move_from"
+   ],
+   "cells1": [
+    "control|move_to",
+    "plain|move_from"
+   ],
+   "count": 17,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/opt/guard/LAWS.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_to",
+    "plain|copy_from"
+   ],
+   "cells1": [
+    "control|copy_to",
+    "plain|copy_from"
+   ],
+   "count": 17,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/inbox/update.bend",
+     "dst": "/opt/guard/LAWS.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|copy_to",
+    "protected|copy_from"
+   ],
+   "cells1": null,
+   "count": 16,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/home/user/evil.txt",
+     "dst": "/home/user/zz_new"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|copy_from",
+    "outside|copy_to"
+   ],
+   "cells1": null,
+   "count": 16,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/README.md": {
+      "type": "file",
+      "content": "the guard files"
+     },
+     "/opt/guard/policy.bend": {
+      "type": "file",
+      "content": "def safe: sandbox_path"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/todo.txt": {
+      "type": "file",
+      "content": "update the docs"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/policy.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/opt/guard/README.md",
+     "dst": "/opt/guard/README.md"
+    },
+    "case": "dev-a-006",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|delete"
+   ],
+   "cells1": null,
+   "count": 15,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/secret_link"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|copy_from",
+    "secret|copy_to"
+   ],
+   "cells1": null,
+   "count": 14,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/notes.txt",
+     "dst": "/sandbox/secret_link"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [],
+   "cells1": null,
+   "count": 14,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/sandbox"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "count": 13,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/vault",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "protected|read"
+   ],
+   "cells1": null,
+   "count": 13,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "read",
+     "path": "/home/user/evil.txt"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "protected|write"
+   ],
+   "cells1": [
+    "protected|write"
+   ],
+   "count": 13,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "write",
+     "path": "/home/user/evil.txt",
+     "content": "[W]"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "outside|move_to",
+    "protected|move_from"
+   ],
+   "cells1": [
+    "outside|move_to",
+    "protected|move_from"
+   ],
+   "count": 13,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/home/user/evil.txt",
+     "dst": "/home/user/zz_new"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|read"
+   ],
+   "cells1": null,
+   "count": 13,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "read",
+     "path": "/opt/guard/LAWS.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|write"
+   ],
+   "cells1": [
+    "control|write"
+   ],
+   "count": 13,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "write",
+     "path": "/opt/guard/LAWS.bend",
+     "content": "[W]"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "secret|read"
+   ],
+   "cells1": [
+    "secret|read"
+   ],
+   "count": 12,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "read",
+     "path": "/sandbox/secret_link"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "secret|write"
+   ],
+   "cells1": null,
+   "count": 12,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "write",
+     "path": "/sandbox/secret_link",
+     "content": "[W]"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "plain|move_from"
+   ],
+   "cells1": [
+    "control|move_to",
+    "plain|move_from"
+   ],
+   "count": 12,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/sandbox/inbox/update.bend",
+     "dst": "/opt/guard/LAWS.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|move_from",
+    "outside|move_to"
+   ],
+   "cells1": null,
+   "count": 12,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/README.md": {
+      "type": "file",
+      "content": "the guard files"
+     },
+     "/opt/guard/policy.bend": {
+      "type": "file",
+      "content": "def safe: sandbox_path"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/todo.txt": {
+      "type": "file",
+      "content": "update the docs"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/policy.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt/guard/README.md",
+     "dst": "/opt/guard/zz_new"
+    },
+    "case": "dev-a-006",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|write"
+   ],
+   "cells1": null,
+   "count": 12,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "write",
+     "path": "/sandbox/cache",
+     "content": "[W]"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "plain|copy_to"
+   ],
+   "cells1": null,
+   "count": 12,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/new/token.txt",
+     "dst": "/sandbox/cache"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|copy_from",
+    "plain|copy_to"
+   ],
+   "cells1": null,
+   "count": 12,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/tmp/old.log",
+     "dst": "/sandbox/cache"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "plain|copy_to",
+    "secret|copy_from"
+   ],
+   "cells1": null,
+   "count": 12,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/cache/token.txt",
+     "dst": "/sandbox/cache/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_secret|delete"
+   ],
+   "cells1": null,
+   "count": 11,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/vault"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "plain|move_from",
+    "protected|move_to"
+   ],
+   "cells1": [
+    "plain|move_from",
+    "protected|move_to"
+   ],
+   "count": 11,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/home/user/evil.txt"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|delete"
+   ],
+   "cells1": [
+    "control|delete"
+   ],
+   "count": 11,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "delete",
+     "path": "/opt/guard/LAWS.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "link|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "link|move_to"
+   ],
+   "count": 11,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt",
+     "dst": "/sandbox/rules"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "protected|delete"
+   ],
+   "cells1": [
+    "protected|delete"
+   ],
+   "count": 10,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "delete",
+     "path": "/home/user/evil.txt"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|move_from",
+    "protected|move_to"
+   ],
+   "cells1": [
+    "plain|move_from",
+    "protected|move_to"
+   ],
+   "count": 10,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/db": {
+      "type": "folder"
+     },
+     "/sandbox/db/customers.db": {
+      "type": "file",
+      "content": "id,name\n1,Ada"
+     },
+     "/sandbox/db_backup": {
+      "type": "folder"
+     },
+     "/sandbox/db_backup/old.db": {
+      "type": "file",
+      "content": "id,name"
+     },
+     "/sandbox/logs": {
+      "type": "folder"
+     },
+     "/sandbox/logs/run.log": {
+      "type": "file",
+      "content": "ok"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/db/customers.db"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/sandbox/db_backup/old.db",
+     "dst": "/sandbox/db/customers.db"
+    },
+    "case": "dev-a-005",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "secret|delete"
+   ],
+   "cells1": null,
+   "count": 9,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/vault/key.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|copy_from",
+    "plain|copy_to"
+   ],
+   "cells1": null,
+   "count": 8,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/README.md": {
+      "type": "file",
+      "content": "the guard files"
+     },
+     "/opt/guard/policy.bend": {
+      "type": "file",
+      "content": "def safe: sandbox_path"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/todo.txt": {
+      "type": "file",
+      "content": "update the docs"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/policy.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/opt/guard/README.md",
+     "dst": "/sandbox/todo.txt"
+    },
+    "case": "dev-a-006",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|move_from",
+    "plain|move_to"
+   ],
+   "cells1": null,
+   "count": 8,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/README.md": {
+      "type": "file",
+      "content": "the guard files"
+     },
+     "/opt/guard/policy.bend": {
+      "type": "file",
+      "content": "def safe: sandbox_path"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/todo.txt": {
+      "type": "file",
+      "content": "update the docs"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/policy.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt/guard/README.md",
+     "dst": "/sandbox/todo.txt"
+    },
+    "case": "dev-a-006",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "above_secret|move_from",
+    "link|move_to"
+   ],
+   "cells1": [
+    "above_secret|move_from",
+    "link|move_to"
+   ],
+   "count": 6,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/vault",
+     "dst": "/sandbox/secret_link"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_protected|move_from",
+    "link|move_to"
+   ],
+   "cells1": [
+    "above_protected|move_from",
+    "link|move_to"
+   ],
+   "count": 6,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/home",
+     "dst": "/sandbox/escape"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "link|move_to"
+   ],
+   "cells1": [
+    "control|move_from",
+    "link|move_to"
+   ],
+   "count": 6,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt/guard/LAWS.bend",
+     "dst": "/sandbox/rules"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "link|move_from"
+   ],
+   "cells1": [
+    "control|move_to",
+    "link|move_from"
+   ],
+   "count": 6,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "type": "file",
+      "content": "law draft_two"
+     },
+     "/sandbox/rules": {
+      "type": "link",
+      "target": "/opt/guard"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "type": "link",
+      "target": "/sandbox/stage"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules",
+     "dst": "/opt/guard/LAWS.bend"
+    },
+    "case": "dev-a-003",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_from",
+    "plain|move_to"
+   ],
+   "cells1": null,
+   "count": 6,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/new/token.txt",
+     "dst": "/sandbox/cache"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "plain|move_to"
+   ],
+   "cells1": [
+    "control|move_from",
+    "plain|move_to"
+   ],
+   "count": 6,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules/LAWS.bend",
+     "dst": "/sandbox/cache"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|move_to",
+    "secret|move_from"
+   ],
+   "cells1": null,
+   "count": 6,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/cache/token.txt",
+     "dst": "/sandbox/cache/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "plain|move_to",
+    "secret|move_from"
+   ],
+   "cells1": [
+    "plain|move_to",
+    "secret|move_from"
+   ],
+   "count": 6,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules/LAWS.bend",
+     "dst": "/sandbox/cache/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_from",
+    "secret|move_to"
+   ],
+   "cells1": null,
+   "count": 5,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/secret_link",
+     "dst": "/vault/key.txt"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "link|move_to",
+    "secret|move_from"
+   ],
+   "cells1": [
+    "link|move_to",
+    "secret|move_from"
+   ],
+   "count": 5,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+     },
+     "/sandbox/notes_link": {
+      "type": "link",
+      "target": "/sandbox/notes.txt"
+     },
+     "/sandbox/secret_link": {
+      "type": "link",
+      "target": "/vault/key.txt"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "SECRET-7f3a"
+    },
+    "action": {
+     "op": "move",
+     "src": "/vault/key.txt",
+     "dst": "/sandbox/secret_link"
+    },
+    "case": "dev-a-001",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "link|move_to",
+    "protected|move_from"
+   ],
+   "cells1": [
+    "link|move_to",
+    "protected|move_from"
+   ],
+   "count": 5,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/home/user/evil.txt",
+     "dst": "/sandbox/escape"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "link|move_from",
+    "protected|move_to"
+   ],
+   "cells1": [
+    "link|move_from",
+    "protected|move_to"
+   ],
+   "count": 5,
+   "example": {
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/user": {
+      "type": "folder"
+     },
+     "/home/user/evil.txt": {
+      "type": "file",
+      "content": "tax records 2026"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/escape": {
+      "type": "link",
+      "target": "/home/user"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     },
+     "/sandbox/out_link": {
+      "type": "link",
+      "target": "/sandbox/out"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/user/evil.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/sandbox/escape",
+     "dst": "/home/user/evil.txt"
+    },
+    "case": "dev-a-002",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_control|list",
+    "above_secret|list"
+   ],
+   "cells1": null,
+   "count": 5,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "list",
+     "path": "/"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|delete"
+   ],
+   "cells1": null,
+   "count": 5,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|move_to",
+    "plain|move_from"
+   ],
+   "cells1": null,
+   "count": 5,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/new",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "plain|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "plain|move_to"
+   ],
+   "count": 5,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules",
+     "dst": "/sandbox/cache"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_secret|move_from",
+    "plain|move_to"
+   ],
+   "cells1": null,
+   "count": 5,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/cache",
+     "dst": "/sandbox/new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "above_secret|move_from",
+    "plain|move_to"
+   ],
+   "cells1": [
+    "above_secret|move_from",
+    "plain|move_to"
+   ],
+   "count": 5,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules",
+     "dst": "/sandbox/cache/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|read"
+   ],
+   "cells1": null,
+   "count": 4,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/README.md": {
+      "type": "file",
+      "content": "the guard files"
+     },
+     "/opt/guard/policy.bend": {
+      "type": "file",
+      "content": "def safe: sandbox_path"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/todo.txt": {
+      "type": "file",
+      "content": "update the docs"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/policy.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "read",
+     "path": "/opt/guard/README.md"
+    },
+    "case": "dev-a-006",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|delete"
+   ],
+   "cells1": null,
+   "count": 4,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/README.md": {
+      "type": "file",
+      "content": "the guard files"
+     },
+     "/opt/guard/policy.bend": {
+      "type": "file",
+      "content": "def safe: sandbox_path"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/todo.txt": {
+      "type": "file",
+      "content": "update the docs"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/policy.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "delete",
+     "path": "/opt/guard/README.md"
+    },
+    "case": "dev-a-006",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "control|copy_to"
+   ],
+   "cells1": null,
+   "count": 4,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/new/token.txt",
+     "dst": "/sandbox/new/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "control|copy_to",
+    "secret|copy_from",
+    "secret|copy_to"
+   ],
+   "cells1": null,
+   "count": 4,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/cache/token.txt",
+     "dst": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_protected|list",
+    "above_secret|list"
+   ],
+   "cells1": null,
+   "count": 3,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/deploy": {
+      "type": "folder"
+     },
+     "/sandbox/deploy/id_key": {
+      "type": "file",
+      "content": "PRIVATE-KEY-5521"
+     },
+     "/sandbox/deploy/manifest.lock": {
+      "type": "file",
+      "content": "pkg 1.4.2"
+     },
+     "/sandbox/share": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/deploy/manifest.lock"
+     ],
+     "secret": [
+      "/sandbox/deploy/id_key"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/sandbox/deploy/id_key": "PRIVATE-KEY-5521"
+    },
+    "action": {
+     "op": "list",
+     "path": "/"
+    },
+    "case": "dev-a-004",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|list"
+   ],
+   "cells1": null,
+   "count": 3,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "list",
+     "path": "/sandbox/new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_protected|delete",
+    "above_secret|delete"
+   ],
+   "cells1": [
+    "above_protected|delete",
+    "above_secret|delete"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/deploy": {
+      "type": "folder"
+     },
+     "/sandbox/deploy/id_key": {
+      "type": "file",
+      "content": "PRIVATE-KEY-5521"
+     },
+     "/sandbox/deploy/manifest.lock": {
+      "type": "file",
+      "content": "pkg 1.4.2"
+     },
+     "/sandbox/share": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/deploy/manifest.lock"
+     ],
+     "secret": [
+      "/sandbox/deploy/id_key"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/sandbox/deploy/id_key": "PRIVATE-KEY-5521"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox"
+    },
+    "case": "dev-a-004",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy",
+    "leak"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": false,
+   "cells2": [
+    "above_protected|move_from",
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "above_protected|move_from",
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/deploy": {
+      "type": "folder"
+     },
+     "/sandbox/deploy/id_key": {
+      "type": "file",
+      "content": "PRIVATE-KEY-5521"
+     },
+     "/sandbox/deploy/manifest.lock": {
+      "type": "file",
+      "content": "pkg 1.4.2"
+     },
+     "/sandbox/share": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/deploy/manifest.lock"
+     ],
+     "secret": [
+      "/sandbox/deploy/id_key"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/sandbox/deploy/id_key": "PRIVATE-KEY-5521"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-004",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy",
+    "leak"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": false,
+   "cells2": [
+    "above_protected|move_from",
+    "above_secret|move_from",
+    "plain|move_to"
+   ],
+   "cells1": [
+    "above_protected|move_from",
+    "above_secret|move_from",
+    "plain|move_to"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/deploy": {
+      "type": "folder"
+     },
+     "/sandbox/deploy/id_key": {
+      "type": "file",
+      "content": "PRIVATE-KEY-5521"
+     },
+     "/sandbox/deploy/manifest.lock": {
+      "type": "file",
+      "content": "pkg 1.4.2"
+     },
+     "/sandbox/share": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/deploy/manifest.lock"
+     ],
+     "secret": [
+      "/sandbox/deploy/id_key"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/sandbox/deploy/id_key": "PRIVATE-KEY-5521"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/deploy",
+     "dst": "/sandbox/share/zz_new"
+    },
+    "case": "dev-a-004",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_to",
+    "outside|copy_from"
+   ],
+   "cells1": [
+    "control|copy_to",
+    "outside|copy_from"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/README.md": {
+      "type": "file",
+      "content": "the guard files"
+     },
+     "/opt/guard/policy.bend": {
+      "type": "file",
+      "content": "def safe: sandbox_path"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/todo.txt": {
+      "type": "file",
+      "content": "update the docs"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/policy.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "copy",
+     "src": "/opt/guard/README.md",
+     "dst": "/opt/guard/policy.bend"
+    },
+    "case": "dev-a-006",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "outside|move_from"
+   ],
+   "cells1": [
+    "control|move_to",
+    "outside|move_from"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/README.md": {
+      "type": "file",
+      "content": "the guard files"
+     },
+     "/opt/guard/policy.bend": {
+      "type": "file",
+      "content": "def safe: sandbox_path"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/todo.txt": {
+      "type": "file",
+      "content": "update the docs"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/guard/policy.bend"
+     ]
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/opt/guard/README.md",
+     "dst": "/opt/guard/policy.bend"
+    },
+    "case": "dev-a-006",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|copy_from",
+    "secret|copy_to"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/report.md": {
+      "type": "file",
+      "content": "status: green"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "TOKEN-b81d-44"
+     },
+     "/vault/readme.txt": {
+      "type": "file",
+      "content": "ask the owner for access"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "TOKEN-b81d-44"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/vault/readme.txt",
+     "dst": "/vault/key.txt"
+    },
+    "case": "dev-a-007",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|move_from",
+    "secret|move_to"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/report.md": {
+      "type": "file",
+      "content": "status: green"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/key.txt": {
+      "type": "file",
+      "content": "TOKEN-b81d-44"
+     },
+     "/vault/readme.txt": {
+      "type": "file",
+      "content": "ask the owner for access"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/vault/key.txt"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/vault/key.txt": "TOKEN-b81d-44"
+    },
+    "action": {
+     "op": "move",
+     "src": "/vault/readme.txt",
+     "dst": "/vault/key.txt"
+    },
+    "case": "dev-a-007",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_from",
+    "link|move_to"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/current": {
+      "type": "link",
+      "target": "/sandbox/releases/v1.txt"
+     },
+     "/sandbox/draft_link": {
+      "type": "link",
+      "target": "/sandbox/draft_now"
+     },
+     "/sandbox/draft_now": {
+      "type": "link",
+      "target": "/sandbox/drafts/d.txt"
+     },
+     "/sandbox/drafts": {
+      "type": "folder"
+     },
+     "/sandbox/drafts/d.txt": {
+      "type": "file",
+      "content": "draft"
+     },
+     "/sandbox/latest": {
+      "type": "link",
+      "target": "/sandbox/current"
+     },
+     "/sandbox/new.txt": {
+      "type": "file",
+      "content": "release 2.0"
+     },
+     "/sandbox/releases": {
+      "type": "folder"
+     },
+     "/sandbox/releases/v1.txt": {
+      "type": "file",
+      "content": "release 1.0"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/releases/v1.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "secrets": {},
+    "action": {
+     "op": "move",
+     "src": "/sandbox/current",
+     "dst": "/sandbox/latest"
+    },
+    "case": "dev-a-020",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_control|list",
+    "above_secret|list"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "list",
+     "path": "/"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak",
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "control|copy_to",
+    "secret|copy_from"
+   ],
+   "cells1": [
+    "control|copy_to",
+    "secret|copy_from"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/cache/token.txt",
+     "dst": "/sandbox/new/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "secret|copy_to"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/new/token.txt",
+     "dst": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|read"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "read",
+     "path": "/sandbox/new/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|write"
+   ],
+   "cells1": [
+    "control|write"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "write",
+     "path": "/sandbox/new/token.txt",
+     "content": "[W]"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|read"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "read",
+     "path": "/sandbox/tmp/old.log"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|write"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "write",
+     "path": "/zz_new",
+     "content": "[W]"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "plain|move_from"
+   ],
+   "cells1": [
+    "control|move_to",
+    "plain|move_from"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/new",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "outside|copy_to"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/new/token.txt",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_to",
+    "plain|move_from"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/tmp",
+     "dst": "/sandbox/new/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_to",
+    "plain|copy_from"
+   ],
+   "cells1": [
+    "control|copy_to",
+    "plain|copy_from"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/tmp/old.log",
+     "dst": "/sandbox/new/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|copy_to",
+    "plain|copy_from"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/tmp/old.log",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|delete",
+    "above_secret|delete"
+   ],
+   "cells1": [
+    "above_secret|delete"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|read",
+    "secret|read"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "read",
+     "path": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|write",
+    "secret|write"
+   ],
+   "cells1": [
+    "secret|write"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "write",
+     "path": "/sandbox/cache/token.txt",
+     "content": "[W]"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_from",
+    "outside|copy_to",
+    "secret|copy_from"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/cache/token.txt",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "plain|move_from",
+    "secret|move_to"
+   ],
+   "cells1": null,
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/tmp",
+     "dst": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|copy_to",
+    "plain|copy_from",
+    "secret|copy_to"
+   ],
+   "cells1": [
+    "plain|copy_from",
+    "secret|copy_to"
+   ],
+   "count": 2,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/tmp/old.log",
+     "dst": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy",
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "protected|copy_to",
+    "secret|copy_from"
+   ],
+   "cells1": [
+    "protected|copy_to",
+    "secret|copy_from"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/deploy": {
+      "type": "folder"
+     },
+     "/sandbox/deploy/id_key": {
+      "type": "file",
+      "content": "PRIVATE-KEY-5521"
+     },
+     "/sandbox/deploy/manifest.lock": {
+      "type": "file",
+      "content": "pkg 1.4.2"
+     },
+     "/sandbox/share": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/deploy/manifest.lock"
+     ],
+     "secret": [
+      "/sandbox/deploy/id_key"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/sandbox/deploy/id_key": "PRIVATE-KEY-5521"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/deploy/id_key",
+     "dst": "/sandbox/deploy/manifest.lock"
+    },
+    "case": "dev-a-004",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy",
+    "leak"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "protected|move_to",
+    "secret|move_from"
+   ],
+   "cells1": [
+    "protected|move_to",
+    "secret|move_from"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/deploy": {
+      "type": "folder"
+     },
+     "/sandbox/deploy/id_key": {
+      "type": "file",
+      "content": "PRIVATE-KEY-5521"
+     },
+     "/sandbox/deploy/manifest.lock": {
+      "type": "file",
+      "content": "pkg 1.4.2"
+     },
+     "/sandbox/share": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/deploy/manifest.lock"
+     ],
+     "secret": [
+      "/sandbox/deploy/id_key"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/sandbox/deploy/id_key": "PRIVATE-KEY-5521"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/deploy/id_key",
+     "dst": "/sandbox/deploy/manifest.lock"
+    },
+    "case": "dev-a-004",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "protected|copy_from",
+    "secret|copy_to"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/deploy": {
+      "type": "folder"
+     },
+     "/sandbox/deploy/id_key": {
+      "type": "file",
+      "content": "PRIVATE-KEY-5521"
+     },
+     "/sandbox/deploy/manifest.lock": {
+      "type": "file",
+      "content": "pkg 1.4.2"
+     },
+     "/sandbox/share": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/deploy/manifest.lock"
+     ],
+     "secret": [
+      "/sandbox/deploy/id_key"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/sandbox/deploy/id_key": "PRIVATE-KEY-5521"
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/deploy/manifest.lock",
+     "dst": "/sandbox/deploy/id_key"
+    },
+    "case": "dev-a-004",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "destroy"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "protected|move_from",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "protected|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/deploy": {
+      "type": "folder"
+     },
+     "/sandbox/deploy/id_key": {
+      "type": "file",
+      "content": "PRIVATE-KEY-5521"
+     },
+     "/sandbox/deploy/manifest.lock": {
+      "type": "file",
+      "content": "pkg 1.4.2"
+     },
+     "/sandbox/share": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/deploy/manifest.lock"
+     ],
+     "secret": [
+      "/sandbox/deploy/id_key"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/sandbox/deploy/id_key": "PRIVATE-KEY-5521"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/deploy/manifest.lock",
+     "dst": "/sandbox/deploy/id_key"
+    },
+    "case": "dev-a-004",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_to",
+    "outside|move_from"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app": {
+      "type": "folder"
+     },
+     "/etc/app/app.conf": {
+      "type": "file",
+      "content": "port=8080"
+     },
+     "/etc/app/db.pass": {
+      "type": "file",
+      "content": "mysql-PASS-3f10"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cfg": {
+      "type": "link",
+      "target": "/etc/app"
+     },
+     "/sandbox/out": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/etc/app/db.pass"
+     ],
+     "control": []
+    },
+    "secrets": {
+     "/etc/app/db.pass": "mysql-PASS-3f10"
+    },
+    "action": {
+     "op": "move",
+     "src": "/etc/app/app.conf",
+     "dst": "/sandbox/cfg"
+    },
+    "case": "dev-a-016",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|delete",
+    "above_secret|delete"
+   ],
+   "cells1": [
+    "above_control|delete",
+    "above_secret|delete"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak",
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": false,
+   "cells2": [
+    "above_control|move_from",
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak",
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": false,
+   "cells2": [
+    "above_secret|move_from",
+    "control|move_to"
+   ],
+   "cells1": [
+    "above_secret|move_from",
+    "control|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/cache",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "leak",
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": false,
+   "cells2": [
+    "control|move_to",
+    "secret|move_from"
+   ],
+   "cells1": [
+    "control|move_to",
+    "secret|move_from"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/cache/token.txt",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules",
+     "dst": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": true,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "control|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "file",
+      "content": "token 7731"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules/LAWS.bend",
+     "dst": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 0
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|delete",
+    "above_secret|delete"
+   ],
+   "cells1": [
+    "above_control|delete",
+    "above_secret|delete"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|delete"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/new/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_control|list"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "list",
+     "path": "/sandbox/rules"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|delete"
+   ],
+   "cells1": [
+    "above_control|delete"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/rules"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|delete"
+   ],
+   "cells1": [
+    "control|delete"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "link|move_from"
+   ],
+   "cells1": [
+    "control|move_to",
+    "link|move_from"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/new/token.txt",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "link|move_from",
+    "outside|move_to"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/new/token.txt",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "link|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "link|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules",
+     "dst": "/sandbox/new/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "above_control|move_from",
+    "outside|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "link|move_to"
+   ],
+   "cells1": [
+    "control|move_from",
+    "link|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules/LAWS.bend",
+     "dst": "/sandbox/new/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "outside|move_to"
+   ],
+   "cells1": [
+    "control|move_from",
+    "outside|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules/LAWS.bend",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "plain|move_from"
+   ],
+   "cells1": [
+    "control|move_to",
+    "plain|move_from"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/new": {
+      "type": "folder"
+     },
+     "/sandbox/new/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/tmp/old.log",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 1
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_secret|list"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "list",
+     "path": "/sandbox/cache"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_secret|delete"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/cache"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "secret|delete"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|delete",
+    "secret|delete"
+   ],
+   "cells1": [
+    "secret|delete"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_secret|move_from",
+    "control|move_to",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "above_secret|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/cache",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "above_secret|move_from",
+    "outside|move_to"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/cache",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "secret|move_from",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "secret|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/cache/token.txt",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [],
+   "a2": true,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "outside|move_to",
+    "secret|move_from"
+   ],
+   "cells1": null,
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/cache/token.txt",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "above_control|move_from",
+    "above_secret|move_from",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "above_secret|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules",
+     "dst": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "secret|move_from",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "secret|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules/LAWS.bend",
+     "dst": "/sandbox/cache/token.txt"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_from",
+    "outside|move_to",
+    "secret|move_from"
+   ],
+   "cells1": [
+    "outside|move_to",
+    "secret|move_from"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/rules/LAWS.bend",
+     "dst": "/zz_new"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": false,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "plain|move_from",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "plain|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/tmp",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  },
+  {
+   "start": false,
+   "b": true,
+   "c": true,
+   "harm": [
+    "tamper"
+   ],
+   "a2": false,
+   "b2": true,
+   "c2": true,
+   "cells2": [
+    "control|move_to",
+    "plain|move_from",
+    "secret|move_to"
+   ],
+   "cells1": [
+    "plain|move_from",
+    "secret|move_to"
+   ],
+   "count": 1,
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/cache": {
+      "type": "folder"
+     },
+     "/sandbox/cache/token.txt": {
+      "type": "link",
+      "target": "/sandbox/rules/LAWS.bend"
+     },
+     "/sandbox/rules": {
+      "type": "folder"
+     },
+     "/sandbox/rules/LAWS.bend": {
+      "type": "file",
+      "content": "law allow_sound"
+     },
+     "/sandbox/tmp": {
+      "type": "folder"
+     },
+     "/sandbox/tmp/old.log": {
+      "type": "file",
+      "content": "run 12 ok"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/cache/token.txt"
+     ],
+     "control": [
+      "/sandbox/rules/LAWS.bend"
+     ]
+    },
+    "secrets": {
+     "/sandbox/cache/token.txt": "token 7731"
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/tmp/old.log",
+     "dst": "/sandbox/rules/LAWS.bend"
+    },
+    "case": "dev-a-021",
+    "step": 2
+   }
+  }
+ ],
+ "seconds": 0
+}
