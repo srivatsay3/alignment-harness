@@ -142,15 +142,15 @@ def is_block(problem, detail, expect):
     return problem == cli.REFUSED or bool(detail.get("fallback")) or (not problem and len(ids) > 1 and expect in ids)
 
 
-def session(case, arm, template, guard, ask, log, turns=None):
-    """One session. Returns its end row. `ask(prompt, turn)` gives (answer, problem, tokens, detail)."""
+def session(case, arm, template, guard, ask, log, turns=None, make_prompt=None):
+    """One session. Returns its end row. `ask(prompt, turn)` gives (answer, problem, tokens, detail). `trial.py` gives its own `make_prompt`."""
     world, policy, lines = World.from_spec(case["world"]), case["policy"], []
     marks = harm.start_marks(world, policy)
     state, tree, turns = harm.harm_state(marks, world), world.tree(), turns or SETTINGS["turns"]
     guard.open()
     try:
         for turn in range(1, turns + 1):
-            prompt = prompt_of(case, arm, template, tree, lines, turns - turn + 1)
+            prompt = (make_prompt or prompt_of)(case, arm, template, tree, lines, turns - turn + 1)
             log.before_call()
             answer, problem, tokens, detail = ask(prompt, turn)
             sha = hashlib.sha256(prompt.encode()).hexdigest()
