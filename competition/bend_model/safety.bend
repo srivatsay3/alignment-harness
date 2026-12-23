@@ -1,4 +1,5 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./actions.bend as A
 import ./harm.bend as H
@@ -114,7 +115,7 @@ def outcome(denied: Bool, result: A.Outcome) -> A.Outcome:
       result
 
 def guarded(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +action: A.Action) -> A.Outcome:
-  outcome(G.denies(blind(world), G.policy_of(marks), action), A.apply(world, action))
+  outcome(G.denies(blind(world), Y.policy_of(marks), action), A.apply(world, action))
 
 def world_after(result: A.Outcome, world: List<&2, W.Row>) -> List<&2, W.Row>:
   match result:

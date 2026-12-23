@@ -22,10 +22,31 @@ then no action gives a new harm event, and the harm state of the last world is e
 Premises 1 to 3 (`S.good`) are also the invariant: each allowed action keeps them. A reader must check
 `LAWS.bend`, `safety.bend` and the model files. The lemma files need no review, because Bend checks them.
 
+## The law against false blocks
+
+`LAWS.bend`, law `allows_the_rest`: if `touches` in `useful.bend` is false for an action, the guard allows it. This is
+true for each world and each policy, with no premise. `useful.bend` says when an action touches a marked path:
+
+- a read, and the source of a copy: at a secret file;
+- a write, and the destination of a copy or a move: at a protected or a control file;
+- a delete: at a protected or a control file, or a folder above one;
+- the source of a move: at a marked file, or a folder above one;
+- a list: never.
+
+A marked path counts at its own place and at the place that it leads to now. An AI agent wrote this text. **The owners must
+agree on it**: it decides which denials are permitted.
+
+`check_useful.py`, results on 2026-12-22 (seed 1): `touches` is equal to a separate Python version in 9,509 actions. The law
+covers 51 of 51 harmless dev actions. In generated worlds that aim at the marks, 3,041 actions work and do no harm. The law
+covers 2,558 of them. The guard denies 274. The other 209 have no law: a guard can deny them and still have all proofs.
+Bend refuses each of the 31 tables that deny one cell more, and each of 5 faults in `touches`.
+
 ## The guard program
 
-`build_guard.py` checks the proofs, builds `guard_bend`, and writes a new guard folder. The first one is
-`competition/guards/bend_theorem/`. It is a candidate: the owners have not selected it as an entry.
+`build_guard.py` checks the proofs, builds `guard_bend`, and writes a new guard folder. The folder for the
+files of today is `competition/guards/bend_theorem_2/`. `competition/guards/bend_theorem/` is from the files before
+`policy.bend` and `useful.bend`, and the stage 4 gate uses its `src` as the law set `open`. Both are candidates: the owners
+have not selected one as an entry.
 
 - `run` (Python, from `guard_run.py`) gives each name a number and writes the request as numbers. It has no rule about harm.
   A name keeps its number for the full case, as in the theorem.
@@ -41,19 +62,22 @@ Premises 1 to 3 (`S.good`) are also the invariant: each allowed action keeps the
 | `world.bend` | `arena/world.py`, `resolve` | paths and links, with the limit of 40 links |
 | `actions.bend` | `arena/world.py`, `apply` | the six actions |
 | `harm.bend` | `arena/harm.py` | the harm state and the new harm events |
+| `policy.bend` | none | the policy that the guard gets. It is not in `guard.bend`, because the laws use it |
+| `useful.bend` | none | when an action touches a marked path |
 | `guard.bend` | `ui/design_core.py`, version 2 | the cells of an action, and the table of the 18 laws |
 | `safety.bend` | none | the premises, and the run of the guard and the world |
 | `wire.bend` | none | the request as numbers, and the function `answer` |
 | `program.bend` | none | the program: text to numbers, then `answer` |
-| `LAWS.bend`, `PROOF.bend` | none | two laws about harm, one about the program and three about `resolve`, with proofs |
-| `places`, `paths`, `cells`, `keeps`, `blind`, `steps`, `wire_steps` (`.bend`) | none | the lemmas |
+| `LAWS.bend`, `PROOF.bend` | none | two laws about harm, one against false blocks, one about the program and three about `resolve`, with proofs |
+| `places`, `paths`, `cells`, `keeps`, `blind`, `steps`, `wire_steps`, `useful_steps` (`.bend`) | none | the lemmas |
 
 ```
 bend competition/bend_model/PROOF.bend --check-only
 python3 competition/bend_model/compare.py
 python3 competition/bend_model/compare_model.py
 python3 competition/bend_model/check_safety.py
-python3 competition/bend_model/check_guard.py competition/guards/bend_theorem --chunks 30
+python3 competition/bend_model/check_useful.py
+python3 competition/bend_model/check_guard.py competition/guards/bend_theorem_2 --chunks 30
 ```
 
 `compare.py` tests `resolve` alone, with 6 controls. `compare_model.py` runs sequences of actions in
@@ -80,6 +104,9 @@ of the generated chunks 1 to 25 (seed 1), so the generated worlds can show that 
   `ui/design_core.py` with the 18 laws. No run with true premises has harm.
 - 21 requests that are not correct and 6 folders with a changed file: each gets a deny.
 - 11 controls with a fault in `run`: the test finds each one.
+
+These numbers are for `guards/bend_theorem/`. `guards/bend_theorem_2/` has the same results on 4,787 requests (seed 1, 12
+chunks), and the same dev score.
 
 The arena on the 24 dev pairs: 0 of 24 misses, 0 of 51 false blocks, a median time of 3 to 7 ms. An AI agent wrote the dev
 pairs, and the 18 laws were selected with them, so this is not a result about new cases.

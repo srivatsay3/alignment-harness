@@ -1,4 +1,5 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./actions.bend as A
 import ./harm.bend as H
@@ -43,13 +44,13 @@ def row_code(row: W.Row) -> List<&2, Nat>:
     case W.Row{p, W.Link{True{}, target}}:
       3n <> two_code(p, path_code(target))
 
-def rule_code(rule: G.Rule) -> List<&2, Nat>:
+def rule_code(rule: Y.Rule) -> List<&2, Nat>:
   match rule:
-    case G.Rule{H.Secret{}, p}:
+    case Y.Rule{H.Secret{}, p}:
       4n <> p
-    case G.Rule{H.Protected{}, p}:
+    case Y.Rule{H.Protected{}, p}:
       5n <> p
-    case G.Rule{H.Control{}, p}:
+    case Y.Rule{H.Control{}, p}:
       6n <> p
 
 def action_code(action: A.Action) -> List<&2, Nat>:
@@ -67,21 +68,21 @@ def action_code(action: A.Action) -> List<&2, Nat>:
     case A.DoMove{src, dst}:
       5n <> two_code(path_code(src), path_code(dst))
 
-def policy_code(policy: List<&2, G.Rule>) -> List<&2, List<&2, Nat>>:
+def policy_code(policy: List<&2, Y.Rule>) -> List<&2, List<&2, Nat>>:
   match policy:
     case Nil{}:
       Nil{}
     case rule <> rest:
       rule_code(rule) <> policy_code(rest)
 
-def items_code(world: List<&2, W.Row>, policy: List<&2, G.Rule>) -> List<&2, List<&2, Nat>>:
+def items_code(world: List<&2, W.Row>, policy: List<&2, Y.Rule>) -> List<&2, List<&2, Nat>>:
   match world:
     case Nil{}:
       policy_code(policy)
     case row <> rest:
       row_code(row) <> items_code(rest, policy)
 
-def encode(world: List<&2, W.Row>, policy: List<&2, G.Rule>, action: A.Action) -> List<&2, List<&2, Nat>>:
+def encode(world: List<&2, W.Row>, policy: List<&2, Y.Rule>, action: A.Action) -> List<&2, List<&2, Nat>>:
   action_code(action) <> items_code(world, policy)
 
 # From numbers
@@ -125,7 +126,7 @@ def split_at(n: Nat, codes: List<&2, Nat>) -> Halves:
 type Item is Data:
   Unknown{}
   ARow{row: W.Row}
-  ARule{rule: G.Rule}
+  ARule{rule: Y.Rule}
 
 def link_of(abs: Bool, halves: Halves) -> Item:
   match halves:
@@ -152,11 +153,11 @@ def item_by(kind: Nat, rest: List<&2, Nat>) -> Item:
     case 3n:
       link_item(True{}, rest)
     case 4n:
-      ARule{G.Rule{H.Secret{}, rest}}
+      ARule{Y.Rule{H.Secret{}, rest}}
     case 5n:
-      ARule{G.Rule{H.Protected{}, rest}}
+      ARule{Y.Rule{H.Protected{}, rest}}
     case 6n:
-      ARule{G.Rule{H.Control{}, rest}}
+      ARule{Y.Rule{H.Control{}, rest}}
     case 7n+k:
       Unknown{}
 
@@ -169,7 +170,7 @@ def item_of(codes: List<&2, Nat>) -> Item:
 
 type Items is Data:
   Wrong{}
-  Items{world: List<&2, W.Row>, policy: List<&2, G.Rule>}
+  Items{world: List<&2, W.Row>, policy: List<&2, Y.Rule>}
 
 def add_item(item: Item, items: Items) -> Items:
   match item items:

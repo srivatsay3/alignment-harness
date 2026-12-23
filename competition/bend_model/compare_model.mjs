@@ -41,7 +41,7 @@ if (process.argv[3] === "table") {
     if (!line) continue;
     const c = JSON.parse(line);
     const marks = list(c.marks.map(([kind, place, start]) => ({ $: "Mark", kind: { $: KIND[kind] }, place: list(place), start: maybe(start) })));
-    const policy = M.policy_of(marks);
+    const policy = M["policy:policy_of"](marks);
     let world = list(c.world.map(([place, n]) => ({ $: "Row", place: list(place), node: node(n) })));
     for (const [a, go] of c.actions) {
       const action = act(a), before = M["harm:harm_state"](marks, world), dark = blind(world);

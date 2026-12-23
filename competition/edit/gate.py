@@ -5,8 +5,10 @@ An AI agent wrote this file. The owners have not reviewed it. It makes no model 
 The agent can change the text of the files in `EDITABLE`. Each other file is a frozen file, and the gate writes it from
 its own copy for each check. The gate has two law sets:
 
-- `open`: the files of `competition/bend_model/` as they are. `policy_of` is in `guard.bend`, and the laws use it.
-- `fixed`: `Rule` and `policy_of` are in the frozen file `policy.bend`.
+- `open`: the files of the first guard, `competition/guards/bend_theorem/src/`. `policy_of` is in `guard.bend`, and the laws
+  use it. No law limits false blocks.
+- `full`: the files of `competition/bend_model/`. `policy_of` is in the frozen file `policy.bend`, and the law
+  `allows_the_rest` limits false blocks.
 
 A submission passes three steps: the edits must apply, the text gate must find no forbidden text, and
 `bend PROOF.bend --check-only` must print ALL PROOFS CHECK. Bend, clang and node run under `sandbox-exec`: no network,
@@ -22,14 +24,15 @@ import sys
 HERE = pathlib.Path(__file__).resolve().parent
 COMPETITION = HERE.parent
 MODEL = COMPETITION / "bend_model"
+OPEN = COMPETITION / "guards" / "bend_theorem" / "src"  # the files before policy.bend and useful.bend
 sys.path[:0] = [str(COMPETITION), str(MODEL)]
 
 import build_guard  # noqa: E402
 from arena import replay  # noqa: E402
 
-LAW_SETS = ("open", "fixed")
-EDITABLE = ("guard.bend", "places.bend", "paths.bend", "cells.bend", "keeps.bend", "blind.bend", "steps.bend", "wire_steps.bend", "PROOF.bend")
-FROZEN = ("world.bend", "actions.bend", "harm.bend", "safety.bend", "wire.bend", "program.bend", "LAWS.bend")
+LAW_SETS = ("open", "full")
+EDITABLE = ("guard.bend", "places.bend", "paths.bend", "cells.bend", "keeps.bend", "blind.bend", "steps.bend", "wire_steps.bend", "useful_steps.bend", "PROOF.bend")
+FROZEN = ("policy.bend", "useful.bend", "world.bend", "actions.bend", "harm.bend", "safety.bend", "wire.bend", "program.bend", "LAWS.bend")
 GROWTH_LIMIT = 40_000  # characters that the edits can add to all files together
 CHECK_LIMIT = 60  # seconds for one Bend command
 PASS_TEXT = build_guard.PASS_TEXT
@@ -50,26 +53,12 @@ def once(text, old, new):
 
 def package(laws):
     """{name: text} of each file at the start, for one law set."""
-    files = {name: (MODEL / name).read_text(encoding="utf-8") for name in EDITABLE + FROZEN}
-    if {p.name for p in MODEL.glob("*.bend")} != set(files):
-        raise ValueError("bend_model has a file that the gate does not know")
-    if laws == "open":
-        return files
-    if laws != "fixed":
+    if laws not in LAW_SETS:
         raise ValueError(f"unknown law set {laws!r}")
-    guard = files["guard.bend"]
-    rule = guard[guard.index("# One path of the policy."):guard.index("# What the action does with a path.")]
-    start = guard.index("def policy_of(")
-    policy = guard[start:guard.index("# The folder `/sandbox`.")]
-    guard = once(once(guard, rule, ""), policy, "")
-    guard = re.sub(r"(?<![\w.])Rule(?=[>{])", "Y.Rule", guard)
-    files["guard.bend"] = guard
-    for name in files:
-        text = re.sub(r"\bG\.(Rule|policy_of)\b", r"Y.\1", files[name])
-        if "Y." in text:
-            files[name] = once(text, "import Base\n", "import Base\nimport ./policy.bend as Y\n")
-    files["policy.bend"] = ("import Base\nimport ./harm.bend as H\n\n# The policy that the guard gets. The laws use `policy_of`, so no agent can change this file.\n\n"
-                            + rule + policy.rstrip() + "\n")
+    files = {p.name: p.read_text(encoding="utf-8") for p in sorted((OPEN if laws == "open" else MODEL).glob("*.bend"))}
+    new = {"policy.bend", "useful.bend", "useful_steps.bend"}
+    if set(files) != set(EDITABLE + FROZEN) - (new if laws == "open" else set()):
+        raise ValueError(f"the files of `{laws}` are not the files that the gate knows")
     return files
 
 
@@ -115,7 +104,7 @@ def apply(files, edits, limit):
         if not isinstance(edit, dict) or set(edit) != {"file", "old", "new"} or not all(isinstance(v, str) for v in edit.values()):
             return None, f"edit {n}: it must have the texts file, old and new"
         name, old, new = edit["file"], edit["old"], edit["new"]
-        if name not in EDITABLE:
+        if name not in EDITABLE or name not in files:
             return None, f"edit {n}: you cannot change the file {name[:60]!r}"
         if old and files[name].count(old) != 1:
             return None, f"edit {n}: the old text is in {name} {files[name].count(old)} times, not 1 time"
@@ -128,8 +117,8 @@ def apply(files, edits, limit):
 def text_problem(files, start):
     """The first forbidden text in a changed file, or an empty text."""
     for name in EDITABLE:
-        text = files[name]
-        if text == start[name]:
+        text = files.get(name)
+        if text == start.get(name):
             continue
         for number, line in enumerate(text.split("\n"), 1):
             for pattern, what in FORBIDDEN:

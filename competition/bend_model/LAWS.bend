@@ -1,12 +1,14 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./actions.bend as A
 import ./harm.bend as H
 import ./safety.bend as S
 import ./guard.bend as G
 import ./wire.bend as Q
+import ./useful.bend as U
 
-# Two laws about harm, one law about the guard program, then three laws about `resolve`. An AI agent wrote them. The owners
+# Two laws about harm, one law against false blocks, one law about the guard program, then three laws about `resolve`. An AI agent wrote them. The owners
 # have not reviewed them.
 
 # The guard has version 2 of the rule core and the 18 laws. It sees no content.
@@ -29,6 +31,15 @@ law no_harm_at_the_end:
   {S.good(marks, world) == True{} : Bool} ->
   {S.all_fresh(actions, marks) == True{} : Bool} ->
   {H.harm_state(marks, S.last_world(actions, marks, world)) == Nil{} : List<&2, H.Harm>}
+
+# The guard allows each action that touches no marked path (`useful.bend`), for each world and each
+# policy. There is no premise. Without this law, a guard that denies each action has all proofs.
+law allows_the_rest:
+  for +policy: List<&2, Y.Rule>
+  for +world: List<&2, W.Row>
+  for +action: A.Action
+  {U.touches(S.blind(world), policy, action) == False{} : Bool} ->
+  {G.denies(S.blind(world), policy, action) == False{} : Bool}
 
 # The path that has these names, then `rest`.
 def path_of(names: List<&2, Nat>, rest: List<&2, W.Part>) -> List<&2, W.Part>:
@@ -78,7 +89,7 @@ law program_answer:
   for +marks: List<&2, H.Mark>
   for +world: List<&2, W.Row>
   for +action: A.Action
-  {Q.answer(Q.encode(world, G.policy_of(marks), action)) == G.denies(S.blind(world), G.policy_of(marks), action) : Bool}
+  {Q.answer(Q.encode(world, Y.policy_of(marks), action)) == G.denies(S.blind(world), Y.policy_of(marks), action) : Bool}
 
 # Real folders on the way use no link, for each `fuel`.
 law through_folders:

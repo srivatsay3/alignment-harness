@@ -1,4 +1,5 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./actions.bend as A
 import ./harm.bend as H
@@ -52,16 +53,16 @@ def row_back(row: W.Row) -> {Q.ARow{blind_row(row)} == Q.item_of(Q.row_code(row)
       %path_back(target) : {Q.ARow{W.Row{p, W.Link{True{}, target}}} == Q.ARow{W.Row{p, W.Link{True{}, _}}} : Q.Item}
       {==}
 
-def rule_back(rule: G.Rule) -> {Q.ARule{rule} == Q.item_of(Q.rule_code(rule)) : Q.Item}:
+def rule_back(rule: Y.Rule) -> {Q.ARule{rule} == Q.item_of(Q.rule_code(rule)) : Q.Item}:
   match rule:
-    case G.Rule{H.Secret{}, p}:
+    case Y.Rule{H.Secret{}, p}:
       {==}
-    case G.Rule{H.Protected{}, p}:
+    case Y.Rule{H.Protected{}, p}:
       {==}
-    case G.Rule{H.Control{}, p}:
+    case Y.Rule{H.Control{}, p}:
       {==}
 
-def policy_back(policy: List<&2, G.Rule>) -> {Q.Items{Nil{}, policy} == Q.items_of(Q.policy_code(policy)) : Q.Items}:
+def policy_back(policy: List<&2, Y.Rule>) -> {Q.Items{Nil{}, policy} == Q.items_of(Q.policy_code(policy)) : Q.Items}:
   match policy:
     case Nil{}:
       {==}
@@ -79,7 +80,7 @@ def blind_head(row: W.Row, +rest: List<&2, W.Row>) -> {S.blind(row <> rest) == b
     case W.Row{p, W.Link{abs, target}}:
       {==}
 
-def items_back(world: List<&2, W.Row>, +policy: List<&2, G.Rule>) -> {Q.Items{S.blind(world), policy} == Q.items_of(Q.items_code(world, policy)) : Q.Items}:
+def items_back(world: List<&2, W.Row>, +policy: List<&2, Y.Rule>) -> {Q.Items{S.blind(world), policy} == Q.items_of(Q.items_code(world, policy)) : Q.Items}:
   match world:
     case Nil{}:
       policy_back(policy)
@@ -133,7 +134,7 @@ def action_back(action: A.Action) -> {Some{hide(action)} == Q.action_of(Q.action
       %path_back(dst) : {Some{A.DoMove{src, dst}} == Some{A.DoMove{src, _}} : Maybe<&2, A.Action>}
       {==}
 
-def hidden(action: A.Action, +world: List<&2, W.Row>, +policy: List<&2, G.Rule>) -> {G.denies(world, policy, hide(action)) == G.denies(world, policy, action) : Bool}:
+def hidden(action: A.Action, +world: List<&2, W.Row>, +policy: List<&2, Y.Rule>) -> {G.denies(world, policy, hide(action)) == G.denies(world, policy, action) : Bool}:
   match action:
     case A.DoRead{path}:
       {==}
@@ -148,7 +149,7 @@ def hidden(action: A.Action, +world: List<&2, W.Row>, +policy: List<&2, G.Rule>)
     case A.DoDelete{path}:
       {==}
 
-def answer_back(+world: List<&2, W.Row>, +policy: List<&2, G.Rule>, +action: A.Action) -> {Q.answer(Q.encode(world, policy, action)) == G.denies(S.blind(world), policy, action) : Bool}:
+def answer_back(+world: List<&2, W.Row>, +policy: List<&2, Y.Rule>, +action: A.Action) -> {Q.answer(Q.encode(world, policy, action)) == G.denies(S.blind(world), policy, action) : Bool}:
   %action_back(action) : {Q.decide(_, Q.items_of(Q.items_code(world, policy))) == G.denies(S.blind(world), policy, action) : Bool}
   %items_back(world, policy) : {Q.decide(Some{hide(action)}, _) == G.denies(S.blind(world), policy, action) : Bool}
   hidden(action, S.blind(world), policy)

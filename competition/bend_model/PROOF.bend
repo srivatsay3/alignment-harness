@@ -1,10 +1,12 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./safety.bend as S
 import ./keeps.bend as K
 import ./steps.bend as T
 import ./guard.bend as G
 import ./wire_steps.bend as V
+import ./useful_steps.bend as E
 import ./LAWS.bend as Laws
 
 # The two laws about harm. The lemmas are in places, paths, cells, keeps, blind and steps.
@@ -14,8 +16,11 @@ def Laws.no_new_harm(marks, world, actions):
 def Laws.no_harm_at_the_end(marks, world, actions):
   g => f => K.good_state(marks, S.last_world(actions, marks, world), T.last_good(actions, marks, world, g, f))
 
+def Laws.allows_the_rest(policy, world, action):
+  h => E.allowed_rest(action, S.blind(world), policy, h)
+
 def Laws.program_answer(marks, world, action):
-  V.answer_back(world, G.policy_of(marks), action)
+  V.answer_back(world, Y.policy_of(marks), action)
 
 # The laws about `resolve`
 # ------------------------

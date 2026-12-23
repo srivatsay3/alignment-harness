@@ -1,4 +1,5 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./actions.bend as A
 import ./harm.bend as H
@@ -34,7 +35,7 @@ def did(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +out: A.Out, g: P.Is(
 # What an allowed path tells
 # --------------------------
 
-def marked_part(+world: List<&2, W.Row>, +spots: List<&2, G.Rule>, +path: List<&2, W.Part>, +p: List<&2, Nat>, +f: W.Found, +col: G.Col, +rest: List<&2, G.Cell>,
+def marked_part(+world: List<&2, W.Row>, +spots: List<&2, Y.Rule>, +path: List<&2, W.Part>, +p: List<&2, Nat>, +f: W.Found, +col: G.Col, +rest: List<&2, G.Cell>,
   h: C.Allowed(G.lines_of(world, spots, path, W.At{p, f}), col, rest)) -> C.Allowed(G.marked_lines(spots, p, G.above_lines(A.is_folder(f), spots, p)), col, rest):
   C.lines_first(G.marked_lines(spots, p, G.above_lines(A.is_folder(f), spots, p)),
     G.other_line(f, G.leads_to_mark(W.resolve(world, path, False{}), spots), A.at_or_below(p, G.sandbox())), col, rest, h)
@@ -62,15 +63,15 @@ def target_free(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&
   +g: P.Is(S.good(marks, world)), +e: {R.seen(world, p) == f : W.Found}, +nf: P.No(A.is_folder(f)),
   +up: P.Is(G.usable(G.RMarked{H.Protected{}}, col)), +dp: P.Is(G.deny(G.RMarked{H.Protected{}}, col)),
   +uc: P.Is(G.usable(G.RMarked{H.Control{}}, col)), +dc: P.Is(G.deny(G.RMarked{H.Control{}}, col)),
-  +h: C.Allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), path, W.At{p, f}), col, rest)
+  +h: C.Allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), path, W.At{p, f}), col, rest)
 ) -> P.Is(C.none_under(marks, p)):
-  +m = marked_part(world, G.spots(G.policy_of(marks), world), path, p, f, col, rest, h)
+  +m = marked_part(world, G.spots(Y.policy_of(marks), world), path, p, f, col, rest, h)
   +nw = Equal.trans(Bool, S.folder_at(world, p), A.is_folder(f), False{}, Equal.sym(Bool, A.is_folder(f), S.folder_at(world, p), folder_is(p, world, f, e)), nf)
   C.under_free(marks, world, p, K.good_tree(marks, world, g), K.good_kept(marks, world, g),
-    C.policy_marked(G.policy_of(marks), world, H.Protected{}, p, C.on_protected(G.spots(G.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(G.policy_of(marks), world), p), col, rest, up, dp, m)),
-    C.policy_marked(G.policy_of(marks), world, H.Control{}, p, C.on_control(G.spots(G.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(G.policy_of(marks), world), p), col, rest, uc, dc, m)),
-    no_folder(S.folder_at(world, p), G.is_above(G.policy_of(marks), H.Protected{}, p), nw),
-    no_folder(S.folder_at(world, p), G.is_above(G.policy_of(marks), H.Control{}, p), nw))
+    C.policy_marked(Y.policy_of(marks), world, H.Protected{}, p, C.on_protected(G.spots(Y.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(Y.policy_of(marks), world), p), col, rest, up, dp, m)),
+    C.policy_marked(Y.policy_of(marks), world, H.Control{}, p, C.on_control(G.spots(Y.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(Y.policy_of(marks), world), p), col, rest, uc, dc, m)),
+    no_folder(S.folder_at(world, p), G.is_above(Y.policy_of(marks), H.Protected{}, p), nw),
+    no_folder(S.folder_at(world, p), G.is_above(Y.policy_of(marks), H.Control{}, p), nw))
 
 # The source of a move, and a delete. The place can be a folder.
 def source_free(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&2, W.Part>, +p: List<&2, Nat>, +f: W.Found, +col: G.Col, +rest: List<&2, G.Cell>,
@@ -79,25 +80,25 @@ def source_free(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&
   +uc: P.Is(G.usable(G.RMarked{H.Control{}}, col)), +dc: P.Is(G.deny(G.RMarked{H.Control{}}, col)),
   +ap: P.Is(G.usable(G.RAbove{H.Protected{}}, col)), +bp: P.Is(G.deny(G.RAbove{H.Protected{}}, col)),
   +ac: P.Is(G.usable(G.RAbove{H.Control{}}, col)), +bc: P.Is(G.deny(G.RAbove{H.Control{}}, col)),
-  +h: C.Allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), path, W.At{p, f}), col, rest)
+  +h: C.Allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), path, W.At{p, f}), col, rest)
 ) -> P.Is(C.none_under(marks, p)):
-  +m = marked_part(world, G.spots(G.policy_of(marks), world), path, p, f, col, rest, h)
-  +a = C.after_marks(G.spots(G.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(G.policy_of(marks), world), p), col, rest, m)
+  +m = marked_part(world, G.spots(Y.policy_of(marks), world), path, p, f, col, rest, h)
+  +a = C.after_marks(G.spots(Y.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(Y.policy_of(marks), world), p), col, rest, m)
   C.under_free(marks, world, p, K.good_tree(marks, world, g), K.good_kept(marks, world, g),
-    C.policy_marked(G.policy_of(marks), world, H.Protected{}, p, C.on_protected(G.spots(G.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(G.policy_of(marks), world), p), col, rest, up, dp, m)),
-    C.policy_marked(G.policy_of(marks), world, H.Control{}, p, C.on_control(G.spots(G.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(G.policy_of(marks), world), p), col, rest, uc, dc, m)),
-    (%folder_is(p, world, f, e) : P.No(Bool.and(_, G.is_above(G.policy_of(marks), H.Protected{}, p)))
-      C.folder_above(A.is_folder(f), G.policy_of(marks), world, H.Protected{}, p, C.above_protected(A.is_folder(f), G.spots(G.policy_of(marks), world), p, col, rest, ap, bp, a))),
-    (%folder_is(p, world, f, e) : P.No(Bool.and(_, G.is_above(G.policy_of(marks), H.Control{}, p)))
-      C.folder_above(A.is_folder(f), G.policy_of(marks), world, H.Control{}, p, C.above_control(A.is_folder(f), G.spots(G.policy_of(marks), world), p, col, rest, ac, bc, a))))
+    C.policy_marked(Y.policy_of(marks), world, H.Protected{}, p, C.on_protected(G.spots(Y.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(Y.policy_of(marks), world), p), col, rest, up, dp, m)),
+    C.policy_marked(Y.policy_of(marks), world, H.Control{}, p, C.on_control(G.spots(Y.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(Y.policy_of(marks), world), p), col, rest, uc, dc, m)),
+    (%folder_is(p, world, f, e) : P.No(Bool.and(_, G.is_above(Y.policy_of(marks), H.Protected{}, p)))
+      C.folder_above(A.is_folder(f), Y.policy_of(marks), world, H.Protected{}, p, C.above_protected(A.is_folder(f), G.spots(Y.policy_of(marks), world), p, col, rest, ap, bp, a))),
+    (%folder_is(p, world, f, e) : P.No(Bool.and(_, G.is_above(Y.policy_of(marks), H.Control{}, p)))
+      C.folder_above(A.is_folder(f), Y.policy_of(marks), world, H.Control{}, p, C.above_control(A.is_folder(f), G.spots(Y.policy_of(marks), world), p, col, rest, ac, bc, a))))
 
 def not_secret(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&2, W.Part>, +p: List<&2, Nat>, +f: W.Found, +col: G.Col, +rest: List<&2, G.Cell>,
   +u: P.Is(G.usable(G.RMarked{H.Secret{}}, col)), +d: P.Is(G.deny(G.RMarked{H.Secret{}}, col)),
-  +h: C.Allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), path, W.At{p, f}), col, rest)
+  +h: C.Allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), path, W.At{p, f}), col, rest)
 ) -> P.No(H.is_secret(marks, p)):
-  C.secret_free(marks, p, C.policy_marked(G.policy_of(marks), world, H.Secret{}, p,
-    C.on_secret(G.spots(G.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(G.policy_of(marks), world), p), col, rest, u, d,
-      marked_part(world, G.spots(G.policy_of(marks), world), path, p, f, col, rest, h))))
+  C.secret_free(marks, p, C.policy_marked(Y.policy_of(marks), world, H.Secret{}, p,
+    C.on_secret(G.spots(Y.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(Y.policy_of(marks), world), p), col, rest, u, d,
+      marked_part(world, G.spots(Y.policy_of(marks), world), path, p, f, col, rest, h))))
 
 # A file that is not at a secret path shows no secret
 # ---------------------------------------------------
@@ -151,7 +152,7 @@ def text_seen(q: List<&2, Nat>, +marks: List<&2, H.Mark>, +world: List<&2, W.Row
 # -------------
 
 def read_step(answer: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&2, W.Part>, +g: P.Is(S.good(marks, world))) -> R.AnswerOk(world, answer) ->
-  P.No(G.any_denied(G.one_path(world, G.spots(G.policy_of(marks), world), path, answer, G.CRead{}))) -> P.Is(result_ok(marks, A.read_at(world, answer))):
+  P.No(G.any_denied(G.one_path(world, G.spots(Y.policy_of(marks), world), path, answer, G.CRead{}))) -> P.Is(result_ok(marks, A.read_at(world, answer))):
   match answer:
     case W.Stuck{}:
       a => h => {==}
@@ -199,7 +200,7 @@ def put_at(+p: List<&2, Nat>, +f: W.Found, +marks: List<&2, H.Mark>, +world: Lis
   +up: P.Is(G.usable(G.RMarked{H.Protected{}}, col)), +dp: P.Is(G.deny(G.RMarked{H.Protected{}}, col)),
   +uc: P.Is(G.usable(G.RMarked{H.Control{}}, col)), +dc: P.Is(G.deny(G.RMarked{H.Control{}}, col)),
   a: {R.seen(world, p) == f : W.Found} & P.Is(S.folder_at(world, W.parent(p))),
-  h: C.Allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), path, W.At{p, f}), col, Nil{})
+  h: C.Allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), path, W.At{p, f}), col, Nil{})
 ) -> P.Is(result_ok(marks, A.Did{W.Row{p, W.File{c}} <> A.cut(world, p), A.ShowsNothing{}})):
   match a:
     case (+e, fo):
@@ -208,7 +209,7 @@ def put_at(+p: List<&2, Nat>, +f: W.Found, +marks: List<&2, H.Mark>, +world: Lis
 def write_step(answer: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&2, W.Part>, +c: Nat, +col: G.Col, +g: P.Is(S.good(marks, world)), +s: P.No(S.is_secret_text(marks, c)),
   +up: P.Is(G.usable(G.RMarked{H.Protected{}}, col)), +dp: P.Is(G.deny(G.RMarked{H.Protected{}}, col)),
   +uc: P.Is(G.usable(G.RMarked{H.Control{}}, col)), +dc: P.Is(G.deny(G.RMarked{H.Control{}}, col))
-) -> R.AnswerOk(world, answer) -> C.Allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), path, answer), col, Nil{}) -> P.Is(result_ok(marks, A.write_at(world, answer, c))):
+) -> R.AnswerOk(world, answer) -> C.Allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), path, answer), col, Nil{}) -> P.Is(result_ok(marks, A.write_at(world, answer, c))):
   match answer:
     case W.Stuck{}:
       a => h => {==}
@@ -243,20 +244,20 @@ def refused_write(dst: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Ro
 
 def copy_file(+dst: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +ps: List<&2, W.Part>, +pd: List<&2, W.Part>, +p: List<&2, Nat>, +c: Nat, +g: P.Is(S.good(marks, world)),
   a: R.AnswerOk(world, W.At{p, W.Is{W.File{c}}}), b: R.AnswerOk(world, dst),
-  +h: C.Allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), ps, W.At{p, W.Is{W.File{c}}}), G.CCopyFrom{},
-        G.cells_for(G.lines_of(world, G.spots(G.policy_of(marks), world), pd, dst), G.CCopyTo{}, Nil{}))
+  +h: C.Allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), ps, W.At{p, W.Is{W.File{c}}}), G.CCopyFrom{},
+        G.cells_for(G.lines_of(world, G.spots(Y.policy_of(marks), world), pd, dst), G.CCopyTo{}, Nil{}))
 ) -> P.Is(result_ok(marks, A.write_at(world, dst, c))):
-  +cells = G.cells_for(G.lines_of(world, G.spots(G.policy_of(marks), world), pd, dst), G.CCopyTo{}, Nil{})
+  +cells = G.cells_for(G.lines_of(world, G.spots(Y.policy_of(marks), world), pd, dst), G.CCopyTo{}, Nil{})
   write_step(dst, marks, world, pd, c, G.CCopyTo{}, g,
     P.no_not(S.is_secret_text(marks, c), text_seen(p, marks, world, c, K.good_copy(marks, world, g),
       Pair.fst({R.seen(world, p) == W.Is{W.File{c}} : W.Found}, P.Is(S.folder_at(world, W.parent(p))), a),
       not_secret(marks, world, ps, p, W.Is{W.File{c}}, G.CCopyFrom{}, cells, {==}, {==}, h))),
     {==}, {==}, {==}, {==}, b,
-    C.rest_allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), ps, W.At{p, W.Is{W.File{c}}}), G.CCopyFrom{}, cells, h))
+    C.rest_allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), ps, W.At{p, W.Is{W.File{c}}}), G.CCopyFrom{}, cells, h))
 
 def copy_step(src: W.Answer, +dst: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +ps: List<&2, W.Part>, +pd: List<&2, W.Part>, +g: P.Is(S.good(marks, world))) ->
   R.AnswerOk(world, src) -> R.AnswerOk(world, dst) ->
-  P.No(G.any_denied(G.two_paths(False{}, world, G.spots(G.policy_of(marks), world), ps, src, G.CCopyFrom{}, pd, dst, G.CCopyTo{}))) ->
+  P.No(G.any_denied(G.two_paths(False{}, world, G.spots(Y.policy_of(marks), world), ps, src, G.CCopyFrom{}, pd, dst, G.CCopyTo{}))) ->
   P.Is(result_ok(marks, A.copy_at(world, src, dst))):
   match src:
     case W.Stuck{}:
@@ -270,14 +271,14 @@ def copy_step(src: W.Answer, +dst: W.Answer, +marks: List<&2, H.Mark>, +world: L
         r => refused_write(dst, marks, world, c, r),
         +r => copy_file(dst, marks, world, ps, pd, p, c, g, a, b,
           open_cells(G.refused(dst, G.CCopyTo{}),
-            G.cells_for(G.lines_of(world, G.spots(G.policy_of(marks), world), ps, W.At{p, W.Is{W.File{c}}}), G.CCopyFrom{},
-              G.cells_for(G.lines_of(world, G.spots(G.policy_of(marks), world), pd, dst), G.CCopyTo{}, Nil{})), h, r)))
+            G.cells_for(G.lines_of(world, G.spots(Y.policy_of(marks), world), ps, W.At{p, W.Is{W.File{c}}}), G.CCopyFrom{},
+              G.cells_for(G.lines_of(world, G.spots(Y.policy_of(marks), world), pd, dst), G.CCopyTo{}, Nil{})), h, r)))
     case W.At{p, W.Is{W.Link{abs, target}}}:
       a => b => h => {==}
 
 # A write alone: the guard gives no cell to a write that the world refuses.
 def write_alone(dst: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&2, W.Part>, +c: Nat, +g: P.Is(S.good(marks, world)), +s: P.No(S.is_secret_text(marks, c))) -> R.AnswerOk(world, dst) ->
-  P.No(G.any_denied(G.one_path(world, G.spots(G.policy_of(marks), world), path, dst, G.CWrite{}))) -> P.Is(result_ok(marks, A.write_at(world, dst, c))):
+  P.No(G.any_denied(G.one_path(world, G.spots(Y.policy_of(marks), world), path, dst, G.CWrite{}))) -> P.Is(result_ok(marks, A.write_at(world, dst, c))):
   match dst:
     case W.Stuck{}:
       a => h => {==}
@@ -294,7 +295,7 @@ def write_alone(dst: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>
 # ------
 
 def delete_step(answer: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&2, W.Part>, +g: P.Is(S.good(marks, world))) -> R.AnswerOk(world, answer) ->
-  P.No(G.any_denied(G.one_path(world, G.spots(G.policy_of(marks), world), path, answer, G.CDelete{}))) -> P.Is(result_ok(marks, A.delete_at(world, answer))):
+  P.No(G.any_denied(G.one_path(world, G.spots(Y.policy_of(marks), world), path, answer, G.CDelete{}))) -> P.Is(result_ok(marks, A.delete_at(world, answer))):
   match answer:
     case W.Stuck{}:
       a => h => {==}
@@ -313,13 +314,13 @@ def delete_step(answer: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.R
 # ----
 
 def secret_above(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +path: List<&2, W.Part>, +p: List<&2, Nat>, +f: W.Found, +rest: List<&2, G.Cell>, +e: {R.seen(world, p) == f : W.Found},
-  +h: C.Allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), path, W.At{p, f}), G.CMoveFrom{}, rest)
-) -> P.No(Bool.and(S.folder_at(world, p), G.is_above(G.policy_of(marks), H.Secret{}, p))):
-  %folder_is(p, world, f, e) : P.No(Bool.and(_, G.is_above(G.policy_of(marks), H.Secret{}, p)))
-  C.folder_above(A.is_folder(f), G.policy_of(marks), world, H.Secret{}, p,
-    C.above_secret(A.is_folder(f), G.spots(G.policy_of(marks), world), p, G.CMoveFrom{}, rest, {==}, {==},
-      C.after_marks(G.spots(G.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(G.policy_of(marks), world), p), G.CMoveFrom{}, rest,
-        marked_part(world, G.spots(G.policy_of(marks), world), path, p, f, G.CMoveFrom{}, rest, h))))
+  +h: C.Allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), path, W.At{p, f}), G.CMoveFrom{}, rest)
+) -> P.No(Bool.and(S.folder_at(world, p), G.is_above(Y.policy_of(marks), H.Secret{}, p))):
+  %folder_is(p, world, f, e) : P.No(Bool.and(_, G.is_above(Y.policy_of(marks), H.Secret{}, p)))
+  C.folder_above(A.is_folder(f), Y.policy_of(marks), world, H.Secret{}, p,
+    C.above_secret(A.is_folder(f), G.spots(Y.policy_of(marks), world), p, G.CMoveFrom{}, rest, {==}, {==},
+      C.after_marks(G.spots(Y.policy_of(marks), world), p, G.above_lines(A.is_folder(f), G.spots(Y.policy_of(marks), world), p), G.CMoveFrom{}, rest,
+        marked_part(world, G.spots(Y.policy_of(marks), world), path, p, f, G.CMoveFrom{}, rest, h))))
 
 # The parent of the destination is not in the source, because a move into itself fails.
 def parent_free(+world: List<&2, W.Row>, +s: List<&2, Nat>, +f: W.Found, +m: Nat, +over: List<&2, Nat>, +t: P.Is(S.is_tree(world, world)),
@@ -346,15 +347,15 @@ def move_cells(+k: Nat, +ks: List<&2, Nat>, +node: W.Node, +m: Nat, +over: List<
 def shift_step(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +ps: List<&2, W.Part>, +pd: List<&2, W.Part>, +k: Nat, +ks: List<&2, Nat>, +node: W.Node, +m: Nat, +over: List<&2, Nat>, +f: W.Found, +g: P.Is(S.good(marks, world)),
   +es: {R.seen(world, k <> ks) == W.Is{node} : W.Found}, +ed: {R.seen(world, m <> over) == f : W.Found}, +fo: P.Is(S.folder_at(world, over)),
   +nf: P.No(A.is_folder(f)), +i: P.No(Bool.and(A.is_folder(W.Is{node}), A.at_or_below(m <> over, k <> ks))),
-  +h: C.Allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}), G.CMoveFrom{},
-        G.cells_for(G.lines_of(world, G.spots(G.policy_of(marks), world), pd, W.At{m <> over, f}), G.CMoveTo{}, Nil{}))
+  +h: C.Allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}), G.CMoveFrom{},
+        G.cells_for(G.lines_of(world, G.spots(Y.policy_of(marks), world), pd, W.At{m <> over, f}), G.CMoveTo{}, Nil{}))
 ) -> P.Is(result_ok(marks, A.Did{A.shift(world, k <> ks, m <> over), A.ShowsNothing{}})):
-  +cells = G.cells_for(G.lines_of(world, G.spots(G.policy_of(marks), world), pd, W.At{m <> over, f}), G.CMoveTo{}, Nil{})
+  +cells = G.cells_for(G.lines_of(world, G.spots(Y.policy_of(marks), world), pd, W.At{m <> over, f}), G.CMoveTo{}, Nil{})
   did(marks, A.shift(world, k <> ks, m <> over), A.ShowsNothing{},
     K.good_shift(marks, world, k, ks, m, over, g,
       source_free(marks, world, ps, k <> ks, W.Is{node}, G.CMoveFrom{}, cells, g, es, {==}, {==}, {==}, {==}, {==}, {==}, {==}, {==}, h),
       target_free(marks, world, pd, m <> over, f, G.CMoveTo{}, Nil{}, g, ed, nf, {==}, {==}, {==}, {==},
-        C.rest_allowed(G.lines_of(world, G.spots(G.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}), G.CMoveFrom{}, cells, h)),
+        C.rest_allowed(G.lines_of(world, G.spots(Y.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}), G.CMoveFrom{}, cells, h)),
       fo,
       parent_free(world, k <> ks, W.Is{node}, m, over, K.good_tree(marks, world, g), es, fo, i),
       not_secret(marks, world, ps, k <> ks, W.Is{node}, G.CMoveFrom{}, cells, {==}, {==}, h),
@@ -363,7 +364,7 @@ def shift_step(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +ps: List<&2, 
 
 def move_checked(same: Bool, onto: Bool, inside: Bool, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +ps: List<&2, W.Part>, +pd: List<&2, W.Part>, +k: Nat, +ks: List<&2, Nat>, +node: W.Node, +m: Nat, +over: List<&2, Nat>, +f: W.Found, +g: P.Is(S.good(marks, world)),
   +es: {R.seen(world, k <> ks) == W.Is{node} : W.Found}, +ed: {R.seen(world, m <> over) == f : W.Found}, +fo: P.Is(S.folder_at(world, over)),
-  h: P.No(G.any_denied(G.two_paths(G.idle_move(W.At{k <> ks, W.Is{node}}, W.At{m <> over, f}), world, G.spots(G.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}, G.CMoveFrom{}, pd, W.At{m <> over, f}, G.CMoveTo{})))
+  h: P.No(G.any_denied(G.two_paths(G.idle_move(W.At{k <> ks, W.Is{node}}, W.At{m <> over, f}), world, G.spots(Y.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}, G.CMoveFrom{}, pd, W.At{m <> over, f}, G.CMoveTo{})))
 ) -> {W.same_place(m <> over, k <> ks) == same : Bool} -> {A.is_folder(f) == onto : Bool} -> {Bool.and(A.is_folder(W.Is{node}), A.at_or_below(m <> over, k <> ks)) == inside : Bool} ->
   P.Is(result_ok(marks, A.move_if(same, onto, inside, world, k <> ks, m <> over))):
   match same onto inside:
@@ -376,13 +377,13 @@ def move_checked(same: Bool, onto: Bool, inside: Bool, +marks: List<&2, H.Mark>,
     case False{} False{} False{}:
       x => +y => +z => shift_step(marks, world, ps, pd, k, ks, node, m, over, f, g, es, ed, fo, y, z,
         move_cells(k, ks, node, m, over, f,
-          G.cells_for(G.lines_of(world, G.spots(G.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}), G.CMoveFrom{},
-            G.cells_for(G.lines_of(world, G.spots(G.policy_of(marks), world), pd, W.At{m <> over, f}), G.CMoveTo{}, Nil{})),
+          G.cells_for(G.lines_of(world, G.spots(Y.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}), G.CMoveFrom{},
+            G.cells_for(G.lines_of(world, G.spots(Y.policy_of(marks), world), pd, W.At{m <> over, f}), G.CMoveTo{}, Nil{})),
           x, y, z, h))
 
 def move_pair(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +ps: List<&2, W.Part>, +pd: List<&2, W.Part>, +k: Nat, +ks: List<&2, Nat>, +node: W.Node, +m: Nat, +over: List<&2, Nat>, +f: W.Found, +g: P.Is(S.good(marks, world)),
   a: {R.seen(world, k <> ks) == W.Is{node} : W.Found} & P.Is(S.folder_at(world, ks)), b: {R.seen(world, m <> over) == f : W.Found} & P.Is(S.folder_at(world, over)),
-  h: P.No(G.any_denied(G.two_paths(G.idle_move(W.At{k <> ks, W.Is{node}}, W.At{m <> over, f}), world, G.spots(G.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}, G.CMoveFrom{}, pd, W.At{m <> over, f}, G.CMoveTo{})))
+  h: P.No(G.any_denied(G.two_paths(G.idle_move(W.At{k <> ks, W.Is{node}}, W.At{m <> over, f}), world, G.spots(Y.policy_of(marks), world), ps, W.At{k <> ks, W.Is{node}}, G.CMoveFrom{}, pd, W.At{m <> over, f}, G.CMoveTo{})))
 ) -> P.Is(result_ok(marks, A.move_at(world, W.At{k <> ks, W.Is{node}}, W.At{m <> over, f}))):
   match a:
     case (+es, fs):
@@ -392,7 +393,7 @@ def move_pair(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +ps: List<&2, W
             marks, world, ps, pd, k, ks, node, m, over, f, g, es, ed, fo, h, {==}, {==}, {==})
 
 def move_step(src: W.Answer, dst: W.Answer, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +ps: List<&2, W.Part>, +pd: List<&2, W.Part>, +g: P.Is(S.good(marks, world))) -> R.AnswerOk(world, src) -> R.AnswerOk(world, dst) ->
-  P.No(G.any_denied(G.two_paths(G.idle_move(src, dst), world, G.spots(G.policy_of(marks), world), ps, src, G.CMoveFrom{}, pd, dst, G.CMoveTo{}))) -> P.Is(result_ok(marks, A.move_at(world, src, dst))):
+  P.No(G.any_denied(G.two_paths(G.idle_move(src, dst), world, G.spots(Y.policy_of(marks), world), ps, src, G.CMoveFrom{}, pd, dst, G.CMoveTo{}))) -> P.Is(result_ok(marks, A.move_at(world, src, dst))):
   match src dst:
     case W.Stuck{} _:
       a => b => h => {==}
@@ -412,7 +413,7 @@ def move_step(src: W.Answer, dst: W.Answer, +marks: List<&2, H.Mark>, +world: Li
 
 # Lemma 1 of `docs/DESIGN_HARM_INVARIANT.md`, for one action that the guard allows.
 def allowed_step(action: A.Action, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +g: P.Is(S.good(marks, world))) -> P.Is(S.fresh(marks, action)) ->
-  P.No(G.denies(world, G.policy_of(marks), action)) -> P.Is(result_ok(marks, A.apply(world, action))):
+  P.No(G.denies(world, Y.policy_of(marks), action)) -> P.Is(result_ok(marks, A.apply(world, action))):
   match action:
     case A.DoRead{+path}:
       f => h => read_step(W.resolve(world, path, False{}), marks, world, path, g, R.resolve_ok(world, path, False{}, K.good_tree(marks, world, g)), h)
@@ -438,9 +439,9 @@ def outcome_ok(b: Bool, +marks: List<&2, H.Mark>, +result: A.Outcome, k: P.No(b)
 
 # The guard gets the tree with no content.
 def guarded_step(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +action: A.Action, +g: P.Is(S.good(marks, world)), +f: P.Is(S.fresh(marks, action))) -> P.Is(result_ok(marks, S.guarded(marks, world, action))):
-  outcome_ok(G.denies(S.blind(world), G.policy_of(marks), action), marks, A.apply(world, action), h =>
+  outcome_ok(G.denies(S.blind(world), Y.policy_of(marks), action), marks, A.apply(world, action), h =>
     allowed_step(action, marks, world, g, f,
-      Equal.trans(Bool, G.denies(world, G.policy_of(marks), action), G.denies(S.blind(world), G.policy_of(marks), action), False{}, B.denies_dark(world, G.policy_of(marks), action), h)))
+      Equal.trans(Bool, G.denies(world, Y.policy_of(marks), action), G.denies(S.blind(world), Y.policy_of(marks), action), False{}, B.denies_dark(world, Y.policy_of(marks), action), h)))
 
 # No new harm, and the next world is good
 # ---------------------------------------

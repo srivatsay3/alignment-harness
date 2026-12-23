@@ -1,4 +1,5 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./actions.bend as A
 import ./harm.bend as H
@@ -330,7 +331,7 @@ def shift_tree(rows: List<&2, W.Row>, +world: List<&2, W.Row>, +k: Nat, +ks: Lis
 
 # No secret path is at the source, or below it, if a node is there.
 def secret_row(p: List<&2, Nat>, +marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +s: List<&2, Nat>, +t: P.Is(S.is_tree(world, world)),
-  +on: P.No(H.is_secret(marks, s)), +above: P.No(Bool.and(S.folder_at(world, s), G.is_above(G.policy_of(marks), H.Secret{}, s))), +u: P.Is(A.at_or_below(p, s))
+  +on: P.No(H.is_secret(marks, s)), +above: P.No(Bool.and(S.folder_at(world, s), G.is_above(Y.policy_of(marks), H.Secret{}, s))), +u: P.Is(A.at_or_below(p, s))
 ) -> P.Is(S.folder_at(world, W.parent(p))) -> P.No(H.is_secret(marks, p)):
   match p:
     case Nil{}:
@@ -343,8 +344,8 @@ def secret_row(p: List<&2, Nat>, +marks: List<&2, H.Mark>, +world: List<&2, W.Ro
           %Equal.sym(List<&2, Nat>, n <> up, s, P.same_eq(n <> up, s, e)) : P.No(H.is_secret(marks, _))
           on,
         +e => C.secret_below(marks, s, n <> up, P.or_rest(W.same_place(n <> up, s), A.at_or_below(up, s), u, e),
-          P.refute(G.is_above(G.policy_of(marks), H.Secret{}, s), a => P.clash(Empty, Bool.and(S.folder_at(world, s), G.is_above(G.policy_of(marks), H.Secret{}, s)),
-            P.and_i(S.folder_at(world, s), G.is_above(G.policy_of(marks), H.Secret{}, s),
+          P.refute(G.is_above(Y.policy_of(marks), H.Secret{}, s), a => P.clash(Empty, Bool.and(S.folder_at(world, s), G.is_above(Y.policy_of(marks), H.Secret{}, s)),
+            P.and_i(S.folder_at(world, s), G.is_above(Y.policy_of(marks), H.Secret{}, s),
               R.folder_up(up, world, s, t, h, P.or_rest(W.same_place(n <> up, s), A.at_or_below(up, s), u, e)), a),
             above))))
 
@@ -375,7 +376,7 @@ def shift_copy_row(a: Bool, b: Bool, +p: List<&2, Nat>, +node: W.Node, +rest: Li
       copy_row(p, node, rest, A.shift(rest, s, d), marks, h, ih)
 
 def shift_copy(rows: List<&2, W.Row>, +world: List<&2, W.Row>, +marks: List<&2, H.Mark>, +s: List<&2, Nat>, +d: List<&2, Nat>, +t: P.Is(S.is_tree(world, world)),
-  +on: P.No(H.is_secret(marks, s)), +above: P.No(Bool.and(S.folder_at(world, s), G.is_above(G.policy_of(marks), H.Secret{}, s)))
+  +on: P.No(H.is_secret(marks, s)), +above: P.No(Bool.and(S.folder_at(world, s), G.is_above(Y.policy_of(marks), H.Secret{}, s)))
 ) -> P.Is(S.is_tree(rows, world)) -> P.Is(S.no_copy(rows, marks)) -> P.Is(S.no_copy(A.shift(rows, s, d), marks)):
   match rows:
     case Nil{}:
@@ -388,7 +389,7 @@ def shift_copy(rows: List<&2, W.Row>, +world: List<&2, W.Row>, +marks: List<&2, 
 
 def good_shift(+marks: List<&2, H.Mark>, +world: List<&2, W.Row>, +k: Nat, +ks: List<&2, Nat>, +m: Nat, +over: List<&2, Nat>, +g: P.Is(S.good(marks, world)),
   +us: P.Is(C.none_under(marks, k <> ks)), +ud: P.Is(C.none_under(marks, m <> over)), +f: P.Is(S.folder_at(world, over)), +out: P.No(A.at_or_below(over, k <> ks)),
-  +on: P.No(H.is_secret(marks, k <> ks)), +above: P.No(Bool.and(S.folder_at(world, k <> ks), G.is_above(G.policy_of(marks), H.Secret{}, k <> ks)))
+  +on: P.No(H.is_secret(marks, k <> ks)), +above: P.No(Bool.and(S.folder_at(world, k <> ks), G.is_above(Y.policy_of(marks), H.Secret{}, k <> ks)))
 ) -> P.Is(S.good(marks, A.shift(world, k <> ks, m <> over))):
   good_all(marks, A.shift(world, k <> ks, m <> over),
     shift_tree(world, world, k, ks, m <> over,

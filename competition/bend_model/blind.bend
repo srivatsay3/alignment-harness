@@ -1,4 +1,5 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./actions.bend as A
 import ./harm.bend as H
@@ -133,24 +134,24 @@ def resolve_dark(+world: List<&2, W.Row>, +path: List<&2, W.Part>, +stay: Bool) 
 # The guard
 # ---------
 
-def spot_dark(answer: W.Answer, +k: H.Class, +rest: List<&2, G.Rule>) -> {G.spot_if(answer, k, rest) == G.spot_if(dark_answer(answer), k, rest) : List<&2, G.Rule>}:
+def spot_dark(answer: W.Answer, +k: H.Class, +rest: List<&2, Y.Rule>) -> {G.spot_if(answer, k, rest) == G.spot_if(dark_answer(answer), k, rest) : List<&2, Y.Rule>}:
   match answer:
     case W.Stuck{}:
       {==}
     case W.At{p, f}:
       {==}
 
-def spots_dark(policy: List<&2, G.Rule>, +world: List<&2, W.Row>) -> {G.spots(policy, world) == G.spots(policy, S.blind(world)) : List<&2, G.Rule>}:
+def spots_dark(policy: List<&2, Y.Rule>, +world: List<&2, W.Row>) -> {G.spots(policy, world) == G.spots(policy, S.blind(world)) : List<&2, Y.Rule>}:
   match policy:
     case Nil{}:
       {==}
-    case G.Rule{+k, +p} <> +rest:
+    case Y.Rule{+k, +p} <> +rest:
       %resolve_dark(world, H.path_to(p, Nil{}), False{}) :
-        {G.spots(G.Rule{k, p} <> rest, world) == G.Rule{k, p} <> G.spot_if(_, k, G.spots(rest, S.blind(world))) : List<&2, G.Rule>}
+        {G.spots(Y.Rule{k, p} <> rest, world) == Y.Rule{k, p} <> G.spot_if(_, k, G.spots(rest, S.blind(world))) : List<&2, Y.Rule>}
       %spots_dark(rest, world) :
-        {G.spots(G.Rule{k, p} <> rest, world) == G.Rule{k, p} <> G.spot_if(dark_answer(W.resolve(world, H.path_to(p, Nil{}), False{})), k, _) : List<&2, G.Rule>}
+        {G.spots(Y.Rule{k, p} <> rest, world) == Y.Rule{k, p} <> G.spot_if(dark_answer(W.resolve(world, H.path_to(p, Nil{}), False{})), k, _) : List<&2, Y.Rule>}
       %spot_dark(W.resolve(world, H.path_to(p, Nil{}), False{}), k, G.spots(rest, world)) :
-        {G.spots(G.Rule{k, p} <> rest, world) == G.Rule{k, p} <> _ : List<&2, G.Rule>}
+        {G.spots(Y.Rule{k, p} <> rest, world) == Y.Rule{k, p} <> _ : List<&2, Y.Rule>}
       {==}
 
 def folder_dark(found: W.Found) -> {A.is_folder(found) == A.is_folder(dark(found)) : Bool}:
@@ -164,7 +165,7 @@ def folder_dark(found: W.Found) -> {A.is_folder(found) == A.is_folder(dark(found
     case W.Is{W.Link{abs, target}}:
       {==}
 
-def leads_dark(answer: W.Answer, +spots: List<&2, G.Rule>) -> {G.leads_to_mark(answer, spots) == G.leads_to_mark(dark_answer(answer), spots) : Bool}:
+def leads_dark(answer: W.Answer, +spots: List<&2, Y.Rule>) -> {G.leads_to_mark(answer, spots) == G.leads_to_mark(dark_answer(answer), spots) : Bool}:
   match answer:
     case W.Stuck{}:
       {==}
@@ -182,7 +183,7 @@ def other_dark(found: W.Found, +mark: Bool, +inside: Bool) -> {G.other_line(foun
     case W.Is{W.Link{abs, target}}:
       {==}
 
-def lines_dark(answer: W.Answer, +world: List<&2, W.Row>, +spots: List<&2, G.Rule>, +path: List<&2, W.Part>) ->
+def lines_dark(answer: W.Answer, +world: List<&2, W.Row>, +spots: List<&2, Y.Rule>, +path: List<&2, W.Part>) ->
   {G.lines_of(world, spots, path, answer) == G.lines_of(S.blind(world), spots, path, dark_answer(answer)) : List<&2, G.Line>}:
   match answer:
     case W.Stuck{}:
@@ -255,7 +256,7 @@ def idle_dark(src: W.Answer, dst: W.Answer) -> {G.idle_move(src, dst) == G.idle_
         {G.idle_move(W.At{s, f}, W.At{d, g}) == Bool.or(W.same_place(s, d), Bool.or(A.is_folder(g), Bool.and(_, G.below(d, s)))) : Bool}
       {==}
 
-def one_dark(+world: List<&2, W.Row>, +spots: List<&2, G.Rule>, +path: List<&2, W.Part>, +stay: Bool, +col: G.Col) ->
+def one_dark(+world: List<&2, W.Row>, +spots: List<&2, Y.Rule>, +path: List<&2, W.Part>, +stay: Bool, +col: G.Col) ->
   {G.one_path(world, spots, path, W.resolve(world, path, stay), col) == G.one_path(S.blind(world), spots, path, W.resolve(S.blind(world), path, stay), col) : List<&2, G.Cell>}:
   %resolve_dark(world, path, stay) :
     {G.one_path(world, spots, path, W.resolve(world, path, stay), col) == G.one_path(S.blind(world), spots, path, _, col) : List<&2, G.Cell>}
@@ -266,7 +267,7 @@ def one_dark(+world: List<&2, W.Row>, +spots: List<&2, G.Rule>, +path: List<&2, 
     {G.one_path(world, spots, path, W.resolve(world, path, stay), col) == G.cells_if(G.refused(W.resolve(world, path, stay), col), G.cells_for(_, col, Nil{})) : List<&2, G.Cell>}
   {==}
 
-def two_dark(+idle: Bool, +world: List<&2, W.Row>, +spots: List<&2, G.Rule>, +src: List<&2, W.Part>, +c: G.Col, +dst: List<&2, W.Part>, +d: G.Col, +stay: Bool) ->
+def two_dark(+idle: Bool, +world: List<&2, W.Row>, +spots: List<&2, Y.Rule>, +src: List<&2, W.Part>, +c: G.Col, +dst: List<&2, W.Part>, +d: G.Col, +stay: Bool) ->
   {G.two_paths(idle, world, spots, src, W.resolve(world, src, stay), c, dst, W.resolve(world, dst, stay), d) ==
    G.two_paths(idle, S.blind(world), spots, src, W.resolve(S.blind(world), src, stay), c, dst, W.resolve(S.blind(world), dst, stay), d) : List<&2, G.Cell>}:
   %resolve_dark(world, src, stay) :
@@ -295,7 +296,7 @@ def two_dark(+idle: Bool, +world: List<&2, W.Row>, +spots: List<&2, G.Rule>, +sr
        G.cells_for(G.lines_of(world, spots, src, W.resolve(world, src, stay)), c, G.cells_for(_, d, Nil{}))) : List<&2, G.Cell>}
   {==}
 
-def cells_dark(+world: List<&2, W.Row>, +spots: List<&2, G.Rule>, action: A.Action) -> {G.cells_with(world, spots, action) == G.cells_with(S.blind(world), spots, action) : List<&2, G.Cell>}:
+def cells_dark(+world: List<&2, W.Row>, +spots: List<&2, Y.Rule>, action: A.Action) -> {G.cells_with(world, spots, action) == G.cells_with(S.blind(world), spots, action) : List<&2, G.Cell>}:
   match action:
     case A.DoRead{+path}:
       one_dark(world, spots, path, False{}, G.CRead{})
@@ -320,7 +321,7 @@ def cells_dark(+world: List<&2, W.Row>, +spots: List<&2, G.Rule>, action: A.Acti
       two_dark(G.idle_move(W.resolve(world, src, True{}), W.resolve(world, dst, True{})), world, spots, src, G.CMoveFrom{}, dst, G.CMoveTo{}, True{})
 
 # The guard uses no content.
-def denies_dark(+world: List<&2, W.Row>, +policy: List<&2, G.Rule>, +action: A.Action) -> {G.denies(world, policy, action) == G.denies(S.blind(world), policy, action) : Bool}:
+def denies_dark(+world: List<&2, W.Row>, +policy: List<&2, Y.Rule>, +action: A.Action) -> {G.denies(world, policy, action) == G.denies(S.blind(world), policy, action) : Bool}:
   %spots_dark(policy, world) : {G.denies(world, policy, action) == G.any_denied(G.cells_with(S.blind(world), _, action)) : Bool}
   %cells_dark(world, G.spots(policy, world), action) : {G.denies(world, policy, action) == G.any_denied(_) : Bool}
   {==}

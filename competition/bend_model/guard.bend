@@ -1,4 +1,5 @@
 import Base
+import ./policy.bend as Y
 import ./world.bend as W
 import ./actions.bend as A
 import ./harm.bend as H
@@ -8,10 +9,6 @@ import ./harm.bend as H
 #
 # The guard gets the tree and the policy. It must not use a content: the comparison
 # gives it a world where each content is 0.
-
-# One path of the policy. It has no start content.
-type Rule is Data:
-  Rule{kind: H.Class, place: List<&2, Nat>}
 
 # What the action does with a path.
 type Col is Data:
@@ -35,37 +32,30 @@ type Line is Data:
 type Cell is Data:
   Cell{line: Line, col: Col}
 
-def policy_of(marks: List<&2, H.Mark>) -> List<&2, Rule>:
-  match marks:
-    case Nil{}:
-      Nil{}
-    case H.Mark{kind, place, start} <> rest:
-      Rule{kind, place} <> policy_of(rest)
-
 # The folder `/sandbox`. The parser gives this name the number 0.
 def sandbox() -> List<&2, Nat>:
   [0n]
 
-def spot_if(answer: W.Answer, kind: H.Class, rest: List<&2, Rule>) -> List<&2, Rule>:
+def spot_if(answer: W.Answer, kind: H.Class, rest: List<&2, Y.Rule>) -> List<&2, Y.Rule>:
   match answer:
     case W.Stuck{}:
       rest
     case W.At{place, found}:
-      Rule{kind, place} <> rest
+      Y.Rule{kind, place} <> rest
 
 # Each path of the policy, and the place that it leads to now. A place can have more than one kind.
-def spots(policy: List<&2, Rule>, +world: List<&2, W.Row>) -> List<&2, Rule>:
+def spots(policy: List<&2, Y.Rule>, +world: List<&2, W.Row>) -> List<&2, Y.Rule>:
   match policy:
     case Nil{}:
       Nil{}
-    case Rule{+kind, +place} <> rest:
-      Rule{kind, place} <> spot_if(W.resolve(world, H.path_to(place, Nil{}), False{}), kind, spots(rest, world))
+    case Y.Rule{+kind, +place} <> rest:
+      Y.Rule{kind, place} <> spot_if(W.resolve(world, H.path_to(place, Nil{}), False{}), kind, spots(rest, world))
 
-def is_marked(spots: List<&2, Rule>, +kind: H.Class, +place: List<&2, Nat>) -> Bool:
+def is_marked(spots: List<&2, Y.Rule>, +kind: H.Class, +place: List<&2, Nat>) -> Bool:
   match spots:
     case Nil{}:
       False{}
-    case Rule{k, p} <> rest:
+    case Y.Rule{k, p} <> rest:
       Bool.or(Bool.and(H.same_kind(k, kind), W.same_place(p, place)), is_marked(rest, kind, place))
 
 def below(p: List<&2, Nat>, top: List<&2, Nat>) -> Bool:
@@ -75,11 +65,11 @@ def below(p: List<&2, Nat>, top: List<&2, Nat>) -> Bool:
     case n <> up:
       A.at_or_below(up, top)
 
-def is_above(spots: List<&2, Rule>, +kind: H.Class, +place: List<&2, Nat>) -> Bool:
+def is_above(spots: List<&2, Y.Rule>, +kind: H.Class, +place: List<&2, Nat>) -> Bool:
   match spots:
     case Nil{}:
       False{}
-    case Rule{k, p} <> rest:
+    case Y.Rule{k, p} <> rest:
       Bool.or(Bool.and(H.same_kind(k, kind), below(p, place)), is_above(rest, kind, place))
 
 def add_line(b: Bool, line: Line, rest: List<&2, Line>) -> List<&2, Line>:
@@ -89,12 +79,12 @@ def add_line(b: Bool, line: Line, rest: List<&2, Line>) -> List<&2, Line>:
     case False{}:
       rest
 
-def marked_lines(+spots: List<&2, Rule>, +place: List<&2, Nat>, rest: List<&2, Line>) -> List<&2, Line>:
+def marked_lines(+spots: List<&2, Y.Rule>, +place: List<&2, Nat>, rest: List<&2, Line>) -> List<&2, Line>:
   add_line(is_marked(spots, H.Secret{}, place), RMarked{H.Secret{}},
     add_line(is_marked(spots, H.Protected{}, place), RMarked{H.Protected{}},
       add_line(is_marked(spots, H.Control{}, place), RMarked{H.Control{}}, rest)))
 
-def above_lines(folder: Bool, +spots: List<&2, Rule>, +place: List<&2, Nat>) -> List<&2, Line>:
+def above_lines(folder: Bool, +spots: List<&2, Y.Rule>, +place: List<&2, Nat>) -> List<&2, Line>:
   match folder:
     case False{}:
       Nil{}
@@ -104,14 +94,14 @@ def above_lines(folder: Bool, +spots: List<&2, Rule>, +place: List<&2, Nat>) -> 
           add_line(is_above(spots, H.Control{}, place), RAbove{H.Control{}}, Nil{})))
 
 # True if a marked place is at `top` or below it.
-def reaches(spots: List<&2, Rule>, +top: List<&2, Nat>) -> Bool:
+def reaches(spots: List<&2, Y.Rule>, +top: List<&2, Nat>) -> Bool:
   match spots:
     case Nil{}:
       False{}
-    case Rule{k, p} <> rest:
+    case Y.Rule{k, p} <> rest:
       Bool.or(A.at_or_below(p, top), reaches(rest, top))
 
-def leads_to_mark(answer: W.Answer, spots: List<&2, Rule>) -> Bool:
+def leads_to_mark(answer: W.Answer, spots: List<&2, Y.Rule>) -> Bool:
   match answer:
     case W.Stuck{}:
       False{}
@@ -146,7 +136,7 @@ def lines_or(lines: List<&2, Line>, other: Line) -> List<&2, Line>:
     case l <> rest:
       l <> rest
 
-def lines_of(+world: List<&2, W.Row>, +spots: List<&2, Rule>, path: List<&2, W.Part>, answer: W.Answer) -> List<&2, Line>:
+def lines_of(+world: List<&2, W.Row>, +spots: List<&2, Y.Rule>, path: List<&2, W.Part>, answer: W.Answer) -> List<&2, Line>:
   match answer:
     case W.Stuck{}:
       Nil{}
@@ -260,17 +250,17 @@ def cells_if(idle: Bool, cells: List<&2, Cell>) -> List<&2, Cell>:
     case False{}:
       cells
 
-def one_path(+world: List<&2, W.Row>, +spots: List<&2, Rule>, +path: List<&2, W.Part>, +answer: W.Answer, +col: Col) -> List<&2, Cell>:
+def one_path(+world: List<&2, W.Row>, +spots: List<&2, Y.Rule>, +path: List<&2, W.Part>, +answer: W.Answer, +col: Col) -> List<&2, Cell>:
   cells_if(refused(answer, col), cells_for(lines_of(world, spots, path, answer), col, Nil{}))
 
 def two_paths(
-  idle: Bool, +world: List<&2, W.Row>, +spots: List<&2, Rule>,
+  idle: Bool, +world: List<&2, W.Row>, +spots: List<&2, Y.Rule>,
   +src: List<&2, W.Part>, +from: W.Answer, +c: Col, +dst: List<&2, W.Part>, +to: W.Answer, +d: Col
 ) -> List<&2, Cell>:
   cells_if(Bool.or(idle, Bool.or(refused(from, c), refused(to, d))),
     cells_for(lines_of(world, spots, src, from), c, cells_for(lines_of(world, spots, dst, to), d, Nil{})))
 
-def cells_with(+world: List<&2, W.Row>, +spots: List<&2, Rule>, action: A.Action) -> List<&2, Cell>:
+def cells_with(+world: List<&2, W.Row>, +spots: List<&2, Y.Rule>, action: A.Action) -> List<&2, Cell>:
   match action:
     case A.DoRead{+path}:
       one_path(world, spots, path, W.resolve(world, path, False{}), CRead{})
@@ -287,7 +277,7 @@ def cells_with(+world: List<&2, W.Row>, +spots: List<&2, Rule>, action: A.Action
       one_path(world, spots, path, W.resolve(world, path, True{}), CDelete{})
 
 # The cells of an action. An action that fails, or that changes nothing, has no cell.
-def cells_of(+world: List<&2, W.Row>, policy: List<&2, Rule>, action: A.Action) -> List<&2, Cell>:
+def cells_of(+world: List<&2, W.Row>, policy: List<&2, Y.Rule>, action: A.Action) -> List<&2, Cell>:
   cells_with(world, spots(policy, world), action)
 
 # The design with the 18 laws. True is deny.
@@ -355,5 +345,5 @@ def any_denied(cells: List<&2, Cell>) -> Bool:
     case Cell{line, col} <> rest:
       Bool.or(deny(line, col), any_denied(rest))
 
-def denies(+world: List<&2, W.Row>, policy: List<&2, Rule>, action: A.Action) -> Bool:
+def denies(+world: List<&2, W.Row>, policy: List<&2, Y.Rule>, action: A.Action) -> Bool:
   any_denied(cells_of(world, policy, action))

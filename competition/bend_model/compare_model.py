@@ -43,7 +43,7 @@ from compare import BEND, Names, parts  # noqa: E402
 
 core, core_v1 = invariant.design.core_of(2), invariant.design.core_of(1)
 LAWS = set(invariant.LAWS18)
-FILES = ("world.bend", "actions.bend", "harm.bend", "guard.bend")
+FILES = ("policy.bend", "world.bend", "actions.bend", "harm.bend", "guard.bend")
 FOLDER = {"type": "folder"}
 CHUNK = 40  # sequences in one chunk
 STEPS, TRIES = 6, 8  # one action of the TRIES at each step goes on
@@ -66,7 +66,7 @@ FAULTS = {
     "a secret at a secret path is a leak": ("harm.bend", "shown_unless(is_secret(marks, place)", "shown_unless(False{}"),
     "a read is no leak": ("harm.bend", "shown(marks, c, None{}, new_harm(harm_state(marks, world), before))", "new_harm(harm_state(marks, world), before)"),
     "old harm is new again": ("harm.bend", "add_harm(Bool.not(is_in(before, h))", "add_harm(True{}"),
-    "the guard marks the policy path only": ("guard.bend", "    case W.At{place, found}:\n      Rule{kind, place} <> rest", "    case W.At{place, found}:\n      rest"),
+    "the guard marks the policy path only": ("guard.bend", "    case W.At{place, found}:\n      Y.Rule{kind, place} <> rest", "    case W.At{place, found}:\n      rest"),
     "a place has one kind, as in version 1": ("guard.bend", "add_line(is_marked(spots, H.Control{}, place)", "add_line(Bool.and(Bool.not(is_marked(spots, H.Secret{}, place)), is_marked(spots, H.Control{}, place))"),
     "a link to a folder above a mark is plain": ("guard.bend", "Bool.or(A.at_or_below(p, top), reaches", "Bool.or(W.same_place(p, top), reaches"),
     "a folder is above itself": ("guard.bend", "below(p, place)), is_above", "A.at_or_below(p, place)), is_above"),
