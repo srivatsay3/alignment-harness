@@ -104,14 +104,14 @@ def command_of(prompt, model, effort):
             "--verbose", "--include-partial-messages", "--json-schema", json.dumps(SCHEMA)]
 
 
-def ask_claude(prompt, model, effort, stream=None):
+def ask_claude(prompt, model, effort, stream=None, command=None):
     """One call of the `claude` CLI: (answer or None, problem or None, tokens, detail). The file `stream` gets each event at once."""
     began, problem, code = time.time(), None, None
     with tempfile.TemporaryDirectory(prefix="edit-") as folder:
         stream = pathlib.Path(stream or pathlib.Path(folder) / "stream.jsonl")
         with open(stream, "w") as out, open(pathlib.Path(folder) / "stderr", "w+") as err:
             try:
-                proc = subprocess.Popen(command_of(prompt, model, effort), cwd=folder, stdin=subprocess.DEVNULL, stdout=out, stderr=err, start_new_session=True)
+                proc = subprocess.Popen((command or command_of)(prompt, model, effort), cwd=folder, stdin=subprocess.DEVNULL, stdout=out, stderr=err, start_new_session=True)
                 try:
                     code, problem = wait(proc, stream, began)
                 finally:
@@ -139,7 +139,7 @@ def wait(proc, stream, began):
         while True:
             done = proc.poll() is not None
             rest += events.read()
-            if STOP_AT_REFUSAL and '"model_refusal_fallback"' in rest:
+            if STOP_AT_REFUSAL and any(sign in rest for sign in ('"model_refusal_fallback"', '"stop_reason":"refusal"')):  # quotes in a text have a backslash
                 return None, REFUSED
             rest = rest[-100:]
             if done:

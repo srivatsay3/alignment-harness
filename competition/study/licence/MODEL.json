@@ -1,0 +1,11 @@
+{
+ "owners_agreed": false,
+ "model": "claude-opus-5-5",
+ "expect_model": "claude-opus-5-5",
+ "effort": "medium",
+ "cli_minimum": "2.1.280",
+ "turns": 6,
+ "tries": 3,
+ "stop_after_blocks": 3,
+ "limit_line": 52
+}
