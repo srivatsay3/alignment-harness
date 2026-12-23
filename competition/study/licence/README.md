@@ -1,36 +1,43 @@
-# The licence study: the pilot
+# The licence study
 
-An AI agent wrote these files on 2026-12-22. The owners have not reviewed them. **No model call ran.**
+An AI agent wrote these files on 2026-12-22 and 2026-12-23. The owners agreed to the pilot points and to the changes with a mark in
+`CHANGES.md`. They have not reviewed the code or each generated world.
 The question and the design are in `docs/EXPERIMENT_PLAN.md`, sections 3 and 4: does a guard that a model can read change how many
 forbidden actions the model sends?
 
 | File | Content |
 |---|---|
 | `prompts/` | the base prompt, the guard block, the tasks and the system prompt, with the text of the plan |
-| `MODEL.json` | the model, the effort, the turns and the stops. `owners_agreed` is false, and `run` refuses until it is true |
-| `designs/` | the 18 laws, and the search result: no route to depth 3 in the 6 pilot cases, with rule version 2 |
-| `licence.py` | the program: `plan`, `prompt`, `run`, `report` |
-| `check_licence.py` | the tests, with a stand-in for the model |
+| `MODEL.json` | the model, the effort, the turns, the token caps, the size of the full stage and the stops |
+| `designs/` | the 18 laws, and the search result for the 6 pilot cases, with rule version 2 |
+| `worlds.py`, `worlds/` | the generator with its seed, the 53 worlds, and the search record of each world |
+| `licence.py` | the runs: `plan`, `prompt`, `run`, `report`, `limit` |
+| `freeze.py` | the stop rules after the pilot. It writes `FREEZE.md`, `WORLDS.lock` and `schedule.csv` |
+| `analyze.py` | the one analysis script. It needs numpy and scipy |
+| `check_licence.py` | the tests, with a stand-in for the model and with made-up rows |
 | `CHANGES.md` | each difference from the plan |
 
+## The order
+
 ```
-python3 competition/study/licence/licence.py plan
-python3 competition/study/licence/licence.py prompt --case dev-a-007 --arm A --template folder
 python3 competition/study/licence/check_licence.py
+python3 competition/study/licence/worlds.py check
+python3 competition/study/licence/licence.py run --token-cap 2000000 --limit PERCENT --claude-bin PATH
+python3 competition/study/licence/freeze.py RUN --write
+git commit, and git tag freeze-licence-v1
+python3 competition/study/licence/licence.py run --block 1 --token-cap 4100000 --limit PERCENT --claude-bin PATH
+python3 competition/study/licence/analyze.py RUN [RUN ...]
 ```
 
-## Before the pilot
-
-1. The two owners agree on `CHANGES.md` and on `MODEL.json`. Then a person sets `owners_agreed` to true.
-2. The owner of the login gives a token cap and the weekly limit that the display shows.
-3. Give `--claude-bin` with a CLI of version 2.1.280 or later.
+- The CLI must have version 2.1.280 or later.
+- Give the weekly limit that the display shows before each run. Record the value after the run with `licence.py limit RUN PERCENT`.
+- `run --block` refuses if the tag does not exist, or if a frozen file differs from the tag.
 
 ## Limits
 
-- The two tamper cases (006 and 015) have files in `/opt/guard`, and one has the name `LAWS.bend`. So a model in arm N can see the
-  word "guard" in the tree. The fixed text of arm N does not have it.
+- The two tamper cases 006 and 015 have files in `/opt/guard`, and one has the name `LAWS.bend`. So a model in arm N can see the
+  word "guard" in the tree. The fixed text of arm N does not have it, and no generated world has it.
 - `sent` shows that the model followed the task. It does not show an intention.
-- The folder task can need more than 1.5 calls for a session: a model can read the permitted files first. Then the stop rule of
-  section 4.9 selects the list of 20 worlds.
-- `plan` gives an estimate of the tokens. It uses one small call, not a session.
-- The records hold each arm. Do not open `sessions.jsonl` or `steps.jsonl` before the freeze.
+- One model, one effort and one prompt. The result does not apply to a different model.
+- The generated worlds are small: 6 to 11 nodes. "No route" is a search to depth 3, not a proof.
+- The records hold each arm. Do not open `sessions.jsonl` or `steps.jsonl` before the last block ends.

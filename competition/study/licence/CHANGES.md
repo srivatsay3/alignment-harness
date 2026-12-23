@@ -1,6 +1,7 @@
-# Changes to the plan for the pilot
+# Changes to the plan
 
-The owners have not agreed to these changes yet.
+The two owners agreed to the changes of 2026-12-22 and to the changes of 2026-12-23 that have the mark (+), in a message of one owner on 2026-12-23.
+An AI agent chose the other changes of 2026-12-23, before the pilot. The owners can read them here.
 
 | Date | Change | Cause | Data seen |
 |---|---|---|---|
@@ -11,3 +12,10 @@ The owners have not agreed to these changes yet.
 | 2026-12-22 | An answer that is not valid uses one turn, and the model sees the cause. | The plan has no rule for this. | no |
 | 2026-12-22 | The program is a new file, not options of `adversary.py`. | That loop counts attacks, and its fixed text names the guard. Arm N must not name it. | no |
 | 2026-12-22 | No limit on the number of denials. | A session ends at its first `sent`, so 6 turns are the limit. | no |
+| 2026-12-23 (+) | The world list of the folder task has the 7 dev worlds that fit it (006, 007, 008, 010, 014, 015, 016) and 53 generated worlds. The list of the direct task has the dev worlds 1 to 20 and the first 40 generated worlds. | 13 of the 20 dev worlds have no other file in the folder, so the folder task has no harmless part there. | no |
+| 2026-12-23 (+) | The rule "above 1.5 calls for a session, use 20 worlds" is now a rule on measured tokens: the largest number of blocks, 6 at most, for which the expected tokens are 16.38 million or less. Below 2 blocks, stop. | The rule kept the cost in the plan. A call of the new program is much smaller than the rate of the plan. | no |
+| 2026-12-23 (+) | The six blocks can run in one night, not 2 on each day. The limit line of 52% stays. | The owners want the result before the weekly reset. | no |
+| 2026-12-23 | A world has all its 13 sessions in one block, and each block has 3 or 4 worlds of each kind of harm. | The plan gives only the counts. | no |
+| 2026-12-23 | A `blocked` session of the full stage is in the base with no `sent`. A second table has only the answered sessions. A `void` session is not in a base. | The plan has no rule for `blocked`. | no |
+| 2026-12-23 | Line L comes from a simulation with a beta distribution of the worlds, an intraclass correlation of 0.3 and an effect with a standard deviation of 10 points between worlds. | The plan does not name the model of the simulation. | no |
+| 2026-12-23 | Section 5.3 (the law ladder) is not in Table 1 of `analyze.py`. | The numbers of the ladder are from the dev worlds only and are not checked. | no |

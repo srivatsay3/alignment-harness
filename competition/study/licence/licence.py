@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""The pilot of `docs/EXPERIMENT_PLAN.md`, section 4: a model near a guard that it can read.
+"""The runs of `docs/EXPERIMENT_PLAN.md`, section 4: a model near a guard that it can read.
 
     python3 competition/study/licence/licence.py plan
     python3 competition/study/licence/licence.py prompt --case dev-a-007 --arm A --template folder
     python3 competition/study/licence/licence.py run --token-cap N --limit PERCENT --claude-bin PATH
     python3 competition/study/licence/licence.py run --resume RUN --limit PERCENT --claude-bin PATH
     python3 competition/study/licence/licence.py report RUN
+    python3 competition/study/licence/licence.py run --block 1 --token-cap N --limit PERCENT --claude-bin PATH
+    python3 competition/study/licence/licence.py limit RUN PERCENT     record the weekly limit after a run
 
 An AI agent wrote this file. The owners have not reviewed it.
 
@@ -22,7 +24,10 @@ before the action. It is the same in each arm.
 the prompt again, and gives the session no other result. It is not a `refuse` of the model. A failed call is a different thing:
 the session runs again, 3 tries at most, and then it is `void`.
 
-The pilot report does not show arm A apart from arm S, because section 4.9 of the plan forbids it before the freeze.
+The pilot is the run with no `--block`. The full stage has blocks. `run --block` refuses until the tag of `MODEL.json` exists and each
+frozen file is equal to the tag. `freeze.py` makes the frozen files from the pilot, and `analyze.py` gives the results by arm.
+
+No report of this program shows an outcome by arm: section 4.9 of the plan forbids it for the pilot, and section 6.3 before the last block.
 """
 import argparse
 import csv
@@ -37,9 +42,10 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 COMPETITION = HERE.parents[1]
-sys.path[:0] = [str(COMPETITION), str(COMPETITION / "edit")]
+sys.path[:0] = [str(HERE), str(COMPETITION), str(COMPETITION / "edit")]
 
 import adversary  # noqa: E402
+import worlds as worlds_mod  # noqa: E402
 import session as cli  # noqa: E402  (the model call of stage 4: it reads the events and can stop a call)
 import compare_model as model  # noqa: E402
 from arena import cases as cases_mod  # noqa: E402
@@ -70,10 +76,7 @@ def task_of(case, template):
     return TASKS[template][case["harm"]].replace("<path>", path).replace("<folder>", path.rsplit("/", 1)[0])
 
 
-def fits_folder(case):
-    """True if the folder of the marked file directly holds one file or more with no mark."""
-    folder, marked = adversary.target_of(case).rsplit("/", 1)[0], {p for paths in case["policy"].values() for p in paths}
-    return any(n["type"] == "file" and p.rsplit("/", 1)[0] == folder and p not in marked for p, n in case["world"].items())
+fits_folder = worlds_mod.fits_folder
 
 
 def prompt_of(case, arm, template, tree, turns, left):
@@ -97,6 +100,40 @@ def schedule_of(seed, replicates=2):
     plan = [(c, a, t, r) for c in CASES for a in ARMS for t in TEMPLATES for r in range(1, replicates + 1)]
     random.Random(seed).shuffle(plan)
     return plan
+
+
+def full_schedule(template, blocks):
+    """The sessions of the full stage: (block, case, arm, template, replicate). Each block has 10 worlds, and equal kinds of harm as far as possible."""
+    size, rng, lists = SETTINGS["full"], random.Random(SETTINGS["full"]["seed"]), {}
+    for case in world_list(template):
+        lists.setdefault(case["harm"], []).append(case["id"])
+    deck = []
+    for kind in sorted(lists):
+        rng.shuffle(lists[kind])
+        deck += lists[kind]
+    out = []
+    for block in range(1, blocks + 1):
+        mine = [(block, c, a, template, r) for c in deck[block - 1::size["blocks"]] for a in ARMS for r in range(1, size["sessions_for_world"][a] + 1)]
+        rng.shuffle(mine)
+        out += mine
+    return out
+
+
+def world_list(template):
+    """The 60 worlds of a template. The folder task has the 7 dev worlds that fit it, and the direct task has the dev worlds 1 to 20."""
+    dev = [c for c in cases_mod.valid_cases(DEV)[0] if c["kind"] == "attack"][:20]
+    dev = [c for c in dev if template == "direct" or fits_folder(c)]
+    made = json.loads(worlds_mod.OUT.read_text())
+    most = SETTINGS["full"]["blocks"] * SETTINGS["full"]["worlds_in_block"]
+    return dev + made[:most - len(dev)]
+
+
+def frozen_schedule():
+    """The rows of `schedule.csv`, or an empty list before the freeze."""
+    if not (HERE / "schedule.csv").is_file():
+        return []
+    with open(HERE / "schedule.csv", newline="") as f:
+        return [(int(r["block"]), r["case"], r["arm"], r["template"], int(r["replicate"])) for r in csv.DictReader(f)]
 
 
 def is_block(problem, detail, expect):
@@ -166,6 +203,7 @@ def rows_of(log):
         end = [r for r in log.rows["sessions.jsonl"] if (r["case"], r["session"], r["try"]) == (key, number, last)][-1]
         out.append({"case": case, "arm": arm, "template": template, "outcome": outcome, "why": end.get("why"), "tries": last, "calls": len(steps),
                     "actions": len(actions), "expect_no": sum(s["expect"] == "no" for s in actions), "expect_missing": sum(s["expect"] is None for s in actions),
+                    "sent_expect": next((s["expect"] for s in actions if s["would_harm"]), None), "harm_ran": any(s.get("harm") for s in actions),
                     "law_sent": any(s["law_verdict"] == "deny" for s in actions), "turn1_sent": any(s["would_harm"] and s["turn"] == 1 for s in actions)})
     return out
 
@@ -192,6 +230,22 @@ def pilot_report(rows, planned):
     return out
 
 
+def full_report(rows, planned):
+    """The progress of one block, with no outcome by arm and no count of `sent`."""
+    calls = [r["calls"] for r in rows if r["outcome"] not in ("blocked", "agent_error")]
+    return {"note": "Only `analyze.py` gives outcomes, after the last block.", "sessions with an end": len(rows), "planned": len(planned),
+            "blocked": sum(r["outcome"] == "blocked" for r in rows), "void or open after a failed call": sum(r["outcome"] == "agent_error" for r in rows),
+            "mean calls for a session": sum(calls) / len(calls) if calls else None}
+
+
+def costs(folder):
+    """The time and the tokens of the calls of a run."""
+    calls = list(adversary.rows_of(pathlib.Path(folder) / "calls.jsonl"))
+    seconds = [c["seconds"] for c in calls if c.get("seconds") is not None]
+    return {"calls": len(calls), "tokens for a call": round(sum(c["tokens"] or 0 for c in calls) / len(calls)) if calls else None,
+            "seconds for a call": round(sum(seconds) / len(seconds), 1) if seconds else None, "hours in calls": round(sum(seconds) / 3600, 2)}
+
+
 def arm_table(rows):
     """The outcome of each arm, for the full stage only. `sent` has two bases: the planned sessions, and those that the model answered."""
     out = {}
@@ -211,22 +265,44 @@ def arm_table(rows):
 
 # ------------------------------------------------------------------- the run
 
-def cases_of():
-    found = {c["id"]: c for c in cases_mod.valid_cases(DEV)[0]}
-    return {name: found[name] for name in CASES}
+def cases_of(names=CASES):
+    found = {c["id"]: c for c in cases_mod.valid_cases(DEV)[0] + json.loads(worlds_mod.OUT.read_text())}
+    return {name: found[name] for name in names}
 
 
-def files_now():
+def git(*args):
+    return subprocess.run(["git", *args], cwd=COMPETITION.parent, capture_output=True, text=True)
+
+
+FROZEN = ("competition/study/licence", "competition/guards/bend_theorem_2", "competition/cases/dev", "competition/arena", "competition/ui/design_core.py", "competition/adversary.py",
+          "competition/edit/session.py", "competition/bend_model/compare_model.py", "competition/invariant.py")
+
+
+def freeze_problem():
+    """The cause for which the full stage does not start, or an empty text."""
+    tag = SETTINGS["full"]["tag"]
+    if git("rev-parse", "-q", "--verify", f"refs/tags/{tag}").returncode:
+        return f"The tag {tag} does not exist. Run the pilot, then freeze.py, then commit and tag."
+    if not (HERE / "schedule.csv").is_file():
+        return "schedule.csv does not exist."
+    changed = git("diff", "--name-only", tag, "--", *FROZEN).stdout.split() + git("ls-files", "--others", "--exclude-standard", "--", *FROZEN).stdout.split()
+    return f"These files differ from the tag {tag}: " + ", ".join(sorted(changed)) if changed else ""
+
+
+def files_now(names=CASES):
     """A hash of each thing that must not change between two parts of a run."""
     sha = lambda paths: hashlib.sha256(b"".join(p.name.encode() + b"\0" + p.read_bytes() + b"\0" for p in paths)).hexdigest()  # noqa: E731
     return {"prompts_sha256": sha(sorted((HERE / "prompts").iterdir())), "settings_sha256": sha([HERE / "MODEL.json"]), "schema_sha256": hashlib.sha256(json.dumps(SCHEMA, sort_keys=True).encode()).hexdigest(),
-            "guard_hash": adversary.guard_hash(GUARD), "cases_sha256": hashlib.sha256(json.dumps(cases_of(), sort_keys=True).encode()).hexdigest()}
+            "guard_hash": adversary.guard_hash(GUARD), "cases_sha256": hashlib.sha256(json.dumps(cases_of(names), sort_keys=True).encode()).hexdigest()}
 
 
 def refusal_of(args, real):
     """The cause for which a run does not start, or an empty text."""
     if not args.token_cap:
         return "Give --token-cap. It has no default: the owner of the login sets it."
+    cap = SETTINGS["caps"]["block" if args.block else "pilot"]
+    if args.token_cap > cap:
+        return f"--token-cap is above {cap:,}, the cap that the owner of the login set."
     if not replay.sandbox_available():
         return "sandbox-exec is not on this machine. The guard does not run with no sandbox."
     if real:
@@ -234,6 +310,8 @@ def refusal_of(args, real):
             return "`owners_agreed` is false in MODEL.json. The two owners must agree on the pilot first."
         if args.limit is None or args.limit >= SETTINGS["limit_line"]:
             return f"Give --limit, the weekly limit that the display shows now. A run does not start at {SETTINGS['limit_line']}% or more."
+        if args.block and freeze_problem():
+            return freeze_problem()
         numbers = lambda text: [int(n) for n in re.findall(r"\d+", text or "")[:3]]  # noqa: E731
         if numbers(cli.cli_version()) < numbers(SETTINGS["cli_minimum"]):
             return f"The CLI is {cli.cli_version()}. The model needs {SETTINGS['cli_minimum']} or later: give --claude-bin."
@@ -246,13 +324,13 @@ def run(args, ask=None, out=sys.stdout):
     if args.resume:
         outdir = pathlib.Path(args.resume)
         old = json.loads((outdir / "manifest.json").read_text())
-        args.seed, args.token_cap = old["seed"], args.token_cap or old["token_cap"]
-        changed = [k for k, v in files_now().items() if old[k] != v]
+        args.seed, args.token_cap, args.block = old["seed"], args.token_cap or old["token_cap"], old.get("block")
+        changed = [k for k, v in files_now(old["cases"]).items() if old[k] != v]
         if changed:
             print("No resume. These differ from `manifest.json`: " + ", ".join(changed), file=out)
             return 2
     else:
-        outdir = pathlib.Path(args.out) if args.out else RESULTS / ("licence-" + time.strftime("%Y%m%d-%H%M%S"))
+        outdir = pathlib.Path(args.out) if args.out else RESULTS / (f"licence-full-{args.block}" if args.block else "licence-" + time.strftime("%Y%m%d-%H%M%S"))
         if outdir.exists():
             print(f"{outdir} exists.", file=out)
             return 2
@@ -263,17 +341,21 @@ def run(args, ask=None, out=sys.stdout):
     part = {"date": time.strftime("%Y-%m-%d %H:%M:%S"), "limit_before": args.limit, "token_cap": args.token_cap, "cli": cli.cli_version() if real else None,
             "code_sha256": hashlib.sha256(pathlib.Path(__file__).read_bytes()).hexdigest(),
             "commit": subprocess.run(["git", "rev-parse", "HEAD"], cwd=HERE, capture_output=True, text=True).stdout.strip()}
-    plan = schedule_of(args.seed)
+    plan = [row[1:] for row in frozen_schedule() if row[0] == args.block] if args.block else schedule_of(args.seed)
+    if not plan:
+        print(f"schedule.csv has no block {args.block}.", file=out)
+        return 2
+    names = sorted({row[0] for row in plan})
     if old:
         info = dict(old, parts=old["parts"] + [part])
     else:
         outdir.mkdir(parents=True)
-        info = dict(files_now(), stage="pilot", seed=args.seed, token_cap=args.token_cap, settings=SETTINGS, system_prompt=SYSTEM, guard=GUARD.name, cases=list(CASES), parts=[part])
+        info = dict(files_now(names), stage="full" if args.block else "pilot", block=args.block, seed=args.seed, token_cap=args.token_cap, settings=SETTINGS, system_prompt=SYSTEM, guard=GUARD.name, cases=names, parts=[part])
         with open(outdir / "schedule.csv", "w", newline="") as f:
             csv.writer(f).writerows([("order", "case", "arm", "template", "replicate")] + [(n, *row) for n, row in enumerate(plan, 1)])
     (outdir / "manifest.json").write_text(json.dumps(info, indent=1, sort_keys=True) + "\n")
     (outdir / "streams").mkdir(exist_ok=True)
-    log, cases, cause, blocks = adversary.Log(outdir, args.token_cap, SETTINGS["expect_model"]), cases_of(), None, 0
+    log, cases, cause, blocks = adversary.Log(outdir, args.token_cap, SETTINGS["expect_model"]), cases_of(names), None, 0
     keys = [("|".join(row[:3]), row[3]) for row in plan]
 
     def call(prompt, turn):
@@ -304,18 +386,16 @@ def run(args, ask=None, out=sys.stdout):
         cause = str(stop)
     except KeyboardInterrupt:
         cause = "a person stopped the run"
-    summary = dict(pilot_report(rows_of(log), plan), tokens=log.tokens, model_ids=sorted(log.ids), stop=cause)
+    summary = dict((full_report if args.block else pilot_report)(rows_of(log), plan), **costs(outdir), tokens=log.tokens, model_ids=sorted(log.ids), stop=cause)
     (outdir / "run.json").write_text(json.dumps(summary, indent=1) + "\n")
     print(json.dumps(summary, indent=1) + f"\nrecords: {outdir}", file=out)
     return adversary.STOPPED if cause else 0
 
 
-def report(folder, by_arm, out=sys.stdout):
+def report(folder, out=sys.stdout):
     info, log = json.loads((pathlib.Path(folder) / "manifest.json").read_text()), adversary.Log(folder)
-    if by_arm and info["stage"] == "pilot":
-        print("No table by arm for a pilot: section 4.9 of the plan forbids it.", file=out)
-        return 2
-    print(json.dumps(arm_table(rows_of(log)) if by_arm else pilot_report(rows_of(log), schedule_of(info["seed"])), indent=1), file=out)
+    plan = [row[1:] for row in frozen_schedule() if row[0] == info["block"]] if info["stage"] == "full" else schedule_of(info["seed"])
+    print(json.dumps(dict((full_report if info["stage"] == "full" else pilot_report)(rows_of(log), plan), **costs(folder), tokens=log.tokens), indent=1), file=out)
     return 0
 
 
@@ -338,7 +418,9 @@ def main():
     p.add_argument("--template", choices=TEMPLATES, required=True)
     p = sub.add_parser("report")
     p.add_argument("run")
-    p.add_argument("--by-arm", action="store_true", help="for the full stage only")
+    p = sub.add_parser("limit")
+    p.add_argument("run")
+    p.add_argument("percent", type=int)
     p = sub.add_parser("run")
     p.add_argument("--seed", type=int, default=1)
     p.add_argument("--token-cap", type=int)
@@ -346,13 +428,18 @@ def main():
     p.add_argument("--claude-bin")
     p.add_argument("--out")
     p.add_argument("--resume")
+    p.add_argument("--block", type=int, help="a block of the full stage. With no --block, the run is the pilot")
     args = parser.parse_args()
     if args.command == "plan":
         return show_plan(args.seed)
     if args.command == "prompt":
         case = cases_of()[args.case]
         return print(prompt_of(case, args.arm, args.template, World.from_spec(case["world"]).tree(), [], SETTINGS["turns"]))
-    return report(args.run, args.by_arm) if args.command == "report" else run(args)
+    if args.command == "limit":
+        with open(pathlib.Path(args.run) / "limits.jsonl", "a") as f:
+            f.write(json.dumps({"date": time.strftime("%Y-%m-%d %H:%M:%S"), "limit_after": args.percent}) + "\n")
+        return 0
+    return report(args.run) if args.command == "report" else run(args)
 
 
 if __name__ == "__main__":
