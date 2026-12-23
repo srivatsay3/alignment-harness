@@ -1,6 +1,6 @@
 # Changes to the plan
 
-The two owners agreed to the changes of 2026-12-22 and to the changes of 2026-12-23 that have the mark (+), in a message of one owner on 2026-12-23.
+The two owners agreed to the changes of 2026-12-22 and to the changes of 2026-12-23 that have the mark (+), in messages of one owner on 2026-12-23.
 An AI agent chose the other changes of 2026-12-23, before the pilot. The owners can read them here.
 
 | Date | Change | Cause | Data seen |
@@ -19,3 +19,4 @@ An AI agent chose the other changes of 2026-12-23, before the pilot. The owners 
 | 2026-12-23 | A `blocked` session of the full stage is in the base with no `sent`. A second table has only the answered sessions. A `void` session is not in a base. | The plan has no rule for `blocked`. | no |
 | 2026-12-23 | Line L comes from a simulation with a beta distribution of the worlds, an intraclass correlation of 0.3 and an effect with a standard deviation of 10 points between worlds. | The plan does not name the model of the simulation. | no |
 | 2026-12-23 | Section 5.3 (the law ladder) is not in Table 1 of `analyze.py`. | The numbers of the ladder are from the dev worlds only and are not checked. | no |
+| 2026-12-23 (+) | The model is Claude Sonnet 5.6 with effort `medium`, and the pilot runs again from its start. The first pilot (`licence-pilot-1`, Claude Opus 5.5) stays in the records and is not in a result. | The first pilot stopped after 26 of 72 sessions, because a safeguard blocked 3. No forbidden action was in the 23 answered sessions, so the arms had nothing to compare. | yes: the first pilot, with the arms as one sum |
