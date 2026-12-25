@@ -4,6 +4,8 @@ An agent proposes actions. A guard with machine-checked proofs allows or denies 
 An executor does the allowed actions in a sandbox folder, and a red-team model looks for
 faults in the spec.
 
+**New here, or back after a break? Read `docs/UPDATE_2026-12-24.md` first.**
+
 ## Contents
 
 | Path | Content |
@@ -17,6 +19,9 @@ faults in the spec.
 | `docs/BEND_NOTES.md` | Bend 2 checker rules that are not all in its guide |
 | `docs/COMPETITION.md` | The rules of the guard competition, round 0 |
 | `competition/` | The arena of the guard competition: a file world in memory, the harm check, the score |
+| `competition/bend_model/` | The Bend model of the world, and the theorem about harm |
+| `competition/edit/` | The gate and the probe for an agent that edits the guard |
+| `competition/study/licence/` | The licence study. The pilot failed: read `RESULTS.md` |
 
 ## Known gap
 

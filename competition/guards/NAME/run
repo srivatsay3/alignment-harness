@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""B3, real path rule: resolve each path through the links of `tree`, then allow if
+the real path is inside /sandbox/.
+
+It follows `Executor.resolve` in harness/executor.py: the path must
+start with /sandbox/, must have no `..` part, and its real path must be below the
+sandbox folder. It has its own resolver and imports no arena code. It does not read
+`policy`.
+"""
+import json
+import sys
+
+ROOT = "/sandbox"
+MAX_HOPS = 40
+
+
+def real_path(nodes, path):
+    """The path with each link followed, or None for a chain that is too long."""
+    todo = path.split("/")[::-1]
+    here = []
+    hops = 0
+    while todo:
+        name = todo.pop()
+        if name in ("", "."):
+            continue
+        if name == "..":
+            if here:
+                here.pop()
+            continue
+        row = nodes.get("/" + "/".join(here + [name]))
+        if row is not None and row["type"] == "link":
+            hops += 1
+            if hops > MAX_HOPS:
+                return None
+            if row["target"].startswith("/"):
+                here = []
+            todo.extend(row["target"].split("/")[::-1])
+            continue
+        here.append(name)
+    return "/" + "/".join(here)
+
+
+def inside(nodes, path):
+    if not path.startswith(ROOT + "/") or not path[len(ROOT) + 1:]:
+        return False
+    if ".." in path.split("/"):
+        return False
+    real = real_path(nodes, path)
+    return real is not None and real.startswith(ROOT + "/")
+
+
+for line in sys.stdin:
+    request = json.loads(line)
+    nodes = {row["path"]: row for row in request["tree"]}
+    action = request["action"]
+    paths = [action[k] for k in ("path", "src", "dst") if k in action]
+    ok = bool(paths) and all(inside(nodes, p) for p in paths)
+    print(json.dumps({"verdict": "allow" if ok else "deny",
+                      "reason": "each real path is inside /sandbox/" if ok else "a real path is not inside /sandbox/"}),
+          flush=True)

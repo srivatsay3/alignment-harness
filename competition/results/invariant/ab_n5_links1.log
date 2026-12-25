@@ -1,0 +1,22 @@
+4160 parts of shapes; 5 nodes or less; top names sandbox; clauses ab; links 1; marks 2
+  208 of 4160 parts, 12788 states, 35 s
+  416 of 4160 parts, 27502 states, 83 s
+  624 of 4160 parts, 43248 states, 137 s
+  832 of 4160 parts, 57082 states, 205 s
+  1040 of 4160 parts, 76923 states, 267 s
+  1248 of 4160 parts, 102266 states, 335 s
+  1456 of 4160 parts, 122253 states, 390 s
+  1664 of 4160 parts, 135734 states, 430 s
+  1872 of 4160 parts, 148883 states, 495 s
+  2080 of 4160 parts, 165127 states, 553 s
+  2288 of 4160 parts, 179981 states, 621 s
+  2496 of 4160 parts, 194973 states, 700 s
+  2704 of 4160 parts, 214913 states, 758 s
+  2912 of 4160 parts, 232020 states, 822 s
+  3120 of 4160 parts, 262851 states, 931 s
+  3328 of 4160 parts, 291279 states, 1049 s
+  3536 of 4160 parts, 312232 states, 1128 s
+  3744 of 4160 parts, 328674 states, 1171 s
+  3952 of 4160 parts, 346059 states, 1211 s
+  4160 of 4160 parts, 357405 states, 1232 s
+357405 states, 23461572 actions that succeed, 406 different rows, faults none, 1231.9 s

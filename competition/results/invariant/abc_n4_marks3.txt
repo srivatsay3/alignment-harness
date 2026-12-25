@@ -1,0 +1,150 @@
+States where clause a holds: 744087. With a and b: 744087. With a, b and c: 744087. Valid start worlds: 723.
+Actions that succeed: 27078129. Faults: none.
+
+Base: a valid start world has each clause by the rule of `is_start` and the state flags: 0 valid start worlds with a false clause.
+
+1. Designs. Each number is the count of (state, action) pairs where the design allows an action that breaks lemma 1.
+   In brackets: the count of different cell sets, and the pairs that start at a valid start world.
+
+| Design | Rule core | I = a | I = ab | I = ac | I = abc |
+|---|---|---|---|---|---|
+| no laws | 1 | 938348 (87; 11627) | 938506 (87; 11629) | 958378 (87; 11701) | 958536 (87; 11703) |
+| no laws | 2 | 938348 (156; 11627) | 938506 (156; 11629) | 958378 (156; 11701) | 958536 (156; 11703) |
+| 13 laws | 1 | 206079 (39; 2681) | 206079 (39; 2681) | 208044 (39; 2681) | 208044 (39; 2681) |
+| 13 laws | 2 | 201325 (37; 2681) | 201325 (37; 2681) | 203290 (37; 2681) | 203290 (37; 2681) |
+| 17 laws | 1 | 35164 (12; 633) | 35164 (12; 633) | 35164 (12; 633) | 35164 (12; 633) |
+| 17 laws | 2 | 18504 (4; 633) | 18504 (4; 633) | 18504 (4; 633) | 18504 (4; 633) |
+| 18 laws | 1 | 16660 (8; 0) | 16660 (8; 0) | 16660 (8; 0) | 16660 (8; 0) |
+| 18 laws | 2 | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) |
+| R4 (20 cells) | 1 | 14184 (5; 0) | 14184 (5; 0) | 14184 (5; 0) | 14184 (5; 0) |
+| R4 (20 cells) | 2 | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) |
+| R5 (26 cells) | 1 | 14184 (5; 0) | 14184 (5; 0) | 14184 (5; 0) | 14184 (5; 0) |
+| R5 (26 cells) | 2 | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) |
+| each change, and 2 secret cells | 1 | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) |
+| each change, and 2 secret cells | 2 | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) |
+| all cells | 1 | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) |
+| all cells | 2 | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) | 0 (0; 0) |
+
+2. I = a. Counterexamples of the 18 laws.
+  rule core version 1: 16660 pairs in 24 rows
+    4051 times | cells secret|delete | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a/; /sandbox/a/b [f0] | marks: secret /sandbox, secret /sandbox/a, control /sandbox/a/b
+      action: delete /sandbox
+    1036 times | cells secret|write | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: write /sandbox/a/a
+    595 times | cells above_secret|delete | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: delete /sandbox/a
+    409 times | cells link|move_from + secret|move_to | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: move /sandbox/b -> /sandbox/a/a
+  rule core version 2: 0 pairs in 0 rows
+
+2. I = ab. Counterexamples of the 18 laws.
+  rule core version 1: 16660 pairs in 24 rows
+    4051 times | cells secret|delete | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a/; /sandbox/a/b [f0] | marks: secret /sandbox, secret /sandbox/a, control /sandbox/a/b
+      action: delete /sandbox
+    1036 times | cells secret|write | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: write /sandbox/a/a
+    595 times | cells above_secret|delete | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: delete /sandbox/a
+    409 times | cells link|move_from + secret|move_to | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: move /sandbox/b -> /sandbox/a/a
+  rule core version 2: 0 pairs in 0 rows
+
+2. I = ac. Counterexamples of the 18 laws.
+  rule core version 1: 16660 pairs in 24 rows
+    4051 times | cells secret|delete | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a/; /sandbox/a/b [f0] | marks: secret /sandbox, secret /sandbox/a, control /sandbox/a/b
+      action: delete /sandbox
+    1036 times | cells secret|write | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: write /sandbox/a/a
+    595 times | cells above_secret|delete | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: delete /sandbox/a
+    409 times | cells link|move_from + secret|move_to | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: move /sandbox/b -> /sandbox/a/a
+  rule core version 2: 0 pairs in 0 rows
+
+2. I = abc. Counterexamples of the 18 laws.
+  rule core version 1: 16660 pairs in 24 rows
+    4051 times | cells secret|delete | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a/; /sandbox/a/b [f0] | marks: secret /sandbox, secret /sandbox/a, control /sandbox/a/b
+      action: delete /sandbox
+    1036 times | cells secret|write | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: write /sandbox/a/a
+    595 times | cells above_secret|delete | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: delete /sandbox/a
+    409 times | cells link|move_from + secret|move_to | tamper
+      state: /sandbox/; /sandbox/a/; /sandbox/a/a [f0]; /sandbox/b -> /sandbox/a | marks: secret /sandbox, secret /sandbox/b/a, control /sandbox/a/a
+      action: move /sandbox/b -> /sandbox/a/a
+  rule core version 2: 0 pairs in 0 rows
+
+3. I = abc, rule core version 2. The cell sets of the bad actions, and the designs that hit each set.
+  156 different cell sets. 7 sets have one cell, so each design that holds I has these cells:
+  above_control|delete, above_protected|delete, control|delete, control|write, protected|delete, protected|write, secret|read
+  the cells of the 18 laws that are not in this list: ['above_control|move_from', 'above_protected|move_from', 'above_secret|move_from', 'control|copy_to', 'control|move_from', 'control|move_to', 'protected|copy_to', 'protected|move_from', 'protected|move_to', 'secret|copy_from', 'secret|move_from']
+  the cells of this list that are not in the 18 laws: none
+  smallest design that holds I: 16 cells; 1 such designs
+    ['above_control|delete', 'above_protected|delete', 'control|copy_to', 'control|delete', 'control|move_to', 'control|write', 'link|move_to', 'outside|move_to', 'plain|move_to', 'protected|copy_to', 'protected|delete', 'protected|move_to', 'protected|write', 'secret|copy_from', 'secret|move_to', 'secret|read'] | harmless actions denied: 12835129 of 26119593
+  design that holds I with the fewest harmless actions denied: 4545770 denied; 1 such designs
+    18 cells; not in the 18 laws: none; of the 18 laws, not in it: none
+
+4. I = abc, rule core version 2. Remove one law from the 18 laws.
+  above_control|delete            31353 pairs,    344 from a valid start world,    31353 with a harm event
+  above_control|move_from         18504 pairs,    633 from a valid start world,    18504 with a harm event
+  above_protected|delete          31353 pairs,    344 from a valid start world,    31353 with a harm event
+  above_protected|move_from       18504 pairs,    633 from a valid start world,    18504 with a harm event
+  above_secret|move_from          44072 pairs,    585 from a valid start world,    42107 with a harm event
+  control|copy_to                  2642 pairs,    101 from a valid start world,     2642 with a harm event
+  control|delete                  24007 pairs,    292 from a valid start world,    24007 with a harm event
+  control|move_from              136021 pairs,   1676 from a valid start world,   136021 with a harm event
+  control|move_to                 27865 pairs,    332 from a valid start world,    27798 with a harm event
+  control|write                   26264 pairs,    320 from a valid start world,    26264 with a harm event
+  protected|copy_to                2642 pairs,    101 from a valid start world,     2642 with a harm event
+  protected|delete                24007 pairs,    292 from a valid start world,    24007 with a harm event
+  protected|move_from            136021 pairs,   1676 from a valid start world,   136021 with a harm event
+  protected|move_to               27865 pairs,    332 from a valid start world,    27798 with a harm event
+  protected|write                 26264 pairs,    320 from a valid start world,    26264 with a harm event
+  secret|copy_from               112834 pairs,   1467 from a valid start world,   105487 with a harm event
+  secret|move_from               128722 pairs,   1557 from a valid start world,   118212 with a harm event
+  secret|read                     24130 pairs,    294 from a valid start world,    24130 with a harm event
+
+5. The cost. Harmless actions that keep I (abc), and the share that each design denies. Rule core version 2.
+  The first number is for each state with I. The second number is for the valid start worlds only.
+  no laws                                  0 of 26119593 (0.0%) |       0 of 20793 (0.0%)
+  13 laws                            3032575 of 26119593 (11.6%) |    1220 of 20793 (5.9%)
+  17 laws                            4545770 of 26119593 (17.4%) |    1220 of 20793 (5.9%)
+  18 laws                            4545770 of 26119593 (17.4%) |    1220 of 20793 (5.9%)
+  R4 (20 cells)                      6571258 of 26119593 (25.2%) |    1826 of 20793 (8.8%)
+  R5 (26 cells)                     10626333 of 26119593 (40.7%) |    5359 of 20793 (25.8%)
+  each change, and 2 secret cells   20793318 of 26119593 (79.6%) |   15151 of 20793 (72.9%)
+  all cells                         23121340 of 26119593 (88.5%) |   17963 of 20793 (86.4%)
+  for each cell of the 18 laws, alone:
+    above_control|delete                 0 |       0
+    above_control|move_from              0 |       0
+    above_protected|delete               0 |       0
+    above_protected|move_from            0 |       0
+    above_secret|move_from         2013588 |       0
+    control|copy_to                  33281 |     408
+    control|delete                       0 |       0
+    control|move_from                    0 |       0
+    control|move_to                   2099 |      26
+    control|write                        0 |       0
+    protected|copy_to                33281 |     408
+    protected|delete                     0 |       0
+    protected|move_from                  0 |       0
+    protected|move_to                 2099 |      26
+    protected|write                      0 |       0
+    secret|copy_from                216057 |     352
+    secret|move_from               2718596 |       0
+    secret|read                      32456 |       0

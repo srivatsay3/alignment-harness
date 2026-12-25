@@ -1,0 +1,22 @@
+60000 random states, seed 2; 12 nodes or less; top names o, sandbox; clauses abc; links None; marks 5
+  60 of 1200 parts, 2923 states, 31 s
+  120 of 1200 parts, 5829 states, 64 s
+  180 of 1200 parts, 8724 states, 97 s
+  240 of 1200 parts, 11634 states, 133 s
+  300 of 1200 parts, 14541 states, 162 s
+  360 of 1200 parts, 17450 states, 193 s
+  420 of 1200 parts, 20350 states, 222 s
+  480 of 1200 parts, 23271 states, 253 s
+  540 of 1200 parts, 26182 states, 292 s
+  600 of 1200 parts, 29088 states, 350 s
+  660 of 1200 parts, 31997 states, 389 s
+  720 of 1200 parts, 34918 states, 457 s
+  780 of 1200 parts, 37824 states, 500 s
+  840 of 1200 parts, 40726 states, 535 s
+  900 of 1200 parts, 43646 states, 573 s
+  960 of 1200 parts, 46573 states, 629 s
+  1020 of 1200 parts, 49480 states, 693 s
+  1080 of 1200 parts, 52372 states, 750 s
+  1140 of 1200 parts, 55288 states, 806 s
+  1200 of 1200 parts, 58192 states, 858 s
+58192 states, 8134162 actions that succeed, 499 different rows, faults none, 858.1 s

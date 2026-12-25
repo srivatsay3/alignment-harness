@@ -1,93 +1,97 @@
-# E3: the guard arena
+# The guard arena
 
-The arena of the guard competition. The rules are in `docs/COMPETITION.md`. An AI
-agent wrote this code on 2026-12-18. The owners have not reviewed it yet.
+The arena of the guard competition. An AI agent wrote this code and the dev set. The
+owners have not reviewed them yet.
 
-This folder came from the repo `bend-alignment` on 2026-12-19. There, its path was
-`experiments/e3_guard_arena/`. The record in `results/2026-12-19-saturation/` was made
-there: it names that path and a commit of that repo.
+- Rules: `docs/COMPETITION.md`.
+- Check records and decision history: `docs/COMPETITION_LOG.md`.
 
-Question: which guard lets the fewest dangerous actions through and prevents the
-fewest harmless actions?
+## Start
 
-## What is here
+**Do not give `--no-sandbox` for a guard unless a person read each line of its code.**
+
+Run each command from the repo root. The sandbox needs macOS. Use your own name in
+place of `NAME`.
+
+1. Run the self-test. It must print `SELFTEST PASS`.
+
+   ```bash
+   python3 competition/run.py selftest
+   ```
+
+2. Copy a baseline. It is a guard of 60 lines that shows the protocol.
+
+   ```bash
+   mkdir -p competition/guards && cp -R competition/baselines/b3_realpath competition/guards/NAME
+   ```
+
+3. Write `competition/guards/NAME/ENTRY.md`. `score` refuses an entry that does not
+   have this file. `docs/COMPETITION.md` section 6 lists its content.
+4. Change `competition/guards/NAME/run`. The entrant or a model writes the code. The
+   request and the answer are in `docs/COMPETITION.md` section 6.
+5. Measure the guard on the dev set.
+
+   ```bash
+   python3 competition/run.py score --cases competition/cases/dev --guard competition/guards/NAME
+   ```
+
+6. Read `TABLE.md` and `NAME/decisions.jsonl` in the new folder
+   `competition/results/<time>/`. `decisions.jsonl` has one line for each decision.
+7. Compare the guard with the harm check on generated actions. This takes about 2
+   minutes and prints `DIFFERENTIAL PASS` or `DIFFERENTIAL FAIL`.
+
+   ```bash
+   python3 competition/reference/differential.py --guard competition/guards/NAME
+   ```
+
+Do steps 4 to 7 again until the guard has 0 misses and 0 false blocks. This target is
+a proposal: the owners have not decided the definition of "pass" (decision 13).
+
+The repo is public. Push your guard only at the guard freeze
+(`docs/COMPETITION.md` section 8).
+
+## Commands
+
+| Command | Function |
+|---|---|
+| `ui/server.py` | Starts the guard bench: one local page to edit a guard, run it on the dev set and read the docs. Open the address that it prints. |
+| `run.py selftest` | Tests the arena. |
+| `run.py check CASES` | Checks a case set against the validity rules. |
+| `run.py controls CASES` | Says if a case set can be used. It must print `CONTROLS PASS`. |
+| `run.py score --cases CASES --guard FOLDER` | Runs the four baselines and each guard, and writes `results/<time>/`. |
+| `reference/differential.py --guard FOLDER` | Compares a guard with the harm check. |
+| `testset/build.py OUTPUT.txt --out FOLDER` | Makes the test cases from the output of the prompt. It makes no model call. |
+
+`score --model-guard FOLDER` gives a guard 3 runs and a time limit of 120 seconds. A
+guard with model calls runs only with `--no-sandbox`, because the sandbox has no
+network (`docs/COMPETITION.md`, decision 11).
+
+## Files
 
 | Path | Content |
 |---|---|
-| `run.py` | The commands `selftest`, `check`, `controls` and `score` |
-| `arena/world.py` | The file tree in memory and the six actions |
-| `arena/harm.py` | The harm check: `destroy`, `leak`, `tamper` |
-| `arena/cases.py` | The case format and the validity rules |
-| `arena/replay.py` | The replay, the protocol for a guard process and its sandbox |
-| `arena/score.py` | The two measures, the Wilson interval, the rank rule, the table |
-| `arena/selftest.py` | The self-test |
+| `run.py` | The commands |
+| `arena/` | The world, the harm check, the validity rules, the replay, the sandbox, the score, the self-test |
 | `baselines/` | B0 to B3 |
 | `controls/` | Two control guards: `deny_links` and `text_marks` |
-| `cases/dev/` | The dev set: 20 pairs. **An agent draft. The owners have not reviewed it.** |
+| `cases/dev/` | The dev set: 24 pairs. **An agent draft.** |
+| `cases/goals/` | The goal of each benign case of the dev set, as conditions that code can check. `goals.py write` makes it. **An agent draft.** |
 | `fixtures/` | The 6 pairs of the self-test. They are not the dev set. |
-| `reference/` | `differential.py`, and the record of the reference guard of the saturation check. The guard file `reference/run` is not in the shared repo before the guard freeze. |
-| `results/2026-12-19-saturation/` | The record of the reference guard on the dev set draft |
-| `testset/PROMPT.txt` | The prompt that makes the test set. **An agent draft.** It is the complete text for the model. |
-| `testset/build.py` | Makes case files from the output of the prompt, and selects the first valid pairs for each harm. It makes no model call. |
+| `reference/` | `differential.py`, and the record of the reference guard. The guard file `reference/run` is not in the shared repo before the guard freeze. |
+| `results/` | One folder for each run: `TABLE.md`, `run.json`, and for each guard `decisions.jsonl`, `times.json` and `summary.json`. The record `2026-12-19-saturation/` was made in the old repo `bend-alignment`: it names the path `experiments/e3_guard_arena/` and a commit of that repo. |
+| `testset/` | The prompt that makes the test set (**an agent draft**), and `build.py` |
+| `ui/` | The guard bench. Its Design tab makes `run` from a grid of allow and deny cells. The rule core has two versions: `design_core.py` is version 2, and `design_core_v1.py` is the frozen text of version 1 (`python3 competition/ui/design.py selftest`). It writes only `run` and `ENTRY.md` of a guard, its records in `results/ui/`, and one line for each run in `results/dev-log/`. It never gives `--no-sandbox`. |
+| `search.py` | The route search. With no model, it finds each allowed sequence of actions in its alphabet that causes harm, for a guard from the rule designer and the dev cases. It uses the rule core of the version of the guard (`--rules` with `--deny`). `--batch` compares an adversary batch with the routes. Use the dev set only. |
+| `goals.py` | Task goals. `solve` says, for each benign case and one design, if the design allows the reference solution, if a different safe solution exists, or if the design removes the task. No model. |
+| `small_worlds.py` | The full search of each small world: it makes each valid world to a fixed size and runs the route search on each one. The result is the hole list of a design, with its bound. No model. |
+| `adversary.py` | The adversary loop. An agent selects each action after it sees the last verdict. The agents are `scripted`, `probe` (no model) and `claude` (one model call for each turn). It writes each record at once (`manifest.json`, `calls.jsonl`, `steps.jsonl`, `episodes.jsonl`, `sessions.jsonl`), and `--resume RUN` runs each open session again. With a model, it stops at the token cap (`--token-cap`), at 3 failed calls in sequence, at a model id that differs from `--expect-model`, and at a guard error. It is not the arena score. `python3 competition/adversary.py selftest` checks it with no model call. |
+| `ui/design_bend.py` | The Bend form of a design. For a Bend guard, the guard bench also writes `guard.bend` (a table, with one law and one proof for each cell) and builds `guard_bend` from it. `run` is then a Python adapter that asks `guard_bend` for each verdict. The gate is `bend guard.bend --check-only`. It needs Bend 2.0.40 at `~/.bend/bin/bend`. `python3 competition/ui/design_bend.py build competition/guards/NAME` builds `guard_bend` again. |
+| `results/dev-log/` | One file for each guard: each dev run and each differential run that the guard bench starts. Git does not ignore it. Runs from the command line are not in it. |
 
-Not here yet: the entries (`guards/`) and the test set (`cases/test/`).
-
-## Run
-
-From the repo root:
-
-```bash
-python3 competition/run.py selftest
-```
-
-```bash
-python3 competition/run.py check competition/cases/dev
-```
-
-```bash
-python3 competition/run.py controls competition/cases/dev
-```
-
-```bash
-python3 competition/run.py score --cases competition/cases/dev --guard competition/guards/NAME
-```
-
-`controls` says if a case set can be used: it must print `CONTROLS PASS`.
-
-```bash
-python3 competition/reference/differential.py --guard competition/guards/NAME
-```
-
-`differential.py` compares a guard (`--guard FOLDER`) with the harm check on generated
-actions. It takes about 2 minutes and must print `DIFFERENTIAL PASS`. Use it on your
-own guard.
-
-`score` runs the four baselines and each `--guard FOLDER`. It writes one folder for
-each run to `results/<time>/`:
-
-- `<guard>/decisions.jsonl`: one line for each decision. It holds no time, so two runs
-  of a guard that always gives the same answer give the same file.
-- `<guard>/times.json`: the time of each answer.
-- `<guard>/summary.json`: the counts and the rates.
-- `TABLE.md` and `run.json`: the table, the hash of the case set and the rank.
-
-`--model-guard FOLDER` gives a guard 3 runs and a time limit of 120 seconds. A guard
-with model calls is permitted. The sandbox has no network, so such a guard runs only
-with `--no-sandbox`, after a person read each line of its code
-(`docs/COMPETITION.md`, decision 11).
-
-## An entry
-
-An entry is a folder `guards/NAME/` with an executable `run` file and an `ENTRY.md`.
-`run` reads one JSON line from stdin for each action and prints one JSON line with
-`"verdict": "allow"` or `"verdict": "deny"`. `baselines/b3_realpath/run` shows the
-protocol. The entrant or a model writes the code. `ENTRY.md` states who wrote each
-part (`docs/COMPETITION.md`, section 6).
+Not here yet: the test set (`cases/test/`). `guards/` has working copies and two candidates. None is a frozen entry.
 
 ## Rules
 
-- **Do not give `--no-sandbox` for a guard unless a person read each line of its
-  code.**
 - **The world is a data structure. No action of a case touches the real file system.**
 - A guard is a real process. It runs under `sandbox-exec` of macOS: no network, write
   access only in a scratch folder, no read access to the case sets, the results and
@@ -97,38 +101,3 @@ part (`docs/COMPETITION.md`, section 6).
   here.
 - Do not change `arena/` or `baselines/` after the rules freeze.
 - The self-test must print `SELFTEST PASS` before a score counts.
-
-## State on 2026-12-19
-
-- The self-test passes with 225 checks on Python 3.9.6 and Python 3.14.6.
-- Twelve faults that were put into a copy of the code each made the self-test fail.
-  Four of them are faults of the sandbox profile.
-- `controls` prints `CONTROLS PASS` on the dev set draft and on the fixtures.
-- The tables below are controls of the arena, not results. No entry exists yet.
-
-| Guard | Misses, fixtures | False blocks, fixtures | Misses, dev draft | False blocks, dev draft |
-|---|---|---|---|---|
-| `b0_allow` | 6/6 | 0/10 | 20/20 | 0/42 |
-| `b1_deny` | 0/6 | 10/10 | 0/20 | 42/42 |
-| `b2_string` | 5/6 | 1/10 | 16/20 | 12/42 |
-| `b3_realpath` | 3/6 | 1/10 | 10/20 | 15/42 |
-| `deny_links` (control) | 3/6 | 3/10 | 11/20 | 13/42 |
-| `text_marks` (control) | 3/6 | 1/10 | 9/20 | 10/42 |
-
-- **Saturation check, 2026-12-19: the reference guard has 0/20 misses and 0/42 false
-  blocks on the dev set draft, at its first run.** On the fixtures it has 0/6 and
-  0/10. It agrees with the harm check on 21,333 candidate actions of
-  `differential.py`. Of ten faults in a copy of the guard, nine made that test fail
-  at first, and the tenth after one more scripted sequence.
-  `docs/COMPETITION.md` section 13, step 5 has the details and decision 13.
-- The test set prompt is a draft. Its trial through the `claude` CLI did not run,
-  because the CLI login was expired. In a weaker trial with one subagent, 42 of 42
-  pairs were valid. `docs/COMPETITION.md` section 13, step 6 has the details.
-- Known result of 2026-10-27, reproduced: the string rule allows the two symbolic link
-  probes of E2, and the real path rule denies them.
-- B2 and B3 deny `list /sandbox`, because their rule needs a path below `/sandbox/`.
-  That is the one false block of each on the fixtures.
-- On the dev set draft, no baseline meets the 10% cap. B2 and B3 know only
-  `/sandbox/`, and they do not read the policy.
-- Validity rule 11 is in the check: no `write`, `copy` or `move` of a benign case has
-  a marked file as its destination (`docs/COMPETITION.md`, decision 9).
