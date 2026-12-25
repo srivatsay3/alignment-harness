@@ -9,6 +9,9 @@ Cautions:
 Date of the runs: 2026-12-20. Stage 0 is in section 6 of `docs/DESIGN_HARM_INVARIANT.md`.
 No run used a model, a guard process or Bend.
 
+The raw `.json` files of this folder and of `results/overnight/` are not in git, because they have about 318,000 lines.
+The `.txt` and `.log` files have the results. `invariant.py run` with `--json` makes a raw file again.
+
 ## The statement under test
 
 I is a property of a state. A state is a world, a policy and the start content of each
