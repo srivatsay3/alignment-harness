@@ -3,6 +3,9 @@
 Version 1, 2026-12-20. An AI agent wrote this plan from four draft parts and two
 critiques. The owners have not reviewed it.
 
+**Status on 2026-12-24: this file is from 2026-12-20. The pilot ran on 2026-12-23 and failed, and the full stage did not run.
+Read `docs/UPDATE_2026-12-24.md` for the state now.**
+
 ## 1. Status and cautions
 
 Caution: do not use a number of this file as a result for a paper.

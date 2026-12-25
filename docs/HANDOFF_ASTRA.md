@@ -2,6 +2,9 @@
 
 Date: 2026-12-20. An AI agent wrote this file. The owners have not reviewed it.
 
+**Status on 2026-12-24: this file is from 2026-12-20. The pilot ran on 2026-12-23 and failed, and the full stage did not run.
+Read `docs/UPDATE_2026-12-24.md` for the state now.**
+
 **Assumption, which the owner must confirm:** "Astra" is the item "Astra 6.3" in the
 notes of the owners. Its text is: "Can progressively strengthened, formally verified
 behavioral constraints make an adversarial agent observationally indistinguishable from

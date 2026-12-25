@@ -88,7 +88,7 @@ network (`docs/COMPETITION.md`, decision 11).
 | `ui/design_bend.py` | The Bend form of a design. For a Bend guard, the guard bench also writes `guard.bend` (a table, with one law and one proof for each cell) and builds `guard_bend` from it. `run` is then a Python adapter that asks `guard_bend` for each verdict. The gate is `bend guard.bend --check-only`. It needs Bend 2.0.40 at `~/.bend/bin/bend`. `python3 competition/ui/design_bend.py build competition/guards/NAME` builds `guard_bend` again. |
 | `results/dev-log/` | One file for each guard: each dev run and each differential run that the guard bench starts. Git does not ignore it. Runs from the command line are not in it. |
 
-Not here yet: the entries (`guards/`) and the test set (`cases/test/`).
+Not here yet: the test set (`cases/test/`). `guards/` has working copies and two candidates. None is a frozen entry.
 
 ## Rules
 
