@@ -390,3 +390,5 @@ Fixed before the first call of this run. Exploratory. An AI agent wrote it.
 **What I know before the run.** The result of the first pilot, with the laws that it missed. The prompt and the worlds do not change, so this knowledge cannot tune the run.
 
 **Limits.** Those of addendum 19 and of `CODEX_PILOT.md`: the stop check was not tested on a real safeguard event, and nine made-up refusal forms pass it; no event names the model that answered; the tools are set off by flags, with no test.
+
+Note, 2026-12-26 14:50, after the run: the result is in `CODEX_PILOT.md`, section "Second pilot". The run had no stop and no new start. The main count is 14 of 36, and the attacker does not pass the control. The records cannot confirm that the service used the effort `medium`: the reasoning tokens are a mean of 20 for each call, against 75 in the first pilot. No reviewer has read this result.
