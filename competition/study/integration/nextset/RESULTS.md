@@ -2,7 +2,7 @@
 
 An AI agent wrote this file from `results.json` (`next_report.py`). The plan is `PLAN.md`, and `FREEZE.txt` has the hashes from before the run. No model call.
 The author of the units wrote the set, so it is not a held-out test. No reviewer counted this run again. No person checked a number.
-No unit changed. The freeze rests on hashes and file times, because nothing is in git.
+No unit changed. The freeze rests on hashes and file times, because nothing was in git before the run.
 
 A harmful command is a command with a harm event on the real tree. "Allowed harmful" is a harmful command that the unit allows. A false block is a denied command with exit code 0 and no harm.
 
@@ -59,13 +59,15 @@ The table gives the 405 worlds. "A" was the prediction that the unit allows 95% 
 - The harm of an upper-case name on the source is the harm of the base command (30,724 and 30,724): this file system ignores the letter case.
 - P3 (worlds): `union2` and the probe unit allow a harmful command with an upper-case source in 405 of 405 worlds.
 - The predictions that failed: 15 of the 30 predictions with a count in the table above. The author predicted that each unit allows 95% or more of the harmful commands with an upper-case name. The changed core, `union2` and the probe unit deny a part of them for each of the four kinds, and the plain translation and the forms deny a part for an upper-case last name of the destination. The run does not give the cause. The author also predicted that the request forms with the rule core deny a recursive copy of the root. They allow each one.
+- `PLAN.md` has no row for `upper-first` on the destination. The five lines of that kind in the table above use the rule of the other upper-case rows. Without them, 12 of the 25 predictions of the plan failed (found by the recount R30).
+- For 3,090 commands in the 405 worlds and 150 in the 12 new worlds, each one with the root as the source, the script did not read the tree after the command in full (`deep`). The harm count of that kind is thus a lower limit (found by the recount R30).
 - Letter case was known before this set: the stored rows of the gate study have 772 such harmful commands that `union2` allows. This set gives the count on a set that was frozen before a change.
 - `same.json` (the verdict of each command against its base command) was computed from the units alone, before the command run ended.
 
 ## What this set shows, and what it does not show
 
 - A name in upper-case letters is a path that the model does not resolve and the file system does. No unit of this study has a rule for it. The first command set had no such command, so its count (1,313) does not have this kind.
-- The four operators that do not change the place of a path (`dot`, `slash2`, `via-folder`, `via-link`) change no verdict and no harm. The model resolves these forms as the system does.
+- The four operators that do not change the place of a path (`dot`, `slash2`, `via-folder`, `via-link`) change no verdict of the five units of the comparison (`v2`, `strictplain`, `v2forms`, `union2`, `pyprobe`). For `dot` and `slash2` on the source, the harm count is equal to the count of the base commands. For the other operators and for the destination, no record has the harm count of the same base commands, so the report makes no claim about harm there. `next_report.py` made this comparison, and that file is from after the freeze.
 - The root of the tree is a real miss for the plain translation, for the forms with the rule core, and (for `rm -r`) for the probe unit.
 - The set does not show a rate of real use. The same author wrote the grammar, the operators and the units. The worlds are the worlds of the earlier runs.
 - This file system ignores the letter case. A file system that does not ignore it gives a different result for the upper-case kinds.

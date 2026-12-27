@@ -60,3 +60,13 @@ An analysis after the run, with no plan (vacuity_base.py), and the results file:
 dd2a0f8e9a2332c25fce59906cac568a7c646512d74c8d3d25b2bc9b907ebd63  guardproc/vacuity_base.py
 bfe75577df7820174495a2a0faeaa1345ed1ba437a1cb4a64b811f97c33465aa  guardproc/vacuity_base.json
 ff09189f98dc9f93272df2bfa91d8ff1efa0082c6bbeec5677fb7bbe6985bef1  guardproc/RESULTS.md
+
+Sun Dec 27 14:20:44 PST 2026
+After the recount R30 and the reader R31: text corrections in section 9.6 (no new run):
+35ad51e75eb5ccfe3639b236eef477c739c7d071552e3c32944fd23ff1f58072  guardproc/results_md.py
+d1629892a2d31cde52f7734c59d3f94340ff9e05cc09d6ccf0b6ae9da2f7d17e  guardproc/RESULTS.md
+
+Sun Dec 27 14:47:03 PST 2026
+One more text correction in section 9.6 ("the first record of the count pass"), no new run:
+35d33ab2414717d45a3ce33d35042d4aba93c01995f72c184477a2bb2a0b88b1  guardproc/results_md.py
+9cb8fca78ff8f0f479aaae5b96cafbdbe73b63c835a9f0e575461d84302dc28a  guardproc/RESULTS.md

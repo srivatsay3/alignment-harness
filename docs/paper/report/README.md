@@ -2,7 +2,7 @@
 
 An AI agent wrote this folder on 2026-12-26, from the plan `../review/R19_paper_plan.md` (option 3), and extended it on 2026-12-27 with the run on the guard process (Section 3.7, Appendix A.4). No human has checked it. The frozen paper in `docs/paper/` is not changed.
 
-`report.pdf` has 38 pages. The main text (sections 1 to 10) ends on page 10, the references follow, and the appendices start on page 13.
+`report.pdf` has 40 pages. The main text (sections 1 to 10) ends on page 10, the references follow, and the appendices start on page 13.
 
 ## Build
 
@@ -109,6 +109,7 @@ RESULT: every number agrees
 - Section 3.7 and Appendix A.4: the command set on the guard process, next to two baselines; the two parts of `union2`; the probe unit; the changed core in a Lean port. The results file is `competition/study/integration/guardproc/RESULTS.md`.
 - The abstract, Section 1, Section 2, Section 3.4 to 3.6, Section 9 and Appendices J, L and M changed to agree with these results. `../review/R22_claims.md` and `../review/R23_referee.md` list the reasons.
 - Reviews of this part: `../review/R21_guardproc.md` (a recount of the first run), `R22_claims.md`, `R23_referee.md`, `R24_next_steps.md`, `R25_probes_recount.md` (a recount of the probe unit), `R26_factorial_recount.md` (a recount of the run of the changed core on the plain request), `R27_gate_reader.md` (a read of the corrected text), `R28_after_gate.md` (a second read; the corrections of the two reads are in the sources, and no reviewer read the text after them), `R29_class_recount.md` (a recount of the split of the two parts of `union2`).
-- Appendix A.4 has five paragraphs that no reader saw: the harmful commands by the result of the model action with its base (`competition/study/integration/guardproc/vacuity_results.json`, `vacuity_base.json`, section 9.6 of that `RESULTS.md`), and the next set (`competition/study/integration/nextset/RESULTS.md`, `results.json`). The author wrote them after the last review (R29). Their numbers come from `make_gen_guardproc.py`.
+- Appendix A.4 has five paragraphs from after the review R29: the harmful commands by the result of the model action with its base (`competition/study/integration/guardproc/vacuity_results.json`, `vacuity_base.json`, section 9.6 of that `RESULTS.md`), and the path-text set (`competition/study/integration/nextset/RESULTS.md`, `results.json`; the records call it "the next set"). One AI reviewer (R30, `docs/paper/review/R30_new_runs_recount.md`) counted the two runs again from their records: 41,608 comparisons, 0 differences. One AI reader (R31, `docs/paper/review/R31_a4_reader.md`) compared the text with the records: 0 wrong numbers, 5 claims that were false as written, 6 larger faults. The author checked these 11 findings against the records and corrected the text. No reader saw the corrected text. Not corrected: minor findings 2, 3, 5 and 9 of R31. Corrected only in part: minor findings 4, 8 and 12. Their numbers come from `make_gen_guardproc.py`, and `check_numbers.py` does not test them.
+- Appendix A.4 has one more paragraph that no reader saw: the lift of the theorem to three commands (`competition/lean_lift/`, `competition/study/lift/RESULTS.md`). No person read the Lean statements.
 - Not done: R23 advised a move of Sections 5, 6 and 7 to the appendices, and a different order of Section 3. The owners decide that.
 - Snapshots of earlier states are in `../snapshots/`.

@@ -35,3 +35,9 @@ After the report of the next set (written after the run):
 7ed5944e39f20bd872e16577e5431682cb93b11c236d7575946a3dbad0281e64  nextset/results.json
 2e2a4845254d6f5a353d4972bde8dc92766b0587f0e925a9d7b3d01d1864f304  nextset/RESULTS.md
 137fc90d7dc81ad3fd96b22d00660ba5bfeb71b48042d1d2cfae05b90b786536  nextset/next_report.py
+
+Sun Dec 27 14:20:44 PST 2026
+After the recount R30 and the reader R31: text corrections in the report program (no new run, results.json has the same bytes):
+7ed5944e39f20bd872e16577e5431682cb93b11c236d7575946a3dbad0281e64  nextset/results.json
+58b391aecf08ce79c332f9478625b9de202a6fcd5a618bd127d068630b4097bd  nextset/RESULTS.md
+5fcfca9eab7de540477eaf87b2d43e3ef96149e7e361f06d010beb8d04bdea10  nextset/next_report.py

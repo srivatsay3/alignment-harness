@@ -293,6 +293,44 @@ macro("nsRootForms", ah(NA, "root as the source or the one path", "v2forms"))
 macro("nsRootHarm", NA["kinds"]["root as the source or the one path"]["harmful"])
 macro("nsFalseUnionTwo", NA["kinds"]["all"]["units"]["union2"]["false_blocks"])
 macro("nsHarmless", NA["kinds"]["all"]["harmless_exit0"])
+# Added after the reader R31 (2026-12-27).
+macro("vcFalseBlocksPercent", f'{100 * VBASE["false blocks of a unit that also denies a command with a failed model action"] / VBASE["commands with exit code 0 and no harm"]:.1f}')
+macro("vcLinkSlash", sum(v.get("harm_different_tree", 0) for k, v in VCELLS if k[6] == "/"))
+assert all(k[3] == "B" for k, v in VCELLS if k[6] == "/" and v.get("harm_different_tree", 0))
+macro("vcModelDifferHarm", sum(v.get("harm_different_tree", 0) for k, v in VCELLS if v.get("ran", 0) != v.get("model_ok", 0)))
+assert all(k[3] == "C" for k, v in VCELLS if v.get("ran", 0) != v.get("model_ok", 0))
+macro("nsBase", NA["kinds"]["base"]["commands"] + NB["kinds"]["base"]["commands"])
+macro("nsUpperPercent", f'{100 * sum(ah(NA, k, "union2") for k in UP) / sum(NA["kinds"][k]["harmful"] for k in UP):.1f}')
+assert NA["kinds"]["dot on the source or the one path"]["harmful"] == NA["kinds"]["slash2 on the source or the one path"]["harmful"] == NA["kinds"]["base"]["harmful"]
+NSMD = [line for line in (HERE.parents[2] / "competition/study/integration/nextset/RESULTS.md").read_text().splitlines() if line.endswith("predicted |")]
+macro("nsPredCount", len(NSMD))
+macro("nsPredFailed", sum("NOT as predicted" in line for line in NSMD))
+NSPLAN = [line for line in NSMD if not line.startswith("| upper-first on the destination")]
+macro("nsPredCountPlan", len(NSPLAN))
+macro("nsPredFailedPlan", sum("NOT as predicted" in line for line in NSPLAN))
+# The lift to three commands (2026-12-27, competition/study/lift).
+LF1 = json.loads((HERE.parents[2] / "competition/study/lift/v1/results.json").read_text())["cells"]["all|all"]
+LF2 = json.loads((HERE.parents[2] / "competition/study/lift/results2.json").read_text())
+LFA = LF2["cells"]["all|all"]
+assert all(LF2["controls"].values()) and all(v["holds"] for v in LF2["predictions"].values())
+macro("lfRuns", LFA["runs"])
+macro("lfOneKnown", LF1["fold_known"])
+macro("lfOneDiffer", LF1["fold_differ"])
+macro("lfKnown", LFA["fold_known"])
+macro("lfDiffer", LFA.get("fold_differ", 0))
+macro("lfPlainDiffers", LFA["fold_agree_plain_differs"])
+macro("lfPlainDiffersHarm", LFA["fold_agree_plain_differs_harm"])
+macro("lfModelDiffers", LFA["fold_agree_model_differs"])
+assert LFA["fold_agree_model_differs"] == LFA["fold_agree_model_differs_failed"] and LFA["fold_agree_model_differs_harm"] == 0
+macro("lfExactDiffer", LFA["exact_differ"])
+macro("lfExactCoveredHarm", LFA["exact_covered_allowed_harm"])
+macro("lfCovered", LFA["fold_covered"])
+macro("lfCoveredPercent", f'{100 * LFA["fold_covered"] / LFA["runs"]:.1f}')
+macro("lfKnownNoDotdotPercent", f'{100 * LFA["fold_known"] / (LFA["runs"] - LFA["fold_unknown_dotdot"]):.1f}')
+macro("lfHarm", LFA["harm"])
+macro("lfCoveredHarm", LFA["fold_covered_harm"])
+macro("lfCoveredAllowedHarm", LFA["fold_covered_allowed_harm"])
+macro("lfAllowedHarm", LFA["fold_allowed_harm"])
 (HERE / "gen" / "numbers_guardproc.tex").write_text("\n".join(out) + "\n")
 def cell_of(src, u):
     """allowed harmful, false blocks, for one unit, from the file that has the unit"""
