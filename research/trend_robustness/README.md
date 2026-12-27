@@ -99,7 +99,9 @@ exact new fits for chosen errors. They are not bounds.
   the log horizons.
 - Result 4 is a list of chosen errors and a greedy search. A bound for task times is
   not done. The problem is not convex.
-- One link function, the logistic, is used. Project 12 also asks for a family of links.
+- One link function, the logistic, is used. A family of link functions is a finite
+  choice of analysis. It is not an error in the data. Report it apart from the ranges
+  above.
 
 ## What this says about project 12
 

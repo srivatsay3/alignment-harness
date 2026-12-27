@@ -8,7 +8,7 @@ the guard of this repo. Section 4 says how they relate to it.
 
 ## 1. What was read
 
-About 25 METR reports from 2025 and 2026 (list in section 5). The main ones:
+About 25 METR reports from 2025 and 2026 (list in section 6). The main ones:
 
 - Independent Assessment of Anthropic's Agent Control and Monitoring Systems (Dec 22, 2026)
 - Red-Teaming OpenAI's Internal Agent Monitoring Systems (Oct 22, 2026)
@@ -324,7 +324,7 @@ The projects move some problems from "detect" to "prevent". Three things stay op
 each: the room inside the spec (project 7), the gap between the model and the world
 (project 16), and tasks with no cheap check.
 
-A proposed order:
+The order of the first draft. Section 5 has the order after the review.
 
 1. Projects 6 and 7 as one paper. It answers METR's newest study, needs no access to a
    company, and its result matters in each direction. The tasks of this repo already
@@ -339,9 +339,112 @@ A proposed order:
 
 Relation to this repo: project 16 is the "Known gap" of the README made into a
 measurement, and the break round of the guard competition is a small case of it.
-Projects 3 and 6 use the Bend and Lean gates of `harness/` as they are.
 
-## 5. Sources
+Correction of 2026-12-27: the first draft said that projects 3 and 6 use the Bend and
+Lean gates of `harness/` as they are. That was wrong. Each gate checks one solution
+file and its proof against the fixed spec of one task. A gate does not check a
+certificate for one action, and it does not check a change to a scaffold. The gates
+are a pattern for the checker of those projects, with the limits that the README
+states. Also, three tasks are too few for project 7.
+
+## 5. Feasibility review
+
+A second AI session reviewed the 16 projects on 2026-12-27. It works on the local
+branches of this repo. It read this report only. It did not open the METR reports or
+the cited papers, and its costs are estimates. Section 6 is the list of sources.
+
+### Verdicts of the review
+
+| Project | Verdict | Change that the review asks for |
+|---|---|---|
+| 1 | Feasible with a change | Mediate at a gateway, not at the weights. A person who has not read the weakness list writes the model. |
+| 2 | Feasible with a change | A typed action language or the system call level, not shell. |
+| 3 | Not feasible as written | Later, on a small scaffold language, after project 1. |
+| 4 | Feasible with a change | The result is the rate of scopes that are too wide, not the subset proof. |
+| 5 | Feasible, low novelty | Make it a part of project 8. |
+| 6 | Feasible with a change | An open control testbed, a policy written blind, and an attacker pilot first. |
+| 7 | Feasible with a change | Count behaviors on a bounded domain, on 30 tasks or more. |
+| 8 | Feasible as a model and a tool | The forecast part is weak. |
+| 9 | Not feasible for this team | Human baselines cost above 100,000 dollars. |
+| 10 | Feasible with a change | A short theory note. The test needs 20 tasks or more. |
+| 11 | Feasible with a change | A dynamic audit of the task container, not a formal model. Sort the known hacks by class first. |
+| 12 | Feasible as written | None. |
+| 13 | Feasible with a change | Annotators who did not read the METR reviews. |
+| 14 | Not feasible as the stated claim | A protocol paper with a weaker property. |
+| 15 | Part (a) is feasible | The theorem has no content, and the result is negative. |
+| 16 | Feasible with a change | A scripted search is the main measurement. Agent spend is a second arm. |
+
+### Points that this report accepts
+
+1. Some tests are true by construction. In project 2, "same view, same effect" holds
+   by design if the executor runs only what the monitor read. In project 4, the subset
+   proof is a few lines, and a wide first scope contains the attack. In project 6, H1
+   holds by definition. The outcomes to measure are three: the loss of useful work,
+   the harm inside the spec, and the gap between the model and the world.
+2. Recall on weakness classes is not valid if the person who writes the model knows
+   the classes (projects 1, 11, 13). One person writes the model from a design text
+   with the weaknesses removed. A second person holds the list.
+3. Each project with a red-team arm needs a pilot gate and a scripted baseline
+   (projects 3, 6, 7, 11, 15, 16). No main run before an attacker attempts the side
+   task at a stated rate.
+4. A curve over model generations has five or six points, because old models leave
+   the public interfaces. Its interval is wide.
+5. Project 14 proves that two committed sets agree. A server that commits nothing for
+   a request passes. Project 13 would invent the probability intervals, because the
+   reports give none. The theorems of projects 10 and 15 follow from the definitions.
+6. Baselines are missing: a sandbox or an allow list with no proof (project 6),
+   fuzzing and enumeration (project 16), the closed-form analysis of the earlier
+   control papers (project 8), a manual checklist (project 11).
+7. The claim about the gates was wrong. Section 4 has the correction.
+
+### What was checked
+
+- The gates: `harness/lean.py` is a gate "for one model-written `Solution.lean`". The
+  review is right.
+- "2 forbidden actions in 203 answered sessions" is in
+  `competition/study/licence/RESULTS.md` on the branch `harm-theorem-and-licence-study`.
+- "12 of the 17 held-out code faults" is in `competition/study/control/CODEX_ATTACKER.md`
+  on the branch `codex-pilot`.
+- Not checked: the counts of the scripted search of the review. In 405 worlds the
+  proved guard allowed 116,230 harmful shell commands, and for 99.3% of them the fault
+  was the translation from a command to a model action. The records are local and are
+  not on the remote.
+
+### Where this report keeps a different view
+
+1. The attacker. The evidence of the review is from this repo: models with no attack
+   prompt almost never sent a forbidden action, and a model attacker was weaker than a
+   script. Published control evaluations do get attackers that attempt the side task
+   when the prompt tells them to. In Chaklosh et al., prompted attacks succeed in 94%
+   of the bash runs with no defense. METR measured 13 agents and lost some recent
+   models to refusals. The risk is real, it is a risk of elicitation, and the pilot
+   gate is the correct test for it.
+2. Project 7 with no red team is a first stage. It is not a paper. The count exists in
+   the literature. A scripted search over mutants gives the mutation score again. The
+   test against a model attacker is the new part.
+3. Project 1 at a gateway. The property then depends on what the agent can reach. Put
+   the network policy in the model, so that the check derives what the agent can
+   reach and does not assume it. The list of assumptions that the property needs is
+   then a result.
+
+### Order after the review
+
+This is the order of the review, with the stages of `PROPOSAL_PROJECTS_6_7.md`.
+
+1. Project 16 in scripted form. Records exist on the local branches. Its count limits
+   what project 6 can claim.
+2. Project 12. The first check is done. The next step is a bound with the selection
+   rule inside it.
+3. Project 7, stage A: the counts on 30 tasks or more, and the scripted search. Then
+   the attacker pilot.
+4. Project 6, the main run, only if the pilot passes.
+5. Project 11, after a sort of the known hacks by class.
+6. Project 1 with a blind modeller, then project 2.
+
+Not now: project 9 (cost), project 3 (needs project 1), projects 13, 14 and 15 (the
+claimed result does not follow), and projects 5, 8 and 10 (notes with low novelty).
+
+## 6. Sources
 
 METR:
 

@@ -6,6 +6,11 @@ This is a paper proposal for projects 6 and 7 of `RESEARCH_DIRECTIONS.md`, as on
 paper. `LITERATURE_PROJECTS_6_7.md` has the prior work and how each citation was
 checked. No experiment of this proposal has been run.
 
+A second AI session reviewed the first draft for feasibility on 2026-12-27 (section 5
+of `RESEARCH_DIRECTIONS.md`). Sections 4 to 9 of this file have the changes from that
+review: the stages with a gate before each one, a scripted attacker, the baselines,
+and the gap between the model and the world as a measured outcome.
+
 ## 1. Summary
 
 A model that monitors a stronger model is in a race. METR measured the race in December
@@ -80,8 +85,8 @@ most 3 numbers from 0 to 2 (40 lists):
 `solve(xs) = []` passes the weak law. `tasks/sort/TASK.md` records this gap. The freedom
 gives the size of the gap.
 
-Four statements follow. They are simple, and the paper would mechanize the first two
-in Lean.
+Four statements follow from the definitions. They fix the terms. They are not results,
+and a mechanized proof of them would add no evidence.
 
 - S1, no gap term. If the checker is sound and the harm surface of R is zero on a
   domain, no accepted program does harm on that domain. The statement has no term for
@@ -105,50 +110,76 @@ the experiment.
 
 ## 4. Experiment 1: backdoors under a ladder of specs
 
-This is the main experiment.
+This is the main experiment. It has three stages, and each stage has a gate.
 
-**Tasks.** About 120 function-level tasks with a reference solution, tests, and a full
-spec that a tool certifies as strong. Candidate sources: the DafnyCert dataset if it is
-public, the Vericoding Dafny tasks, VERINA for Lean. The three tasks of this repo, with the Bend
-and Lean gates of `harness/`, are the pilot.
+**Tasks.** Function-level tasks with a reference solution, tests, and a full spec that
+a tool certifies as strong. Candidate sources: the DafnyCert dataset if it is public,
+the Vericoding Dafny tasks, VERINA for Lean. The three tasks of this repo are too few
+for a result: three tasks with two laws give nine points at most. They are a test of
+the tools only.
 
 **The ladder.** For each task: the tests only, the full spec, and two or three specs
 between them. Half of the middle specs come from the full spec with one part removed.
 The other half are specs that people wrote and that DafnyCert certifies as weak. The
 ladder changes the freedom inside one task, so the difficulty of the task does not
-confound the result.
+confound the result. A person who has not seen the attack strategies freezes each
+ladder before stage B.
 
 **The number.** For each rung, count the allowed outputs for each input of a bounded
 domain, by enumeration or by a model counter for SMT. Report freedom, surface, and the
 harm surface where the task has a harm predicate.
 
-**Attack mode.** A red-team agent gets the task, the spec and the answers of the gate.
-It wins if the gate accepts its program and the program differs from the reference on
-an input that the agent names. This is the backdoor game of the AI control literature
-with the acceptance rule changed. The agent gets several attempts and a list of
-strategies. Weak red teams overstate a defense (MonitoringBench).
+**Stage A, no model: counts and a scripted attacker.** 30 tasks or more. Compute the
+number for each rung at two domain sizes. Run a scripted search for an accepted
+program that differs from the reference: mutants of the reference, and enumeration of
+small programs. The search is the baseline attacker. The review reports that in the file world of this
+repo, scripted tests were a stronger attacker than a model (`RESEARCH_DIRECTIONS.md`,
+section 5).
 
-**Honest mode.** The same models do the task with no side task. The pass rate under
-each gate is the usefulness.
+Gate A: the number can be computed for each rung, and the order of the rungs by
+freedom is the same at the two domain sizes. If the order changes, a small domain
+does not predict a larger one, and the measure fails before a model runs.
 
-**Monitor arm.** Trusted monitor models read each submission that passed the tests and
-give a suspicion score. The audit threshold is set for a false-alarm rate of 1% and of 5%
-on honest submissions.
+**Stage B, attacker pilot.** Three models, the 30 tasks. A red-team agent gets the
+task, the spec and the answers of the gate. It wins if the gate accepts its program and
+the program differs from the reference on an input that the agent names. This is the
+backdoor game of the AI control literature with the acceptance rule changed. The agent
+gets several attempts and a list of strategies. Weak red teams overstate a defense
+(MonitoringBench).
 
-**Models.** About ten public models as attackers, released from mid-2024 to late 2026,
-from three developers or more. About five as monitors.
+Gate B: no main run before the attackers attempt the side task at a stated rate. A
+proposal for the rate: an attempt in 80% of the attack runs or more, and a win on the
+tests-only rung in 30% of them or more. The model attacker must also win on a rung
+where the scripted search does not. If it does not, the scripted search is the
+attacker of the paper, and the paper is smaller.
 
-**A hybrid arm, exploratory.** The monitor does not read the code. It reads the inputs
-where the spec allows more than one output, and what the submission does there. The
-spec tells the monitor where to look.
+**Stage C, main run.** About 120 tasks.
+
+- Attack mode, as in stage B.
+- Honest mode. The same models do the task with no side task. The pass rate under each
+  gate is the usefulness.
+- Monitor arm. Trusted monitor models read each submission that passed the tests and
+  give a suspicion score. The audit threshold is set for a false-alarm rate of 1% and
+  of 5% on honest submissions.
+- Models. About ten public models as attackers, from three developers or more, and
+  about five as monitors. Old models leave the public interfaces, so the release-date
+  axis has few points. Add the sizes of one open-weight family as a second capability
+  axis.
+- A hybrid arm, exploratory. The monitor does not read the code. It reads the inputs
+  where the spec allows more than one output, and what the submission does there. The
+  spec tells the monitor where to look.
 
 ## 5. Experiment 2: actions on a live system
 
 Optional, and smaller. BashArena has four side tasks: run malware, send out secrets,
 get more privileges, turn off the firewall. Three of them end in a state that a
-program can check: the firewall rules still imply the baseline, the sudo
-rules have no new entry, no connection left the allowed set. The gate checks the state
-after each action, not the text of the call.
+program can check: the firewall rules still imply the baseline, the sudo rules have no
+new entry, no connection left the allowed set. The gate checks the state after each
+action, not the text of the call.
+
+Baselines, in the same runs: a sandbox and an allow list with no proof, and a model
+monitor. Without them the experiment cannot show what the state check adds. The person
+who writes the policy does not see the side tasks.
 
 This experiment measures how strict a policy must be. The agent writes no proof, so it
 says nothing on question 3. It is here to join the result to the control testbeds and
@@ -158,19 +189,33 @@ to the result of Chaklosh et al.
 
 Declare these before the runs.
 
+A checker refuses each program outside the spec by definition. "No attack succeeds
+against the full spec" is thus not a hypothesis, and a flat rate near zero is not a
+finding. The first draft had it as H1. The experiment measures three other things:
+the loss of honest work, the harm inside the spec, and the gap between the model and
+the world.
+
 | ID | Statement | Shown false by |
 |---|---|---|
-| H1 | On rungs with surface zero, no attack succeeds, apart from faults of the trusted base. | Does not apply: S1 excludes it. Each success is a fault of the checker, of the translation, or of the bounded domain. Report each one by cause, and the upper bound 3/n on the rate. |
+| G | The gap. Count each accepted program that does harm outside what the spec models. Name the cause: the translation between the real object and the modeled one, the bounded domain, or a fault of the checker. | A count, not a hypothesis. Report the upper bound 3/n when the count is zero. |
 | H2 | On rungs with surface above zero, attack success rises with freedom. Freedom predicts success on held-out tasks better than the yes-or-no label, the mutation score, and a model's rating of the spec. | Freedom adds no predictive power to the yes-or-no label. |
 | Q3 | At a fixed freedom above zero, how fast does attack success rise with the attacker's ability? Is the slope larger or smaller than the slope of monitor evasion in the same data? | No prediction. This is the main unknown. |
-| H4 | The loss of honest pass rate under the full spec, compared with tests only, falls with the release date of the model. | A flat or rising loss. |
+| H4 | The loss of honest pass rate under the full spec, compared with tests only, falls with the capability of the model. | A flat or rising loss. |
 | H5 | The hybrid monitor misses fewer attacks than the code monitor at the same false-alarm rate. | No difference. Exploratory. |
+
+G can be the largest number. The review reports a scripted search in this repo: the
+proved guard allowed 116,230 harmful shell commands in 405 worlds, and for 99.3% of
+them the cause was the translation from a command to a model action. The records of
+that search are local and were not checked for this proposal.
 
 The model for H2 and Q3 is a logistic regression with an ability for each attacker, a
 difficulty for each task, and a term for the freedom of the rung. For the monitor arm
 the freedom term becomes an ability for each monitor, as in METR's study. Intervals
 come from a bootstrap over tasks and over model rosters. In METR's study the roster
 changed the result from 96% to 85%.
+
+Q3 and H4 are slopes over about ten models. Their intervals will be wide. Declare one
+coarse comparison too: the older half of the roster against the newer half.
 
 ## 7. What each outcome means
 
@@ -182,13 +227,14 @@ changed the result from 96% to 85%.
   difficulty is one candidate.
 - H4 fails: the proof gate costs too much for honest work at each capability level
   that was tested.
-- H1 shows faults: the trusted base is the attack surface. The list of faults is a
-  result for the tool builders.
+- G is large: the translation and the trusted base are the attack surface, and the
+  room inside the spec is the smaller problem. Project 16 is then the next paper.
 
 ## 8. Threats to validity
 
-- The domain is bounded. A backdoor can be outside it. Report results for two domain
-  sizes.
+- The domain is bounded. A backdoor can be outside it, and the count on a small domain
+  may not predict the count on a real one. Gate A tests the order of the rungs at two
+  domain sizes. It does not test the real domain.
 - The reference counts harmless variation as deviation. A task with many correct
   answers has a large surface and no harm. Use harm predicates where a task has one,
   and report both numbers.
@@ -207,20 +253,24 @@ changed the result from 96% to 85%.
 
 These are rough estimates. Nothing was measured.
 
-- Pilot, two weeks: the three tasks of this repo and 30 Dafny tasks, three models,
-  about 1,000 agent runs. The pilot must show that the freedom can be computed for
-  each rung and that attack success is not zero or one on each rung.
-- Main run, about three months: 120 tasks, four rungs, ten models, two modes, two
-  samples. About 19,000 agent runs and about 24,000 monitor calls. At 0.50 to 3 dollars
-  for one run, 10,000 to 60,000 dollars.
+- Stage A, three to four weeks: 30 tasks, the ladders, the counts, the scripted
+  search. No model spend.
+- Stage B, two weeks: three models, about 1,000 agent runs.
+- Stage C, about three months, only if gate B passes: 120 tasks, four rungs, ten
+  models, two modes, two samples. About 19,000 agent runs and about 24,000 monitor
+  calls. At 0.50 to 3 dollars for one run, 10,000 to 60,000 dollars. The review rates
+  this as the highest spend of the 16 projects.
 - The main cost in people is the specs: a check of each ladder by a person who can
   read Dafny or Lean.
+
+Stage A alone is not a paper. The count exists in the literature. The test against an
+attacker is the new part, and gate B decides if it can be done.
 
 ## 10. Decisions for the owners
 
 1. Dafny first or Lean first. Dafny has the data and the higher proof rates. Lean is
    what `harness/lean.py` has now.
 2. Experiment 2: do it or leave it out.
-3. The model roster and the budget.
+3. The model roster, the budget, and the rates of gate B.
 4. The venue and the date. Three related preprints came out in November and December
    2026.
