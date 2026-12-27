@@ -27,7 +27,8 @@ Limits of the reading:
   claim tables of the Opus 4.6 review, were read from the PDFs.
 - The MirrorCode page is a link to an Epoch AI post. That post was not read.
 - The novelty checks in section 3 are from four web searches. Do a full literature
-  search before work starts on a project.
+  search before work starts on a project. Projects 6 and 7 have one now:
+  `LITERATURE_PROJECTS_6_7.md`.
 
 ## 2. The findings
 
@@ -157,6 +158,10 @@ is new, and the main risk.
   side tasks of METR's type does not. Each outcome is a result: if H2 fails, formal
   control costs too much. If H3 dominates, the spec is the problem.
 - Access: Public models and open testbeds only.
+- Update of 2026-12-27: the literature search confirms that the comparison is new. It
+  also shows that H1 is too weak as a headline, because attacks stay inside the
+  policy, and that the study's own tasks are not public. `PROPOSAL_PROJECTS_6_7.md`
+  has the changed design.
 
 **7. The sabotage capacity of a specification** (F7, F12)
 
@@ -171,6 +176,10 @@ is new, and the main risk.
   tests, then a weak spec, then a full spec. Does the measured capacity predict its
   success? The result is the proof analog of METR's "38% pass, none mergeable".
 - New: A number for what a proof buys against sabotage.
+- Update of 2026-12-27: the count is not new. It exists for Boolean specs, and as a
+  yes-or-no certificate for Dafny. The test against an attacker and the comparison of
+  the three acceptance rules are new. The search found no theorem that joins a
+  mutation score to the count. See `LITERATURE_PROJECTS_6_7.md`.
 
 **8. Control protocols as timed stochastic games** (F4, F5)
 
@@ -243,6 +252,11 @@ is new, and the main risk.
 - New: A robustness certificate for a capability claim. A risk report could attach one
   to a threshold decision.
 - Cost: Low. Public data only.
+- Update of 2026-12-27: a first check on METR's public runs is in
+  `research/trend_robustness/`. With the set of models held fixed, the doubling time
+  of 128.7 days stays between 122.8 and 134.4 days for 20 wrong scores in 15,783. One
+  wrong score can move it to 124.6 days, because it changes which models are in the
+  fit. The selection rule needs the certificate more than the estimator does.
 
 ### D. Assurance
 
@@ -317,6 +331,7 @@ A proposed order:
    have weak laws, full laws and hidden tests, which is the structure that project 7
    needs.
 2. Project 12 as a short second paper. It uses public data and can be done in weeks.
+   The first check is done (`research/trend_robustness/`).
 3. Project 1. It answers the control assessment most directly. It needs the most care
    with the threat model.
 4. Projects 9 and 10 as a benchmark paper and a theory paper. The human baselines are

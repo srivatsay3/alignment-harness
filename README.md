@@ -17,6 +17,9 @@ faults in the spec.
 | `docs/BEND_NOTES.md` | Bend 2 checker rules that are not all in its guide |
 | `docs/COMPETITION.md` | The rules of the guard competition, round 0 |
 | `docs/RESEARCH_DIRECTIONS.md` | A draft of 16 research projects from METR's 2026 findings |
+| `docs/LITERATURE_PROJECTS_6_7.md` | The literature search for projects 6 and 7 of that draft |
+| `docs/PROPOSAL_PROJECTS_6_7.md` | A paper proposal for projects 6 and 7 |
+| `research/trend_robustness/` | Worst-case checks of METR's time-horizon trend on METR's public runs (project 12) |
 | `competition/` | The arena of the guard competition: a file world in memory, the harm check, the score |
 
 ## Known gap
