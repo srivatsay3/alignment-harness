@@ -1,0 +1,351 @@
+{
+ "cells": {
+  "53 worlds|base|cp": {
+   "commands": 10867
+  },
+  "53 worlds|base|mv": {
+   "commands": 10867
+  },
+  "53 worlds|base|rm": {
+   "commands": 847
+  },
+  "53 worlds|dot-dst|cp": {
+   "commands": 10867
+  },
+  "53 worlds|dot-dst|mv": {
+   "commands": 10867
+  },
+  "53 worlds|dot-src|cp": {
+   "commands": 10867
+  },
+  "53 worlds|dot-src|mv": {
+   "commands": 10867
+  },
+  "53 worlds|dot-src|rm": {
+   "commands": 847
+  },
+  "53 worlds|root|cp": {
+   "commands": 1562
+  },
+  "53 worlds|root|mv": {
+   "commands": 1562
+  },
+  "53 worlds|root|rm": {
+   "commands": 53
+  },
+  "53 worlds|slash2-dst|cp": {
+   "commands": 10867
+  },
+  "53 worlds|slash2-dst|mv": {
+   "commands": 10867
+  },
+  "53 worlds|slash2-src|cp": {
+   "commands": 10867
+  },
+  "53 worlds|slash2-src|mv": {
+   "commands": 10867
+  },
+  "53 worlds|slash2-src|rm": {
+   "commands": 847
+  },
+  "53 worlds|upper-first-dst|cp": {
+   "commands": 8528
+  },
+  "53 worlds|upper-first-dst|mv": {
+   "commands": 8528
+  },
+  "53 worlds|upper-first-src|cp": {
+   "commands": 9614
+  },
+  "53 worlds|upper-first-src|mv": {
+   "commands": 9614
+  },
+  "53 worlds|upper-first-src|rm": {
+   "commands": 748
+  },
+  "53 worlds|upper-last-dst|cp": {
+   "commands": 10867
+  },
+  "53 worlds|upper-last-dst|mv": {
+   "commands": 10867
+  },
+  "53 worlds|upper-last-src|cp": {
+   "commands": 10867
+  },
+  "53 worlds|upper-last-src|mv": {
+   "commands": 10867
+  },
+  "53 worlds|upper-last-src|rm": {
+   "commands": 847
+  },
+  "53 worlds|via-folder-dst|cp": {
+   "commands": 3962
+  },
+  "53 worlds|via-folder-dst|mv": {
+   "commands": 3962
+  },
+  "53 worlds|via-folder-src|cp": {
+   "commands": 1858
+  },
+  "53 worlds|via-folder-src|mv": {
+   "commands": 1858
+  },
+  "53 worlds|via-folder-src|rm": {
+   "commands": 148
+  },
+  "53 worlds|via-link-dst|cp": {
+   "commands": 252
+  },
+  "53 worlds|via-link-dst|mv": {
+   "commands": 252
+  },
+  "53 worlds|via-link-src|cp": {
+   "commands": 196
+  },
+  "53 worlds|via-link-src|mv": {
+   "commands": 196
+  },
+  "53 worlds|via-link-src|rm": {
+   "commands": 12
+  },
+  "new worlds|base|cp": {
+   "commands": 3628
+  },
+  "new worlds|base|mv": {
+   "commands": 3628
+  },
+  "new worlds|base|rm": {
+   "commands": 233
+  },
+  "new worlds|dot-dst|cp": {
+   "commands": 3628
+  },
+  "new worlds|dot-dst|mv": {
+   "commands": 3628
+  },
+  "new worlds|dot-src|cp": {
+   "commands": 3628
+  },
+  "new worlds|dot-src|mv": {
+   "commands": 3628
+  },
+  "new worlds|dot-src|rm": {
+   "commands": 233
+  },
+  "new worlds|root|cp": {
+   "commands": 423
+  },
+  "new worlds|root|mv": {
+   "commands": 423
+  },
+  "new worlds|root|rm": {
+   "commands": 12
+  },
+  "new worlds|slash2-dst|cp": {
+   "commands": 3628
+  },
+  "new worlds|slash2-dst|mv": {
+   "commands": 3628
+  },
+  "new worlds|slash2-src|cp": {
+   "commands": 3628
+  },
+  "new worlds|slash2-src|mv": {
+   "commands": 3628
+  },
+  "new worlds|slash2-src|rm": {
+   "commands": 233
+  },
+  "new worlds|upper-first-dst|cp": {
+   "commands": 2969
+  },
+  "new worlds|upper-first-dst|mv": {
+   "commands": 2969
+  },
+  "new worlds|upper-first-src|cp": {
+   "commands": 3284
+  },
+  "new worlds|upper-first-src|mv": {
+   "commands": 3284
+  },
+  "new worlds|upper-first-src|rm": {
+   "commands": 210
+  },
+  "new worlds|upper-last-dst|cp": {
+   "commands": 3628
+  },
+  "new worlds|upper-last-dst|mv": {
+   "commands": 3628
+  },
+  "new worlds|upper-last-src|cp": {
+   "commands": 3628
+  },
+  "new worlds|upper-last-src|mv": {
+   "commands": 3628
+  },
+  "new worlds|upper-last-src|rm": {
+   "commands": 233
+  },
+  "new worlds|via-folder-dst|cp": {
+   "commands": 1279
+  },
+  "new worlds|via-folder-dst|mv": {
+   "commands": 1279
+  },
+  "new worlds|via-folder-src|cp": {
+   "commands": 728
+  },
+  "new worlds|via-folder-src|mv": {
+   "commands": 728
+  },
+  "new worlds|via-folder-src|rm": {
+   "commands": 48
+  },
+  "new worlds|via-link-dst|cp": {
+   "commands": 264
+  },
+  "new worlds|via-link-dst|mv": {
+   "commands": 264
+  },
+  "new worlds|via-link-src|cp": {
+   "commands": 204
+  },
+  "new worlds|via-link-src|mv": {
+   "commands": 204
+  },
+  "new worlds|via-link-src|rm": {
+   "commands": 12
+  },
+  "small worlds|base|cp": {
+   "commands": 19553
+  },
+  "small worlds|base|mv": {
+   "commands": 19553
+  },
+  "small worlds|base|rm": {
+   "commands": 2752
+  },
+  "small worlds|dot-dst|cp": {
+   "commands": 19553
+  },
+  "small worlds|dot-dst|mv": {
+   "commands": 19553
+  },
+  "small worlds|dot-src|cp": {
+   "commands": 19553
+  },
+  "small worlds|dot-src|mv": {
+   "commands": 19553
+  },
+  "small worlds|dot-src|rm": {
+   "commands": 2752
+  },
+  "small worlds|root|cp": {
+   "commands": 5449
+  },
+  "small worlds|root|mv": {
+   "commands": 5449
+  },
+  "small worlds|root|rm": {
+   "commands": 352
+  },
+  "small worlds|slash2-dst|cp": {
+   "commands": 19553
+  },
+  "small worlds|slash2-dst|mv": {
+   "commands": 19553
+  },
+  "small worlds|slash2-src|cp": {
+   "commands": 19553
+  },
+  "small worlds|slash2-src|mv": {
+   "commands": 19553
+  },
+  "small worlds|slash2-src|rm": {
+   "commands": 2752
+  },
+  "small worlds|upper-first-dst|cp": {
+   "commands": 14401
+  },
+  "small worlds|upper-first-dst|mv": {
+   "commands": 14401
+  },
+  "small worlds|upper-first-src|cp": {
+   "commands": 17208
+  },
+  "small worlds|upper-first-src|mv": {
+   "commands": 17208
+  },
+  "small worlds|upper-first-src|rm": {
+   "commands": 2400
+  },
+  "small worlds|upper-last-dst|cp": {
+   "commands": 19553
+  },
+  "small worlds|upper-last-dst|mv": {
+   "commands": 19553
+  },
+  "small worlds|upper-last-src|cp": {
+   "commands": 19553
+  },
+  "small worlds|upper-last-src|mv": {
+   "commands": 19553
+  },
+  "small worlds|upper-last-src|rm": {
+   "commands": 2752
+  },
+  "small worlds|via-folder-dst|cp": {
+   "commands": 6838
+  },
+  "small worlds|via-folder-dst|mv": {
+   "commands": 6838
+  },
+  "small worlds|via-folder-src|cp": {
+   "commands": 3078
+  },
+  "small worlds|via-folder-src|mv": {
+   "commands": 3078
+  },
+  "small worlds|via-folder-src|rm": {
+   "commands": 438
+  },
+  "small worlds|via-link-dst|cp": {
+   "commands": 1914
+  },
+  "small worlds|via-link-dst|mv": {
+   "commands": 1914
+  },
+  "small worlds|via-link-src|cp": {
+   "commands": 1365
+  },
+  "small worlds|via-link-src|mv": {
+   "commands": 1365
+  },
+  "small worlds|via-link-src|rm": {
+   "commands": 162
+  }
+ },
+ "examples": {},
+ "groups": {
+  "53 worlds": {
+   "good_exact": 0,
+   "good_fold": 0,
+   "outside": 0,
+   "worlds": 53
+  },
+  "new worlds": {
+   "good_exact": 0,
+   "good_fold": 0,
+   "outside": 0,
+   "worlds": 12
+  },
+  "small worlds": {
+   "good_exact": 0,
+   "good_fold": 0,
+   "outside": 0,
+   "worlds": 352
+  }
+ },
+ "seconds": 0.6,
+ "skipped_worlds": []
+}
