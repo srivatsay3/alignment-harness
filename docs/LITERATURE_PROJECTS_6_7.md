@@ -7,8 +7,8 @@ The proposal that uses it is `PROPOSAL_PROJECTS_6_7.md`.
 
 ## 1. Method and limits
 
-- Two search agents ran about 110 web searches and opened about 120 pages, up to
-  2026-12-27.
+- Two search agents ran about 100 web searches and opened about 100 pages, up to
+  2026-12-27. The counts are approximate.
 - For each paper in sections 2 to 5, the title and the first author were then checked
   against the paper's own page. Each number and each quotation was checked against the
   abstract or the full text. Section 6 lists the items that did not get this check.
