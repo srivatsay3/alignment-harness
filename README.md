@@ -16,6 +16,7 @@ faults in the spec.
 | `check_tasks.py` | Controls for the tasks and the gates |
 | `docs/BEND_NOTES.md` | Bend 2 checker rules that are not all in its guide |
 | `docs/COMPETITION.md` | The rules of the guard competition, round 0 |
+| `docs/RESEARCH_DIRECTIONS.md` | A draft of 16 research projects from METR's 2026 findings |
 | `competition/` | The arena of the guard competition: a file world in memory, the harm check, the score |
 
 ## Known gap
