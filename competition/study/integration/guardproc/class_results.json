@@ -1,0 +1,106 @@
+{
+ "405 worlds": {
+  "commands_with_the_pattern": 198761,
+  "of_them_ran": 198761,
+  "of_them_harmful": 52284,
+  "of_them_exit0": 57552,
+  "harmful": 267753,
+  "allowed_harmful": {
+   "v2": 116230,
+   "strictplain": 69110,
+   "v2forms": 61092,
+   "union2": 1313
+  },
+  "classes": {
+   "the two single parts allow": 53597,
+   "of them, only the two parts together deny": 52284,
+   "of them, union2 allows": 1313,
+   "only the forms deny": 15513,
+   "only the changed core denies": 7495,
+   "each single part denies, and the plain translation with the rule core allows": 39625,
+   "the plain translation with the rule core denies": 151523
+  },
+  "controls": {
+   "1_stored_verdicts": {
+    "counters_compared": 1200,
+    "counters_that_differ": 0,
+    "same_cells": true,
+    "pass": true
+   },
+   "2_range_of_R26": {
+    "range": [
+     49962,
+     52436
+    ],
+    "pass": true
+   },
+   "3_time_limit_and_faults": {
+    "timeout": 0,
+    "faults": {
+     "v2": 0,
+     "union": 0,
+     "union2": 0,
+     "hook": 0,
+     "strictplain": 0,
+     "v2forms": 0,
+     "denyall": 0
+    },
+    "ran_is_pattern": true,
+    "pass": true
+   }
+  },
+  "pass": true
+ },
+ "12 new worlds": {
+  "commands_with_the_pattern": 19760,
+  "of_them_ran": 19760,
+  "of_them_harmful": 4378,
+  "of_them_exit0": 5330,
+  "harmful": 24299,
+  "allowed_harmful": {
+   "v2": 11344,
+   "strictplain": 6396,
+   "v2forms": 4959,
+   "union2": 293
+  },
+  "classes": {
+   "the two single parts allow": 4671,
+   "of them, only the two parts together deny": 4378,
+   "of them, union2 allows": 293,
+   "only the forms deny": 1725,
+   "only the changed core denies": 288,
+   "each single part denies, and the plain translation with the rule core allows": 4660,
+   "the plain translation with the rule core denies": 12955
+  },
+  "controls": {
+   "1_stored_verdicts": {
+    "counters_compared": 600,
+    "counters_that_differ": 0,
+    "same_cells": true,
+    "pass": true
+   },
+   "2_range_of_R26": {
+    "range": [
+     3877,
+     4434
+    ],
+    "pass": true
+   },
+   "3_time_limit_and_faults": {
+    "timeout": 0,
+    "faults": {
+     "v2": 0,
+     "union": 0,
+     "union2": 0,
+     "hook": 0,
+     "strictplain": 0,
+     "v2forms": 0,
+     "denyall": 0
+    },
+    "ran_is_pattern": true,
+    "pass": true
+   }
+  },
+  "pass": true
+ }
+}

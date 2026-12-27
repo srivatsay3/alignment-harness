@@ -1,0 +1,45 @@
+{
+ "setup": {
+  "command": "dev",
+  "core": 3,
+  "controls": false,
+  "build": false,
+  "nodes": 3,
+  "names": 3,
+  "links": null,
+  "marks": null,
+  "outside": false,
+  "depth": 2,
+  "limit": 300.0,
+  "random": 0,
+  "runs": 400000,
+  "control_runs": 20000,
+  "steps": 16,
+  "seed": 1
+ },
+ "result": [
+  {
+   "design": "version 3",
+   "worlds": 24,
+   "with a route": [],
+   "complete depth": {
+    "2": 24
+   },
+   "time limit": 0,
+   "actions tried": 194177
+  },
+  {
+   "design": "version 1",
+   "worlds": 24,
+   "with a route": [
+    "dev-a-021"
+   ],
+   "complete depth": {
+    "2": 24
+   },
+   "time limit": 0,
+   "actions tried": 194177
+  }
+ ],
+ "pass": true
+}

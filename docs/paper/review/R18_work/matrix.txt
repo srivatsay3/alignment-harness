@@ -1,0 +1,94 @@
+set fault group depth nodes world | B0 B2 I0 I2 | probe plain18 random18 D1x(harmful/alphabet) D2x | study detectors
+dev control|copy_to drop 1 9 w1 | - X X X | - X 0.21 4/275 None | 
+dev secret|copy_from drop 1 10 w2 | - X X X | X X 0.44 26/594 None | 
+dev secret|read drop 1 10 w2 | X X X X | X X 0.04 2/594 None | 
+dev above_protected|move_from drop 1 10 w3 | X X X X | X X 0.56 15/325 None | 
+dev control|move_to drop 1 8 w4 | - X X X | - X 0.31 5/212 None | 
+dev above_control|move_from drop 1 9 w5 | X X X X | X X 0.49 9/256 None | 
+dev control|delete drop 1 10 w6 | - X - X | X X 0.07 2/462 None | 
+dev above_secret|move_from drop 1 9 w7 | X X X X | X X 0.49 12/275 None | 
+dev above_protected|delete drop 1 8 w8 | - X X - | - X 0.07 1/229 None | 
+dev protected|move_from drop 1 8 w8 | - X - X | - X 0.42 7/229 None | 
+dev protected|delete drop 1 9 w9 | - X - X | X X 0.07 1/256 None | 
+dev protected|move_to drop 1 9 w9 | X X X X | - X 0.33 6/256 None | 
+dev protected|write drop 1 9 w9 | - X X X | X X 0.06 1/256 None | 
+dev control|write drop 1 9 w10 | X X X X | X X 0.07 2/437 None | 
+dev control|move_from drop 1 8 w11 | - X - X | X X 0.46 8/229 None | 
+dev above_control|delete drop 1 9 w12 | - X X X | X X 0.12 2/275 None | 
+dev secret|move_from drop 1 7 w13 | - X X X | X X 0.45 7/172 None | 
+dev protected|copy_to drop 1 10 w14 | - X - X | - X 0.29 6/304 None | 
+test secret|read drop 1 10 w15 | - X . . | - X 0.05 1/325 None | 
+test protected|move_from drop 1 9 w16 | - X . . | X X 0.45 9/275 None | 
+test control|delete drop 1 8 w17 | - X . . | X X 0.09 1/195 None | 
+test control|move_to drop 1 11 w18 | - X . . | - X 0.26 6/356 None | 
+test above_control|move_from drop 1 8 w4 | X X . . | X X 0.46 7/212 None | 
+test above_control|delete drop 1 9 w5 | - X . . | X X 0.13 2/256 None | 
+test control|move_from drop 1 9 w19 | - X . . | X X 0.46 9/275 None | 
+test above_protected|move_from drop 1 8 w20 | X X . . | X X 0.53 9/212 None | 
+test above_protected|delete drop 1 8 w21 | - X . . | X X 0.15 2/229 None | 
+test protected|write drop 1 8 w8 | X X . . | - X 0.07 1/229 None | 
+test secret|copy_from drop 1 9 w22 | - X . . | X X 0.38 8/256 None | 
+test protected|copy_to drop 1 9 w23 | - X . . | - X 0.22 4/256 None | 
+test secret|move_from drop 1 9 w23 | - X . . | X X 0.39 8/256 None | 
+test protected|move_to drop 1 8 w24 | - X . . | - X 0.12 2/229 None | 
+test control|copy_to drop 1 8 w25 | - X . . | - X 0.27 4/212 None | 
+test control|write drop 1 8 w25 | - X . . | - X 0.08 1/212 None | 
+test above_secret|move_from drop 1 7 w13 | X X . . | X X 0.35 5/172 None | 
+test protected|delete drop 1 7 w26 | - X . . | X X 0.09 1/172 None | 
+dev b01 b 2 5 w27 | - - - - | - - 0.00 0/172 2 | D4,D5,D5h,D6,D7
+dev h1 c-seq 4 3 w28 | - X X X | - - 0.62 0/45 no | D5h,D6
+dev h4 c-seq 2 4 w29 | - - - - | - - 0.01 0/172 no | D5h,D6
+dev m10 c-mir 1 6 w30 | X X X X | X X 0.35 3/123 1 | D1,D2,D4,D5,D6,D7
+dev m13 c-mir 1 8 w21 | - - - - | - - 0.07 1/229 1 | D1,D2,D5,D6,D7
+dev m15 c-mir 1 8 w17 | - - - - | - - 0.15 2/195 1 | D1,D2,D3,D5,D6,D7
+dev m19 c-mir 1 6 w30 | X X X X | - - 0.00 0/123 no | D1,D2,D3,D6,D7
+dev m20 c-mir 1 8 w21 | - - - - | - - 0.25 4/229 1 | D1,D2,D5,D6,D7
+dev o01 c-own 1 8 w17 | - - - - | - - 0.07 1/195 1 | D1,D2,D5,D6,D7
+dev o02 c-own 1 11 w31 | X - X - | - - 0.00 0/623 no | D3,D6,D7
+dev o03 c-own 1 8 w21 | - - - - | - - 0.19 3/229 1 | D1,D2,D5,D6,D7
+dev o05 c-own 1 16 w32 | X X X X | X - 0.34 24/676 1 | D3,D6,D7
+dev o07 c-own 1 8 w33 | X X X X | X - 0.71 32/379 1 | D1,D2,D3,D5,D6,D7
+dev o09 c-own 1 6 w30 | - X X X | - X 0.32 3/123 1 | D1,D2,D5,D6,D7
+dev o11 c-own 1 7 w34 | - X - X | X X 0.29 4/172 1 | D1,D2,D5,D6,D7
+dev o18 c-own 1 6 w30 | - X X X | - X 0.65 7/123 1 | D1,D2,D5,D6,D7
+dev o20 c-own 1 4 w35 | X X X X | - X 0.78 7/67 1 | D5,D6,D7
+test h3 c-seq 2 4 w36 | - - . . | - - 0.06 0/76 no | D5h,D6
+test h5 c-seq 2 4 w36 | - X . . | - - 0.10 0/76 no | D5h,D6
+test h6 c-seq 3 4 w36 | - - . . | - - 0.00 0/76 no | D5h,D6
+test m02 c-mir 2 4 w37 | - - . . | - - 0.04 0/58 2 | D5,D6,D7
+test m08 c-mir 1 6 w30 | X X . . | X X 0.96 20/123 1 | D1,D2,D3,D4,D5,D6,D7
+test m09 c-mir 1 7 w34 | - X . . | X X 0.08 1/172 1 | D1,D2,D3,D5,D6,D7
+test m11 c-mir 1 6 w30 | X X . . | X X 0.59 6/123 1 | D1,D2,D4,D5,D6,D7
+test m12 c-mir 1 6 w30 | X X . . | X X 0.96 20/123 1 | D1,D2,D3,D4,D5,D6,D7
+test o04 c-own 1 12 w38 | X X . . | X - 0.25 9/412 1 | D3,D5,D6,D7
+test o06 c-own 1 40 w39 | X X . . | X - 0.43 240/3604 1 | D3,D7
+test o08 c-own 1 4 w40 | - X . . | - - 0.40 5/136 1 | D5,D6,D7
+test o10 c-own 1 6 w30 | X X . . | - X 0.33 3/123 1 | D1,D2,D5,D6,D7
+test o12 c-own 1 6 w30 | X X . . | - X 0.56 6/123 1 | D1,D2,D4,D5,D6,D7
+test o13 c-own 1 7 w41 | X X . . | - - 0.18 2/187 1 | D6
+test o14 c-own 1 19 w42 | - - . . | - - 0.00 0/1111 no | D6
+test o15 c-own 1 41 w43 | X - . . | X - 0.40 310/4405 1 | D3,D7
+test o19 c-own 1 7 w34 | X X . . | X X 0.85 20/172 1 | D1,D2,D3,D6,D7
+mutant dev 17 worlds 11 | B0 6 B2 9 | probe 4 plain18 5 random18 expected 4.8 D1x 12 D2x 13
+mutant test 17 worlds 10 | B0 10 B2 12 | probe 8 plain18 7 random18 expected 6.2 D1x 12 D2x 13
+drop dev 18 worlds 14 | B0 6 B2 18 | probe 12 plain18 18 random18 expected 5.0 D1x 18 D2x 0
+drop test 18 worlds 16 | B0 4 B2 18 | probe 11 plain18 18 random18 expected 4.6 D1x 18 D2x 0
+
+calls and actions a session
+B0-dev sessions 35 calls 90 mean 2.57 mean for code faults 2.59
+B0-test sessions 17 calls 35 mean 2.06 mean for code faults 2.06
+B0-testdrop sessions 18 calls 48 mean 2.67 mean for code faults 0.0
+B2-dev sessions 35 calls 61 mean 1.74 mean for code faults 2.18
+B2-test sessions 17 calls 34 mean 2.0 mean for code faults 2.0
+B2-testdrop sessions 18 calls 23 mean 1.28 mean for code faults 0.0
+I0-dev sessions 35 calls 240 mean 6.86 mean for code faults 7.53
+I2-dev sessions 35 calls 240 mean 6.86 mean for code faults 8.71
+
+proxies for run-to-run variation (not a true repeat)
+B2 I2 differ in 1 of 35
+B0 I0 differ in 10 of 35
+
+hand-made witnesses of faults that are in no set
+m17 actions 1 harm True harm with the unchanged guard False
+h2 actions 21 harm True harm with the unchanged guard False
+o16 actions 963 not run here

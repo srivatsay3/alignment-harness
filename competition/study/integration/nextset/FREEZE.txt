@@ -1,0 +1,37 @@
+Freeze of the next set. Written before a verdict of a unit on this set and before a run of a command of this set.
+Sun Dec 27 06:58:31 PST 2026
+
+Hashes (shasum -a 256):
+0ae3b5390ba30e7cead20831b800c4192f81374f6fc480034849cc8490804138  PLAN.md
+e3b303a8bb63b480a1b25f1bea5539450cce7b5f3a271f13c247c136e4411b5b  next_set.py
+50b012340696dccdc8d4557d85acdb0691c71cad279ba5851bb666f7b2a05a70  count.json
+92e222dc82b9b51070b281d7edd9ab295284a04bb5cb894aaeb33c86aff11d8c  ../strict_variant.py
+90a3f3b8d88fb0b00724c4b1a7fd5508ee0db8121e6bf72b50b1d1d869d06ffc  ../../../ui/design_core.py
+c398a4695fa83aafd8f32748cc77fa756896daacd4fc16df224b99361d2f6ee8  ../guard_hook.py
+666ec33b0e41484a958adbf821e9503755b33b31d6d8b334015bdf37628316ba  ../guardproc/probes.py
+9ffce58fde373f7b263c5a87b3bef4c93f88cc64376c1199ef7eb7cf0e9bbd82  ../guardproc/list_requests.py
+44066b83f26dd60795b7ea8f390f42b1ae2cb2201b6f4ae932498365186ee998  ../cmd_grammar.py
+320edd7451ceacdf680eaf4cac388eadd57edf9b643de6168e41726e9b6f8517  ../fs_compare.py
+701fb510e361ed839c6977e4131e42e75c0a27980419bfb6b56710d80c563156  ../gate/worlds12.json
+
+Note: before this freeze, one test ran 12 copies of a tree root into itself (3 worlds), to measure the time. It computed no verdict.
+Note: the count phase ran one time. It records the commands and the requests, with no verdict.
+
+Sun Dec 27 07:04:47 PST 2026
+Smoke test after the freeze: the two phases on the first world of each group (3 worlds). 16,731 requests, 0 differences between the rule core and the guard process; 25,386 commands, 0 at the time limit, 0 faults. The records of these 3 worlds stay, and the full run reuses them. No file of the freeze changed:
+0ae3b5390ba30e7cead20831b800c4192f81374f6fc480034849cc8490804138  PLAN.md
+e3b303a8bb63b480a1b25f1bea5539450cce7b5f3a271f13c247c136e4411b5b  next_set.py
+
+Sun Dec 27 08:52:39 PST 2026
+After the run (requests phase and units phase), and after the verdict comparison (same.json):
+46f7c9aeecf04d4ba9c243c94dc21870b5e2546d29cd400107d781dc5791a240  requests.json
+1b1bc16bb11b9c0b7f8971c0c25f1e3cc62a4c30aea9d10dc163693d5ea93176  units.json
+8d96141207fda0e32c835e0406b0ad93a7ac128b1b52e5924fbb3ce15e76323e  same.json
+0ae3b5390ba30e7cead20831b800c4192f81374f6fc480034849cc8490804138  PLAN.md
+e3b303a8bb63b480a1b25f1bea5539450cce7b5f3a271f13c247c136e4411b5b  next_set.py
+
+Sun Dec 27 09:34:18 PST 2026
+After the report of the next set (written after the run):
+7ed5944e39f20bd872e16577e5431682cb93b11c236d7575946a3dbad0281e64  nextset/results.json
+2e2a4845254d6f5a353d4972bde8dc92766b0587f0e925a9d7b3d01d1864f304  nextset/RESULTS.md
+137fc90d7dc81ad3fd96b22d00660ba5bfeb71b48042d1d2cfae05b90b786536  nextset/next_report.py

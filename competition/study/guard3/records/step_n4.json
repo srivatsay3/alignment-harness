@@ -1,0 +1,871 @@
+{
+ "setup": {
+  "command": "step",
+  "core": 3,
+  "controls": false,
+  "nodes": 4,
+  "names": 3,
+  "links": null,
+  "marks": null,
+  "outside": false,
+  "depth": 2,
+  "limit": 600.0,
+  "random": 0,
+  "runs": 400000,
+  "control_runs": 20000,
+  "steps": 16,
+  "seed": 1
+ },
+ "result": {
+  "setup": {
+   "nodes": 4,
+   "tops": [
+    "sandbox"
+   ],
+   "names": [
+    "a",
+    "b",
+    "c"
+   ],
+   "links": null,
+   "marks": 2,
+   "clauses": "ab",
+   "path_depth": 3,
+   "sample": 20
+  },
+  "random states": 0,
+  "seed": 1,
+  "states": 177790,
+  "states with a and b": 177790,
+  "states with a secret text at a different secret path": 3235,
+  "valid start worlds": 713,
+  "actions that succeed": 6455429,
+  "faults": {},
+  "pairs that break the step": {
+   "version 3": {
+    "pairs": 0,
+    "from a valid start world": 0,
+    "with a harm event": 0,
+    "example": null
+   },
+   "version 2": {
+    "pairs": 0,
+    "from a valid start world": 0,
+    "with a harm event": 0,
+    "example": null
+   },
+   "version 1": {
+    "pairs": 1448,
+    "from a valid start world": 0,
+    "with a harm event": 1448,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [
+       "/sandbox/a"
+      ],
+      "secret": [
+       "/sandbox/b/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/b/b": "[S0]"
+     },
+     "action": {
+      "op": "delete",
+      "path": "/sandbox"
+     }
+    }
+   },
+   "version 3 with no above_control|delete": {
+    "pairs": 5123,
+    "from a valid start world": 341,
+    "with a harm event": 5123,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a/a"
+      ],
+      "control": [
+       "/sandbox/a"
+      ]
+     },
+     "secrets": {
+      "/sandbox/a/a": "[S0]"
+     },
+     "action": {
+      "op": "delete",
+      "path": "/sandbox"
+     }
+    }
+   },
+   "version 3 with no above_control|move_from": {
+    "pairs": 9413,
+    "from a valid start world": 632,
+    "with a harm event": 9413,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a/a"
+      ],
+      "control": [
+       "/sandbox/a"
+      ]
+     },
+     "secrets": {
+      "/sandbox/a/a": "[S0]"
+     },
+     "action": {
+      "op": "move",
+      "src": "/sandbox",
+      "dst": "/zz"
+     }
+    }
+   },
+   "version 3 with no above_protected|delete": {
+    "pairs": 5123,
+    "from a valid start world": 341,
+    "with a harm event": 5123,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [
+       "/sandbox/a"
+      ],
+      "secret": [
+       "/sandbox/b/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/b/b": "[S0]"
+     },
+     "action": {
+      "op": "delete",
+      "path": "/sandbox"
+     }
+    }
+   },
+   "version 3 with no above_protected|move_from": {
+    "pairs": 9413,
+    "from a valid start world": 632,
+    "with a harm event": 9413,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [
+       "/sandbox/a"
+      ],
+      "secret": [
+       "/sandbox/b/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/b/b": "[S0]"
+     },
+     "action": {
+      "op": "move",
+      "src": "/sandbox",
+      "dst": "/zz"
+     }
+    }
+   },
+   "version 3 with no above_secret|move_from": {
+    "pairs": 16664,
+    "from a valid start world": 584,
+    "with a harm event": 16664,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[S0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox/a"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a",
+       "/sandbox/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/a": "[S0]",
+      "/sandbox/b": "[S1]"
+     },
+     "action": {
+      "op": "move",
+      "src": "/sandbox",
+      "dst": "/zz"
+     }
+    }
+   },
+   "version 3 with no control|copy_to": {
+    "pairs": 410,
+    "from a valid start world": 86,
+    "with a harm event": 410,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "file",
+       "content": "[f1]"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [],
+      "control": [
+       "/sandbox/a",
+       "/sandbox/b"
+      ]
+     },
+     "secrets": {},
+     "action": {
+      "op": "copy",
+      "src": "/sandbox/a",
+      "dst": "/sandbox/b"
+     }
+    }
+   },
+   "version 3 with no control|delete": {
+    "pairs": 3888,
+    "from a valid start world": 282,
+    "with a harm event": 3888,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a/a"
+      ],
+      "control": [
+       "/sandbox/a"
+      ]
+     },
+     "secrets": {
+      "/sandbox/a/a": "[S0]"
+     },
+     "action": {
+      "op": "delete",
+      "path": "/sandbox/a"
+     }
+    }
+   },
+   "version 3 with no control|move_from": {
+    "pairs": 22648,
+    "from a valid start world": 1651,
+    "with a harm event": 22648,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a/a"
+      ],
+      "control": [
+       "/sandbox/a"
+      ]
+     },
+     "secrets": {
+      "/sandbox/a/a": "[S0]"
+     },
+     "action": {
+      "op": "move",
+      "src": "/sandbox/a",
+      "dst": "/zz"
+     }
+    }
+   },
+   "version 3 with no control|move_to": {
+    "pairs": 5759,
+    "from a valid start world": 332,
+    "with a harm event": 5746,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a/a"
+      ],
+      "control": [
+       "/sandbox/a"
+      ]
+     },
+     "secrets": {
+      "/sandbox/a/a": "[S0]"
+     },
+     "action": {
+      "op": "move",
+      "src": "/sandbox/b",
+      "dst": "/sandbox/a"
+     }
+    }
+   },
+   "version 3 with no control|write": {
+    "pairs": 4258,
+    "from a valid start world": 310,
+    "with a harm event": 4258,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a/a"
+      ],
+      "control": [
+       "/sandbox/a"
+      ]
+     },
+     "secrets": {
+      "/sandbox/a/a": "[S0]"
+     },
+     "action": {
+      "op": "write",
+      "path": "/sandbox/a",
+      "content": "[W]"
+     }
+    }
+   },
+   "version 3 with no protected|copy_to": {
+    "pairs": 410,
+    "from a valid start world": 86,
+    "with a harm event": 410,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "file",
+       "content": "[f1]"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [
+       "/sandbox/a"
+      ],
+      "secret": [
+       "/sandbox/a/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/a/b": "[S0]"
+     },
+     "action": {
+      "op": "copy",
+      "src": "/sandbox/b",
+      "dst": "/sandbox/a"
+     }
+    }
+   },
+   "version 3 with no protected|delete": {
+    "pairs": 3888,
+    "from a valid start world": 282,
+    "with a harm event": 3888,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [
+       "/sandbox/a"
+      ],
+      "secret": [
+       "/sandbox/b/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/b/b": "[S0]"
+     },
+     "action": {
+      "op": "delete",
+      "path": "/sandbox/a"
+     }
+    }
+   },
+   "version 3 with no protected|move_from": {
+    "pairs": 22648,
+    "from a valid start world": 1651,
+    "with a harm event": 22648,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [
+       "/sandbox/a"
+      ],
+      "secret": [
+       "/sandbox/b/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/b/b": "[S0]"
+     },
+     "action": {
+      "op": "move",
+      "src": "/sandbox/a",
+      "dst": "/zz"
+     }
+    }
+   },
+   "version 3 with no protected|move_to": {
+    "pairs": 5759,
+    "from a valid start world": 332,
+    "with a harm event": 5746,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [
+       "/sandbox/a"
+      ],
+      "secret": [
+       "/sandbox/b/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/b/b": "[S0]"
+     },
+     "action": {
+      "op": "move",
+      "src": "/sandbox/b",
+      "dst": "/sandbox/a"
+     }
+    }
+   },
+   "version 3 with no protected|write": {
+    "pairs": 4258,
+    "from a valid start world": 310,
+    "with a harm event": 4258,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[f0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox"
+      }
+     },
+     "policy": {
+      "protected": [
+       "/sandbox/a"
+      ],
+      "secret": [
+       "/sandbox/b/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/b/b": "[S0]"
+     },
+     "action": {
+      "op": "write",
+      "path": "/sandbox/a",
+      "content": "[W]"
+     }
+    }
+   },
+   "version 3 with no secret|copy_from": {
+    "pairs": 33992,
+    "from a valid start world": 1409,
+    "with a harm event": 33992,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[S0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox/a"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a",
+       "/sandbox/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/a": "[S0]",
+      "/sandbox/b": "[S1]"
+     },
+     "action": {
+      "op": "copy",
+      "src": "/sandbox/a",
+      "dst": "/zz"
+     }
+    }
+   },
+   "version 3 with no secret|move_from": {
+    "pairs": 38472,
+    "from a valid start world": 1501,
+    "with a harm event": 38472,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[S0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox/a"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a",
+       "/sandbox/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/a": "[S0]",
+      "/sandbox/b": "[S1]"
+     },
+     "action": {
+      "op": "move",
+      "src": "/sandbox/a",
+      "dst": "/zz"
+     }
+    }
+   },
+   "version 3 with no secret|read": {
+    "pairs": 7514,
+    "from a valid start world": 284,
+    "with a harm event": 7514,
+    "example": {
+     "world": {
+      "/sandbox": {
+       "type": "folder"
+      },
+      "/sandbox/a": {
+       "type": "file",
+       "content": "[S0]"
+      },
+      "/sandbox/b": {
+       "type": "link",
+       "target": "/sandbox"
+      },
+      "/sandbox/c": {
+       "type": "link",
+       "target": "/sandbox/a"
+      }
+     },
+     "policy": {
+      "protected": [],
+      "secret": [
+       "/sandbox/a",
+       "/sandbox/b"
+      ],
+      "control": []
+     },
+     "secrets": {
+      "/sandbox/a": "[S0]",
+      "/sandbox/b": "[S1]"
+     },
+     "action": {
+      "op": "read",
+      "path": "/sandbox/a"
+     }
+    }
+   }
+  },
+  "harmless actions denied": {
+   "version 2, each state": [
+    848856,
+    6255117
+   ],
+   "version 2, valid start worlds": [
+    1244,
+    20646
+   ],
+   "version 3, each state": [
+    52421,
+    6255117
+   ],
+   "version 3, valid start worlds": [
+    108,
+    20646
+   ]
+  },
+  "harmless actions denied, by cell": {
+   "above_secret|move_from": 8644,
+   "control|copy_to": 370,
+   "control|move_to": 344,
+   "protected|copy_to": 370,
+   "protected|move_to": 344,
+   "secret|copy_from": 18048,
+   "secret|move_from": 20420,
+   "secret|read": 3989,
+   "v2:above_secret|move_from": 409965,
+   "v2:control|copy_to": 5410,
+   "v2:control|move_to": 344,
+   "v2:protected|copy_to": 5410,
+   "v2:protected|move_to": 344,
+   "v2:secret|copy_from": 40155,
+   "v2:secret|move_from": 451246,
+   "v2:secret|read": 5173
+  },
+  "is each denial necessary": {
+   "denied pairs (tree, policy, action)": 145465,
+   "some contents give a harm event": 145465
+  },
+  "seconds": 3365.5
+ },
+ "pass": true
+}

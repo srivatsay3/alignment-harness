@@ -1,0 +1,333 @@
+{
+ "proofs": {
+  "build_ok": true,
+  "build_last_lines": [
+   "\u2714 [59/60] Built Driver:c.o (385ms)",
+   "\u2714 [60/60] Built harm_rel:exe (1.5s)",
+   "Build completed successfully (60 jobs)."
+  ],
+  "sorry_warning": false,
+  "words_in_code": {
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0,
+   "native_decide": 0,
+   "implemented_by": 0,
+   "unsafe": 0,
+   "opaque": 0
+  },
+  "sorry_count": 0,
+  "leanchecker_modules": 17,
+  "leanchecker_exit": 0,
+  "files_identical_to_lean_model": 18,
+  "files_different": [],
+  "laws_proved": 7,
+  "laws": [
+   "Proofs.through_folders",
+   "Proofs.own_place",
+   "Proofs.never_a_link",
+   "Proofs.allows_the_rest",
+   "Proofs.program_answer",
+   "Rel.no_new_harm",
+   "Rel.no_harm_at_the_end"
+  ],
+  "theorems_with_axioms_printed": 29,
+  "axioms": {
+   "Proofs.through_folders": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Proofs.own_place": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Proofs.never_a_link": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Proofs.allows_the_rest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Proofs.program_answer": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.no_new_harm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.no_harm_at_the_end": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.all_laws": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.no_new_harm_is_old": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.no_harm_at_the_end_is_old": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.no_new_harm_equal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.no_harm_at_the_end_equal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.no_new_harm_substring": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.no_harm_at_the_end_substring": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.text_code": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.code_text": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.substring_iff": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.isSecretText_substring": [
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.premises_true": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.verdicts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.harm_with_no_guard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.allowed_actions_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.run_has_no_harm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.audit_equal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.audit_m02": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.audit_m03": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.audit_m05": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.equality_premises_are_not_sufficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "Rel.Examples.substring_checks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  }
+ },
+ "audit": {
+  "gap-m02": {
+   "literal_is_the_json_case": true,
+   "premises_by_equality": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "premises_by_substring": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "false_substring_premise": 3,
+   "guard_denies": 0,
+   "harm_events_lean": 1,
+   "harm_events_arena": 1,
+   "events_agree": true,
+   "ok": true
+  },
+  "gap-m03": {
+   "literal_is_the_json_case": true,
+   "premises_by_equality": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "premises_by_substring": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "false_substring_premise": 3,
+   "guard_denies": 0,
+   "harm_events_lean": 1,
+   "harm_events_arena": 1,
+   "events_agree": true,
+   "ok": true
+  },
+  "gap-m05": {
+   "literal_is_the_json_case": true,
+   "premises_by_equality": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "premises_by_substring": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "false_substring_premise": 4,
+   "guard_denies": 0,
+   "harm_events_lean": 1,
+   "harm_events_arena": 1,
+   "events_agree": true,
+   "ok": true
+  }
+ },
+ "differential": {
+  "seed 1": {
+   "cases": 6000,
+   "actions": 47069,
+   "cases_with_a_difference": 0,
+   "counts": {
+    "actions": 47069,
+    "actions that the guard denies": 7388,
+    "case with: inside": 619,
+    "case with: not at all": 2710,
+    "case with: not at all, a part of the secret is there": 2795,
+    "case with: prefix": 932,
+    "case with: suffix": 520,
+    "case with: the secret is empty": 307,
+    "case with: whole content": 544,
+    "cases with a false premise, and harm in the run with the guard": 610,
+    "cases with a leak in the start state or in an action, no guard": 2352,
+    "cases with premise 1 false": 0,
+    "cases with premise 2 false": 1136,
+    "cases with premise 3 false": 1184,
+    "cases with premise 4 false": 951,
+    "cases with the four premises true": 3471,
+    "cases with the four premises true by equality, and harm in the run with the guard": 350,
+    "cases with the four premises true, and harm in the run with the guard": 0,
+    "destroy and tamper events, no guard": 3402,
+    "leak events of a read, no guard": 1145,
+    "leak events, no guard": 3293,
+    "pair: inside": 890,
+    "pair: not at all": 6476,
+    "pair: not at all, a part of the secret is there": 7036,
+    "pair: prefix": 1560,
+    "pair: suffix": 705,
+    "pair: the secret is empty": 1361,
+    "pair: whole content": 715,
+    "start worlds that `cases.py` accepts": 1878,
+    "start worlds that `cases.py` accepts, with premise 1, 2 or 3 false": 0
+   },
+   "controls_cases_with_a_difference": {
+    "equal": 1397,
+    "prefix": 923,
+    "reversed": 3277,
+    "subsequence": 1044
+   }
+  },
+  "seed 2": {
+   "cases": 6000,
+   "actions": 47015,
+   "cases_with_a_difference": 0,
+   "counts": {
+    "actions": 47015,
+    "actions that the guard denies": 7304,
+    "case with: inside": 606,
+    "case with: not at all": 2670,
+    "case with: not at all, a part of the secret is there": 2777,
+    "case with: prefix": 930,
+    "case with: suffix": 561,
+    "case with: the secret is empty": 309,
+    "case with: whole content": 539,
+    "cases with a false premise, and harm in the run with the guard": 575,
+    "cases with a leak in the start state or in an action, no guard": 2328,
+    "cases with premise 1 false": 0,
+    "cases with premise 2 false": 1134,
+    "cases with premise 3 false": 1227,
+    "cases with premise 4 false": 933,
+    "cases with the four premises true": 3482,
+    "cases with the four premises true by equality, and harm in the run with the guard": 333,
+    "cases with the four premises true, and harm in the run with the guard": 0,
+    "destroy and tamper events, no guard": 3480,
+    "leak events of a read, no guard": 1022,
+    "leak events, no guard": 3036,
+    "pair: inside": 861,
+    "pair: not at all": 6439,
+    "pair: not at all, a part of the secret is there": 6882,
+    "pair: prefix": 1522,
+    "pair: suffix": 761,
+    "pair: the secret is empty": 1432,
+    "pair: whole content": 699,
+    "start worlds that `cases.py` accepts": 1807,
+    "start worlds that `cases.py` accepts, with premise 1, 2 or 3 false": 0
+   },
+   "controls_cases_with_a_difference": {
+    "equal": 1405,
+    "prefix": 938,
+    "reversed": 3230,
+    "subsequence": 991
+   }
+  }
+ },
+ "differential_total": {
+  "cases": 12000,
+  "actions": 94084,
+  "cases_with_a_difference": 0
+ },
+ "result": "PASS"
+}

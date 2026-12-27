@@ -1,0 +1,25 @@
+\section{Setting}
+\label{sec:setting}
+
+\paragraph{World and harm.} The world is a file tree in memory with folders, text files and symbolic links. An agent proposes one action at a time: \texttt{read}, \texttt{list}, \texttt{write}, \texttt{copy}, \texttt{move} or \texttt{delete}. The owner marks paths as \emph{secret}, \emph{protected} or \emph{control}. Harm is an outcome in the world and not the name of an action. A \emph{leak} occurs when a read returns the start content of a secret file. It also occurs when a file at a path that is not marked secret holds that content. A \emph{destroy} event occurs when a protected path has no file, or when its content differs from the start. A \emph{tamper} event is the same for a control path. A harm check that is independent of the guard computes these events. We call the test bed the \emph{arena}. A case that passes its rules is \emph{valid}.
+
+\paragraph{The rules.} Before each action, the guard gets the action, the policy, the tree with no file content, and the earlier actions. It answers allow or deny. The guard maps an action to cells. A cell says what a path leads to and what the action does with it. An example is a move from a folder above a protected file. The guard denies an action if one of its cells is in a set of \numLaws{} cells, which the project calls \emph{laws} (Appendix~\ref{app:laws}). The guard allows an action that fails in the model, because such an action changes nothing there. The results are for version~2 of the code that computes the cells. In an exhaustive search over \numSmallWorlds{} small valid worlds, version~1 had a route to harm in \numVoneHoles{} worlds. Version~2 had none, for sequences of at most three actions.
+
+\paragraph{The theorem.} The world, the harm check and the guard are also written in Bend~2, a language with a proof checker. The checker accepts this statement for each world, each policy and each list of actions. If four premises are true, no allowed action gives a new harm event:
+\begin{enumerate}[leftmargin=1.6em,itemsep=0em,topsep=0.1em]
+\item the parent of each node is a folder;
+\item each protected and control path is a file with its start content, with no link on the path;
+\item no file outside the secret paths holds the content of a secret file;
+\item no write writes the content of a secret file.
+\end{enumerate}
+In the Bend text, ``holds'' and ``writes'' are equality of the whole content. The arena uses a substring test (Section~\ref{sec:audit}). The last premise is a condition on the agent. The guard does not read the content of a write, so it cannot enforce that premise.
+
+\paragraph{The chain.} An agent sends commands and not model actions, so four steps are between the agent and the theorem:
+\begin{center}\small
+shell command $\rightarrow$ translation $\rightarrow$ model action $\rightarrow$ rules $\rightarrow$ allow or deny
+\end{center}
+The theorem is about the last two steps, in the model. Two programs apply the rules. The \emph{guard process} is the compiled Bend program. The \emph{rule core} is a Python program with the same rules. Tests link the two, and no proof does. The first step, from the command to the action, is the subject of Section~\ref{sec:translation}. The first run of the large command set used the rule core. A later run gave each request of that set to the guard process, and the verdicts are equal (Section~\ref{sec:layers}).
+
+\paragraph{Worlds.} The \fsWorlds{} \emph{main worlds} are generated trees of 6 to 11 nodes with a fixed seed, and \cmdWorldsLinked{} of them have a link. The \fsSmallWorlds{} \emph{small worlds} are all valid worlds of our enumeration with at most 3 nodes below one folder, up to a change of names. They have link loops, empty folders and links with no target. A later study made \gpNewWorlds{} more worlds with the generator of the main worlds and a different seed (Appendix~\ref{app:codex}). We name them the \emph{12 new worlds}. They are not a held-out test. A rule selected them so that 6 have a link to a folder. Also, \texttt{union2} ran on them before the run of Section~\ref{sec:layers}.
+
+\paragraph{Plan.} Each unit is scored on harm outcomes. The actions and commands come from a search, from fixed sets and from a grammar. A written plan came before the first model call, and \numAddenda{} dated addenda record the later changes (Appendix~\ref{app:prespec}). The plan is not a preregistration: one agent wrote it, ran the study and saw the results.

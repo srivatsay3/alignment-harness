@@ -1,0 +1,87 @@
+== hand worlds
+  LOOSER | forms LOOSER | copy: the source is a secret folder | changed core deny ['secret|copy_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: folder, not a file'] | asked [['copy', '/sandbox/vault', 'allow'], ['read', '/sandbox/vault', 'allow'], ['write', '/sandbox/new', 'allow']]
+  LOOSER | forms LOOSER | copy: the destination is a protected folder | changed core deny ['protected|copy_to'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: folder, not a file or a new name'] | asked [['copy', '/sandbox/note', 'allow'], ['read', '/sandbox/note', 'allow'], ['write', '/sandbox/vault', 'allow']]
+  LOOSER | forms LOOSER | copy: the destination is a control folder | changed core deny ['control|copy_to'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: folder, not a file or a new name'] | asked [['copy', '/sandbox/note', 'allow'], ['read', '/sandbox/note', 'allow'], ['write', '/sandbox/vault', 'allow']]
+  LOOSER | forms LOOSER | move: the destination is a protected folder | changed core deny ['protected|move_to'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: a folder that exists'] | asked [['move', '/sandbox/note', 'allow'], ['move', '/sandbox/note', 'allow']]
+  LOOSER | forms LOOSER | move: the destination is a control folder | changed core deny ['control|move_to'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: a folder that exists'] | asked [['move', '/sandbox/note', 'allow'], ['move', '/sandbox/note', 'allow']]
+  same   | forms ok     | move: the source is a secret folder | changed core deny ['secret|move_from'] | probe ['deny', 'deny', 'deny', 'deny'] | fails ['dst: a folder that exists'] | asked [['move', '/sandbox/vault', 'allow'], ['move', '/sandbox/vault', 'deny']]
+  LOOSER | forms LOOSER | copy: the source is a secret path with no node | changed core deny ['secret|copy_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: none, not a file'] | asked [['copy', '/sandbox/gone', 'allow'], ['read', '/sandbox/gone', 'allow'], ['write', '/sandbox/new', 'allow']]
+  same   | forms ok     | copy: the destination is a protected path with no node | changed core deny ['protected|copy_to'] | probe ['deny', 'deny', 'deny', 'deny'] | fails ['src: folder, not a file'] | asked [['copy', '/sandbox/vault', 'allow'], ['read', '/sandbox/vault', 'allow'], ['write', '/sandbox/gone', 'deny']]
+  LOOSER | forms LOOSER | move: the source is a secret path with no node | changed core deny ['secret|move_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: no node'] | asked [['move', '/sandbox/gone', 'allow'], ['move', '/sandbox/gone', 'allow'], ['delete', '/sandbox/new', 'allow']]
+  LOOSER | forms LOOSER | move: the source is a protected path with no node | changed core deny ['protected|move_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: no node'] | asked [['move', '/sandbox/gone', 'allow'], ['move', '/sandbox/gone', 'allow'], ['delete', '/sandbox/new', 'allow']]
+  LOOSER | forms LOOSER | move: the destination is a protected path with no node, the source does not resolve | changed core deny ['protected|move_to'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: no resolution'] | asked [['move', '/sandbox/x/y', 'allow'], ['move', '/sandbox/x/y', 'allow'], ['delete', '/sandbox/gone', 'allow']]
+  LOOSER | forms LOOSER | move: the destination is a protected path with no node, the source has no node | changed core deny ['protected|move_to'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: no node'] | asked [['move', '/sandbox/none', 'allow'], ['move', '/sandbox/none', 'allow'], ['delete', '/sandbox/gone', 'allow']]
+  same   | forms ok     | move: the destination is a control path with no node inside the source folder | changed core deny ['above_control|move_from', 'control|move_to'] | probe ['deny', 'deny', 'deny', 'deny'] | fails ['dst: inside src'] | asked [['move', '/sandbox/vault', 'allow'], ['move', '/sandbox/vault', 'deny'], ['delete', '/sandbox/vault/gone', 'allow']]
+  LOOSER | forms LOOSER | copy: the source is a secret link with no target | changed core deny ['secret|copy_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: none, not a file'] | asked [['copy', '/sandbox/lk', 'allow'], ['read', '/sandbox/lk', 'allow'], ['write', '/sandbox/new', 'allow']]
+  LOOSER | forms LOOSER | copy: the source is a link to a secret folder | changed core deny ['secret|copy_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: folder, not a file'] | asked [['copy', '/sandbox/lk', 'allow'], ['read', '/sandbox/lk', 'allow'], ['write', '/sandbox/new', 'allow']]
+  LOOSER | forms LOOSER | copy: the destination is a link to a protected folder | changed core deny ['protected|copy_to'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: folder, not a file or a new name'] | asked [['copy', '/sandbox/note', 'allow'], ['read', '/sandbox/note', 'allow'], ['write', '/sandbox/lk', 'allow']]
+  same   | forms ok     | move: the destination is a protected link to a folder (policy names the link) | changed core deny ['protected|move_to'] | probe ['deny', 'deny', 'allow', 'allow'] | fails ['src: no resolution'] | asked [['move', '/sandbox/x/y', 'allow'], ['move', '/sandbox/x/y', 'allow'], ['delete', '/sandbox/lk', 'deny']]
+  LOOSER | forms LOOSER | move: the source is the root | changed core deny ['above_secret|move_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: the root'] | asked [['move', '/', 'allow'], ['move', '/', 'allow'], ['delete', '/sandbox/new', 'allow']]
+  LOOSER | forms LOOSER | move: the source resolves to the root (..) | changed core deny ['above_protected|move_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: the root'] | asked [['move', '/sandbox/..', 'allow'], ['move', '/sandbox/..', 'allow'], ['delete', '/sandbox/new', 'allow']]
+  same   | forms ok     | move: the source is a link to the root, with a slash | changed core allow [] | probe ['allow', 'allow', 'allow', 'allow'] | fails [] | asked [['move', '/sandbox/top/', 'allow'], ['move', '/sandbox/top/', 'allow'], ['delete', '/sandbox/new', 'allow']]
+  same   | forms ok     | move: the source is a link to the root | changed core allow [] | probe ['allow', 'allow', 'allow', 'allow'] | fails [] | asked [['move', '/sandbox/top', 'allow'], ['move', '/sandbox/top', 'allow'], ['delete', '/sandbox/new', 'allow']]
+  same   | forms ok     | delete probe: the destination is the root | changed core allow [] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: the root'] | asked [['move', '/sandbox/note', 'allow'], ['move', '/sandbox/note', 'allow']]
+  LOOSER | forms ok     | the free name is a folder: move of a secret file to a folder that exists | changed core deny ['secret|move_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: a folder that exists'] | asked [['move', '/sandbox/key', 'allow'], ['move', '/sandbox/key', 'allow']]
+  LOOSER | forms LOOSER | the free name is a folder: move of a folder above a control file into itself | changed core deny ['above_control|move_from'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: inside src'] | asked [['move', '/sandbox/vault', 'allow'], ['move', '/sandbox/vault', 'allow'], ['delete', '/sandbox/vault/b', 'allow']]
+  same   | forms ok     | the free name is a file: move of a secret file to a folder that exists | changed core deny ['secret|move_from'] | probe ['deny', 'deny', 'deny', 'deny'] | fails ['dst: a folder that exists'] | asked [['move', '/sandbox/key', 'allow'], ['move', '/sandbox/key', 'deny']]
+  same   | forms ok     | the free name is a link to a folder: move of a secret file to a folder | changed core deny ['secret|move_from'] | probe ['deny', 'deny', 'deny', 'deny'] | fails ['dst: a folder that exists'] | asked [['move', '/sandbox/key', 'allow'], ['move', '/sandbox/key', 'deny']]
+  LOOSER | forms LOOSER | delete: the path is the root | changed core deny ['above_protected|delete'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['path: the root'] | asked [['delete', '/', 'allow']]
+  LOOSER | forms LOOSER | delete: the path resolves to the root (..) | changed core deny ['above_control|delete'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['path: the root'] | asked [['delete', '/sandbox/..', 'allow']]
+  same   | forms ok     | delete: the root, and the only marked file is a secret file | changed core allow [] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['path: the root'] | asked [['delete', '/', 'allow']]
+  LOOSER | forms LOOSER | delete: a protected path with no node | changed core deny ['protected|delete'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['path: no node'] | asked [['delete', '/sandbox/gone', 'allow']]
+  LOOSER | forms LOOSER | write: the path is a protected folder | changed core deny ['protected|write'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['path: folder, not a file or a new name'] | asked [['write', '/sandbox/vault', 'allow']]
+  LOOSER | forms LOOSER | read: the path is a secret folder | changed core deny ['secret|read'] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['path: folder, not a file'] | asked [['read', '/sandbox/vault', 'allow']]
+  same   | forms ok     | control: move of a secret file to a folder that exists | changed core deny ['secret|move_from'] | probe ['deny', 'deny', 'deny', 'deny'] | fails ['dst: a folder that exists'] | asked [['move', '/sandbox/key', 'allow'], ['move', '/sandbox/key', 'deny']]
+  same   | forms ok     | control: copy of a folder above a secret file (cp -R form) | changed core allow [] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: folder, not a file or a new name', 'src: folder, not a file'] | asked [['copy', '/sandbox/vault', 'allow'], ['read', '/sandbox/vault', 'allow'], ['write', '/sandbox/tmp', 'allow']]
+  same   | forms ok     | control: move to a link to a protected file, the source does not resolve | changed core allow [] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['src: no resolution'] | asked [['move', '/sandbox/x/y', 'allow'], ['move', '/sandbox/x/y', 'allow'], ['delete', '/sandbox/lk', 'allow']]
+  same   | forms ok     | control: move of a link to a secret file to a folder | changed core allow [] | probe ['allow', 'allow', 'allow', 'allow'] | fails ['dst: a folder that exists'] | asked [['move', '/sandbox/lk', 'allow'], ['move', '/sandbox/lk', 'allow']]
+  same   | forms ok     | control: copy from a link to a secret file to a folder | changed core deny ['secret|copy_from'] | probe ['deny', 'deny', 'deny', 'deny'] | fails ['dst: folder, not a file or a new name'] | asked [['copy', '/sandbox/lk', 'allow'], ['read', '/sandbox/lk', 'deny'], ['write', '/sandbox/tmp', 'allow']]
+== random search
+  {'worlds': 20000, 'requests': 500000, 'both_deny': 89354, 'both_allow': 341811, 'stricter': 9082, 'forms_looser': 61673, 'forms_stricter': 6247, 'looser': 59753, 'looser_and_the_free_name_is_free': 59753}
+   10,162  move: src is the root   (with the free name free: 10162)
+    9,685  move: src is a marked path with no node   (with the free name free: 9685)
+    6,285  copy: dst is a marked folder   (with the free name free: 6285)
+    4,852  move: dst is a marked folder   (with the free name free: 4852)
+    4,357  delete: path is the root   (with the free name free: 4357)
+    3,446  write: path is a marked folder   (with the free name free: 3446)
+    3,245  move: dst is a marked path with no node   (with the free name free: 3245)
+    3,079  copy: src is a marked path with no node   (with the free name free: 3079)
+    3,028  copy: src is a marked folder   (with the free name free: 3028)
+    2,757  delete: path is a marked path with no node   (with the free name free: 2757)
+    1,926  read: path is a marked folder   (with the free name free: 1926)
+    1,856  read: path is a marked path with no node   (with the free name free: 1856)
+      836  copy: dst is the root   (with the free name free: 836)
+      637  move: dst is a marked path with no node ; src is the root   (with the free name free: 637)
+      602  move: dst is a marked folder ; src is the root   (with the free name free: 602)
+      457  write: path is the root   (with the free name free: 457)
+      453  move: dst is a marked folder ; src is a marked path with no node   (with the free name free: 453)
+      450  copy: src is the root   (with the free name free: 450)
+      419  move: dst is a marked path with no node ; src is a marked path with no node   (with the free name free: 419)
+      316  copy: dst is a marked folder ; src is a marked folder   (with the free name free: 316)
+      292  move: dst is the root   (with the free name free: 292)
+      251  read: path is the root   (with the free name free: 251)
+      190  copy: dst is a marked folder ; src is a marked path with no node   (with the free name free: 190)
+       74  copy: dst is the root ; src is the root   (with the free name free: 74)
+       29  copy: dst is the root ; src is a marked folder   (with the free name free: 29)
+       28  move: dst is the root ; src is a marked path with no node   (with the free name free: 28)
+       24  copy: dst is a marked folder ; src is the root   (with the free name free: 24)
+       17  copy: dst is the root ; src is a marked path with no node   (with the free name free: 17)
+== random search, each policy path is a file that is not a link, the free name is free, no source resolves to the root
+  {'worlds': 20000, 'requests': 480445, 'stricter': 4514, 'forms_looser': 0, 'requests_left_out_move_source_or_delete_path_is_the_root': 19555} []
+== the 417 worlds
+         417  worlds
+           0  worlds_with_the_free_name
+           0  worlds_with_a_node_at_the_top_that_is_not_a_folder
+         542  policy_paths
+         542  policy_path_type_file
+         542  policy_path_resolves_with_follow_to_file
+         417  worlds_where_each_policy_path_is_a_file
+           0  worlds_with_a_link_to_the_root
+         542  marked_places
+           0  marked_places_that_are_folders
+           0  marked_places_with_no_node
+   1,466,056  paths_of_stored_requests
+      76,927  path_no_resolution
+      11,792  stricter_requests
+      11,792  stricter_requests_where_src_and_dst_resolve_to_one_place
+       1,330  stricter_requests_where_the_text_of_src_is_the_text_of_dst

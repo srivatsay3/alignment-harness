@@ -1,0 +1,20 @@
+405 0 gen-001 6 s
+405 25 gen-026 130 s
+405 50 gen-051 260 s
+405 75 small-022 294 s
+405 100 small-047 335 s
+405 125 small-072 368 s
+405 150 small-097 394 s
+405 175 small-122 440 s
+405 200 small-147 475 s
+405 225 small-172 516 s
+405 250 small-197 553 s
+405 275 small-222 605 s
+405 300 small-247 659 s
+405 325 small-272 674 s
+405 350 small-297 722 s
+405 375 small-322 745 s
+405 400 small-347 855 s
+total {'commands': 2716146, 'v2_denied': 396477, 'union_denied': 1137929, 'union2_denied': 1160262, 'procforms_denied': 706709, 'procprobe_denied': 1163784, 'pyprobe_denied': 1163784, 'union2_denies_procprobe_allows': 0, 'union2_denies_pyprobe_allows': 0, 'procprobe_denies_union2_allows': 3522, 'pyprobe_denies_union2_allows': 3522, 'procprobe_differs_from_pyprobe': 0, 'reading_res_differs_from_lit': 0, 'reading_follow_differs_from_lit': 0, 'reading_resfollow_differs_from_lit': 0, 'differ': 3522}
+ran {'deep': 0, 'runs': 3522, 'exit0': 1440, 'harm': 0, 'v2_denied': 0, 'v2_fault': 0, 'v2_denied_ok': 0, 'union_denied': 0, 'union_fault': 0, 'union_denied_ok': 0, 'union2_denied': 0, 'union2_fault': 0, 'union2_denied_ok': 0, 'procforms_denied': 0, 'procforms_fault': 0, 'procforms_denied_ok': 0, 'procprobe_denied': 3522, 'procprobe_fault': 0, 'procprobe_denied_ok': 1440, 'pyprobe_denied': 3522, 'pyprobe_fault': 0, 'pyprobe_denied_ok': 1440, 'hook_denied': 0, 'hook_fault': 0, 'hook_denied_ok': 0}
+missing {} | worlds 405 | skipped 0 | base removed True

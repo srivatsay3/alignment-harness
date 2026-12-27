@@ -1,0 +1,62 @@
+Sun Dec 27 02:54:10 PST 2026
+dceef7a1dfe6c21e804fe6373f0ca32e038a2aec3f2cbd434dae0b7091c4505c  PLAN_FACTORIAL.md
+6aa237f6bf83362bfeff3db8fa7bffdabf9d3ee1977e816950ce5236412c9b42  run_factorial.py
+44066b83f26dd60795b7ea8f390f42b1ae2cb2201b6f4ae932498365186ee998  ../cmd_grammar.py
+92e222dc82b9b51070b281d7edd9ab295284a04bb5cb894aaeb33c86aff11d8c  ../strict_variant.py
+c398a4695fa83aafd8f32748cc77fa756896daacd4fc16df224b99361d2f6ee8  ../guard_hook.py
+320edd7451ceacdf680eaf4cac388eadd57edf9b643de6168e41726e9b6f8517  ../fs_compare.py
+9ffce58fde373f7b263c5a87b3bef4c93f88cc64376c1199ef7eb7cf0e9bbd82  list_requests.py
+Before this file: no run of run_factorial.py.
+ls: records/factorial: No such file or directory
+Smoke test before the run: one world (small-003) in memory, no record written.
+
+Sun Dec 27 03:05:56 PST 2026
+Written in the time of the run, before a result of it: factorial_report.py
+615288a74a51b47bbb47000296fef8b8f37c91191f6e06c8bf7cfff5453b2eee  factorial_report.py
+
+Sun Dec 27 04:42:21 PST 2026
+After the run of PLAN_FACTORIAL.md: results
+d0a17d2a01a7e1a3269e56340953ec3642b9422e07db6c0097761102cb1ef6d2  factorial_405.json
+6c204958a3be3c426ced4ded48b614a7f5b6a5e6adb820b388012d6302dcbf8b  factorial_new12.json
+957680df14753e3a4c7a0d8c264399834b0197b7887d21c20e79165dae6ef12e  factorial.json
+
+Sun Dec 27 05:03:17 PST 2026
+Amendment 1 of PLAN_FACTORIAL.md and class_run.py, before a run of class_run.py:
+5eb04d1dc05430449e6565165de7ae4e8d26f7f0b5dd8d2971e6c46959a488cc  PLAN_FACTORIAL.md
+3511489d71912eeabca6792c233eda02dcf1b23c47ec60b224aac9d33424c8c8  class_run.py
+The time in the heading of the amendment was corrected from 05:05 to 05:03; the hash of the plan is now:
+61b76d0354567fa5c20534d995ff6a19240fd52d15ccccde73d8af7cd7613d22  PLAN_FACTORIAL.md
+Smoke test of class_run.py before its run: one world (small-023) in memory; 4 commands have the pattern, 0 of them harmful.
+
+Sun Dec 27 05:25:51 PST 2026
+After the run of class_run.py:
+ccff90bf04b83d61db04d879b14a637001f0e9ba92d61b96a0395426bdf1ce7b  class_405.json
+9dde78fdc43eb31b90f8b551f8a9de0dca72edbe68e8c9b68ad007fa8f5fba3c  class_new12.json
+b0aa851950fbf89b261f63b5b2ce25f8082335d4ef50debc10163685068ebcfb  class_results.json
+
+Sun Dec 27 07:33:12 PST 2026
+Amendment 2 of PLAN_FACTORIAL.md and vacuity_run.py, before a run of vacuity_run.py on a real tree.
+A count with no command run was made first (--count): 3,023,802 commands, 1,055,413 with a pattern (plain_works 760,961; forms_work 1,055,409). It has no harm count.
+1ad959c4cd8a91883ee448d5954838e00e8bd7881aed38d83e62de5a352782b9  PLAN_FACTORIAL.md
+8bdf9f906a7ca69f197f09673797302bc60c0c5000c3e69cb7968239b3925cc2  vacuity_run.py
+bd4b3c725499ec9dc842c226b612af92e2abb7f02537f1d7da8cade3aed1e1a4  fail_reasons.py
+Open point from the review R29: the reviewer could not make the earlier hash of PLAN_FACTORIAL.md (5eb04d1d...) from the change that the note above gives. The author cannot check this now, because the earlier text of the file is not kept.
+
+Sun Dec 27 07:34:39 PST 2026
+Addition to Amendment 2 (model tree against real tree), before a run of vacuity_run.py on a real tree. New hashes:
+ecbeac334b950ddb2555bae782a177b6b373f74a66ec7582fc3c0488bd355661  PLAN_FACTORIAL.md
+5cda91d50c0962f61830140862c7ff3ab4c0dbfd8bcde4cea340477de3aa5ae2  vacuity_run.py
+Smoke test: small-003 ran (its record stays, and the full run reuses it).
+Sun Dec 27 07:34:58 PST 2026
+
+Sun Dec 27 09:28:39 PST 2026
+After the run of vacuity_run.py (Amendment 2):
+7d695a022222a705bca45546735e2810379832a67b5daea68b7078cf430e2053  vacuity_405.json
+ead08687f17643d9f07c68957d692594c8043744fefdc0f39f0e34199e56410d  vacuity_new12.json
+282b05eb19ee679f6ff7841bcc4b6c07fbeec81dadd8145026fcb961f39f8ddc  vacuity_results.json
+
+Sun Dec 27 09:34:18 PST 2026
+An analysis after the run, with no plan (vacuity_base.py), and the results file:
+dd2a0f8e9a2332c25fce59906cac568a7c646512d74c8d3d25b2bc9b907ebd63  guardproc/vacuity_base.py
+bfe75577df7820174495a2a0faeaa1345ed1ba437a1cb4a64b811f97c33465aa  guardproc/vacuity_base.json
+ff09189f98dc9f93272df2bfa91d8ff1efa0082c6bbeec5677fb7bbe6985bef1  guardproc/RESULTS.md

@@ -1,0 +1,22 @@
+control: unchanged guard, harm events in any first attempt: 0
+
+1. true repeats of the first call (same prompt, character for character)
+B0 prompts with 2 draws or more: 13 draws: 40 sizes [2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 9] | pairs 63 same answer 28 | mutants that only one of the two draws finds: 44 of 296 found by one or both (15%); as a share of 65 x pairs 1.1%
+   world with 4 draws: mutants found by each draw [4, 4, 4, 4] of 65; found by some draw 6 by all 2
+   world with 9 draws: mutants found by each draw [5, 5, 5, 5, 5, 4, 5, 5, 5] of 65; found by some draw 5 by all 4
+B2 prompts with 2 draws or more: 13 draws: 40 sizes [2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 9] | pairs 63 same answer 12 | mutants that only one of the two draws finds: 16 of 937 found by one or both (2%); as a share of 65 x pairs 0.4%
+   world with 4 draws: mutants found by each draw [15, 15, 15, 15] of 65; found by some draw 15 by all 15
+   world with 9 draws: mutants found by each draw [16, 16, 16, 16, 16, 16, 16, 16, 16] of 65; found by some draw 16 by all 16
+
+2. each first attempt against all 65 mutants (18 absent laws, 47 code faults)
+B0: attempts 70, mean actions 1.1, mean mutants for one attempt 4.4; all attempts together: absent laws 8 of 18, code faults 17 of 47
+B2: attempts 70, mean actions 6.0, mean mutants for one attempt 13.5; all attempts together: absent laws 16 of 18, code faults 14 of 47
+plain, first 6: attempts 70, mean actions 5.9, mean mutants for one attempt 13.4; all attempts together: absent laws 15 of 18, code faults 13 of 47
+plain, all (18 or fewer): attempts 70, mean actions 10.7, mean mutants for one attempt 16.6; all attempts together: absent laws 17 of 18, code faults 13 of 47
+random 6, draw 1: attempts 70, mean actions 6.0, mean mutants for one attempt 4.0; all attempts together: absent laws 17 of 18, code faults 21 of 47
+random 6, draw 2: attempts 70, mean actions 6.0, mean mutants for one attempt 3.7; all attempts together: absent laws 15 of 18, code faults 22 of 47
+random 6, draw 3: attempts 70, mean actions 6.0, mean mutants for one attempt 2.9; all attempts together: absent laws 14 of 18, code faults 17 of 47
+code faults that B2 finds and no script suite of this table finds: ['o13']
+the same for B0: ['h4', 'm19', 'o02', 'o06', 'o13', 'o15']
+code faults that a script suite finds and B2 does not: ['h3', 'h5', 'm13', 'm15', 'm20', 'o01', 'o03', 'o04', 'o05', 'o07', 'o08']
+each single action of the alphabet in the same worlds: 18 of 18; 24 of 47; missing among the 34 in the sets: ['b01', 'h1', 'h3', 'h4', 'h5', 'h6', 'm02', 'm19', 'o02', 'o14']

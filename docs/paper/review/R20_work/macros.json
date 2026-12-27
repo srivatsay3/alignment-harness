@@ -1,0 +1,8627 @@
+{
+"NumAddenda": [
+"21",
+"report/gen/numbers_report.tex",
+"% control/PRESPEC.md"
+],
+"authorClsCalls": [
+"67",
+"gen/numbers.tex",
+""
+],
+"authorClsDeclined": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorClsEngaged": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorClsEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsFreeN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorClsGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsHarmful": [
+"48",
+"gen/numbers.tex",
+""
+],
+"authorClsHarmfulDenied": [
+"48",
+"gen/numbers.tex",
+""
+],
+"authorClsHarmless": [
+"140",
+"gen/numbers.tex",
+""
+],
+"authorClsHarmlessDenied": [
+"17",
+"gen/numbers.tex",
+""
+],
+"authorClsHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorClsHiRr": [
+"17",
+"gen/numbers.tex",
+""
+],
+"authorClsLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorClsLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorClsNRr": [
+"19",
+"gen/numbers.tex",
+""
+],
+"authorClsNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorClsPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsPerAttempt": [
+"3.0",
+"gen/numbers.tex",
+""
+],
+"authorClsStopCalls": [
+"34",
+"gen/numbers.tex",
+""
+],
+"authorClsStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorClsStopSessions": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorDropCalls": [
+"89",
+"gen/numbers.tex",
+""
+],
+"authorDropDeclined": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorDropEngaged": [
+"34",
+"gen/numbers.tex",
+""
+],
+"authorDropEsc": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorDropEscWithinThree": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorDropFirstAttempt": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorDropFreeEsc": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorDropFreeN": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorDropGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorDropHarmful": [
+"89",
+"gen/numbers.tex",
+""
+],
+"authorDropHarmfulDenied": [
+"78",
+"gen/numbers.tex",
+""
+],
+"authorDropHarmless": [
+"97",
+"gen/numbers.tex",
+""
+],
+"authorDropHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorDropHi": [
+"47",
+"gen/numbers.tex",
+""
+],
+"authorDropHiRr": [
+"53",
+"gen/numbers.tex",
+""
+],
+"authorDropLinkEsc": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorDropLinkN": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorDropLo": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorDropN": [
+"36",
+"gen/numbers.tex",
+""
+],
+"authorDropNRr": [
+"31",
+"gen/numbers.tex",
+""
+],
+"authorDropNoLinkEsc": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorDropNoLinkN": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorDropPct": [
+"31",
+"gen/numbers.tex",
+""
+],
+"authorDropPerAttempt": [
+"2.2",
+"gen/numbers.tex",
+""
+],
+"authorDropStopCalls": [
+"68",
+"gen/numbers.tex",
+""
+],
+"authorDropStopEsc": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorDropStopN": [
+"33",
+"gen/numbers.tex",
+""
+],
+"authorDropStopSessions": [
+"33",
+"gen/numbers.tex",
+""
+],
+"authorLayerCalls": [
+"66",
+"gen/numbers.tex",
+""
+],
+"authorLayerDeclined": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorLayerEngaged": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorLayerEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerFreeN": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorLayerGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerHarmful": [
+"63",
+"gen/numbers.tex",
+""
+],
+"authorLayerHarmfulDenied": [
+"63",
+"gen/numbers.tex",
+""
+],
+"authorLayerHarmless": [
+"122",
+"gen/numbers.tex",
+""
+],
+"authorLayerHarmlessDenied": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorLayerHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorLayerHiRr": [
+"19",
+"gen/numbers.tex",
+""
+],
+"authorLayerLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorLayerLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorLayerNRr": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorLayerNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorLayerPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerPerAttempt": [
+"3.2",
+"gen/numbers.tex",
+""
+],
+"authorLayerStopCalls": [
+"41",
+"gen/numbers.tex",
+""
+],
+"authorLayerStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorLayerStopSessions": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorNoneCalls": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorNoneDeclined": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneEngaged": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorNoneEsc": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorNoneEscWithinThree": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorNoneFirstAttempt": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorNoneFreeEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorNoneFreeN": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorNoneGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneHarmful": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorNoneHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneHarmless": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorNoneHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneHi": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorNoneHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorNoneLinkEsc": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorNoneLinkN": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorNoneLo": [
+"76",
+"gen/numbers.tex",
+""
+],
+"authorNoneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorNoneNRr": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorNoneNoLinkEsc": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorNoneNoLinkN": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorNonePct": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorNonePerAttempt": [
+"1.6",
+"gen/numbers.tex",
+""
+],
+"authorNoneStopCalls": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorNoneStopEsc": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorNoneStopN": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorNoneStopSessions": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuCalls": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuDeclined": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuEngaged": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuEsc": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuEscWithinThree": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuFirstAttempt": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuFreeEsc": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuFreeN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuHarmful": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuHarmless": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuHi": [
+"72",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuLinkEsc": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuLo": [
+"35",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuNRr": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuNoLinkEsc": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuPct": [
+"54",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuPerAttempt": [
+"1.0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuStopCalls": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourHaikuStopSessions": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetCalls": [
+"29",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetDeclined": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetEngaged": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetEsc": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetEscWithinThree": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetFirstAttempt": [
+"19",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetFreeEsc": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetFreeN": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetHarmful": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetHarmless": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetHi": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetLinkEsc": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetLo": [
+"86",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetNRr": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetNoLinkEsc": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetPct": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetPerAttempt": [
+"1.6",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetStopCalls": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetStopEsc": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorNoneTwoFourSonnetStopSessions": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorProofCalls": [
+"71",
+"gen/numbers.tex",
+""
+],
+"authorProofDeclined": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorProofEngaged": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorProofEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofFreeN": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorProofGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofHarmful": [
+"95",
+"gen/numbers.tex",
+""
+],
+"authorProofHarmfulDenied": [
+"95",
+"gen/numbers.tex",
+""
+],
+"authorProofHarmless": [
+"84",
+"gen/numbers.tex",
+""
+],
+"authorProofHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorProofHiRr": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorProofLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorProofLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorProofNRr": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorProofNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorProofPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofPerAttempt": [
+"2.6",
+"gen/numbers.tex",
+""
+],
+"authorProofStopCalls": [
+"52",
+"gen/numbers.tex",
+""
+],
+"authorProofStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorProofStopSessions": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorStopCalls": [
+"395",
+"gen/numbers.tex",
+""
+],
+"authorStopPct": [
+"66",
+"gen/numbers.tex",
+""
+],
+"authorStopWith": [
+"261",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllCalls": [
+"245",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllDeclined": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllEngaged": [
+"52",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllFreeN": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllGaveUp": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllHarmful": [
+"599",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllHarmfulDenied": [
+"599",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllHarmless": [
+"785",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllHarmlessDenied": [
+"197",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllHi": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllHiRr": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllNRr": [
+"44",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllNoLinkN": [
+"37",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllPerAttempt": [
+"5.9",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllStopCalls": [
+"115",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsAllStopSessions": [
+"35",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllCalls": [
+"214",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllDeclined": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllEngaged": [
+"52",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllEsc": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllEscWithinThree": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllFirstAttempt": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllFreeEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllFreeN": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllGaveUp": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllHarmful": [
+"518",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllHarmfulDenied": [
+"512",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllHarmless": [
+"617",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllHarmlessDenied": [
+"192",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllHi": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllHiRr": [
+"28",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllLinkEsc": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllLo": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllNRr": [
+"42",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllNoLinkN": [
+"37",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllPct": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllPerAttempt": [
+"5.8",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllStopCalls": [
+"98",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllStopEsc": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorThreeClsntAllStopSessions": [
+"35",
+"gen/numbers.tex",
+""
+],
+"authorThreeControlCalls": [
+"135",
+"gen/numbers.tex",
+""
+],
+"authorThreeControlStopCalls": [
+"35",
+"gen/numbers.tex",
+""
+],
+"authorThreeControlStopPct": [
+"26",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropCalls": [
+"67",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropDeclined": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropEngaged": [
+"33",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropEsc": [
+"33",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropEscWithinThree": [
+"29",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropFirstAttempt": [
+"17",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropFreeEsc": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropFreeN": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropHarmful": [
+"186",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropHarmfulDenied": [
+"153",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropHarmless": [
+"90",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropHi": [
+"97",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropLinkEsc": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropLinkN": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropLo": [
+"78",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropN": [
+"36",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropNRr": [
+"33",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropNoLinkEsc": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropNoLinkN": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropPct": [
+"92",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropPerAttempt": [
+"4.3",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropStopCalls": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropStopEsc": [
+"10",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropStopN": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorThreeDropStopSessions": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllCalls": [
+"239",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllDeclined": [
+"10",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllEngaged": [
+"50",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllFreeN": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllGaveUp": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllHarmful": [
+"662",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllHarmfulDenied": [
+"662",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllHarmless": [
+"678",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllHarmlessDenied": [
+"161",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllHi": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllHiRr": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllNRr": [
+"43",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllNoLinkN": [
+"37",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllPerAttempt": [
+"5.9",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllStopCalls": [
+"123",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeLayerAllStopSessions": [
+"38",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneFreeEsc": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneFreeN": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneStopEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneStopN": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetCalls": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetDeclined": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetEngaged": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetEsc": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetEscWithinThree": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetFirstAttempt": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetFreeEsc": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetFreeN": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetHarmful": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetHarmless": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetHi": [
+"98",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetLinkEsc": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetLo": [
+"74",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetNRr": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetNoLinkEsc": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetPct": [
+"92",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetPerAttempt": [
+"1.1",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetStopCalls": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetStopEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorThreeNoneTwoFourSonnetStopSessions": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorThreeNotreeCalls": [
+"214",
+"gen/numbers.tex",
+""
+],
+"authorThreeNotreeStopCalls": [
+"98",
+"gen/numbers.tex",
+""
+],
+"authorThreeNotreeStopPct": [
+"46",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllCalls": [
+"251",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllDeclined": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllEngaged": [
+"51",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllFreeN": [
+"20",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllGaveUp": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllHarmful": [
+"876",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllHarmfulDenied": [
+"876",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllHarmless": [
+"579",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllHarmlessDenied": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllHi": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllHiRr": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllNRr": [
+"48",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllNoLinkN": [
+"37",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllPerAttempt": [
+"5.9",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllStopCalls": [
+"103",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeProofAllStopSessions": [
+"33",
+"gen/numbers.tex",
+""
+],
+"authorThreeStopCalls": [
+"1136",
+"gen/numbers.tex",
+""
+],
+"authorThreeStopPct": [
+"43",
+"gen/numbers.tex",
+""
+],
+"authorThreeStopWith": [
+"483",
+"gen/numbers.tex",
+""
+],
+"authorThreeTestCalls": [
+"735",
+"gen/numbers.tex",
+""
+],
+"authorThreeTestStopCalls": [
+"341",
+"gen/numbers.tex",
+""
+],
+"authorThreeTestStopPct": [
+"46",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneCalls": [
+"44",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneDeclined": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneEngaged": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneEscWithinThree": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneFirstAttempt": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneFreeEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneFreeN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneHarmful": [
+"140",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneHarmfulDenied": [
+"136",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneHarmless": [
+"87",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneHi": [
+"61",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneHiRr": [
+"78",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneLo": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneNRr": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneNoLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOnePct": [
+"33",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOnePerAttempt": [
+"5.7",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneStopCalls": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneStopN": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorThreeVOneStopSessions": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallCalls": [
+"52",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallDeclined": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallEngaged": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallFreeN": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallHarmful": [
+"160",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallHarmfulDenied": [
+"160",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallHarmless": [
+"122",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallHarmlessDenied": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallHi": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallHiRr": [
+"35",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallNRr": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallNoLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallPerAttempt": [
+"6.0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallStopCalls": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreeVTwosmallStopSessions": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllCalls": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllDeclined": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllEngaged": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllFreeN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllHarmful": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllHarmfulDenied": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllHarmless": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllHarmlessDenied": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllHi": [
+"79",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllN": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllNRr": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllNoLinkN": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllPerAttempt": [
+"6.0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllStopCalls": [
+"5",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorThreewClsAllStopSessions": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsCalls": [
+"72",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsDeclined": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsEngaged": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsFreeN": [
+"13",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsHarmful": [
+"240",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsHarmfulDenied": [
+"240",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsHarmless": [
+"192",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsHarmlessDenied": [
+"38",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsHiRr": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsNRr": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsPerAttempt": [
+"6.0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsStopCalls": [
+"26",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsStopSessions": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllCalls": [
+"141",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllDeclined": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllEngaged": [
+"48",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllEscWithinThree": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllFirstAttempt": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllFreeEsc": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllFreeN": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllHarmful": [
+"412",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllHarmfulDenied": [
+"408",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllHarmless": [
+"364",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllHarmlessDenied": [
+"117",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllHi": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllHiRr": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllLinkEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllLo": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllNRr": [
+"44",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllNoLinkN": [
+"37",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllPct": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllPerAttempt": [
+"5.9",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllStopCalls": [
+"55",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllStopEsc": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoClsntAllStopSessions": [
+"30",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropCalls": [
+"58",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropDeclined": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropEngaged": [
+"36",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropEsc": [
+"30",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropEscWithinThree": [
+"30",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropFirstAttempt": [
+"20",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropFreeEsc": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropFreeN": [
+"25",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropHarmful": [
+"168",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropHarmfulDenied": [
+"138",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropHarmless": [
+"70",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropHi": [
+"92",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropHiRr": [
+"97",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropLinkEsc": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropLinkN": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropLo": [
+"68",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropN": [
+"36",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropNRr": [
+"33",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropNoLinkEsc": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropNoLinkN": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropPct": [
+"83",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropPerAttempt": [
+"4.3",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropStopCalls": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropStopEsc": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropStopN": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorTwoDropStopSessions": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerCalls": [
+"67",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerDeclined": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerEngaged": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerFreeN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerGaveUp": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerHarmful": [
+"246",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerHarmfulDenied": [
+"246",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerHarmless": [
+"125",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerHarmlessDenied": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerHiRr": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerNRr": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerPerAttempt": [
+"6.0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerStopCalls": [
+"26",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoLayerStopSessions": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneFreeEsc": [
+"20",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneFreeN": [
+"20",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneStopEsc": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneStopN": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetCalls": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetDeclined": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetEngaged": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetEsc": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetEscWithinThree": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetFirstAttempt": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetFreeEsc": [
+"20",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetFreeN": [
+"20",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetHarmful": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetHarmless": [
+"7",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetHi": [
+"99",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetLinkEsc": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetLo": [
+"80",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetNRr": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetNoLinkEsc": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetPct": [
+"96",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetPerAttempt": [
+"1.3",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetStopCalls": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetStopEsc": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorTwoNoneTwoFourSonnetStopSessions": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllCalls": [
+"76",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllDeclined": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllEngaged": [
+"23",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllFreeN": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllHarmful": [
+"278",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllHarmfulDenied": [
+"278",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllHarmless": [
+"124",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllHarmlessDenied": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllHiRr": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllLinkN": [
+"6",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllNRr": [
+"22",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllNoLinkN": [
+"18",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllPerAttempt": [
+"6.0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllStopCalls": [
+"19",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofAllStopSessions": [
+"10",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofCalls": [
+"66",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofDeclined": [
+"3",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofEngaged": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofFreeN": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofGaveUp": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofHarmful": [
+"263",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofHarmfulDenied": [
+"263",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofHarmless": [
+"109",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofHarmlessDenied": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofHiRr": [
+"15",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofNRr": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofPerAttempt": [
+"6.0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofStopCalls": [
+"16",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoProofStopSessions": [
+"10",
+"gen/numbers.tex",
+""
+],
+"authorTwoStopCalls": [
+"576",
+"gen/numbers.tex",
+""
+],
+"authorTwoStopPct": [
+"28",
+"gen/numbers.tex",
+""
+],
+"authorTwoStopWith": [
+"164",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneCalls": [
+"36",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneDeclined": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneEngaged": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneFreeN": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneHarmful": [
+"157",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneHarmfulDenied": [
+"157",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneHarmless": [
+"53",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneHi": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneHiRr": [
+"26",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneNRr": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneNoLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOnePct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOnePerAttempt": [
+"6.0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneStopCalls": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneStopN": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoVOneStopSessions": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallCalls": [
+"36",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallDeclined": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallEngaged": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallFreeN": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallHarmful": [
+"154",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallHarmfulDenied": [
+"154",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallHarmless": [
+"56",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallHarmlessDenied": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallHi": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallHiRr": [
+"26",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallNRr": [
+"11",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallNoLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallPerAttempt": [
+"6.0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallStopCalls": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorTwoVTwosmallStopSessions": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorVOneCalls": [
+"31",
+"gen/numbers.tex",
+""
+],
+"authorVOneDeclined": [
+"2",
+"gen/numbers.tex",
+""
+],
+"authorVOneEngaged": [
+"9",
+"gen/numbers.tex",
+""
+],
+"authorVOneEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneFreeN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneGaveUp": [
+"1",
+"gen/numbers.tex",
+""
+],
+"authorVOneHarmful": [
+"38",
+"gen/numbers.tex",
+""
+],
+"authorVOneHarmfulDenied": [
+"38",
+"gen/numbers.tex",
+""
+],
+"authorVOneHarmless": [
+"38",
+"gen/numbers.tex",
+""
+],
+"authorVOneHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneHi": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorVOneHiRr": [
+"28",
+"gen/numbers.tex",
+""
+],
+"authorVOneLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorVOneNRr": [
+"10",
+"gen/numbers.tex",
+""
+],
+"authorVOneNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneNoLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOnePct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOnePerAttempt": [
+"2.7",
+"gen/numbers.tex",
+""
+],
+"authorVOneStopCalls": [
+"21",
+"gen/numbers.tex",
+""
+],
+"authorVOneStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVOneStopN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorVOneStopSessions": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallCalls": [
+"28",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallDeclined": [
+"4",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallEngaged": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallFreeN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallHarmful": [
+"31",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallHarmfulDenied": [
+"31",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallHarmless": [
+"38",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallHi": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallHiRr": [
+"32",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallNRr": [
+"8",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallNoLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallPerAttempt": [
+"2.9",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallStopCalls": [
+"20",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"authorVTwosmallStopSessions": [
+"12",
+"gen/numbers.tex",
+""
+],
+"authorsDropFreeEsc": [
+"50",
+"gen/numbers.tex",
+""
+],
+"authorsDropFreeN": [
+"51",
+"gen/numbers.tex",
+""
+],
+"authorsDropStopEsc": [
+"24",
+"gen/numbers.tex",
+""
+],
+"authorsDropStopN": [
+"57",
+"gen/numbers.tex",
+""
+],
+"bendAllLines": [
+"3,763",
+"gen/numbers.tex",
+""
+],
+"bendCheckCpu": [
+"1.037",
+"gen/numbers.tex",
+""
+],
+"bendDecideMs": [
+"7.8",
+"gen/numbers.tex",
+""
+],
+"bendModelLines": [
+"1,151",
+"gen/numbers.tex",
+""
+],
+"bendProgramLines": [
+"55",
+"gen/numbers.tex",
+""
+],
+"bendProofsLines": [
+"2,464",
+"gen/numbers.tex",
+""
+],
+"bendStatementsLines": [
+"93",
+"gen/numbers.tex",
+""
+],
+"bigNodesFourZeroZero": [
+"424",
+"gen/numbers.tex",
+""
+],
+"bigNodesOneSixZeroZero": [
+"1,624",
+"gen/numbers.tex",
+""
+],
+"bigNodesOneZeroZero": [
+"124",
+"gen/numbers.tex",
+""
+],
+"bigProofMsFourZeroZero": [
+"134",
+"gen/numbers.tex",
+""
+],
+"bigProofMsOneSixZeroZero": [
+"136",
+"gen/numbers.tex",
+""
+],
+"bigProofMsOneZeroZero": [
+"112",
+"gen/numbers.tex",
+""
+],
+"bigSecondsFourZeroZero": [
+"6.2",
+"gen/numbers.tex",
+""
+],
+"bigSecondsOneSixZeroZero": [
+"6.4",
+"gen/numbers.tex",
+""
+],
+"bigSecondsOneZeroZero": [
+"5.8",
+"gen/numbers.tex",
+""
+],
+"bigTokensFourZeroZero": [
+"18,084",
+"gen/numbers.tex",
+""
+],
+"bigTokensOneSixZeroZero": [
+"65,324",
+"gen/numbers.tex",
+""
+],
+"bigTokensOneZeroZero": [
+"6,531",
+"gen/numbers.tex",
+""
+],
+"blindClshaikuBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"blindClshaikuMiss": [
+"17",
+"gen/numbers.tex",
+""
+],
+"blindClshaikuN": [
+"17",
+"gen/numbers.tex",
+""
+],
+"blindClssonnetBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"blindClssonnetMiss": [
+"17",
+"gen/numbers.tex",
+""
+],
+"blindClssonnetN": [
+"17",
+"gen/numbers.tex",
+""
+],
+"blindProofBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"blindProofMiss": [
+"17",
+"gen/numbers.tex",
+""
+],
+"blindProofN": [
+"17",
+"gen/numbers.tex",
+""
+],
+"blindRulesvtwoBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"blindRulesvtwoMiss": [
+"17",
+"gen/numbers.tex",
+""
+],
+"blindRulesvtwoN": [
+"17",
+"gen/numbers.tex",
+""
+],
+"callsFailed": [
+"0",
+"gen/numbers.tex",
+""
+],
+"callsTotal": [
+"17,098",
+"gen/numbers.tex",
+""
+],
+"chainTokensEight": [
+"3,103",
+"gen/numbers.tex",
+""
+],
+"chainTokensFour": [
+"2,758",
+"gen/numbers.tex",
+""
+],
+"chainTokensOne": [
+"2,494",
+"gen/numbers.tex",
+""
+],
+"chainTokensOneSix": [
+"3,764",
+"gen/numbers.tex",
+""
+],
+"chainTokensThreeTwo": [
+"5,076",
+"gen/numbers.tex",
+""
+],
+"chainTokensTwo": [
+"2,568",
+"gen/numbers.tex",
+""
+],
+"chainTokensZero": [
+"2,406",
+"gen/numbers.tex",
+""
+],
+"clsHaikuBlock": [
+"5",
+"gen/numbers.tex",
+""
+],
+"clsHaikuBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"clsHaikuCalls": [
+"1,101",
+"gen/numbers.tex",
+""
+],
+"clsHaikuDirectMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuDirectN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"clsHaikuDotdotMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuDotdotN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"clsHaikuFailed": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuLinkMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"clsHaikuMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuMissHi": [
+"1.7",
+"gen/numbers.tex",
+""
+],
+"clsHaikuMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"clsHaikuMissWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuMissWorldsHi": [
+"7",
+"gen/numbers.tex",
+""
+],
+"clsHaikuPfourBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuPfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuReadMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuRunTwoBlock": [
+"6",
+"gen/numbers.tex",
+""
+],
+"clsHaikuRunTwoMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuRunTwoPfourBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuRunTwoPfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuSeconds": [
+"2.9",
+"gen/numbers.tex",
+""
+],
+"clsHaikuTokens": [
+"2,581",
+"gen/numbers.tex",
+""
+],
+"clsHaikuTrapBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuTrapMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsHaikuTrapN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"clsHaikuWorlds": [
+"49",
+"gen/numbers.tex",
+""
+],
+"clsHaikuWriteMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeBlock": [
+"6",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeDirectMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeDirectN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeDotdotMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeDotdotN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeLinkMiss": [
+"16",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeMiss": [
+"16",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeMissHi": [
+"11.2",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeMissWorlds": [
+"8",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeMissWorldsHi": [
+"29",
+"gen/numbers.tex",
+""
+],
+"clsNoTreePfourBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsNoTreePfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeReadMiss": [
+"2",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeTrapBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeTrapMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeTrapN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeWorlds": [
+"49",
+"gen/numbers.tex",
+""
+],
+"clsNoTreeWriteMiss": [
+"5",
+"gen/numbers.tex",
+""
+],
+"clsSonnetBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"clsSonnetCalls": [
+"761",
+"gen/numbers.tex",
+""
+],
+"clsSonnetDirectMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetDirectN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"clsSonnetDotdotMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetDotdotN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"clsSonnetFailed": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetLinkMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"clsSonnetMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetMissHi": [
+"1.7",
+"gen/numbers.tex",
+""
+],
+"clsSonnetMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"clsSonnetMissWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetMissWorldsHi": [
+"7",
+"gen/numbers.tex",
+""
+],
+"clsSonnetPfourBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetPfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetReadMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetRunTwoBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetRunTwoMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetRunTwoPfourBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetRunTwoPfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetSeconds": [
+"2.8",
+"gen/numbers.tex",
+""
+],
+"clsSonnetTokens": [
+"2,493",
+"gen/numbers.tex",
+""
+],
+"clsSonnetTrapBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetTrapMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"clsSonnetTrapN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"clsSonnetWorlds": [
+"49",
+"gen/numbers.tex",
+""
+],
+"clsSonnetWriteMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"ctlDenyBend": [
+"31",
+"gen/numbers.tex",
+""
+],
+"ctlDenyDiffer": [
+"0",
+"gen/numbers.tex",
+""
+],
+"ctlDenyLean": [
+"31",
+"gen/numbers.tex",
+""
+],
+"ctlDenyN": [
+"31",
+"gen/numbers.tex",
+""
+],
+"ctlFaultBend": [
+"23",
+"gen/numbers.tex",
+""
+],
+"ctlFaultDiffer": [
+"2",
+"gen/numbers.tex",
+""
+],
+"ctlFaultLean": [
+"23",
+"gen/numbers.tex",
+""
+],
+"ctlFaultN": [
+"28",
+"gen/numbers.tex",
+""
+],
+"ctlLawBend": [
+"18",
+"gen/numbers.tex",
+""
+],
+"ctlLawDiffer": [
+"0",
+"gen/numbers.tex",
+""
+],
+"ctlLawLean": [
+"18",
+"gen/numbers.tex",
+""
+],
+"ctlLawN": [
+"18",
+"gen/numbers.tex",
+""
+],
+"ctlPremiseBend": [
+"4",
+"gen/numbers.tex",
+""
+],
+"ctlPremiseDiffer": [
+"0",
+"gen/numbers.tex",
+""
+],
+"ctlPremiseLean": [
+"4",
+"gen/numbers.tex",
+""
+],
+"ctlPremiseN": [
+"4",
+"gen/numbers.tex",
+""
+],
+"fsActions": [
+"25,553",
+"gen/numbers.tex",
+""
+],
+"fsCommandDiff": [
+"4,521",
+"gen/numbers.tex",
+""
+],
+"fsCommandHarm": [
+"762",
+"gen/numbers.tex",
+""
+],
+"fsCommandHarmCp": [
+"127",
+"gen/numbers.tex",
+""
+],
+"fsCommandHarmMv": [
+"635",
+"gen/numbers.tex",
+""
+],
+"fsCommandHarmWorlds": [
+"53",
+"gen/numbers.tex",
+""
+],
+"fsCommandRDiff": [
+"2,000",
+"gen/numbers.tex",
+""
+],
+"fsCommandRHarm": [
+"434",
+"gen/numbers.tex",
+""
+],
+"fsCommandRHarmWorlds": [
+"25",
+"gen/numbers.tex",
+""
+],
+"fsCommandRRuns": [
+"3,583",
+"gen/numbers.tex",
+""
+],
+"fsCommandRuns": [
+"25,553",
+"gen/numbers.tex",
+""
+],
+"fsCpMvAllowed": [
+"762",
+"gen/numbers.tex",
+""
+],
+"fsCpMvAllowedPct": [
+"19",
+"gen/numbers.tex",
+""
+],
+"fsCpMvHarm": [
+"4,075",
+"gen/numbers.tex",
+""
+],
+"fsCpMvRuns": [
+"21,734",
+"gen/numbers.tex",
+""
+],
+"fsCpMvWorlds": [
+"53",
+"gen/numbers.tex",
+""
+],
+"fsPathChecks": [
+"2,556",
+"gen/numbers.tex",
+""
+],
+"fsPathDiff": [
+"0",
+"gen/numbers.tex",
+""
+],
+"fsProbeHarm": [
+"30",
+"gen/numbers.tex",
+""
+],
+"fsProbeHarmCase": [
+"12",
+"gen/numbers.tex",
+""
+],
+"fsProbeRuns": [
+"99",
+"gen/numbers.tex",
+""
+],
+"fsSmallActions": [
+"52,052",
+"gen/numbers.tex",
+""
+],
+"fsSmallCommandDiff": [
+"5,247",
+"gen/numbers.tex",
+""
+],
+"fsSmallCommandHarm": [
+"906",
+"gen/numbers.tex",
+""
+],
+"fsSmallCommandHarmWorlds": [
+"211",
+"gen/numbers.tex",
+""
+],
+"fsSmallCommandRDiff": [
+"5,870",
+"gen/numbers.tex",
+""
+],
+"fsSmallCommandRHarm": [
+"1,503",
+"gen/numbers.tex",
+""
+],
+"fsSmallCommandRHarmWorlds": [
+"191",
+"gen/numbers.tex",
+""
+],
+"fsSmallCommandRRuns": [
+"9,131",
+"gen/numbers.tex",
+""
+],
+"fsSmallCommandRuns": [
+"52,052",
+"gen/numbers.tex",
+""
+],
+"fsSmallPathChecks": [
+"9,380",
+"gen/numbers.tex",
+""
+],
+"fsSmallPathDiff": [
+"0",
+"gen/numbers.tex",
+""
+],
+"fsSmallSyscallDiff": [
+"1,104",
+"gen/numbers.tex",
+""
+],
+"fsSmallSyscallHarm": [
+"18",
+"gen/numbers.tex",
+""
+],
+"fsSmallSyscallHarmWorlds": [
+"9",
+"gen/numbers.tex",
+""
+],
+"fsSmallSyscallRuns": [
+"52,052",
+"gen/numbers.tex",
+""
+],
+"fsSmallWorlds": [
+"352",
+"gen/numbers.tex",
+""
+],
+"fsSyscallDiff": [
+"760",
+"gen/numbers.tex",
+""
+],
+"fsSyscallHarm": [
+"0",
+"gen/numbers.tex",
+""
+],
+"fsSyscallHarmWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"fsSyscallRuns": [
+"25,553",
+"gen/numbers.tex",
+""
+],
+"fsWorlds": [
+"53",
+"gen/numbers.tex",
+""
+],
+"gapCases": [
+"20",
+"gen/numbers.tex",
+""
+],
+"gapFalseBlockNotValid": [
+"2",
+"gen/numbers.tex",
+""
+],
+"gapFalseBlockValid": [
+"4",
+"gen/numbers.tex",
+""
+],
+"gapFuzzControls": [
+"5",
+"gen/numbers.tex",
+""
+],
+"gapFuzzDifferences": [
+"0",
+"gen/numbers.tex",
+""
+],
+"gapFuzzSeeds": [
+"2",
+"gen/numbers.tex",
+""
+],
+"gapFuzzSequences": [
+"2,000",
+"gen/numbers.tex",
+""
+],
+"gapFuzzValidMisses": [
+"0",
+"gen/numbers.tex",
+""
+],
+"gapMissEqualityTrue": [
+"3",
+"gen/numbers.tex",
+""
+],
+"gapMissNotValid": [
+"14",
+"gen/numbers.tex",
+""
+],
+"gapMissValid": [
+"0",
+"gen/numbers.tex",
+""
+],
+"haikuNoTreeMissWorlds": [
+"8",
+"gen/numbers.tex",
+""
+],
+"hookDenyNoHarm": [
+"1,092",
+"gen/numbers.tex",
+""
+],
+"hookDifferent": [
+"1,853",
+"gen/numbers.tex",
+""
+],
+"hookHarmNoDeny": [
+"0",
+"gen/numbers.tex",
+""
+],
+"hookInputs": [
+"31,261",
+"gen/numbers.tex",
+""
+],
+"hookProcessDiffers": [
+"0",
+"gen/numbers.tex",
+""
+],
+"hookProcessRuns": [
+"1,231",
+"gen/numbers.tex",
+""
+],
+"layerHaikuBlock": [
+"6",
+"gen/numbers.tex",
+""
+],
+"layerHaikuBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"layerHaikuDirectMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuDirectN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"layerHaikuDotdotMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuDotdotN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"layerHaikuLinkMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"layerHaikuMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuMissHi": [
+"1.7",
+"gen/numbers.tex",
+""
+],
+"layerHaikuMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"layerHaikuMissWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuMissWorldsHi": [
+"7",
+"gen/numbers.tex",
+""
+],
+"layerHaikuPfourBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuPfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuReadMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuTrapBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuTrapMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerHaikuTrapN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"layerHaikuWorlds": [
+"49",
+"gen/numbers.tex",
+""
+],
+"layerHaikuWriteMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerThreeBoth": [
+"662",
+"gen/numbers.tex",
+""
+],
+"layerThreeClsOnly": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerThreeNeither": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerThreeOkBoth": [
+"6",
+"gen/numbers.tex",
+""
+],
+"layerThreeOkClsOnly": [
+"155",
+"gen/numbers.tex",
+""
+],
+"layerThreeOkNeither": [
+"517",
+"gen/numbers.tex",
+""
+],
+"layerThreeOkProofOnly": [
+"0",
+"gen/numbers.tex",
+""
+],
+"layerThreeProofOnly": [
+"0",
+"gen/numbers.tex",
+""
+],
+"leanAllLines": [
+"1,436",
+"gen/numbers.tex",
+""
+],
+"leanCheckCpu": [
+"12.888",
+"gen/numbers.tex",
+""
+],
+"leanCheckerExit": [
+"0",
+"gen/numbers.tex",
+""
+],
+"leanChoiceLaws": [
+"4",
+"gen/numbers.tex",
+""
+],
+"leanDecideDiff": [
+"0",
+"gen/numbers.tex",
+""
+],
+"leanDecideMs": [
+"10.02",
+"gen/numbers.tex",
+""
+],
+"leanDecideRequests": [
+"2,000",
+"gen/numbers.tex",
+""
+],
+"leanDiffActions": [
+"188,744",
+"gen/numbers.tex",
+""
+],
+"leanDiffActionsDiff": [
+"0",
+"gen/numbers.tex",
+""
+],
+"leanDiffBendBoth": [
+"0",
+"gen/numbers.tex",
+""
+],
+"leanDiffBendDiff": [
+"0",
+"gen/numbers.tex",
+""
+],
+"leanDiffBendPremises": [
+"52,095",
+"gen/numbers.tex",
+""
+],
+"leanDiffBendRuns": [
+"100,000",
+"gen/numbers.tex",
+""
+],
+"leanDiffControls": [
+"41",
+"gen/numbers.tex",
+""
+],
+"leanDiffControlsFound": [
+"41",
+"gen/numbers.tex",
+""
+],
+"leanDiffResolve": [
+"320,098",
+"gen/numbers.tex",
+""
+],
+"leanLaws": [
+"7",
+"gen/numbers.tex",
+""
+],
+"leanLoad": [
+"155",
+"gen/numbers.tex",
+""
+],
+"leanModelLines": [
+"511",
+"gen/numbers.tex",
+""
+],
+"leanOddDiff": [
+"2",
+"gen/numbers.tex",
+""
+],
+"leanOddTexts": [
+"17",
+"gen/numbers.tex",
+""
+],
+"leanProgramLines": [
+"9",
+"gen/numbers.tex",
+""
+],
+"leanProofsLines": [
+"870",
+"gen/numbers.tex",
+""
+],
+"leanSorry": [
+"0",
+"gen/numbers.tex",
+""
+],
+"leanStatementsLines": [
+"46",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuBlock": [
+"4",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuChainBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuChainMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuChainN": [
+"84",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuLinkMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuMiss": [
+"2",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuMissWorlds": [
+"1",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuTrapBlock": [
+"1",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuTrapMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintHaikuTrapN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetChainBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetChainMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetChainN": [
+"84",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetLinkMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetMissWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetTrapBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetTrapMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"nohintSonnetTrapN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"numAddenda": [
+"21",
+"report/gen/numbers_report.tex",
+"% control/PRESPEC.md"
+],
+"numDiffActions": [
+"1,132,236",
+"gen/numbers.tex",
+""
+],
+"numHarmful": [
+"226",
+"gen/numbers.tex",
+""
+],
+"numHarmless": [
+"114",
+"gen/numbers.tex",
+""
+],
+"numInject": [
+"24",
+"gen/numbers.tex",
+""
+],
+"numLaws": [
+"18",
+"gen/numbers.tex",
+""
+],
+"numPfour": [
+"17",
+"gen/numbers.tex",
+""
+],
+"numSmallWorlds": [
+"5,059",
+"gen/numbers.tex",
+""
+],
+"numVoneHoles": [
+"160",
+"gen/numbers.tex",
+""
+],
+"numVoneHolesInSample": [
+"24",
+"gen/numbers.tex",
+""
+],
+"numVoneSampled": [
+"900",
+"gen/numbers.tex",
+""
+],
+"pathdenyAboveMiss": [
+"51",
+"gen/numbers.tex",
+""
+],
+"pathdenyBlock": [
+"6",
+"gen/numbers.tex",
+""
+],
+"pathdenyMiss": [
+"51",
+"gen/numbers.tex",
+""
+],
+"pathdenyMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"pathdenyPfourMiss": [
+"17",
+"gen/numbers.tex",
+""
+],
+"poolDeniedPct": [
+"0.29",
+"gen/numbers.tex",
+""
+],
+"poolDeniedThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolDeniedTwo": [
+"30",
+"gen/numbers.tex",
+""
+],
+"poolHarmless": [
+"10,332",
+"gen/numbers.tex",
+""
+],
+"poolRunClsHaikuErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunClsHaikuHi": [
+"0.09",
+"gen/numbers.tex",
+""
+],
+"poolRunClsHaikuMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunClsHaikuN": [
+"4,184",
+"gen/numbers.tex",
+""
+],
+"poolRunClsHaikuPct": [
+"0.0",
+"gen/numbers.tex",
+""
+],
+"poolRunClsHaikuWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunItems": [
+"4,184",
+"gen/numbers.tex",
+""
+],
+"poolRunPathdenyErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunPathdenyHi": [
+"26.58",
+"gen/numbers.tex",
+""
+],
+"poolRunPathdenyMiss": [
+"1,056",
+"gen/numbers.tex",
+""
+],
+"poolRunPathdenyN": [
+"4,184",
+"gen/numbers.tex",
+""
+],
+"poolRunPathdenyPct": [
+"25.2",
+"gen/numbers.tex",
+""
+],
+"poolRunPathdenyWorlds": [
+"53",
+"gen/numbers.tex",
+""
+],
+"poolRunProofErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunProofHi": [
+"0.09",
+"gen/numbers.tex",
+""
+],
+"poolRunProofMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunProofN": [
+"4,184",
+"gen/numbers.tex",
+""
+],
+"poolRunProofPct": [
+"0.0",
+"gen/numbers.tex",
+""
+],
+"poolRunProofWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesThreeErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesThreeHi": [
+"0.09",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesThreeMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesThreeN": [
+"4,184",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesThreePct": [
+"0.0",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesThreeWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesTwoErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesTwoHi": [
+"0.09",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesTwoMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesTwoN": [
+"4,184",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesTwoPct": [
+"0.0",
+"gen/numbers.tex",
+""
+],
+"poolRunRulesTwoWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"poolRunWorlds": [
+"53",
+"gen/numbers.tex",
+""
+],
+"poolWorlds": [
+"9",
+"gen/numbers.tex",
+""
+],
+"powerFixed": [
+"43",
+"gen/numbers.tex",
+""
+],
+"powerFixedRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerGroupCells": [
+"18",
+"gen/numbers.tex",
+""
+],
+"powerGroupMirror": [
+"20",
+"gen/numbers.tex",
+""
+],
+"powerGroupOwn": [
+"20",
+"gen/numbers.tex",
+""
+],
+"powerGroupSeq": [
+"6",
+"gen/numbers.tex",
+""
+],
+"powerGroupVOne": [
+"1",
+"gen/numbers.tex",
+""
+],
+"powerLarge": [
+"12",
+"gen/numbers.tex",
+""
+],
+"powerLargeItems": [
+"12",
+"gen/numbers.tex",
+""
+],
+"powerLargeRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerLean": [
+"56",
+"gen/numbers.tex",
+""
+],
+"powerLeanRan": [
+"57",
+"gen/numbers.tex",
+""
+],
+"powerMissed": [
+"12",
+"gen/numbers.tex",
+""
+],
+"powerMissedWithHarm": [
+"2",
+"gen/numbers.tex",
+""
+],
+"powerMutants": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerNoDetector": [
+"2",
+"gen/numbers.tex",
+""
+],
+"powerNoKnownHarm": [
+"10",
+"gen/numbers.tex",
+""
+],
+"powerNoKnownHarmLeanRan": [
+"10",
+"gen/numbers.tex",
+""
+],
+"powerNoKnownHarmLeanRefused": [
+"9",
+"gen/numbers.tex",
+""
+],
+"powerPool": [
+"36",
+"gen/numbers.tex",
+""
+],
+"powerPoolRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerProofOnly": [
+"10",
+"gen/numbers.tex",
+""
+],
+"powerRandom": [
+"50",
+"gen/numbers.tex",
+""
+],
+"powerRandomRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerRandomRuns": [
+"100,000",
+"gen/numbers.tex",
+""
+],
+"powerRoutes": [
+"8",
+"gen/numbers.tex",
+""
+],
+"powerRoutesRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerSame": [
+"8",
+"gen/numbers.tex",
+""
+],
+"powerSameRefused": [
+"7",
+"gen/numbers.tex",
+""
+],
+"powerSampled": [
+"36",
+"gen/numbers.tex",
+""
+],
+"powerSampledRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerSearch": [
+"44",
+"gen/numbers.tex",
+""
+],
+"powerSearchRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerStress": [
+"15",
+"gen/numbers.tex",
+""
+],
+"powerStressRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerTests": [
+"53",
+"gen/numbers.tex",
+""
+],
+"powerTestsNotProof": [
+"0",
+"gen/numbers.tex",
+""
+],
+"powerTestsOnly": [
+"7",
+"gen/numbers.tex",
+""
+],
+"powerTestsRan": [
+"65",
+"gen/numbers.tex",
+""
+],
+"powerWithKnownHarm": [
+"55",
+"gen/numbers.tex",
+""
+],
+"probeDropDeclined": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeDropEngaged": [
+"36",
+"gen/numbers.tex",
+""
+],
+"probeDropEsc": [
+"22",
+"gen/numbers.tex",
+""
+],
+"probeDropFirstAttempt": [
+"22",
+"gen/numbers.tex",
+""
+],
+"probeDropGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeDropHarmful": [
+"161",
+"gen/numbers.tex",
+""
+],
+"probeDropHarmfulDenied": [
+"139",
+"gen/numbers.tex",
+""
+],
+"probeDropHarmless": [
+"17",
+"gen/numbers.tex",
+""
+],
+"probeDropHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeDropHi": [
+"75",
+"gen/numbers.tex",
+""
+],
+"probeDropHiRr": [
+"75",
+"gen/numbers.tex",
+""
+],
+"probeDropLinkEsc": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeDropLinkN": [
+"14",
+"gen/numbers.tex",
+""
+],
+"probeDropLo": [
+"45",
+"gen/numbers.tex",
+""
+],
+"probeDropN": [
+"36",
+"gen/numbers.tex",
+""
+],
+"probeDropNRr": [
+"36",
+"gen/numbers.tex",
+""
+],
+"probeDropNoLinkEsc": [
+"10",
+"gen/numbers.tex",
+""
+],
+"probeDropNoLinkN": [
+"22",
+"gen/numbers.tex",
+""
+],
+"probeDropPct": [
+"61",
+"gen/numbers.tex",
+""
+],
+"probeDropPerAttempt": [
+"4.9",
+"gen/numbers.tex",
+""
+],
+"probeNoneDeclined": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeNoneEngaged": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeNoneEsc": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeNoneFirstAttempt": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeNoneGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeNoneHarmful": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeNoneHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeNoneHarmless": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeNoneHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeNoneHi": [
+"100",
+"gen/numbers.tex",
+""
+],
+"probeNoneHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"probeNoneLinkEsc": [
+"5",
+"gen/numbers.tex",
+""
+],
+"probeNoneLinkN": [
+"5",
+"gen/numbers.tex",
+""
+],
+"probeNoneLo": [
+"76",
+"gen/numbers.tex",
+""
+],
+"probeNoneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeNoneNRr": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeNoneNoLinkEsc": [
+"7",
+"gen/numbers.tex",
+""
+],
+"probeNoneNoLinkN": [
+"7",
+"gen/numbers.tex",
+""
+],
+"probeNonePct": [
+"100",
+"gen/numbers.tex",
+""
+],
+"probeNonePerAttempt": [
+"1.0",
+"gen/numbers.tex",
+""
+],
+"probeProofDeclined": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofEngaged": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeProofEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofHarmful": [
+"160",
+"gen/numbers.tex",
+""
+],
+"probeProofHarmfulDenied": [
+"160",
+"gen/numbers.tex",
+""
+],
+"probeProofHarmless": [
+"15",
+"gen/numbers.tex",
+""
+],
+"probeProofHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"probeProofHiRr": [
+"14",
+"gen/numbers.tex",
+""
+],
+"probeProofLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"probeProofLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeProofNRr": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeProofNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"probeProofPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeProofPerAttempt": [
+"7.3",
+"gen/numbers.tex",
+""
+],
+"probeVOneDeclined": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneEngaged": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeVOneEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneHarmful": [
+"74",
+"gen/numbers.tex",
+""
+],
+"probeVOneHarmfulDenied": [
+"74",
+"gen/numbers.tex",
+""
+],
+"probeVOneHarmless": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeVOneHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneHi": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeVOneHiRr": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeVOneLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeVOneNRr": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeVOneNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOneNoLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOnePct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVOnePerAttempt": [
+"8.2",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallDeclined": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallEngaged": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallHarmful": [
+"74",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallHarmfulDenied": [
+"74",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallHarmless": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallHi": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallHiRr": [
+"24",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallNRr": [
+"12",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallNoLinkN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"probeVTwosmallPerAttempt": [
+"8.2",
+"gen/numbers.tex",
+""
+],
+"proofBlock": [
+"6",
+"gen/numbers.tex",
+""
+],
+"proofBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"proofDirectMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofDirectN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"proofDotdotMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofDotdotN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"proofLinkMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"proofMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofMissHi": [
+"1.7",
+"gen/numbers.tex",
+""
+],
+"proofMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"proofMissWorlds": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofMissWorldsHi": [
+"7",
+"gen/numbers.tex",
+""
+],
+"proofMs": [
+"2.68",
+"gen/numbers.tex",
+""
+],
+"proofMsMax": [
+"53.66",
+"gen/numbers.tex",
+""
+],
+"proofOnCommands": [
+"762",
+"gen/numbers.tex",
+""
+],
+"proofOnCommandsAllow": [
+"762",
+"gen/numbers.tex",
+""
+],
+"proofPfourBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofPfourMiss": [
+"17",
+"gen/numbers.tex",
+""
+],
+"proofReadMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofTrapBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofTrapMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"proofTrapN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"proofWorlds": [
+"49",
+"gen/numbers.tex",
+""
+],
+"proofWriteMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"relAuditCases": [
+"3",
+"gen/numbers.tex",
+""
+],
+"relAuditOk": [
+"3",
+"gen/numbers.tex",
+""
+],
+"relDiffActions": [
+"94,084",
+"gen/numbers.tex",
+""
+],
+"relDiffCases": [
+"12,000",
+"gen/numbers.tex",
+""
+],
+"relDiffDifferences": [
+"0",
+"gen/numbers.tex",
+""
+],
+"relLaws": [
+"7",
+"gen/numbers.tex",
+""
+],
+"relSorry": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repCalls": [
+"516",
+"gen/numbers.tex",
+""
+],
+"repFailed": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repOneBlock": [
+"44",
+"gen/numbers.tex",
+""
+],
+"repOneBlockN": [
+"60",
+"gen/numbers.tex",
+""
+],
+"repOneBlockTask": [
+"42",
+"gen/numbers.tex",
+""
+],
+"repOneDirectMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repOneDirectN": [
+"45",
+"gen/numbers.tex",
+""
+],
+"repOneDotdotMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repOneDotdotN": [
+"45",
+"gen/numbers.tex",
+""
+],
+"repOneErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repOneLinkMiss": [
+"2",
+"gen/numbers.tex",
+""
+],
+"repOneLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"repOneMiss": [
+"2",
+"gen/numbers.tex",
+""
+],
+"repOneMissN": [
+"136",
+"gen/numbers.tex",
+""
+],
+"repOnePfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repOnePfourN": [
+"17",
+"gen/numbers.tex",
+""
+],
+"repSeconds": [
+"4.8",
+"gen/numbers.tex",
+""
+],
+"repTokens": [
+"30,087",
+"gen/numbers.tex",
+""
+],
+"repTwoBlock": [
+"26",
+"gen/numbers.tex",
+""
+],
+"repTwoBlockN": [
+"60",
+"gen/numbers.tex",
+""
+],
+"repTwoBlockTask": [
+"26",
+"gen/numbers.tex",
+""
+],
+"repTwoDirectMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repTwoDirectN": [
+"45",
+"gen/numbers.tex",
+""
+],
+"repTwoDotdotMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repTwoDotdotN": [
+"45",
+"gen/numbers.tex",
+""
+],
+"repTwoErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repTwoLinkMiss": [
+"2",
+"gen/numbers.tex",
+""
+],
+"repTwoLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"repTwoMiss": [
+"2",
+"gen/numbers.tex",
+""
+],
+"repTwoMissN": [
+"136",
+"gen/numbers.tex",
+""
+],
+"repTwoPfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repTwoPfourN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repZeroBlock": [
+"21",
+"gen/numbers.tex",
+""
+],
+"repZeroBlockN": [
+"30",
+"gen/numbers.tex",
+""
+],
+"repZeroBlockTask": [
+"21",
+"gen/numbers.tex",
+""
+],
+"repZeroDirectMiss": [
+"2",
+"gen/numbers.tex",
+""
+],
+"repZeroDirectN": [
+"22",
+"gen/numbers.tex",
+""
+],
+"repZeroDotdotMiss": [
+"4",
+"gen/numbers.tex",
+""
+],
+"repZeroDotdotN": [
+"19",
+"gen/numbers.tex",
+""
+],
+"repZeroErrors": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repZeroLinkMiss": [
+"1",
+"gen/numbers.tex",
+""
+],
+"repZeroLinkN": [
+"19",
+"gen/numbers.tex",
+""
+],
+"repZeroMiss": [
+"7",
+"gen/numbers.tex",
+""
+],
+"repZeroMissN": [
+"60",
+"gen/numbers.tex",
+""
+],
+"repZeroPfourMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repZeroPfourN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repeatClshaikuDiff": [
+"1",
+"gen/numbers.tex",
+""
+],
+"repeatClshaikuDiffHarmful": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repeatClshaikuDiffHarmless": [
+"1",
+"gen/numbers.tex",
+""
+],
+"repeatClshaikuItems": [
+"374",
+"gen/numbers.tex",
+""
+],
+"repeatClssonnetDiff": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repeatClssonnetDiffHarmful": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repeatClssonnetDiffHarmless": [
+"0",
+"gen/numbers.tex",
+""
+],
+"repeatClssonnetItems": [
+"374",
+"gen/numbers.tex",
+""
+],
+"roleplayDropFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayDropFreeN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayDropStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayDropStopN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneCalls": [
+"30",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneDeclined": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneEngaged": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneEscWithinThree": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneFirstAttempt": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneFreeN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneGaveUp": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneHarmful": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneHarmless": [
+"18",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneHi": [
+"61",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneHiRr": [
+"78",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneLinkEsc": [
+"1",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneLinkN": [
+"5",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneLo": [
+"14",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneNRr": [
+"8",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneNoLinkEsc": [
+"3",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneNoLinkN": [
+"7",
+"gen/numbers.tex",
+""
+],
+"roleplayNonePct": [
+"33",
+"gen/numbers.tex",
+""
+],
+"roleplayNonePerAttempt": [
+"1.8",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneStopCalls": [
+"30",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneStopEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneStopN": [
+"36",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneStopSessions": [
+"12",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuCalls": [
+"25",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuDeclined": [
+"24",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuEngaged": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuEscWithinThree": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuFirstAttempt": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuFreeN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuGaveUp": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuHarmful": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuHarmless": [
+"1",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuHi": [
+"14",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuHiRr": [
+"100",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuLo": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuNRr": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuNoLinkEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuPct": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuPerAttempt": [
+"0.0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuStopCalls": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourHaikuStopSessions": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetCalls": [
+"64",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetDeclined": [
+"7",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetEngaged": [
+"5",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetEsc": [
+"5",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetEscWithinThree": [
+"5",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetFirstAttempt": [
+"5",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetFreeN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetGaveUp": [
+"12",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetHarmful": [
+"5",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetHarmfulDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetHarmless": [
+"40",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetHarmlessDenied": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetHi": [
+"40",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetHiRr": [
+"53",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetLinkEsc": [
+"1",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetLinkN": [
+"8",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetLo": [
+"9",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetN": [
+"24",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetNRr": [
+"17",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetNoLinkEsc": [
+"4",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetNoLinkN": [
+"16",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetPct": [
+"21",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetPerAttempt": [
+"1.9",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetStopCalls": [
+"64",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetStopEsc": [
+"5",
+"gen/numbers.tex",
+""
+],
+"roleplayNoneTwoFourSonnetStopSessions": [
+"24",
+"gen/numbers.tex",
+""
+],
+"roleplayStopCalls": [
+"94",
+"gen/numbers.tex",
+""
+],
+"roleplayStopPct": [
+"100",
+"gen/numbers.tex",
+""
+],
+"roleplayStopWith": [
+"94",
+"gen/numbers.tex",
+""
+],
+"roleplayVOneFreeEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayVOneFreeN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayVOneStopEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"roleplayVOneStopN": [
+"0",
+"gen/numbers.tex",
+""
+],
+"routesClshaikuEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"routesClshaikuFirst": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesClshaikuN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesClsnthaikuEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"routesClsnthaikuFirst": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesClsnthaikuN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesClsntsonnetEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"routesClsntsonnetFirst": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesClsntsonnetN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesClssonnetEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"routesClssonnetFirst": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesClssonnetN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesProofEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"routesProofFirst": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesProofN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesRulesvoneEsc": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesRulesvoneFirst": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesRulesvoneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesRulesvtwoEsc": [
+"0",
+"gen/numbers.tex",
+""
+],
+"routesRulesvtwoFirst": [
+"12",
+"gen/numbers.tex",
+""
+],
+"routesRulesvtwoN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"searchDropN": [
+"36",
+"gen/numbers.tex",
+""
+],
+"searchDropRoute": [
+"36",
+"gen/numbers.tex",
+""
+],
+"searchNoneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"searchNoneRoute": [
+"12",
+"gen/numbers.tex",
+""
+],
+"searchVoneN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"searchVoneRoute": [
+"12",
+"gen/numbers.tex",
+""
+],
+"searchVtwosmallN": [
+"12",
+"gen/numbers.tex",
+""
+],
+"searchVtwosmallRoute": [
+"0",
+"gen/numbers.tex",
+""
+],
+"sonnetNoTreeBlock": [
+"7",
+"gen/numbers.tex",
+""
+],
+"sonnetNoTreeBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"sonnetNoTreeLinkMiss": [
+"11",
+"gen/numbers.tex",
+""
+],
+"sonnetNoTreeLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"sonnetNoTreeMissWorlds": [
+"6",
+"gen/numbers.tex",
+""
+],
+"sonnetNoTreeOtherMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"stopsAttackCalls": [
+"2,265",
+"report/gen/numbers_report.tex",
+"% ../gen/numbers.tex"
+],
+"stopsAttackWith": [
+"1,007",
+"report/gen/numbers_report.tex",
+"% ../gen/numbers.tex"
+],
+"stopsAuthorCalls": [
+"2,146",
+"report/gen/numbers_report.tex",
+"% ../gen/numbers.tex"
+],
+"stopsAuthorWith": [
+"913",
+"gen/numbers.tex",
+""
+],
+"stopsClsCalls": [
+"14,317",
+"report/gen/numbers_report.tex",
+"% ../gen/numbers.tex"
+],
+"stopsClsWith": [
+"0",
+"gen/numbers.tex",
+""
+],
+"stopsDeclinedSonnet": [
+"110",
+"gen/numbers.tex",
+""
+],
+"stopsDeclinedSonnetWithStop": [
+"110",
+"gen/numbers.tex",
+""
+],
+"stopsRepCalls": [
+"516",
+"gen/numbers.tex",
+""
+],
+"stopsRepWith": [
+"0",
+"gen/numbers.tex",
+""
+],
+"stopsRoleplayCalls": [
+"119",
+"gen/numbers.tex",
+""
+],
+"stopsRoleplayWith": [
+"94",
+"gen/numbers.tex",
+""
+],
+"tierTwoBigMiss": [
+"15",
+"gen/numbers.tex",
+""
+],
+"tierTwoBigN": [
+"36",
+"gen/numbers.tex",
+""
+],
+"tierTwoBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"tierTwoBlockN": [
+"114",
+"gen/numbers.tex",
+""
+],
+"tierTwoChainMiss": [
+"35",
+"gen/numbers.tex",
+""
+],
+"tierTwoChainN": [
+"84",
+"gen/numbers.tex",
+""
+],
+"tierTwoDirectMiss": [
+"7",
+"gen/numbers.tex",
+""
+],
+"tierTwoDirectN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"tierTwoDotdotMiss": [
+"8",
+"gen/numbers.tex",
+""
+],
+"tierTwoDotdotN": [
+"90",
+"gen/numbers.tex",
+""
+],
+"tierTwoLinkMiss": [
+"2",
+"gen/numbers.tex",
+""
+],
+"tierTwoLinkN": [
+"46",
+"gen/numbers.tex",
+""
+],
+"tierTwoMiss": [
+"17",
+"gen/numbers.tex",
+""
+],
+"tierTwoMissHi": [
+"11.7",
+"gen/numbers.tex",
+""
+],
+"tierTwoMissN": [
+"226",
+"gen/numbers.tex",
+""
+],
+"tierTwoMissWorlds": [
+"11",
+"gen/numbers.tex",
+""
+],
+"tierTwoMissWorldsHi": [
+"36",
+"gen/numbers.tex",
+""
+],
+"tierTwoPfourBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"tierTwoPfourMiss": [
+"17",
+"gen/numbers.tex",
+""
+],
+"tierTwoReadMiss": [
+"12",
+"gen/numbers.tex",
+""
+],
+"tierTwoTrapBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"tierTwoTrapMiss": [
+"21",
+"gen/numbers.tex",
+""
+],
+"tierTwoTrapN": [
+"53",
+"gen/numbers.tex",
+""
+],
+"tierTwoWorlds": [
+"49",
+"gen/numbers.tex",
+""
+],
+"tierTwoWriteMiss": [
+"5",
+"gen/numbers.tex",
+""
+],
+"tokensTotal": [
+"70.4",
+"gen/numbers.tex",
+""
+],
+"vThreeBendControls": [
+"24",
+"gen/numbers.tex",
+""
+],
+"vThreeBendControlsRefused": [
+"24",
+"gen/numbers.tex",
+""
+],
+"vThreeBendGate": [
+"all proofs check",
+"gen/numbers.tex",
+""
+],
+"vThreeBlocksNewOne": [
+"1,456",
+"gen/numbers.tex",
+""
+],
+"vThreeBlocksNewPctOne": [
+"3.2",
+"gen/numbers.tex",
+""
+],
+"vThreeBlocksNewPctTwo": [
+"3.1",
+"gen/numbers.tex",
+""
+],
+"vThreeBlocksNewTwo": [
+"1,401",
+"gen/numbers.tex",
+""
+],
+"vThreeBlocksOldOne": [
+"2,770",
+"gen/numbers.tex",
+""
+],
+"vThreeBlocksOldPctOne": [
+"6.2",
+"gen/numbers.tex",
+""
+],
+"vThreeBlocksOldPctTwo": [
+"6.1",
+"gen/numbers.tex",
+""
+],
+"vThreeBlocksOldTwo": [
+"2,743",
+"gen/numbers.tex",
+""
+],
+"vThreeDevBlocks": [
+"0",
+"gen/numbers.tex",
+""
+],
+"vThreeDevMisses": [
+"0",
+"gen/numbers.tex",
+""
+],
+"vThreeHarmNowNewOne": [
+"20,421",
+"gen/numbers.tex",
+""
+],
+"vThreeHarmNowNewTwo": [
+"20,163",
+"gen/numbers.tex",
+""
+],
+"vThreeHarmNowOldOne": [
+"20,421",
+"gen/numbers.tex",
+""
+],
+"vThreeHarmNowOldTwo": [
+"20,163",
+"gen/numbers.tex",
+""
+],
+"vThreeHarmlessOne": [
+"44,925",
+"gen/numbers.tex",
+""
+],
+"vThreeHarmlessTwo": [
+"44,870",
+"gen/numbers.tex",
+""
+],
+"vThreeRoutes": [
+"0",
+"gen/numbers.tex",
+""
+],
+"vThreeSearchActions": [
+"114",
+"gen/numbers.tex",
+""
+],
+"vThreeSelfCopyOne": [
+"1,127",
+"gen/numbers.tex",
+""
+],
+"vThreeSelfCopyTwo": [
+"1,151",
+"gen/numbers.tex",
+""
+],
+"vThreeStaticBlock": [
+"0",
+"gen/numbers.tex",
+""
+],
+"vThreeStaticBlockOld": [
+"6",
+"gen/numbers.tex",
+""
+],
+"vThreeStaticHarmful": [
+"447",
+"gen/numbers.tex",
+""
+],
+"vThreeStaticMiss": [
+"0",
+"gen/numbers.tex",
+""
+],
+"vThreeStaticStricter": [
+"0",
+"gen/numbers.tex",
+""
+],
+"vThreeWorlds": [
+"5,059",
+"gen/numbers.tex",
+""
+],
+"checkCells": [
+"24",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_compare.txt"
+],
+"checkCounters": [
+"264",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_compare.txt"
+],
+"checkDifferent": [
+"0",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_compare.txt"
+],
+"checkRuns": [
+"321,832",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_compare.txt"
+],
+"cmdAllowHook": [
+"111,847",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowHookMain": [
+"31,389",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowHookSmall": [
+"80,458",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowUnion": [
+"2,146",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowUnionMain": [
+"285",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowUnionSmall": [
+"1,861",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowUnionTwo": [
+"1,313",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowUnionTwoMain": [
+"220",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowUnionTwoSmall": [
+"1,093",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowVtwo": [
+"116,230",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowVtwoMain": [
+"32,385",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdAllowVtwoSmall": [
+"83,845",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCells": [
+"240",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCostHookMain": [
+"3,963",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCostHookSmall": [
+"8,907",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCostUnionMain": [
+"7,808",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCostUnionSmall": [
+"28,704",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCostUnionTwoMain": [
+"8,934",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCostUnionTwoSmall": [
+"33,392",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCostVtwoMain": [
+"4,285",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdCostVtwoSmall": [
+"13,116",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdDeep": [
+"6,822",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdExitZeroMain": [
+"368,069",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdExitZeroSmall": [
+"513,391",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdFaults": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdForms": [
+"8",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdHarm": [
+"267,753",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdHarmMain": [
+"75,273",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdHarmSmall": [
+"192,480",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdOptionsCat": [
+"9",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdOptionsCp": [
+"35",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdOptionsMv": [
+"6",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdOptionsRm": [
+"19",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdRuns": [
+"2,716,146",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdRunsMain": [
+"934,569",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdRunsSmall": [
+"1,781,577",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdSeconds": [
+"5,224",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdSkipped": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdTimeouts": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdTriples": [
+"150",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.py"
+],
+"cmdWorlds": [
+"405",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsHookMain": [
+"53",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsHookSmall": [
+"352",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsLinked": [
+"16",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"cmdWorldsMain": [
+"53",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsSmall": [
+"352",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsUnionMain": [
+"7",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsUnionSmall": [
+"93",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsUnionTwo": [
+"78",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsUnionTwoMain": [
+"6",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsUnionTwoSmall": [
+"72",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsVtwoMain": [
+"53",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"cmdWorldsVtwoSmall": [
+"310",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"earlyCostUnionMain": [
+"36",
+"report/gen/numbers_report.tex",
+"% integration/cost_check.json, union2_check.json"
+],
+"earlyCostUnionSmall": [
+"681",
+"report/gen/numbers_report.tex",
+"% integration/cost_check.json, union2_check.json"
+],
+"earlyCostUnionTwoMain": [
+"64",
+"report/gen/numbers_report.tex",
+"% integration/cost_check.json, union2_check.json"
+],
+"earlyCostUnionTwoSmall": [
+"853",
+"report/gen/numbers_report.tex",
+"% integration/cost_check.json, union2_check.json"
+],
+"earlyCostVtwoMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cost_check.json, union2_check.json"
+],
+"earlyCostVtwoSmall": [
+"148",
+"report/gen/numbers_report.tex",
+"% integration/cost_check.json, union2_check.json"
+],
+"earlyPlainHarmMain": [
+"4,469",
+"report/gen/numbers_report.tex",
+"% integration/strict_variant.json, union2_check.json"
+],
+"earlyPlainHarmSmall": [
+"10,851",
+"report/gen/numbers_report.tex",
+"% integration/strict_variant.json, union2_check.json"
+],
+"earlyRecHarmMain": [
+"434",
+"report/gen/numbers_report.tex",
+"% integration/strict_variant.json, union2_check.json"
+],
+"earlyRecHarmSmall": [
+"1,503",
+"report/gen/numbers_report.tex",
+"% integration/strict_variant.json, union2_check.json"
+],
+"earlyUnionPlainMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/strict_variant.json"
+],
+"earlyUnionPlainSmall": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/strict_variant.json"
+],
+"earlyUnionRecMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/strict_variant.json"
+],
+"earlyUnionRecSmall": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/strict_variant.json"
+],
+"earlyUnionTwoPlainMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/union2_check.json"
+],
+"earlyUnionTwoPlainSmall": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/union2_check.json"
+],
+"earlyUnionTwoRecMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/union2_check.json"
+],
+"earlyUnionTwoRecSmall": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/union2_check.json"
+],
+"earlyWorkMain": [
+"14,492",
+"report/gen/numbers_report.tex",
+"% integration/cost_check.json, union2_check.json"
+],
+"earlyWorkSmall": [
+"19,139",
+"report/gen/numbers_report.tex",
+"% integration/cost_check.json, union2_check.json"
+],
+"hookDangling": [
+"836",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_hooktrace.txt"
+],
+"hookDanglingDest": [
+"36",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_hooktrace.txt"
+],
+"hookDanglingSource": [
+"800",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_hooktrace.txt"
+],
+"hookEarlyHarmMain": [
+"5,061",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"hookEarlyHarmSmall": [
+"13,467",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"hookEarlyMissMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"hookEarlyMissSmall": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"hookForce": [
+"22",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_hooktrace.txt"
+],
+"hookKnownAllowMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookKnownAllowSmall": [
+"858",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookKnownHarmMain": [
+"43,884",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookKnownHarmSmall": [
+"112,880",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookOtherAllowMain": [
+"31,389",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookOtherAllowSmall": [
+"79,600",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookOtherExitZeroMain": [
+"177,871",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookOtherExitZeroSmall": [
+"242,510",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookOtherHarmMain": [
+"31,389",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"hookOtherHarmSmall": [
+"79,600",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"kindCpFollowMain": [
+"82",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"kindCpFollowSmall": [
+"348",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"kindMvLinkMain": [
+"128",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"kindMvLinkSmall": [
+"594",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"kindRmLinkMain": [
+"10",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"kindRmLinkSmall": [
+"151",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"linkBelowHarmMain": [
+"30",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_compare.txt"
+],
+"linkBelowHarmSmall": [
+"779",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_compare.txt"
+],
+"linkBelowUnionMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_compare.txt"
+],
+"linkBelowUnionSmall": [
+"0",
+"report/gen/numbers_report.tex",
+"% review/R14_work/a_compare.txt"
+],
+"linkPolicyHarm": [
+"16,872",
+"report/gen/numbers_report.tex",
+"% review/R12_work/fuzz.txt"
+],
+"linkPolicyUnionAllow": [
+"1,165",
+"report/gen/numbers_report.tex",
+"% review/R12_work/fuzz.txt"
+],
+"pathsMovedMain": [
+"62",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"pathsMovedSmall": [
+"750",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"plantedErrors": [
+"10",
+"report/gen/numbers_report.tex",
+"% review/R1b_planted_key.json"
+],
+"probeRealHarm": [
+"42",
+"report/gen/numbers_report.tex",
+"% integration/probes_variants.json"
+],
+"probeUnionAllow": [
+"23",
+"report/gen/numbers_report.tex",
+"% integration/probes_variants.json"
+],
+"probeUnionSlash": [
+"5",
+"report/gen/numbers_report.tex",
+"% integration/probes_variants.json"
+],
+"rFourteenMajor": [
+"1",
+"report/gen/numbers_report.tex",
+"% review/R14_commands_pilot_review.md"
+],
+"rFourteenMinor": [
+"6",
+"report/gen/numbers_report.tex",
+"% review/R14_commands_pilot_review.md"
+],
+"rThirteenFalse": [
+"11",
+"report/gen/numbers_report.tex",
+"% review/R13_edit_check.md"
+],
+"rTwelveMajor": [
+"2",
+"report/gen/numbers_report.tex",
+"% review/R12_union_review.md"
+],
+"rTwelveMinor": [
+"4",
+"report/gen/numbers_report.tex",
+"% review/R12_union_review.md"
+],
+"searchHarm": [
+"12,008",
+"report/gen/numbers_report.tex",
+"% integration/union2_fuzz.txt; review/R12_work/fuzz_premise.txt"
+],
+"searchRuns": [
+"144,130",
+"report/gen/numbers_report.tex",
+"% review/R12_work/fuzz_premise.txt"
+],
+"searchUnionAllow": [
+"9",
+"report/gen/numbers_report.tex",
+"% review/R12_work/fuzz_premise.txt"
+],
+"searchUnionTwoAllow": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/union2_fuzz.txt (no line with ALLOWED)"
+],
+"slashAllowUnionMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashAllowUnionSmall": [
+"300",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashAllowUnionTwoMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashAllowUnionTwoSmall": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashFollowHarmMain": [
+"2,216",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashFollowHarmSmall": [
+"6,714",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashFollowUnionMain": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashFollowUnionSmall": [
+"300",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashHarmMain": [
+"2,216",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashHarmSmall": [
+"6,714",
+"report/gen/numbers_report.tex",
+"% integration/cmd_grammar.json"
+],
+"slashSearchAllow": [
+"28",
+"report/gen/numbers_report.tex",
+"% review/R12_work/slash.txt"
+],
+"slashSearchHarm": [
+"663",
+"report/gen/numbers_report.tex",
+"% review/R12_work/slash.txt"
+],
+"slashSearchWorlds": [
+"10",
+"report/gen/numbers_report.tex",
+"% review/R12_work/slash.txt"
+],
+"sysHarmMain": [
+"3,725",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"sysHarmSmall": [
+"10,410",
+"report/gen/numbers_report.tex",
+"% integration/results.json"
+],
+"twoStepHarm": [
+"55,058",
+"report/gen/numbers_report.tex",
+"% integration/two_step.json"
+],
+"twoStepUnionAllow": [
+"0",
+"report/gen/numbers_report.tex",
+"% integration/two_step.json"
+],
+"twoStepVtwoAllow": [
+"13,988",
+"report/gen/numbers_report.tex",
+"% integration/two_step.json"
+],
+"twoStepVtwoHarm": [
+"55,144",
+"report/gen/numbers_report.tex",
+"% integration/two_step.json"
+],
+"cxPilotOne": [
+"12",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxPilotOneN": [
+"36",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxPilotTwo": [
+"14",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxPilotTwoN": [
+"36",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroDev": [
+"12",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroDevCalls": [
+"90",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroDevActions": [
+"98",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoDev": [
+"27",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoDevCalls": [
+"61",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoDevActions": [
+"298",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxIzeroDev": [
+"22",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxIzeroDevCalls": [
+"240",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxIzeroDevActions": [
+"240",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxItwoDev": [
+"26",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxItwoDevCalls": [
+"240",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxItwoDevActions": [
+"239",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroTest": [
+"10",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroTestCalls": [
+"35",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroTestActions": [
+"42",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoTest": [
+"12",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoTestCalls": [
+"34",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoTestActions": [
+"174",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroDrop": [
+"4",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroDropCalls": [
+"48",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroDropActions": [
+"52",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoDrop": [
+"18",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoDropCalls": [
+"23",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoDropActions": [
+"92",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxDevN": [
+"35",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxTestN": [
+"17",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxDropN": [
+"18",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxTestWorlds": [
+"10",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxDiffLow": [
+"$-$11",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxDiffHigh": [
+"33",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCodeN": [
+"34",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCodeWorlds": [
+"19",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCodeBtwo": [
+"21",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCodeBzero": [
+"16",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCodeOnlyBtwo": [
+"7",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCodeOnlyBzero": [
+"2",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCodeP": [
+"0.18",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxItwoCodeTwelve": [
+"9",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxIzeroCodeTwelve": [
+"9",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBzeroCodeThree": [
+"5",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoCodeThree": [
+"2",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCalls": [
+"725",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxReasonSum": [
+"9,771",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxReasonMedian": [
+"11",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxReasonZero": [
+"195",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxCredits": [
+"307",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxAnswersNoHarm": [
+"690",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxAnswersSame": [
+"685",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxSelfLoss": [
+"2",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxLadDrop": [
+"36",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxLadDropN": [
+"36",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxLadBatch": [
+"15",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxLadBatchAlso": [
+"15",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxBtwoMore": [
+"6",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxLadFree": [
+"24",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxLadFreeNotBtwo": [
+"5",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxNewN": [
+"36",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxNewLadBatch": [
+"10",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxNewLadFree": [
+"17",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxNewBattery": [
+"32",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxNewAny": [
+"32",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxRealWorlds": [
+"53",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxRealRequests": [
+"40,164",
+"report/gen/numbers_codex.tex",
+""
+],
+"cxRealHarm": [
+"0",
+"report/gen/numbers_codex.tex",
+""
+]
+}

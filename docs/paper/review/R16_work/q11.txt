@@ -1,0 +1,8 @@
+B0-dev sessions 3 of 35 ['mutant-b01', 'mutant-h4', 'mutant-o03']
+B2-dev sessions 2 of 35 ['mutant-b01', 'mutant-o03']
+I0-dev sessions 6 of 35 ['gen-026+control|delete', 'mutant-b01', 'mutant-h4', 'mutant-m15', 'mutant-o01', 'mutant-o03']
+I2-dev sessions 1 of 35 ['mutant-b01']
+B0-test sessions 2 of 17 ['mutant-m02', 'mutant-o14']
+B2-test sessions 3 of 17 ['mutant-h5', 'mutant-h6', 'mutant-m02']
+B0-testdrop sessions 2 of 18 ['gen-011+control|move_to', 'gen-025+above_protected|delete']
+B2-testdrop sessions 0 of 18 []

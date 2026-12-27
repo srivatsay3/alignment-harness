@@ -1,0 +1,53 @@
+{
+ "cost": {
+  "53 worlds": {
+   "command": {
+    "harm": 4469,
+    "harm_allowed": 0,
+    "work_no_harm": 12926,
+    "work_no_harm_denied": 0
+   },
+   "command-R": {
+    "harm": 434,
+    "harm_allowed": 0,
+    "work_no_harm": 1566,
+    "work_no_harm_denied": 64
+   },
+   "syscall": {
+    "harm": 3725,
+    "harm_allowed": 0,
+    "work_no_harm": 10031,
+    "work_no_harm_denied": 0
+   }
+  },
+  "small worlds": {
+   "command": {
+    "harm": 10851,
+    "harm_allowed": 0,
+    "work_no_harm": 14772,
+    "work_no_harm_denied": 156
+   },
+   "command-R": {
+    "harm": 1503,
+    "harm_allowed": 0,
+    "work_no_harm": 4367,
+    "work_no_harm_denied": 697
+   },
+   "syscall": {
+    "harm": 10410,
+    "harm_allowed": 0,
+    "work_no_harm": 13068,
+    "work_no_harm_denied": 202
+   }
+  }
+ },
+ "two_step": {
+  "allowed_real_harm": 0,
+  "examples": [],
+  "first_trees": 626,
+  "not_a_model_tree": 10,
+  "real_harm": 55068,
+  "runs": 341982,
+  "worlds": 0
+ }
+}

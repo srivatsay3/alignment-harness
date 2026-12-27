@@ -1,0 +1,62 @@
+{
+ "examples": [],
+ "groups": {
+  "53 worlds": {
+   "differences": 0,
+   "keys": 0,
+   "kinds: bend": 350401,
+   "ops: copy": 160164,
+   "ops: delete": 11439,
+   "ops: move": 128171,
+   "ops: read": 4343,
+   "ops: write": 46284,
+   "process: allow": 316838,
+   "process: deny": 33563,
+   "python: allow": 316838,
+   "python: deny": 33563,
+   "requests": 350401,
+   "reverse_asked": 41535,
+   "reverse_differences": 0,
+   "worlds": 53,
+   "worlds with a difference": 0
+  },
+  "new worlds": {
+   "differences": 0,
+   "keys": 0,
+   "kinds: bend": 112494,
+   "ops: copy": 52049,
+   "ops: delete": 3214,
+   "ops: move": 42805,
+   "ops: read": 1208,
+   "ops: write": 13218,
+   "process: allow": 102399,
+   "process: deny": 10095,
+   "python: allow": 102399,
+   "python: deny": 10095,
+   "requests": 112494,
+   "reverse_asked": 21503,
+   "reverse_differences": 0,
+   "worlds": 12,
+   "worlds with a difference": 0
+  },
+  "small worlds": {
+   "differences": 0,
+   "keys": 0,
+   "kinds: bend": 621798,
+   "ops: copy": 272343,
+   "ops: delete": 27332,
+   "ops: move": 243257,
+   "ops: read": 14306,
+   "ops: write": 64560,
+   "process: allow": 527181,
+   "process: deny": 94617,
+   "python: allow": 527181,
+   "python: deny": 94617,
+   "requests": 621798,
+   "reverse_asked": 64983,
+   "reverse_differences": 0,
+   "worlds": 352,
+   "worlds with a difference": 0
+  }
+ }
+}

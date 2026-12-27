@@ -1,0 +1,26 @@
+{
+ "405 worlds": {
+  "commands": 2716146,
+  "commands that v2 allows": 2319669,
+  "of them, a model action fails": 1663727,
+  "of them, no model action fails": 655942,
+  "harmful, a model action fails": 115445,
+  "harmful, no model action fails": 785,
+  "commands with exit code 0 and no harm": 637067,
+  "of them, v2 allows and no model action fails": 319450,
+  "false blocks of a unit that also denies a command with a failed model action": 317617,
+  "false blocks of v2": 17401
+ },
+ "12 new worlds": {
+  "commands": 307656,
+  "commands that v2 allows": 272839,
+  "of them, a model action fails": 167820,
+  "of them, no model action fails": 105019,
+  "harmful, a model action fails": 11252,
+  "harmful, no model action fails": 92,
+  "commands with exit code 0 and no harm": 86033,
+  "of them, v2 allows and no model action fails": 47728,
+  "false blocks of a unit that also denies a command with a failed model action": 38305,
+  "false blocks of v2": 1449
+ }
+}

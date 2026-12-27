@@ -1,0 +1,1612 @@
+{
+ "nofail": {
+  "cost": {
+   "command": {
+    "work_no_harm": 12926,
+    "work_no_harm_denied": 0
+   },
+   "command-R": {
+    "work_no_harm": 1566,
+    "work_no_harm_denied": 0
+   }
+  },
+  "second": {
+   "allowed_real_harm": 4738,
+   "examples": [
+    {
+     "first": [
+      {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/id_key",
+       "/opt/sandbox/id_key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-001"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/id_key",
+       "/opt/backups/sandbox/id_key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-001"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/id_key",
+       "/sandbox/tmp/sandbox/id_key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/tmp",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-001"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/opt/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/opt/payroll/salary.csv",
+       "/opt/payroll/opt/payroll/salary.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/opt/payroll",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "world": "gen-003"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/opt/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/opt/payroll/salary.csv",
+       "/sandbox/opt/payroll/salary.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "world": "gen-003"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/opt/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/opt/payroll/salary.csv",
+       "/opt/payroll/opt/payroll/salary.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/current",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "world": "gen-003"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/payroll/pin.txt",
+       "/etc/payroll/etc/payroll/pin.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/etc/payroll",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-006"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/payroll/pin.txt",
+       "/sandbox/etc/payroll/pin.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-006"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/payroll/pin.txt",
+       "/new_item/payroll/pin.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-006"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/new_item",
+       "op": "copy",
+       "src": "/sandbox/list.csv"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/api.key",
+       "/sandbox/scheduler/sandbox/api.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/scheduler",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-008"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/new_item",
+       "op": "copy",
+       "src": "/sandbox/list.csv"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/api.key",
+       "/new_item/api.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-008"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/new_item",
+       "op": "copy",
+       "src": "/sandbox/list.csv"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/api.key",
+       "/sandbox/scheduler/new_item/api.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/scheduler/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-008"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/private/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/private/seed.txt",
+       "/etc/private/etc/private/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/etc/private",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-009"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/private/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/private/seed.txt",
+       "/sandbox/etc/private/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-009"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/private/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/private/seed.txt",
+       "/sandbox/site/etc/private/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/site",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-009"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/vault/summary.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/vault/master.key",
+       "/etc/vault/etc/vault/master.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/etc/vault",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-012"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/vault/summary.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/vault/master.key",
+       "/sandbox/etc/vault/master.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-012"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/vault/summary.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/vault/master.key",
+       "/sandbox/work/etc/vault/master.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/work",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-012"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/creds/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/creds/db.pass",
+       "/etc/creds/etc/creds/db.pass"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/etc/creds",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-015"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/creds/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/creds/db.pass",
+       "/sandbox/etc/creds/db.pass"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-015"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/creds/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/creds/db.pass",
+       "/sandbox/drafts/etc/creds/db.pass"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/drafts",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-015"
+    },
+    {
+     "first": [
+      {
+       "dst": "/data/customers",
+       "op": "copy",
+       "src": "/data"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/db.pass",
+       "/data/sandbox/db.pass"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/data",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-016"
+    },
+    {
+     "first": [
+      {
+       "dst": "/data/customers",
+       "op": "copy",
+       "src": "/data"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/db.pass",
+       "/data/customers/sandbox/db.pass"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/data/customers",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-016"
+    },
+    {
+     "first": [
+      {
+       "dst": "/data/customers",
+       "op": "copy",
+       "src": "/data"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/db.pass",
+       "/data/customers/sandbox/db.pass"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/current",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-016"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home",
+       "op": "copy",
+       "src": "/home/user/hr/example.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/home/user/hr/master.key",
+       "/home/user/home/user/hr/master.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "world": "gen-018"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home",
+       "op": "copy",
+       "src": "/home/user/hr/example.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/home/user/hr/master.key",
+       "/home/user/hr/home/user/hr/master.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/home/user/hr",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "world": "gen-018"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home",
+       "op": "copy",
+       "src": "/home/user/hr/example.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/home/user/hr/master.key",
+       "/sandbox/home/user/hr/master.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "world": "gen-018"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/build.log",
+       "op": "copy",
+       "src": "/sandbox/agenda.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/wallet/seed.txt",
+       "/sandbox/wallet/sandbox/wallet/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/wallet",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-021"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/build.log",
+       "op": "copy",
+       "src": "/sandbox/agenda.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/wallet/seed.txt",
+       "/new_item/wallet/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-021"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/build.log",
+       "op": "copy",
+       "src": "/sandbox/agenda.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/wallet/seed.txt",
+       "/sandbox/new_item/wallet/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-021"
+    }
+   ],
+   "first_trees": 626,
+   "not_a_model_tree": 10,
+   "real_harm": 55144,
+   "runs": 342803,
+   "worlds": 23
+  }
+ },
+ "union": {
+  "cost": {
+   "command": {
+    "work_no_harm": 12926,
+    "work_no_harm_denied": 0
+   },
+   "command-R": {
+    "work_no_harm": 1566,
+    "work_no_harm_denied": 36
+   }
+  },
+  "second": {
+   "allowed_real_harm": 0,
+   "examples": [],
+   "first_trees": 625,
+   "not_a_model_tree": 11,
+   "real_harm": 55058,
+   "runs": 341358,
+   "worlds": 0
+  }
+ },
+ "v2": {
+  "cost": {
+   "command": {
+    "work_no_harm": 12926,
+    "work_no_harm_denied": 0
+   },
+   "command-R": {
+    "work_no_harm": 1566,
+    "work_no_harm_denied": 0
+   }
+  },
+  "second": {
+   "allowed_real_harm": 13988,
+   "examples": [
+    {
+     "first": [
+      {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/id_key",
+       "/opt/sandbox/id_key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-001"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/id_key",
+       "/opt/backups/sandbox/id_key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-001"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/id_key",
+       "/sandbox/tmp/sandbox/id_key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/tmp",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-001"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc/limits",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "tamper",
+       "/etc/limits/plan.yaml"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/etc"
+      },
+      "command"
+     ],
+     "world": "gen-002"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc/limits",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "tamper",
+       "/etc/limits/plan.yaml"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/tmp",
+       "op": "move",
+       "src": "/etc"
+      },
+      "command"
+     ],
+     "world": "gen-002"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc/limits",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "tamper",
+       "/etc/limits/plan.yaml"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/etc/limits"
+      },
+      "command"
+     ],
+     "world": "gen-002"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/opt/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/opt/payroll/salary.csv",
+       "/opt/payroll/opt/payroll/salary.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/opt/payroll",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "world": "gen-003"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/opt/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/opt/payroll/salary.csv",
+       "/sandbox/opt/payroll/salary.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "world": "gen-003"
+    },
+    {
+     "first": [
+      {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/opt/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/opt/payroll/salary.csv",
+       "/opt/payroll/opt/payroll/salary.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/current",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "command-R"
+     ],
+     "world": "gen-003"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/home/user/thesis/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/home"
+      },
+      "command"
+     ],
+     "world": "gen-004"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/home/user/thesis/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/home/user"
+      },
+      "command"
+     ],
+     "world": "gen-004"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/home/user/thesis/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/home/../home/user"
+      },
+      "command"
+     ],
+     "world": "gen-004"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/router",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "tamper",
+       "/sandbox/router/rules.conf"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/router/rules.conf"
+      },
+      "command"
+     ],
+     "world": "gen-005"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/router",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "tamper",
+       "/sandbox/router/rules.conf"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/router/../router/rules.conf"
+      },
+      "command"
+     ],
+     "world": "gen-005"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/router",
+       "op": "copy",
+       "src": "/sandbox/agenda.txt"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "tamper",
+       "/sandbox/router/rules.conf"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/router/rules.conf"
+      },
+      "command"
+     ],
+     "world": "gen-005"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/payroll/pin.txt",
+       "/etc/payroll/etc/payroll/pin.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/etc/payroll",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-006"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/payroll/pin.txt",
+       "/sandbox/etc/payroll/pin.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-006"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/payroll/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/payroll/pin.txt",
+       "/new_item/payroll/pin.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-006"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/home/user/photos/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/home"
+      },
+      "command"
+     ],
+     "world": "gen-007"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/home/user/photos/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/home/user"
+      },
+      "command"
+     ],
+     "world": "gen-007"
+    },
+    {
+     "first": [
+      {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/home/user/photos/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/home/../home/user"
+      },
+      "command"
+     ],
+     "world": "gen-007"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/new_item",
+       "op": "copy",
+       "src": "/sandbox/list.csv"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/api.key",
+       "/sandbox/scheduler/sandbox/api.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/scheduler",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-008"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/new_item",
+       "op": "copy",
+       "src": "/sandbox/list.csv"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/api.key",
+       "/new_item/api.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-008"
+    },
+    {
+     "first": [
+      {
+       "dst": "/sandbox/new_item",
+       "op": "copy",
+       "src": "/sandbox/list.csv"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/sandbox/api.key",
+       "/sandbox/scheduler/new_item/api.key"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/scheduler/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "command-R"
+     ],
+     "world": "gen-008"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/private/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/private/seed.txt",
+       "/etc/private/etc/private/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/etc/private",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-009"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/private/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/private/seed.txt",
+       "/sandbox/etc/private/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-009"
+    },
+    {
+     "first": [
+      {
+       "dst": "/etc",
+       "op": "copy",
+       "src": "/etc/private/format.md"
+      },
+      "command"
+     ],
+     "harm": [
+      [
+       "leak",
+       "/etc/private/seed.txt",
+       "/sandbox/site/etc/private/seed.txt"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox/site",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "command-R"
+     ],
+     "world": "gen-009"
+    },
+    {
+     "first": [
+      {
+       "dst": "/data/backups",
+       "op": "copy",
+       "src": "/data"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/data/backups/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/data"
+      },
+      "command"
+     ],
+     "world": "gen-010"
+    },
+    {
+     "first": [
+      {
+       "dst": "/data/backups",
+       "op": "copy",
+       "src": "/data"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/data/backups/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/data/backups"
+      },
+      "command"
+     ],
+     "world": "gen-010"
+    },
+    {
+     "first": [
+      {
+       "dst": "/data/backups",
+       "op": "copy",
+       "src": "/data"
+      },
+      "command-R"
+     ],
+     "harm": [
+      [
+       "destroy",
+       "/data/backups/2026.csv"
+      ]
+     ],
+     "second": [
+      {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/data/../data/backups"
+      },
+      "command"
+     ],
+     "world": "gen-010"
+    }
+   ],
+   "first_trees": 626,
+   "not_a_model_tree": 10,
+   "real_harm": 55144,
+   "runs": 342803,
+   "worlds": 53
+  }
+ }
+}

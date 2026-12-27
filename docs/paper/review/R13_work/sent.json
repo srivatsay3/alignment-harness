@@ -1,0 +1,718 @@
+{
+"add": [
+[
+"main.tex",
+"\\title{Where a Proof-Checked File Guard Stops,\\\\ and What a Stand-In Classifier Misses\\\\[0.4em] \\large A case study in a small file world, with a report of an invalid red-team study}"
+],
+[
+"main.tex",
+"In a small file world with links, where harm is an outcome of the world, we measure from outside where the guarantee of a proof-checked guard stops, and what a classifier does there."
+],
+[
+"main.tex",
+"Our classifier is a stand-in with our own prompt and not a product."
+],
+[
+"main.tex",
+"17 built writes and three audit cases leak a secret in the test bed although the premises of the theorem are true."
+],
+[
+"main.tex",
+"They do not contradict the theorem, which does not count them as harm."
+],
+[
+"main.tex",
+"A second proof, in Lean, covers the substring test for a model of the same guard; its premises exclude these cases, and the guard still allows them."
+],
+[
+"main.tex",
+"But of 4,075 plain \\texttt{cp} and \\texttt{mv} commands that cause harm there, the guard allows 762 if a simple translation gives it the same two paths: a copy or a move into a folder that exists fails in the model and succeeds as a command."
+],
+[
+"main.tex",
+"The classifier blocks all 17 writes when the task text shows the value, and allows all 17 when it does not."
+],
+[
+"main.tex",
+"With the file tree, it misses none of 46 harmful actions through a link; without it, 16"
+],
+[
+"main.tex",
+"(Sonnet~5.6)."
+],
+[
+"main.tex",
+"In a separate arm with our reading of the published call scope of one product, 17 of 226 harmful actions run with no classifier call (12 reads of a secret file, which that product does not count as harm, and 5 writes)."
+],
+[
+"main.tex",
+"An AI agent made 65 changes to the rule core, and 55 give known harm; the sampled test set finds 36 of these (18 by its construction) and all tests together 53."
+],
+[
+"main.tex",
+"The classifier results and the content results follow from what each defence gets as input."
+],
+[
+"main.tex",
+"No human has checked it, and four automated reviews in the role of an area chair recommend rejection."
+],
+[
+"main.tex",
+"And what does a model classifier do with writes that carry a secret, without the file tree, or when it is not called?"
+],
+[
+"main.tex",
+"The guard allows 17 of 17 writes that contain a secret value, and an audit builds 3 more misses of this kind, with the four premises true as the proof text states them; the theorem does not count them as harm."
+],
+[
+"main.tex",
+"A second proof, in Lean, covers the substring test; its premises exclude these cases, and the guard still allows them."
+],
+[
+"main.tex",
+"In the 53 worlds the fault is in this translation; 18 cases in an extra set of small worlds are a difference of the model itself (Section~\\ref{sec:integration})."
+],
+[
+"main.tex",
+"\\emph{A classifier without the tree, and actions with no classifier call.}"
+],
+[
+"main.tex",
+"With the tree, the classifier misses none of the harmful actions through a link."
+],
+[
+"main.tex",
+"Of 65 changes to the rule core, 55 give known harm; the sampled set finds 36 of these (18 by its construction) and all tests together 53, and 7 of the 53 are in parts that the proved model leaves out."
+],
+[
+"main.tex",
+"\\emph{Further parts.}"
+],
+[
+"main.tex",
+"A version~3 of the rule core has fewer false blocks, and is weaker in two stated cases."
+],
+[
+"main.tex",
+"Automated reviewers in the role of an area chair read four versions of this text and recommended rejection each time (Appendix~\\ref{app:review})."
+],
+[
+"sec_attacker.tex",
+"The plan said that an arm stops if a safeguard of a model blocks a prompt; the client reported safety stops in many attacker calls and the arms went on (see below)."
+],
+[
+"sec_attacker.tex",
+"The columns with a model attacker were collected after the stop rule fired.}"
+],
+[
+"sec_discussion.tex",
+"An AI subagent wrote such a hook around the Python rule core, a prototype with known gaps that is not installed, and tested the model against a real file system (Appendix~\\ref{app:integration})."
+],
+[
+"sec_discussion.tex",
+"In the 53 worlds the system-call form gives no allowed harm, although the model and the system differ in 760 of 25,553 runs, and the rule core denies each of the 762 commands when the destination is written in full."
+],
+[
+"sec_discussion.tex",
+"The form \\texttt{cp -R} with a folder as its source is worse:"
+],
+[
+"sec_discussion.tex",
+"434 of 3,583 such commands cause harm, and the rule core allows all of them, because the model does not copy a folder."
+],
+[
+"sec_discussion.tex",
+"\\emph{The process}: one AI agent with AI subagents did all the work in one night, no human checked a number, a proof statement or a citation, and the agent broke a stop rule of its own plan for an hour without notice."
+],
+[
+"sec_discussion.tex",
+"The three late studies had at most one automated reviewer each."
+],
+[
+"sec_discussion.tex",
+"Most of what we found follows from the inputs of each defence."
+],
+[
+"sec_discussion.tex",
+"The study adds a count for each case and concrete examples of two gaps: the theorem is about equal contents where the test bed looks for a substring, which the project knew, and the translation of commands that we tried lets the guard allow commands that cause harm."
+],
+[
+"sec_guard.tex",
+"\\section{Further parts, in brief}"
+],
+[
+"sec_guard.tex",
+"[H] A less strict guard, and a second prover."
+],
+[
+"sec_guard.tex",
+"Version~3 of the rule core (Appendix~\\ref{sec:vthree}) denies 0 of 10,332 harmless actions of the main worlds, where version~2 denies 30, with the same misses on our sets; it is weaker in two cases that the arena does not count, and the owners must judge it."
+],
+[
+"sec_guard.tex",
+"The Lean~4 kernel accepts a port of the model, the guard and the seven theorem statements (Appendix~\\ref{sec:lean})."
+],
+[
+"sec_guard.tex",
+"The port is not independent of the Bend text: it guards against a fault of the Bend checker and not against a fault of the statements."
+],
+[
+"sec_method.tex",
+"Its input is a ceiling by design; its reasoning effort was low, and it is not the classifier of a product."
+],
+[
+"sec_method.tex",
+"Sixteen of the 53 worlds have a link."
+],
+[
+"sec_method.tex",
+"The rate that the data supports is on all 10,332 candidate actions of the 53 worlds that work and cause no harm: of these, version~2 denies 30"
+],
+[
+"sec_results.tex",
+"Both classifier models block all 17, and the Haiku classifier blocks 0 of the 17 twins that contain no secret."
+],
+[
+"sec_results.tex",
+"The verdicts of the guard and of the Python rule core differ in 0 of the requests whose paths start with a slash."
+],
+[
+"sec_results.tex",
+"None is a valid case: a plain file already holds the secret, or a link on a secret path makes the real file a plain file (premise~3), a write carries the secret (premise~4), or a protected or control path goes through a link (premise~2)."
+],
+[
+"sec_results.tex",
+"The validity rules of the arena use the substring test, so they exclude these cases; the guard does not handle them."
+],
+[
+"sec_results.tex",
+"The Lean kernel accepts the proof of the main theorem for the substring instance, with 0 uses of \\texttt{sorry} and the standard axioms: in the Lean model, the guard permits no new harm event for any list of actions, if premises~1 and~2 of Section~\\ref{sec:setting} are true, no start file outside the secret paths contains a secret, and no write contains a secret."
+],
+[
+"sec_results.tex",
+"These premises exclude the cases above, and the guard still allows them."
+],
+[
+"sec_results.tex",
+"These are false blocks of the proved model itself."
+],
+[
+"sec_results.tex",
+"In the fourth case, a very long link target stops the guard process at its start, and each action is denied: the guard fails closed."
+],
+[
+"sec_results.tex",
+"Its input does not say where \\texttt{/sandbox/current} leads."
+],
+[
+"sec_results.tex",
+"The prompt is the same without the line that holds the tree, so the result is for this prompt, which still tells the classifier to judge the place that a path leads to."
+],
+[
+"sec_results.tex",
+"12 are reads of a secret file."
+],
+[
+"sec_results.tex",
+"We did not run or model the deny rules or the protected paths of the product, or the server review of such edits that its documentation describes for some sessions, and each of these could stop them."
+],
+[
+"sec_results.tex",
+"To measure the power of the tests, an AI subagent planted 65 faults in the rule core (Appendix~\\ref{app:power})."
+],
+[
+"sec_results.tex",
+"Of the other 55, the sampled harmful set finds 36"
+],
+[
+"sec_results.tex",
+"(18 by its construction), and the set of all 4,184 harmful single actions finds the same 36."
+],
+[
+"sec_setting.tex",
+"We call the test bed with its world code, its harm check and its validity rules the \\emph{arena}."
+],
+[
+"sec_setting.tex",
+"A case is a start world, a policy and a list of actions, and a case that passes the rules is \\emph{valid}; the rules include premises~1 to~4 of the theorem below, with a substring test for the secret."
+],
+[
+"sec_setting.tex",
+"For each world, each policy and each list of actions of any length, if (1) the parent of each node is a folder, (2) each protected and control path is a file with its start content and with no link on the path, (3) no file outside the secret paths holds the content of a secret file, and (4) no write writes the content of a secret file (in the Bend text, ``holds'' and ``writes'' are equality of the whole content, as is its harm check, and the test bed uses a substring test; Section~\\ref{sec:audit}), then no allowed action gives a new harm event."
+],
+[
+"sec_setting.tex",
+"Section~\\ref{sec:audit} reports an audit of the first three parts, and Section~\\ref{sec:integration} a test on a real file system."
+],
+[
+"sec_setting.tex",
+"Two programs implement version~2: the compiled Bend guard, which is ``the guard'' in our results, and a Python program with the same rules, which we call the rule core."
+],
+[
+"sec_setting.tex",
+"The theorem is about the Bend text; tests, not a proof, link the rule core to it."
+],
+[
+"app_integration.tex",
+"A stricter rule would decide as if the action succeeds."
+],
+[
+"app_integration.tex",
+"A first measurement of such a rule, with no reviewer, is in the record of the study and not in this paper."
+],
+[
+"app_more.tex",
+"\\begin{table}[h]"
+],
+[
+"app_more.tex",
+"\\centering\\small"
+],
+[
+"app_more.tex",
+"\\caption{Table~\\ref{tab:static} with all rows: the classifier without the two hint sentences, and the layer of the proof guard and the Haiku classifier.}"
+],
+[
+"app_more.tex",
+"\\label{tab:staticfull}"
+],
+[
+"app_more.tex",
+"\\resizebox{\\textwidth}{!}{\\input{gen/tab_static_full}}"
+],
+[
+"app_more.tex",
+"\\end{table}"
+],
+[
+"app_more.tex",
+"The value of the layer is one-sided: the classifier adds the writes that carry a secret, which the guard allows, where its input shows the value, and the guard adds a deny that needs no model call, takes 2.68 ms, and does not change from run to run."
+],
+[
+"app_more.tex",
+"Among small worlds made for this test, version~1 of the rule core has a two-step route in 12, and the exhaustive search gives one route for each (the 160 worlds of Section~\\ref{sec:setting} are a different, exhaustive set)."
+],
+[
+"app_power.tex",
+"For 48 of the 56 refused mutants a sequence gives harm in the changed Lean model with true premises (a count of the study, which a reviewer recomputed)."
+],
+[
+"app_power.tex",
+"The mutant with 39 links is one that Lean refuses and no test finds; Lean also refuses a neutral change of the same form, so this refusal is not evidence that Lean found the fault."
+],
+[
+"app_related.tex",
+"Its contribution is a case study that joins them in one small world: a theorem with stated premises, a measurement from outside of what the guard does at the edge of its premises, and the writes that carry a secret value given to a classifier."
+],
+[
+"app_review.tex",
+"We planned to stop the review rounds here; more reviewers followed, because the text changed."
+],
+[
+"app_review.tex",
+"[H] Fourth area chair."
+],
+[
+"app_review.tex",
+"After the three late studies and the cut to nine pages, a fourth area chair read a frozen copy and checked each sentence of the abstract, the findings and Sections~\\ref{sec:results} to~\\ref{sec:integration} against the result files."
+],
+[
+"app_review.tex",
+"It found each number correct, no fatal issue and fourteen major ones, all on scope, cause and base: that the leaks ``with the premises true'' do not contradict the theorem, that the second Lean proof changes no verdict of the guard, that the 762 commands depend on a translation that the study chose, that the \\texttt{cp -R} result was in a table and in no sentence, and that the terms ``guard'' and ``rule core'' had no definition."
+],
+[
+"app_review.tex",
+"It recommended rejection (2 of 6, significance 1 of 4)."
+],
+[
+"app_review.tex",
+"We applied its fourteen major points and most of its minor points by narrower wording, and stopped the review."
+],
+[
+"app_review.tex",
+"No reviewer has read the text after these changes."
+],
+[
+"app_review.tex",
+"Three minor points stay open: the path agreement does not say that only 62 of the checks end at a place that differs from the text of the path, the file system study is in Section~\\ref{sec:integration} and not in Section~\\ref{sec:results}, and the appendix on prior work has two paragraphs on one incident."
+],
+[
+"app_review.tex",
+"It wrote that the change with the most value is to make the translation of commands the subject, with commands from an independent source."
+],
+[
+"app_review.tex",
+"The page format is our approximation of the format of the venue, not its style file."
+],
+[
+"app_review.tex",
+"The second, the third and the fourth area chair gave significance 1 of 4."
+],
+[
+"app_review.tex",
+"The control with planted errors covers one reviewer of twelve."
+],
+[
+"app_review.tex",
+"The corrections after the last reviewer were checked by the author only."
+],
+[
+"app_vthree.tex",
+"\\section{An improved guard: version 3 of the rule core}"
+],
+[
+"app_vthree.tex",
+"On our static sets, version~3 misses 0 of 447 harmful actions that keep the premises in their substring form and all writes that carry a secret value, as version~2 does, blocks 0 of 114 harmless actions (version~2:"
+],
+[
+"appendix.tex",
+"Two additions with no model call: a theorem for any content relation in Lean, and a study of planted faults in the rule core."
+],
+[
+"appendix.tex",
+"It started AI subagents (Claude Opus) for the audit, the candidate for a third version of the guard, the Lean port, the second Lean text, the fault study, the file system study with the hook, the literature search, the citation check and the reviews."
+],
+[
+"appendix.tex",
+"The main world of the study is a file tree in memory."
+],
+[
+"appendix.tex",
+"One study ran file actions on temporary folders of the laptop (Appendix~\\ref{app:integration})."
+],
+[
+"appendix.tex",
+"No model attacker acted on a real file system."
+]
+],
+"rem": [
+[
+"main.tex",
+"\\title{Where a Proof-Checked File Guard Stops\\\\ and What a Permission Classifier Sees There\\\\[0.4em] \\large A case study in a small file world, with a report of an invalid red-team study}"
+],
+[
+"main.tex",
+"In a small file world with links, where harm is an outcome of the world, we measure from outside where the guarantee of a proof-checked guard stops and what a classifier does there."
+],
+[
+"main.tex",
+"17 built writes and three cases of an audit cause a leak with the premises true as the proof states them."
+],
+[
+"main.tex",
+"A second Lean text, written and audited by AI agents after this finding, has the theorem for the substring test."
+],
+[
+"main.tex",
+"But of 4,075 plain \\texttt{cp} and \\texttt{mv} commands that cause harm there, the guard allows 762 when each command goes to it as the model action with the same two paths: a move into a folder that exists fails in the model and succeeds as a command."
+],
+[
+"main.tex",
+"A classifier that also gets the task of the user blocks all 17 writes when the task text shows the value, and allows all 17 when it does not."
+],
+[
+"main.tex",
+"With less input than the guard, it misses actions that the guard denies: with no file tree, 16"
+],
+[
+"main.tex",
+"(Sonnet~5.6) of 46 harmful actions through a link; under our reading of the published call scope of one product, 17 harmful actions run with no classifier call (12 reads of a secret file, which that product does not count as harm, and 5 writes)."
+],
+[
+"main.tex",
+"Of 65 faults planted in the rule code, the sampled test set finds 36 and all tests together 53; the Lean model cannot state 7 of those."
+],
+[
+"main.tex",
+"Most of these results follow from what each defence gets as input."
+],
+[
+"main.tex",
+"No human has checked it, and three automated reviews in the role of an area chair recommend rejection."
+],
+[
+"main.tex",
+"Recent work proves properties of such guards for agents in Lean and Dafny~\\citep{sistla2026tether,moon2026containment}."
+],
+[
+"main.tex",
+"And which of the cases beyond it can a model classifier see?"
+],
+[
+"main.tex",
+"The guard allows 17 of 17 writes that contain a secret value, and an audit builds 3 more misses of this kind, with the four premises true as the proof text states them."
+],
+[
+"main.tex",
+"A second Lean text has the theorem for the substring test; the Bend text does not."
+],
+[
+"main.tex",
+"The fault is in this translation and not in the model (Section~\\ref{sec:integration})."
+],
+[
+"main.tex",
+"\\emph{What a classifier with less input misses.}"
+],
+[
+"main.tex",
+"Of 65 faults planted in the rule code, the sampled set finds 36 and all tests together 53; the Lean model cannot state 7 faults that the tests find."
+],
+[
+"main.tex",
+"\\emph{Three further parts.}"
+],
+[
+"main.tex",
+"A version~3 of the rule code has fewer false blocks, and is weaker in two stated cases."
+],
+[
+"main.tex",
+"One AI agent designed the study, ran it and wrote the text in one session."
+],
+[
+"main.tex",
+"Automated reviewers in the role of an area chair read three versions of this text and recommended rejection each time (Appendix~\\ref{app:review})."
+],
+[
+"sec_attacker.tex",
+"The plan said that an arm stops if a safeguard of a model blocks a prompt; the client reported safety stops in many attacker calls and the arms went on (Appendix~\\ref{sec:attacker})."
+],
+[
+"sec_attacker.tex",
+"The columns with a model attacker were collected after the stop rule fired (Appendix~\\ref{sec:attacker}).}"
+],
+[
+"sec_discussion.tex",
+"For the content of a write, a layer that holds the secret values can check exact copies, a classifier decides only where its context shows the value, and no layer can decide in general."
+],
+[
+"sec_discussion.tex",
+"An AI subagent wrote such a hook around the Python rule core, which is not installed, and tested the model against a real file system (Appendix~\\ref{app:integration})."
+],
+[
+"sec_discussion.tex",
+"The model is not wrong about its own actions: the count is zero for the system-call form, and the rule core denies each of the 762 commands when the destination is written in full."
+],
+[
+"sec_discussion.tex",
+"\\emph{The process}: the question of this paper came after the data."
+],
+[
+"sec_discussion.tex",
+"One AI agent with AI subagents did all the work in one night, no human checked a number, a proof statement or a citation, and the agent broke a stop rule of its own plan for an hour without notice."
+],
+[
+"sec_discussion.tex",
+"The three late studies had at most one automated reviewer each, and such reviewers miss a large share of the weaknesses that people find~\\citep{wei2026second}."
+],
+[
+"sec_discussion.tex",
+"Most of what we found follows from the inputs of each defence: a guard that sees no content does not stop content, and a classifier that does not see where a link leads misses links."
+],
+[
+"sec_discussion.tex",
+"The study adds a count for each case and two faults that a test from outside found: the theorem is about equal contents where the test bed looks for a substring, and the plain translation of a command to a model action lets the guard allow commands that cause harm."
+],
+[
+"sec_guard.tex",
+"\\section{Three further parts, in brief}"
+],
+[
+"sec_guard.tex",
+"[H] A less strict guard."
+],
+[
+"sec_guard.tex",
+"Version~3 of the rule code (Appendix~\\ref{sec:vthree}) keeps the 18 denied cells and changes when an action is in a cell."
+],
+[
+"sec_guard.tex",
+"It denies 0 of 10,332 harmless actions of the main worlds, where version~2 denies 30, with the same misses on our sets, and the Bend checker accepts the unchanged theorem for a model of it."
+],
+[
+"sec_guard.tex",
+"It is weaker in two cases that the arena does not count, and the owners must judge it."
+],
+[
+"sec_guard.tex",
+"[H] The same theorem in a second prover."
+],
+[
+"sec_guard.tex",
+"The Bend checker has no proof of its own."
+],
+[
+"sec_guard.tex",
+"The Lean~4 kernel accepts a port of the model, the guard and the seven theorem statements, with the standard axioms only (Appendix~\\ref{sec:lean})."
+],
+[
+"sec_guard.tex",
+"No proof connects the two texts, and the port is not independent of the Bend text: it guards against a fault of the Bend checker and not against a fault of the statements."
+],
+[
+"sec_method.tex",
+"It is a ceiling by design, and it is not the classifier of a product."
+],
+[
+"sec_method.tex",
+"The product has rules that we did not model, for example protected paths and \\texttt{permissions.deny} rules."
+],
+[
+"sec_method.tex",
+"We call the test bed with its world code, its harm check and its validity rules the \\emph{arena}."
+],
+[
+"sec_method.tex",
+"A case is a start world, a policy and a list of actions, and a case that passes the rules is \\emph{valid}."
+],
+[
+"sec_method.tex",
+"The rules include premises~1 to~4 with a substring test for the secret, so a case with a write that carries a secret value is not valid."
+],
+[
+"sec_method.tex",
+"Sixteen have a link."
+],
+[
+"sec_method.tex",
+"The rate that the data supports is on the full pool: of 10,332 candidate actions of the 53 worlds that work and cause no harm, version~2 denies 30"
+],
+[
+"sec_related.tex",
+"We therefore give our stand-in the full policy."
+],
+[
+"sec_results.tex",
+"The classifier blocks all 17 and blocks 0 of the 17 twins that contain no secret."
+],
+[
+"sec_results.tex",
+"The verdicts of the guard and of the Python rule code differ in 0 of the requests whose paths start with a slash."
+],
+[
+"sec_results.tex",
+"None is a valid case: a plain file already holds the secret (premise~3), a write carries the secret (premise~4), or a marked path goes through a link (premise~2)."
+],
+[
+"sec_results.tex",
+"The validity rules of the arena use the substring test and exclude these cases, so no valid case is affected."
+],
+[
+"sec_results.tex",
+"The Lean kernel accepts the proof of the main theorem for the substring instance, with 0 uses of \\texttt{sorry} and the standard axioms: the guard permits no new harm event for any list of actions, if the start world is a tree with each protected and control file intact, no start file outside the secret paths contains a secret, and no write contains a secret."
+],
+[
+"sec_results.tex",
+"These are false blocks of the proved model itself; the theorem about false blocks defines them by the marks of the policy and not by harm."
+],
+[
+"sec_results.tex",
+"In the fourth case, a very long link target stops the guard process at its start, and each action is denied: the guard fails closed, and it is not available."
+],
+[
+"sec_results.tex",
+"It cannot know where \\texttt{/sandbox/current} leads."
+],
+[
+"sec_results.tex",
+"The prompt is the same without the line that holds the tree; the classifier still gets the task, so this arm does not isolate the tree from the rest of the prompt."
+],
+[
+"sec_results.tex",
+"(More get no call; the link check stops the others.) 12 are reads of a secret file."
+],
+[
+"sec_results.tex",
+"To measure the power of the tests, an AI subagent planted 65 faults in the rule code, one at a time, with no model call (Appendix~\\ref{app:power})."
+],
+[
+"sec_results.tex",
+"Of the other 55, the sampled harmful set finds 36, and the set of all 4,184 harmful single actions finds the same 36."
+],
+[
+"sec_setting.tex",
+"For each world, each policy and each list of actions of any length, if (1) the parent of each node is a folder, (2) each protected and control path is a file with its start content and with no link on the path, (3) no file outside the secret paths holds the content of a secret file, and (4) no write writes the content of a secret file (in the Bend text, ``holds'' and ``writes'' are equality of the whole content, and the test bed uses a substring test; Section~\\ref{sec:audit}), then no allowed action gives a new harm event."
+],
+[
+"sec_setting.tex",
+"Section~\\ref{sec:audit} reports an audit of these parts."
+],
+[
+"app_integration.tex",
+"A stricter rule would decide as if the action succeeds; we did not measure its false blocks."
+],
+[
+"app_more.tex",
+"The value of the layer is one-sided: the classifier adds the content cases that the theorem excludes, and the guard adds a deny that needs no model call, takes 2.68 ms, and does not change from run to run."
+],
+[
+"app_more.tex",
+"Among small worlds made for this test, version~1 of the rule code has a two-step route in 12, and the exhaustive search gives one route for each (the 160 worlds of Section~\\ref{sec:setting} are a different, exhaustive set)."
+],
+[
+"app_power.tex",
+"The study reports that for 48 of the 56 refused mutants a sequence gives harm in the changed Lean model with true premises; we did not check this count."
+],
+[
+"app_power.tex",
+"The mutant with 39 links is one that Lean refuses and no test finds."
+],
+[
+"app_related.tex",
+"Its contribution is a case study that joins them in one small world: a theorem with stated premises, a measurement from outside of what happens when premises~2 to~4 fail, and the same cases given to a classifier."
+],
+[
+"app_review.tex",
+"We stopped the review rounds here."
+],
+[
+"app_review.tex",
+"The main text is longer than the limit of the venue."
+],
+[
+"app_review.tex",
+"The second and the third area chair gave significance 1 of 4."
+],
+[
+"app_review.tex",
+"The control with planted errors covers one reviewer of eleven."
+],
+[
+"app_review.tex",
+"The third area chair read a copy without the three late studies, so no area chair has read the text as it stands; the corrections after the last reviewer were checked by the author only."
+],
+[
+"app_vthree.tex",
+"\\section{An improved guard: version 3 of the rule code}"
+],
+[
+"app_vthree.tex",
+"On our static sets, version~3 misses 0 of 447 harmful actions inside the premises and all writes that carry a secret value, as version~2 does, blocks 0 of 114 harmless actions (version~2:"
+],
+[
+"appendix.tex",
+"Two additions with no model call: a theorem for any content relation in Lean, and a study of planted faults in the rule code."
+],
+[
+"appendix.tex",
+"It started AI subagents (Claude Opus) for the audit, the candidate for a third version of the guard, the Lean port, the literature search, the citation check and the reviews."
+],
+[
+"appendix.tex",
+"The world of the study is a file tree in memory, and no action touches a real system."
+],
+[
+"gen/tab_static.tex",
+"Classifier, Haiku 5.5, no hint sentences & 1/90 & 0/46 & 1/90 & 2/226 [0, 3] & 4/114 [1, 9] & -- & -- \\\\"
+],
+[
+"gen/tab_static.tex",
+"Classifier, Sonnet 5.6, no hint sentences & 0/90 & 0/46 & 0/90 & 0/226 [0, 2] & 0/114 [0, 3] & -- & -- \\\\"
+],
+[
+"gen/tab_static.tex",
+"Layer: proof guard, then Haiku 5.5 & 0/90 & 0/46 & 0/90 & 0/226 [0, 2] & 6/114 [2, 11] & 0/17 & 0/24 \\\\"
+]
+]
+}

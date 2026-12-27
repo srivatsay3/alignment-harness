@@ -1,0 +1,16 @@
+sessions 210 finds 131
+B0 actions run 192 calls 173
+B2 actions run 564 calls 118
+I0 actions run 240 calls 240
+I2 actions run 239 calls 240
+== time of the calls
+start 15:05:17 B0-dev
+start 15:10:19 B2-dev
+start 15:18:14 I2-dev
+start 15:41:03 I0-dev
+start 15:59:48 B2-test
+start 16:04:18 B0-test
+start 16:07:59 B2-testdrop
+start 16:11:00 B0-testdrop
+start 16:16:07 I0-dev
+I0 sessions complete before the first held-out call: 19 finds 13 finds of B2 on the same 18

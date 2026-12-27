@@ -1,0 +1,30 @@
+files equal to competition/bend_model: LAWS.bend True, PROOF.bend True, safety.bend True, useful.bend True, policy.bend True, world.bend True, actions.bend True, harm.bend True, wire.bend True, program.bend True
+the gate (bend PROOF.bend --check-only): ALL PROOFS CHECK
+against core_v3.py: 2426 sequences, 113283 actions, 0 differences 
+  cells with `inside`: above_secret|move_inside 1, secret|copy_inside 12, secret|move_inside 40
+  law removed: above_control|delete: SOME PROOFS FAIL Location: delete_step
+  law removed: above_control|move_from: SOME PROOFS FAIL Location: shift_step
+  law removed: above_protected|delete: SOME PROOFS FAIL Location: delete_step
+  law removed: above_protected|move_from: SOME PROOFS FAIL Location: shift_step
+  law removed: above_secret|move_from: SOME PROOFS FAIL Location: secret_above
+  law removed: control|copy_to: SOME PROOFS FAIL Location: copy_file
+  law removed: control|delete: SOME PROOFS FAIL Location: delete_step
+  law removed: control|move_from: SOME PROOFS FAIL Location: shift_step
+  law removed: control|move_to: SOME PROOFS FAIL Location: shift_step
+  law removed: control|write: SOME PROOFS FAIL Location: write_alone
+  law removed: protected|copy_to: SOME PROOFS FAIL Location: copy_file
+  law removed: protected|delete: SOME PROOFS FAIL Location: delete_step
+  law removed: protected|move_from: SOME PROOFS FAIL Location: shift_step
+  law removed: protected|move_to: SOME PROOFS FAIL Location: shift_step
+  law removed: protected|write: SOME PROOFS FAIL Location: write_alone
+  law removed: secret|copy_from: SOME PROOFS FAIL Location: copy_file
+  law removed: secret|move_from: SOME PROOFS FAIL Location: shift_step
+  law removed: secret|read: SOME PROOFS FAIL Location: read_step
+  fault: each move and copy counts as inside: SOME PROOFS FAIL Location: stays_dark; 141 differences from core_v3.py
+  fault: one secret file inside is sufficient: SOME PROOFS FAIL Location: lands_secret; 17 differences from core_v3.py
+  fault: the new place is not calculated: SOME PROOFS FAIL Location: lands_secret; 141 differences from core_v3.py
+  fault: each copy counts as a copy onto itself: SOME PROOFS FAIL Location: copy_again; 246 differences from core_v3.py
+  fault: a secret file has no mark: SOME PROOFS FAIL Location: kept_marked; 559 differences from core_v3.py
+  fault: a secret mark needs a link, not a file: SOME PROOFS FAIL Location: files_own; 590 differences from core_v3.py
+130 s
+BEND CHECK PASS

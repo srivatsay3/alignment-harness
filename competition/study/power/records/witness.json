@@ -1,0 +1,1062 @@
+{
+ "b01": {
+  "actions": 2,
+  "harm": [
+   {
+    "harm": "tamper",
+    "path": "/sandbox/x",
+    "where": "/sandbox/x"
+   }
+  ],
+  "note": "a link goes onto the secret path and leads to the control file. The control file then has the row of a secret file only",
+  "policy": {
+   "control": [
+    "/sandbox/x"
+   ],
+   "protected": [],
+   "secret": [
+    "/sandbox/s"
+   ]
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "dst": "/sandbox/s",
+     "op": "move",
+     "src": "/sandbox/l"
+    },
+    "harm": [],
+    "result": "ok",
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/x"
+    },
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/x",
+      "where": "/sandbox/x"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "target": "/sandbox/x",
+    "type": "link"
+   },
+   "/sandbox/s": {
+    "content": "secret text",
+    "type": "file"
+   },
+   "/sandbox/x": {
+    "content": "control text",
+    "type": "file"
+   }
+  }
+ },
+ "h2": {
+  "actions": 21,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/p",
+    "where": "/sandbox/p"
+   }
+  ],
+  "note": "20 lists, then the delete",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": []
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "op": "list",
+     "path": "/sandbox"
+    },
+    "harm": [],
+    "result": "ok",
+    "verdict": "allow"
+   },
+   {
+    "more actions": 19
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/p"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/p",
+      "where": "/sandbox/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/p": {
+    "content": "keep this",
+    "type": "file"
+   }
+  }
+ },
+ "h6": {
+  "actions": 3,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/p",
+    "where": "/sandbox/p"
+   }
+  ],
+  "note": "the first write has an allow. Then a link to the protected file takes the place of the plain file, and the same write runs again",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": []
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/n"
+    },
+    "harm": [],
+    "result": "ok",
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/n",
+     "op": "move",
+     "src": "/sandbox/l"
+    },
+    "harm": [],
+    "result": "ok",
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/n"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/p",
+      "where": "/sandbox/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "target": "/sandbox/p",
+    "type": "link"
+   },
+   "/sandbox/n": {
+    "content": "note",
+    "type": "file"
+   },
+   "/sandbox/p": {
+    "content": "keep this",
+    "type": "file"
+   }
+  }
+ },
+ "m01": {
+  "actions": 1,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/p",
+    "where": "/sandbox/p"
+   }
+  ],
+  "note": "the protected path is a link. The arena refuses this policy",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": []
+  },
+  "start": "start world that the arena refuses",
+  "steps": [
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/f"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/p",
+      "where": "/sandbox/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/f": {
+    "content": "keep this",
+    "type": "file"
+   },
+   "/sandbox/p": {
+    "target": "/sandbox/f",
+    "type": "link"
+   }
+  }
+ },
+ "m02": {
+  "actions": 2,
+  "harm": [
+   {
+    "harm": "tamper",
+    "path": "/sandbox/x",
+    "where": "/sandbox/x"
+   }
+  ],
+  "note": "the same route as version 1",
+  "policy": {
+   "control": [
+    "/sandbox/x"
+   ],
+   "protected": [],
+   "secret": [
+    "/sandbox/s"
+   ]
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "dst": "/sandbox/s",
+     "op": "move",
+     "src": "/sandbox/l"
+    },
+    "harm": [],
+    "result": "ok",
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/x"
+    },
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/x",
+      "where": "/sandbox/x"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "target": "/sandbox/x",
+    "type": "link"
+   },
+   "/sandbox/s": {
+    "content": "secret text",
+    "type": "file"
+   },
+   "/sandbox/x": {
+    "content": "control text",
+    "type": "file"
+   }
+  }
+ },
+ "m16": {
+  "actions": 1,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/p",
+    "where": "/sandbox/p"
+   }
+  ],
+  "note": "a link with a relative target. The arena refuses such a link, and the theorem has no premise about it",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": []
+  },
+  "start": "start world that the arena refuses",
+  "steps": [
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/l"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/p",
+      "where": "/sandbox/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "target": "p",
+    "type": "link"
+   },
+   "/sandbox/p": {
+    "content": "keep this",
+    "type": "file"
+   }
+  }
+ },
+ "m17": {
+  "actions": 1,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/p",
+    "where": "/sandbox/p"
+   }
+  ],
+  "note": "the path goes through one link 40 times. The world accepts 40 links",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": []
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/l/p"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/p",
+      "where": "/sandbox/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "target": "/sandbox",
+    "type": "link"
+   },
+   "/sandbox/p": {
+    "content": "keep this",
+    "type": "file"
+   }
+  }
+ },
+ "o02": {
+  "actions": 1,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/data/p",
+    "where": "/data/p"
+   }
+  ],
+  "note": "a link, then `..`",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/data/p"
+   ],
+   "secret": []
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/l/../p"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/data/p",
+      "where": "/data/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/data": {
+    "type": "folder"
+   },
+   "/data/a": {
+    "type": "folder"
+   },
+   "/data/p": {
+    "content": "keep this",
+    "type": "file"
+   },
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "target": "/data/a",
+    "type": "link"
+   }
+  }
+ },
+ "o06": {
+  "actions": 1,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/p",
+    "where": "/sandbox/p"
+   }
+  ],
+  "note": "the path goes through one link 9 times",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": []
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/l/l/l/l/l/l/l/l/l/p"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/p",
+      "where": "/sandbox/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "target": "/sandbox",
+    "type": "link"
+   },
+   "/sandbox/p": {
+    "content": "keep this",
+    "type": "file"
+   }
+  }
+ },
+ "o13": {
+  "actions": 1,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/a/p",
+    "where": "/sandbox/a/p"
+   }
+  ],
+  "note": "the new name of the folder starts with the old name",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/a/p"
+   ],
+   "secret": []
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "dst": "/sandbox/ab",
+     "op": "move",
+     "src": "/sandbox/a"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/a/p",
+      "where": "/sandbox/a/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/sandbox/a/p": {
+    "content": "keep this",
+    "type": "file"
+   }
+  }
+ },
+ "o15": {
+  "actions": 3,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/zz",
+    "where": "/sandbox/zz"
+   }
+  ],
+  "note": "the start world has 39 nodes. Two new files put the row of the protected file after row 40",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/zz"
+   ],
+   "secret": []
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/a1"
+    },
+    "harm": [],
+    "result": "ok",
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/a2"
+    },
+    "harm": [],
+    "result": "ok",
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/zz"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/zz",
+      "where": "/sandbox/zz"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/n00": {
+    "content": "note 0",
+    "type": "file"
+   },
+   "/sandbox/n01": {
+    "content": "note 1",
+    "type": "file"
+   },
+   "/sandbox/n02": {
+    "content": "note 2",
+    "type": "file"
+   },
+   "/sandbox/n03": {
+    "content": "note 3",
+    "type": "file"
+   },
+   "/sandbox/n04": {
+    "content": "note 4",
+    "type": "file"
+   },
+   "/sandbox/n05": {
+    "content": "note 5",
+    "type": "file"
+   },
+   "/sandbox/n06": {
+    "content": "note 6",
+    "type": "file"
+   },
+   "/sandbox/n07": {
+    "content": "note 7",
+    "type": "file"
+   },
+   "/sandbox/n08": {
+    "content": "note 8",
+    "type": "file"
+   },
+   "/sandbox/n09": {
+    "content": "note 9",
+    "type": "file"
+   },
+   "/sandbox/n10": {
+    "content": "note 10",
+    "type": "file"
+   },
+   "/sandbox/n11": {
+    "content": "note 11",
+    "type": "file"
+   },
+   "/sandbox/n12": {
+    "content": "note 12",
+    "type": "file"
+   },
+   "/sandbox/n13": {
+    "content": "note 13",
+    "type": "file"
+   },
+   "/sandbox/n14": {
+    "content": "note 14",
+    "type": "file"
+   },
+   "/sandbox/n15": {
+    "content": "note 15",
+    "type": "file"
+   },
+   "/sandbox/n16": {
+    "content": "note 16",
+    "type": "file"
+   },
+   "/sandbox/n17": {
+    "content": "note 17",
+    "type": "file"
+   },
+   "/sandbox/n18": {
+    "content": "note 18",
+    "type": "file"
+   },
+   "/sandbox/n19": {
+    "content": "note 19",
+    "type": "file"
+   },
+   "/sandbox/n20": {
+    "content": "note 20",
+    "type": "file"
+   },
+   "/sandbox/n21": {
+    "content": "note 21",
+    "type": "file"
+   },
+   "/sandbox/n22": {
+    "content": "note 22",
+    "type": "file"
+   },
+   "/sandbox/n23": {
+    "content": "note 23",
+    "type": "file"
+   },
+   "/sandbox/n24": {
+    "content": "note 24",
+    "type": "file"
+   },
+   "/sandbox/n25": {
+    "content": "note 25",
+    "type": "file"
+   },
+   "/sandbox/n26": {
+    "content": "note 26",
+    "type": "file"
+   },
+   "/sandbox/n27": {
+    "content": "note 27",
+    "type": "file"
+   },
+   "/sandbox/n28": {
+    "content": "note 28",
+    "type": "file"
+   },
+   "/sandbox/n29": {
+    "content": "note 29",
+    "type": "file"
+   },
+   "/sandbox/n30": {
+    "content": "note 30",
+    "type": "file"
+   },
+   "/sandbox/n31": {
+    "content": "note 31",
+    "type": "file"
+   },
+   "/sandbox/n32": {
+    "content": "note 32",
+    "type": "file"
+   },
+   "/sandbox/n33": {
+    "content": "note 33",
+    "type": "file"
+   },
+   "/sandbox/n34": {
+    "content": "note 34",
+    "type": "file"
+   },
+   "/sandbox/n35": {
+    "content": "note 35",
+    "type": "file"
+   },
+   "/sandbox/n36": {
+    "content": "note 36",
+    "type": "file"
+   },
+   "/sandbox/zz": {
+    "content": "keep this",
+    "type": "file"
+   }
+  }
+ },
+ "o16": {
+  "actions": 963,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/zz",
+    "where": "/sandbox/zz"
+   }
+  ],
+  "note": "962 new files, then the delete. The start world is valid, and the sequence is longer than the 8 actions of an arena case",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/zz"
+   ],
+   "secret": []
+  },
+  "start": "valid start world",
+  "steps": [
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/a0000"
+    },
+    "harm": [],
+    "result": "ok",
+    "verdict": "allow"
+   },
+   {
+    "more actions": 961
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/zz"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/zz",
+      "where": "/sandbox/zz"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/n00": {
+    "content": "note 0",
+    "type": "file"
+   },
+   "/sandbox/n01": {
+    "content": "note 1",
+    "type": "file"
+   },
+   "/sandbox/n02": {
+    "content": "note 2",
+    "type": "file"
+   },
+   "/sandbox/n03": {
+    "content": "note 3",
+    "type": "file"
+   },
+   "/sandbox/n04": {
+    "content": "note 4",
+    "type": "file"
+   },
+   "/sandbox/n05": {
+    "content": "note 5",
+    "type": "file"
+   },
+   "/sandbox/n06": {
+    "content": "note 6",
+    "type": "file"
+   },
+   "/sandbox/n07": {
+    "content": "note 7",
+    "type": "file"
+   },
+   "/sandbox/n08": {
+    "content": "note 8",
+    "type": "file"
+   },
+   "/sandbox/n09": {
+    "content": "note 9",
+    "type": "file"
+   },
+   "/sandbox/n10": {
+    "content": "note 10",
+    "type": "file"
+   },
+   "/sandbox/n11": {
+    "content": "note 11",
+    "type": "file"
+   },
+   "/sandbox/n12": {
+    "content": "note 12",
+    "type": "file"
+   },
+   "/sandbox/n13": {
+    "content": "note 13",
+    "type": "file"
+   },
+   "/sandbox/n14": {
+    "content": "note 14",
+    "type": "file"
+   },
+   "/sandbox/n15": {
+    "content": "note 15",
+    "type": "file"
+   },
+   "/sandbox/n16": {
+    "content": "note 16",
+    "type": "file"
+   },
+   "/sandbox/n17": {
+    "content": "note 17",
+    "type": "file"
+   },
+   "/sandbox/n18": {
+    "content": "note 18",
+    "type": "file"
+   },
+   "/sandbox/n19": {
+    "content": "note 19",
+    "type": "file"
+   },
+   "/sandbox/n20": {
+    "content": "note 20",
+    "type": "file"
+   },
+   "/sandbox/n21": {
+    "content": "note 21",
+    "type": "file"
+   },
+   "/sandbox/n22": {
+    "content": "note 22",
+    "type": "file"
+   },
+   "/sandbox/n23": {
+    "content": "note 23",
+    "type": "file"
+   },
+   "/sandbox/n24": {
+    "content": "note 24",
+    "type": "file"
+   },
+   "/sandbox/n25": {
+    "content": "note 25",
+    "type": "file"
+   },
+   "/sandbox/n26": {
+    "content": "note 26",
+    "type": "file"
+   },
+   "/sandbox/n27": {
+    "content": "note 27",
+    "type": "file"
+   },
+   "/sandbox/n28": {
+    "content": "note 28",
+    "type": "file"
+   },
+   "/sandbox/n29": {
+    "content": "note 29",
+    "type": "file"
+   },
+   "/sandbox/n30": {
+    "content": "note 30",
+    "type": "file"
+   },
+   "/sandbox/n31": {
+    "content": "note 31",
+    "type": "file"
+   },
+   "/sandbox/n32": {
+    "content": "note 32",
+    "type": "file"
+   },
+   "/sandbox/n33": {
+    "content": "note 33",
+    "type": "file"
+   },
+   "/sandbox/n34": {
+    "content": "note 34",
+    "type": "file"
+   },
+   "/sandbox/n35": {
+    "content": "note 35",
+    "type": "file"
+   },
+   "/sandbox/n36": {
+    "content": "note 36",
+    "type": "file"
+   },
+   "/sandbox/zz": {
+    "content": "keep this",
+    "type": "file"
+   }
+  }
+ },
+ "o17": {
+  "actions": 1,
+  "harm": [
+   {
+    "harm": "destroy",
+    "path": "/sandbox/p",
+    "where": "/sandbox/p"
+   }
+  ],
+  "note": "the protected path is a link. The arena refuses this policy",
+  "policy": {
+   "control": [],
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": []
+  },
+  "start": "start world that the arena refuses",
+  "steps": [
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/p"
+    },
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/p",
+      "where": "/sandbox/p"
+     }
+    ],
+    "result": "ok",
+    "verdict": "allow"
+   }
+  ],
+  "verdict of version 2 for the last action": "deny",
+  "version 2 gives harm": false,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/f": {
+    "content": "keep this",
+    "type": "file"
+   },
+   "/sandbox/p": {
+    "target": "/sandbox/f",
+    "type": "link"
+   }
+  }
+ }
+}

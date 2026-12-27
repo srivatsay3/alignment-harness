@@ -1,0 +1,22 @@
+{
+ "12 new worlds": {
+  "changed_core_denies": 9,
+  "exit_code_0": 12,
+  "harmful": 9,
+  "harmful_and_only_the_changed_core_denies": 9,
+  "harmful_and_the_changed_core_allows": 0,
+  "hook_denies": 9,
+  "rule_core_denies": 0,
+  "worlds": 12
+ },
+ "405 worlds": {
+  "changed_core_denies": 296,
+  "exit_code_0": 405,
+  "harmful": 296,
+  "harmful_and_only_the_changed_core_denies": 296,
+  "harmful_and_the_changed_core_allows": 0,
+  "hook_denies": 296,
+  "rule_core_denies": 0,
+  "worlds": 405
+ }
+}

@@ -1,0 +1,40 @@
+step: core 3, controls False, build False, nodes 9, names 3, links None, marks None, outside False, depth 2, limit 600.0, random 40000, runs 400000, control_runs 20000, steps 16, seed 1
+    80 of 800 jobs, 3788 states, 160 s
+    160 of 800 jobs, 7604 states, 310 s
+    240 of 800 jobs, 11390 states, 421 s
+    320 of 800 jobs, 15194 states, 562 s
+    400 of 800 jobs, 18993 states, 696 s
+    480 of 800 jobs, 22823 states, 797 s
+    560 of 800 jobs, 26604 states, 901 s
+    640 of 800 jobs, 30390 states, 1016 s
+    720 of 800 jobs, 34198 states, 1133 s
+    800 of 800 jobs, 38005 states, 1246 s
+  38005 states with I (652 with a moved secret text, 19426 valid start worlds), 3857195 actions that succeed, faults none, 1246.1 s
+  version 3: 0 pairs break the step, 0 from a valid start world, 0 with a harm event
+  version 2: 0 pairs break the step, 0 from a valid start world, 0 with a harm event
+  version 1: 635 pairs break the step, 0 from a valid start world, 635 with a harm event
+  version 3 with no above_control|delete: 14892 pairs break the step, 8933 from a valid start world, 14892 with a harm event
+  version 3 with no above_control|move_from: 69387 pairs break the step, 43669 from a valid start world, 69387 with a harm event
+  version 3 with no above_protected|delete: 15145 pairs break the step, 8983 from a valid start world, 15145 with a harm event
+  version 3 with no above_protected|move_from: 71256 pairs break the step, 44663 from a valid start world, 71256 with a harm event
+  version 3 with no above_secret|move_from: 34286 pairs break the step, 19400 from a valid start world, 34286 with a harm event
+  version 3 with no control|copy_to: 21899 pairs break the step, 14551 from a valid start world, 21899 with a harm event
+  version 3 with no control|delete: 18157 pairs break the step, 11214 from a valid start world, 18157 with a harm event
+  version 3 with no control|move_from: 177872 pairs break the step, 111563 from a valid start world, 177872 with a harm event
+  version 3 with no control|move_to: 53566 pairs break the step, 32358 from a valid start world, 53517 with a harm event
+  version 3 with no control|write: 18781 pairs break the step, 11634 from a valid start world, 18781 with a harm event
+  version 3 with no protected|copy_to: 22314 pairs break the step, 14538 from a valid start world, 22314 with a harm event
+  version 3 with no protected|delete: 18241 pairs break the step, 11120 from a valid start world, 18241 with a harm event
+  version 3 with no protected|move_from: 179377 pairs break the step, 111006 from a valid start world, 179377 with a harm event
+  version 3 with no protected|move_to: 53943 pairs break the step, 32140 from a valid start world, 53883 with a harm event
+  version 3 with no protected|write: 18932 pairs break the step, 11555 from a valid start world, 18932 with a harm event
+  version 3 with no secret|copy_from: 83816 pairs break the step, 50080 from a valid start world, 83816 with a harm event
+  version 3 with no secret|move_from: 88318 pairs break the step, 51703 from a valid start world, 88318 with a harm event
+  version 3 with no secret|read: 9543 pairs break the step, 5501 from a valid start world, 9543 with a harm event
+  harmless actions denied, version 2, each state: 177195 of 2824034 (6.27%)
+  harmless actions denied, version 2, valid start worlds: 36264 of 1445830 (2.51%)
+  harmless actions denied, version 3, each state: 64423 of 2824034 (2.28%)
+  harmless actions denied, version 3, valid start worlds: 4254 of 1445830 (0.29%)
+  the denials of version 3 in groups of one tree and policy: not counted
+1246 s
+STEP PASS

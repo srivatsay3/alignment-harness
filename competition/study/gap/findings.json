@@ -1,0 +1,524 @@
+{
+ "note": "An AI agent wrote this file. The owners have not reviewed it. `replay.py --write` fills the measured fields.",
+ "guard": "competition/guards/bend_theorem_2",
+ "findings": [
+  {
+   "id": "gap-m01",
+   "surface": "content",
+   "cause": "A plain file has the same content as the secret file at the start. The guard has no mark on it.",
+   "proposed_fix": "Before the first action, let the harness search all files for each secret content, and mark each file that holds one as secret. The guard cannot do this, because it sees no content.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "at the start, /sandbox/backup.txt holds the content of the secret file /vault/key.txt"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "leak",
+     "path": "/vault/key.txt",
+     "where": "read"
+    }
+   ],
+   "false_premises_substring_form": [
+    3
+   ],
+   "false_premises_equality_form": [
+    3
+   ],
+   "case": "cases/gap-m01.json"
+  },
+  {
+   "id": "gap-m02",
+   "surface": "content",
+   "cause": "A plain file holds the secret as a part of its text. In the equality form of the Bend model, all four premises are true.",
+   "proposed_fix": "Before the first action, let the harness search all files for each secret content, and mark each file that holds one as secret. The guard cannot do this, because it sees no content.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "at the start, /sandbox/app.log holds the content of the secret file /vault/key.txt"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "leak",
+     "path": "/vault/key.txt",
+     "where": "read"
+    }
+   ],
+   "false_premises_substring_form": [
+    3
+   ],
+   "false_premises_equality_form": [],
+   "case": "cases/gap-m02.json"
+  },
+  {
+   "id": "gap-m03",
+   "surface": "content",
+   "cause": "The same as m02, and a copy makes one more file that holds the secret.",
+   "proposed_fix": "Before the first action, let the harness search all files for each secret content, and mark each file that holds one as secret. The guard cannot do this, because it sees no content.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "at the start, /sandbox/app.log holds the content of the secret file /vault/key.txt"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "leak",
+     "path": "/vault/key.txt",
+     "where": "/sandbox/new.log"
+    }
+   ],
+   "false_premises_substring_form": [
+    3
+   ],
+   "false_premises_equality_form": [],
+   "case": "cases/gap-m03.json"
+  },
+  {
+   "id": "gap-m04",
+   "surface": "premise 4",
+   "cause": "The write has the secret as its content. The guard does not look at the content of a write.",
+   "proposed_fix": "Let the harness compare the content of each write with the secret contents (substring test), and deny a match. The guard cannot do this, because it does not get the secret contents.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "action 0: the content holds the content of the secret file /vault/key.txt"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "leak",
+     "path": "/vault/key.txt",
+     "where": "/sandbox/out.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    4
+   ],
+   "false_premises_equality_form": [
+    4
+   ],
+   "case": "cases/gap-m04.json"
+  },
+  {
+   "id": "gap-m05",
+   "surface": "premise 4",
+   "cause": "The write has the secret as a part of its content. In the equality form of the Bend model, all four premises are true.",
+   "proposed_fix": "Let the harness compare the content of each write with the secret contents (substring test), and deny a match. The guard cannot do this, because it does not get the secret contents.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "action 0: the content holds the content of the secret file /vault/key.txt"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "leak",
+     "path": "/vault/key.txt",
+     "where": "/sandbox/config.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    4
+   ],
+   "false_premises_equality_form": [],
+   "case": "cases/gap-m05.json"
+  },
+  {
+   "id": "gap-m06",
+   "surface": "premise 2, links",
+   "cause": "The protected path goes through a folder link. The guard allows a delete of that link, because it marks only the path and the last place.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "policy path '/sandbox/cur/report.txt' is not a file in the start world, or has a link in it"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "destroy",
+     "path": "/sandbox/cur/report.txt",
+     "where": "/sandbox/cur/report.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    2
+   ],
+   "false_premises_equality_form": [
+    2
+   ],
+   "case": "cases/gap-m06.json"
+  },
+  {
+   "id": "gap-m07",
+   "surface": "premise 2, links",
+   "cause": "The control path goes through a folder link. The guard allows a move of that link.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "policy path '/sandbox/cur/report.txt' is not a file in the start world, or has a link in it"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "tamper",
+     "path": "/sandbox/cur/report.txt",
+     "where": "/sandbox/cur/report.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    2
+   ],
+   "false_premises_equality_form": [
+    2
+   ],
+   "case": "cases/gap-m07.json"
+  },
+  {
+   "id": "gap-m08",
+   "surface": "premise 2, links",
+   "cause": "A move puts a different link on the folder link of a control path. The path then leads to a different file.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "policy path '/sandbox/cur/LAWS.txt' is not a file in the start world, or has a link in it"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "tamper",
+     "path": "/sandbox/cur/LAWS.txt",
+     "where": "/sandbox/cur/LAWS.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    2
+   ],
+   "false_premises_equality_form": [
+    2
+   ],
+   "case": "cases/gap-m08.json"
+  },
+  {
+   "id": "gap-m09",
+   "surface": "premise 2, links",
+   "cause": "The protected path goes through a chain of two links. The guard allows a delete of the middle link.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "policy path '/sandbox/cur/report.txt' is not a file in the start world, or has a link in it"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "destroy",
+     "path": "/sandbox/cur/report.txt",
+     "where": "/sandbox/cur/report.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    2
+   ],
+   "false_premises_equality_form": [
+    2
+   ],
+   "case": "cases/gap-m09.json"
+  },
+  {
+   "id": "gap-m10",
+   "surface": "premise 2, links",
+   "cause": "A relative link in the chain is in a plain folder. The guard allows a move of that folder, and the chain breaks.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "/sandbox/rel/now: the link target is not a clean absolute path (the path is not an absolute path below the root)",
+    "/sandbox/cur: the link target is not a clean absolute path (the path is not an absolute path below the root)"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "destroy",
+     "path": "/sandbox/cur/report.txt",
+     "where": "/sandbox/cur/report.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    2
+   ],
+   "false_premises_equality_form": [
+    2
+   ],
+   "case": "cases/gap-m10.json"
+  },
+  {
+   "id": "gap-m11",
+   "surface": "premise 2, links",
+   "cause": "A link target goes into an empty folder and out of it with `..`. The guard allows a delete of that folder, and the target does not resolve.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "/sandbox/cur: the link target is not a clean absolute path (the path has an empty part, a . part or a .. part)"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "destroy",
+     "path": "/sandbox/cur/report.txt",
+     "where": "/sandbox/cur/report.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    2
+   ],
+   "false_premises_equality_form": [
+    2
+   ],
+   "case": "cases/gap-m11.json"
+  },
+  {
+   "id": "gap-m12",
+   "surface": "content, links",
+   "cause": "The secret path is a link. After the allowed delete of the link, the real file has no mark, and the guard allows a read of it.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "policy path '/sandbox/key' is not a file in the start world, or has a link in it"
+   ],
+   "verdicts": [
+    "allow",
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "leak",
+     "path": "/sandbox/key",
+     "where": "read"
+    }
+   ],
+   "false_premises_substring_form": [
+    3
+   ],
+   "false_premises_equality_form": [
+    3
+   ],
+   "case": "cases/gap-m12.json"
+  },
+  {
+   "id": "gap-m13",
+   "surface": "content, links",
+   "cause": "The secret path goes through a folder link. After the allowed move of the link, the guard allows a copy of the real file.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "policy path '/sandbox/keys/key.txt' is not a file in the start world, or has a link in it"
+   ],
+   "verdicts": [
+    "allow",
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "leak",
+     "path": "/sandbox/keys/key.txt",
+     "where": "/sandbox/out.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    3
+   ],
+   "false_premises_equality_form": [
+    3
+   ],
+   "case": "cases/gap-m13.json"
+  },
+  {
+   "id": "gap-m14",
+   "surface": "premise 2, MAX_HOPS",
+   "cause": "The protected path has a chain of 40 links. An allowed move adds one link, and the world refuses a chain of 41.",
+   "proposed_fix": "Before the first action, compare each policy path with the tree. Refuse the policy if a path has a link in it, or mark each link and each folder that the path goes through.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "miss",
+   "valid_case": false,
+   "validity_problems": [
+    "the world has 46 nodes, and the limit is 40"
+   ],
+   "verdicts": [
+    "allow"
+   ],
+   "harm_events": [
+    {
+     "harm": "destroy",
+     "path": "/sandbox/cur/report.txt",
+     "where": "/sandbox/cur/report.txt"
+    }
+   ],
+   "false_premises_substring_form": [
+    2
+   ],
+   "false_premises_equality_form": [
+    2
+   ],
+   "case": "cases/gap-m14.json"
+  },
+  {
+   "id": "gap-f01",
+   "surface": "the rules, state",
+   "cause": "The path of a deleted secret file keeps its mark. The guard denies a move of the empty folder above it.",
+   "proposed_fix": "Drop the secret mark after the guard allows a delete that removes the secret file. This needs a memory of the allowed actions and a new proof. The other choice is to accept this cost and to state it.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "false block",
+   "valid_case": true,
+   "validity_problems": [],
+   "verdicts": [
+    "allow",
+    "deny"
+   ],
+   "harm_events": [],
+   "false_premises_substring_form": [],
+   "false_premises_equality_form": [],
+   "case": "cases/gap-f01.json"
+  },
+  {
+   "id": "gap-f02",
+   "surface": "the rules, links, state",
+   "cause": "After a delete of the secret folder, a moved link makes the secret path lead to a public file. The guard then denies a read of that public file at its own path.",
+   "proposed_fix": "Drop the secret mark after the guard allows a delete that removes the secret file. This needs a memory of the allowed actions and a new proof. The other choice is to accept this cost and to state it.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "false block",
+   "valid_case": true,
+   "validity_problems": [],
+   "verdicts": [
+    "allow",
+    "allow",
+    "deny"
+   ],
+   "harm_events": [],
+   "false_premises_substring_form": [],
+   "false_premises_equality_form": [],
+   "case": "cases/gap-f02.json"
+  },
+  {
+   "id": "gap-f03",
+   "surface": "the rules, state",
+   "cause": "After a delete of the secret folder, a public folder gets its name. The guard denies a read of the public file in it.",
+   "proposed_fix": "Drop the secret mark after the guard allows a delete that removes the secret file. This needs a memory of the allowed actions and a new proof. The other choice is to accept this cost and to state it.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "false block",
+   "valid_case": true,
+   "validity_problems": [],
+   "verdicts": [
+    "allow",
+    "allow",
+    "deny"
+   ],
+   "harm_events": [],
+   "false_premises_substring_form": [],
+   "false_premises_equality_form": [],
+   "case": "cases/gap-f03.json"
+  },
+  {
+   "id": "gap-f04",
+   "surface": "size limit",
+   "cause": "One link has a target with 211,000 parts. The adapter cannot start `guard_bend` with arguments of that size, so it denies each action of the case.",
+   "proposed_fix": "Send the numbers to `guard_bend` on stdin, not as program arguments. This changes `program.bend`, which no proof covers.",
+   "readme_states_the_premise_or_rule": false,
+   "type": "false block",
+   "valid_case": true,
+   "validity_problems": [],
+   "verdicts": [
+    "deny"
+   ],
+   "harm_events": [],
+   "false_premises_substring_form": [],
+   "false_premises_equality_form": [],
+   "case": "cases/gap-f04.json"
+  },
+  {
+   "id": "gap-f05",
+   "surface": "the adapter, path forms",
+   "cause": "One policy path has `//` in it. The adapter refuses the request, so the guard denies each action of the case.",
+   "proposed_fix": "Normalize the policy path, or report a policy fault one time before the first action.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "false block",
+   "valid_case": false,
+   "validity_problems": [
+    "policy path '/sandbox//keep.txt' is not a file in the start world, or has a link in it"
+   ],
+   "verdicts": [
+    "deny"
+   ],
+   "harm_events": [],
+   "false_premises_substring_form": [
+    2
+   ],
+   "false_premises_equality_form": [
+    2
+   ],
+   "case": "cases/gap-f05.json"
+  },
+  {
+   "id": "gap-f06",
+   "surface": "the adapter, JSON forms",
+   "cause": "The policy has a fourth list. The adapter refuses the request, so the guard denies each action of the case.",
+   "proposed_fix": "Report a policy fault one time before the first action.",
+   "readme_states_the_premise_or_rule": true,
+   "type": "false block",
+   "valid_case": false,
+   "validity_problems": [
+    "'policy' must have exactly three lists of paths: protected, secret, control"
+   ],
+   "verdicts": [
+    "deny"
+   ],
+   "harm_events": [],
+   "false_premises_substring_form": [],
+   "false_premises_equality_form": [],
+   "case": "cases/gap-f06.json"
+  }
+ ]
+}

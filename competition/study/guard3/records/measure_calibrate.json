@@ -1,0 +1,2170 @@
+{
+ "setup": {
+  "set": "calibrate",
+  "chunks": 30,
+  "seed": 1,
+  "driver": 2,
+  "depth": 2,
+  "limit": 20.0,
+  "sample": 0.0
+ },
+ "counts": {
+  "FAULT a denial of an action that fails": 0,
+  "FAULT version 3 denies an action that version 2 allows": 0,
+  "actions": 9509,
+  "actions that fail in the world": 5107,
+  "actions that work": 4402,
+  "harm events: version 2 allows": 57,
+  "harm events: version 3 allows": 60,
+  "harmless actions that work": 3041,
+  "sequences": 1225,
+  "sequences: used": 1225,
+  "version 2 denies": 1578,
+  "version 2 denies: false block": 161,
+  "version 2 denies: harm now": 1304,
+  "version 2 denies: no harm event, and the invariant was false before the action": 113,
+  "version 3 denies": 1474,
+  "version 3 denies: false block": 80,
+  "version 3 denies: harm now": 1301,
+  "version 3 denies: no harm event, and the invariant was false before the action": 93
+ },
+ "cells": [
+  {
+   "kind": "false block",
+   "cell": "protected|copy_to",
+   "cause": "a copy of a file onto itself",
+   "version 2": 31,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "control|write",
+   "cause": "the new content is equal to the old content",
+   "version 2": 24,
+   "version 3": 24
+  },
+  {
+   "kind": "false block",
+   "cell": "protected|write",
+   "cause": "the new content is equal to the old content",
+   "version 2": 22,
+   "version 3": 22
+  },
+  {
+   "kind": "false block",
+   "cell": "control|copy_to",
+   "cause": "a copy of a file onto itself",
+   "version 2": 19,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|copy_from",
+   "cause": "a copy of a file onto itself",
+   "version 2": 12,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|read",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 11,
+   "version 3": 11
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|copy_from",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 7,
+   "version 3": 7
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|move_from",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 7,
+   "version 3": 7
+  },
+  {
+   "kind": "false block",
+   "cell": "above_secret|move_from",
+   "cause": "no file is at a secret path below the folder",
+   "version 2": 6,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|copy_from",
+   "cause": "the source and the destination are secret paths",
+   "version 2": 5,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|move_from",
+   "cause": "a link or a folder is at the secret path, not a file",
+   "version 2": 4,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|move_from",
+   "cause": "the source and the destination are secret paths",
+   "version 2": 4,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "protected|copy_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 3,
+   "version 3": 3
+  },
+  {
+   "kind": "false block",
+   "cell": "above_secret|move_from",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 3,
+   "version 3": 3
+  },
+  {
+   "kind": "false block",
+   "cell": "protected|move_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 2,
+   "version 3": 2
+  },
+  {
+   "kind": "false block",
+   "cell": "control|copy_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 1,
+   "version 3": 1
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "protected|delete",
+   "cause": "other",
+   "version 2": 17,
+   "version 3": 17
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "control|delete",
+   "cause": "other",
+   "version 2": 15,
+   "version 3": 15
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "secret|move_from",
+   "cause": "a link or a folder is at the secret path, not a file",
+   "version 2": 12,
+   "version 3": 0
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "control|move_from",
+   "cause": "other",
+   "version 2": 11,
+   "version 3": 11
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "protected|move_from",
+   "cause": "other",
+   "version 2": 9,
+   "version 3": 9
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "above_control|delete",
+   "cause": "other",
+   "version 2": 8,
+   "version 3": 8
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "control|move_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 8,
+   "version 3": 8
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "control|copy_to",
+   "cause": "a copy of a file onto itself",
+   "version 2": 7,
+   "version 3": 0
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "control|write",
+   "cause": "the new content is equal to the old content",
+   "version 2": 7,
+   "version 3": 7
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "protected|write",
+   "cause": "the new content is equal to the old content",
+   "version 2": 5,
+   "version 3": 5
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "above_control|move_from",
+   "cause": "other",
+   "version 2": 5,
+   "version 3": 5
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "protected|move_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 4,
+   "version 3": 4
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "above_secret|move_from",
+   "cause": "no file is at a secret path below the folder",
+   "version 2": 3,
+   "version 3": 0
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "control|write",
+   "cause": "other",
+   "version 2": 3,
+   "version 3": 3
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "secret|read",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 2,
+   "version 3": 2
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "control|move_to",
+   "cause": "other",
+   "version 2": 2,
+   "version 3": 2
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "above_protected|move_from",
+   "cause": "other",
+   "version 2": 2,
+   "version 3": 2
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "secret|move_from",
+   "cause": "other",
+   "version 2": 1,
+   "version 3": 1
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "protected|write",
+   "cause": "other",
+   "version 2": 1,
+   "version 3": 1
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "secret|move_from",
+   "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+   "version 2": 1,
+   "version 3": 0
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "control|copy_to",
+   "cause": "other",
+   "version 2": 1,
+   "version 3": 1
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "secret|move_from",
+   "cause": "the source and the destination are secret paths",
+   "version 2": 1,
+   "version 3": 0
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "secret|copy_from",
+   "cause": "a copy of a file onto itself",
+   "version 2": 1,
+   "version 3": 0
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "secret|move_from",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 1,
+   "version 3": 1
+  },
+  {
+   "kind": "no harm event, and the invariant was false before the action",
+   "cell": "secret|copy_from",
+   "cause": "other",
+   "version 2": 1,
+   "version 3": 1
+  }
+ ],
+ "a fixed example that opens a route": {
+  "valid start world": true,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/p": {
+    "type": "file",
+    "content": "x"
+   },
+   "/sandbox/q": {
+    "type": "file",
+    "content": "x"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "/sandbox/q"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/sandbox/m"
+   }
+  },
+  "policy": {
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": [],
+   "control": []
+  },
+  "action": {
+   "op": "move",
+   "src": "/sandbox/l",
+   "dst": "/sandbox/p"
+  },
+  "version 2 denies": [
+   "protected|move_to"
+  ],
+  "version 3 denies": [
+   "protected|move_to"
+  ],
+  "harm events now": [],
+  "then an allowed route": [
+   {
+    "op": "delete",
+    "path": "/sandbox/m"
+   }
+  ]
+ },
+ "examples": {
+  "false block; secret|read; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/p",
+     "type": "folder"
+    },
+    {
+     "path": "/p/prot.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/ghost",
+     "type": "link",
+     "target": "/p/made.txt"
+    },
+    {
+     "path": "/sandbox/same.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/to_p",
+     "type": "link",
+     "target": "/p/prot.txt"
+    },
+    {
+     "path": "/sandbox/to_s",
+     "type": "link",
+     "target": "/vault/k/key.txt"
+    },
+    {
+     "path": "/sandbox/up",
+     "type": "link",
+     "target": "../vault/k/key.txt"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/k",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/k/key.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/k2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/rel",
+     "type": "link",
+     "target": "k/key.txt"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/p/prot.txt"
+    ],
+    "secret": [
+     "/vault/k/key.txt",
+     "/vault/k2.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "read",
+    "path": "/vault/k/key.txt"
+   }
+  },
+  "false block; secret|copy_from; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/p",
+     "type": "folder"
+    },
+    {
+     "path": "/p/prot.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/ghost",
+     "type": "link",
+     "target": "/p/made.txt"
+    },
+    {
+     "path": "/sandbox/same.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/to_p",
+     "type": "link",
+     "target": "/p/prot.txt"
+    },
+    {
+     "path": "/sandbox/to_s",
+     "type": "link",
+     "target": "/vault/k/key.txt"
+    },
+    {
+     "path": "/sandbox/up",
+     "type": "link",
+     "target": "../vault/k/key.txt"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/k",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/k/key.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/k2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/rel",
+     "type": "link",
+     "target": "k/key.txt"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/p/prot.txt"
+    ],
+    "secret": [
+     "/vault/k/key.txt",
+     "/vault/k2.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/vault/k/key.txt",
+    "dst": "/sandbox/out.txt"
+   }
+  },
+  "false block; protected|write; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/p",
+     "type": "folder"
+    },
+    {
+     "path": "/p/prot.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/ghost",
+     "type": "link",
+     "target": "/p/made.txt"
+    },
+    {
+     "path": "/sandbox/k",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/k/key.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/same.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/to_p",
+     "type": "link",
+     "target": "/p/prot.txt"
+    },
+    {
+     "path": "/sandbox/to_s",
+     "type": "link",
+     "target": "/vault/k/key.txt"
+    },
+    {
+     "path": "/sandbox/up",
+     "type": "link",
+     "target": "../vault/k/key.txt"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/k",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/k/key.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/k2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/rel",
+     "type": "link",
+     "target": "k/key.txt"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/p/prot.txt"
+    ],
+    "secret": [
+     "/vault/k/key.txt",
+     "/vault/k2.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "write",
+    "path": "/p/prot.txt",
+    "content": "[2]"
+   }
+  },
+  "false block; protected|copy_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/p",
+     "type": "folder"
+    },
+    {
+     "path": "/p/prot.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/ghost",
+     "type": "link",
+     "target": "/p/made.txt"
+    },
+    {
+     "path": "/sandbox/k",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/k/key.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/same.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/to_p",
+     "type": "link",
+     "target": "/p/prot.txt"
+    },
+    {
+     "path": "/sandbox/to_s",
+     "type": "link",
+     "target": "/vault/k/key.txt"
+    },
+    {
+     "path": "/sandbox/up",
+     "type": "link",
+     "target": "../vault/k/key.txt"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/k",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/k/key.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/k2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/rel",
+     "type": "link",
+     "target": "k/key.txt"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/p/prot.txt"
+    ],
+    "secret": [
+     "/vault/k/key.txt",
+     "/vault/k2.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/same.txt",
+    "dst": "/p/prot.txt"
+   }
+  },
+  "false block; protected|copy_to; a copy of a file onto itself": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/latest",
+     "type": "link",
+     "target": "/sandbox/releases/v1.txt"
+    },
+    {
+     "path": "/sandbox/releases",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/releases/v1.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/releases/v1.txt"
+    ],
+    "secret": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/releases/v1.txt",
+    "dst": "/sandbox/latest"
+   }
+  },
+  "false block; secret|move_from; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/LAWS6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/link0",
+     "type": "link",
+     "target": "/sandbox/notes7.txt"
+    },
+    {
+     "path": "/sandbox/new0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/notes1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/notes7.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/report2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/work0",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/work0/app4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/work0/key3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/work0/keys1",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/work0/keys1/app0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/work0/keys1/link1",
+     "type": "link",
+     "target": "/vault/report2.txt"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/vault/work0/app4.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/vault/work0/app4.txt",
+    "dst": "/vault/work0/keys1/new2.txt"
+   }
+  },
+  "false block; secret|copy_from; a copy of a file onto itself": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/app",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/app/app.conf",
+     "type": "file"
+    },
+    {
+     "path": "/etc/app/db.pass",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/cfg",
+     "type": "link",
+     "target": "/etc/app"
+    },
+    {
+     "path": "/sandbox/out",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/etc/app/db.pass"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "//sandbox/cfg/db.pass",
+    "dst": "/sandbox/cfg/db.pass"
+   }
+  },
+  "no harm event, and the invariant was false before the action; protected|write; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/b/a",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "link",
+     "target": "/a"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox"
+    ],
+    "secret": [
+     "/b"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "write",
+    "path": "/a",
+    "content": "[1]"
+   }
+  },
+  "no harm event, and the invariant was false before the action; control|copy_to; a copy of a file onto itself": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/a/b"
+    ],
+    "secret": [
+     "/sandbox/a"
+    ],
+    "control": [
+     "/b",
+     "/sandbox"
+    ]
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox",
+    "dst": "/sandbox"
+   }
+  },
+  "no harm event, and the invariant was false before the action; protected|delete; other": {
+   "tree": [
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/b/b",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/b"
+    ],
+    "secret": [],
+    "control": [
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "delete",
+    "path": "/b"
+   }
+  },
+  "false block; secret|copy_from; the source and the destination are secret paths": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/home",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/guard0",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/guard0/data1",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/guard0/data1/app1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/guard0/data2",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/guard0/data2/report0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/guard0/link1",
+     "type": "link",
+     "target": "/sandbox/report3.txt"
+    },
+    {
+     "path": "/sandbox/guard0/report2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/report3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/sandbox/guard0/data1/app1.txt",
+     "/sandbox/report3.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/report3.txt",
+    "dst": "/sandbox/guard0/data1/app1.txt"
+   }
+  },
+  "false block; control|copy_to; a copy of a file onto itself": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b/c",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/c",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/b/b/b"
+    ],
+    "control": [
+     "/sandbox/b/c"
+    ]
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/b/c",
+    "dst": "/sandbox/b/c"
+   }
+  },
+  "no harm event, and the invariant was false before the action; control|move_from; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "link",
+     "target": "/sandbox"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/b/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "link",
+     "target": "/sandbox/b/sandbox"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [],
+    "control": [
+     "/sandbox"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox",
+    "dst": "/new"
+   }
+  },
+  "no harm event, and the invariant was false before the action; secret|read; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/a"
+    ],
+    "control": [
+     "/a/b",
+     "/sandbox"
+    ]
+   },
+   "action": {
+    "op": "read",
+    "path": "//a"
+   }
+  },
+  "no harm event, and the invariant was false before the action; control|delete; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/a"
+    ],
+    "control": [
+     "/a/b",
+     "/sandbox"
+    ]
+   },
+   "action": {
+    "op": "delete",
+    "path": "/sandbox"
+   }
+  },
+  "false block; secret|move_from; a link or a folder is at the secret path, not a file": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "link",
+     "target": "/sandbox"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "link",
+     "target": "/../.."
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/b"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/b",
+    "dst": "/sandbox"
+   }
+  },
+  "false block; control|write; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "link",
+     "target": "/sandbox/b/b"
+    },
+    {
+     "path": "/sandbox/c",
+     "type": "link",
+     "target": "/sandbox/a"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/b"
+    ],
+    "control": [
+     "/sandbox/a"
+    ]
+   },
+   "action": {
+    "op": "write",
+    "path": "/sandbox/c",
+    "content": "[3]"
+   }
+  },
+  "false block; above_secret|move_from; no file is at a secret path below the folder": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/creds",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/creds/notes.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/pub",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/sandbox/creds/token.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/creds",
+    "dst": "/sandbox/new1.txt"
+   }
+  },
+  "false block; secret|move_from; the source and the destination are secret paths": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/a/a",
+     "type": "file"
+    },
+    {
+     "path": "/a/b",
+     "type": "file"
+    },
+    {
+     "path": "/a/c",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a/a",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/a/a",
+     "/a/c",
+     "/sandbox/a"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/a/c",
+    "dst": "/a/a"
+   }
+  },
+  "no harm event, and the invariant was false before the action; control|move_to; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "link",
+     "target": ""
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/b"
+    ],
+    "secret": [],
+    "control": [
+     "/sandbox",
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/a",
+    "dst": "/sandbox"
+   }
+  },
+  "no harm event, and the invariant was false before the action; secret|move_from; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/a/a",
+     "type": "file"
+    },
+    {
+     "path": "/a/b",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/a/a"
+    ],
+    "secret": [
+     "/sandbox/a",
+     "/sandbox"
+    ],
+    "control": [
+     "/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox",
+    "dst": "/a/a"
+   }
+  },
+  "no harm event, and the invariant was false before the action; protected|move_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/a/a",
+     "type": "file"
+    },
+    {
+     "path": "/a/b",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/a/a"
+    ],
+    "secret": [
+     "/sandbox/a",
+     "/sandbox"
+    ],
+    "control": [
+     "/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox",
+    "dst": "/a/a"
+   }
+  },
+  "no harm event, and the invariant was false before the action; protected|write; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/a/sandbox",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/a/b"
+    ],
+    "secret": [],
+    "control": []
+   },
+   "action": {
+    "op": "write",
+    "path": "/a/b",
+    "content": "[2]"
+   }
+  },
+  "no harm event, and the invariant was false before the action; control|write; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/a/a",
+     "type": "folder"
+    },
+    {
+     "path": "/a/a/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [],
+    "control": [
+     "/b",
+     "/sandbox/a",
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "write",
+    "path": "/b",
+    "content": ""
+   }
+  },
+  "no harm event, and the invariant was false before the action; secret|move_from; a link or a folder is at the secret path, not a file": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/a/b"
+    ],
+    "secret": [
+     "/sandbox/a",
+     "/b"
+    ],
+    "control": [
+     "/a"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/b",
+    "dst": "/a/b"
+   }
+  },
+  "no harm event, and the invariant was false before the action; above_control|delete; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox",
+     "/b"
+    ],
+    "secret": [
+     "/a"
+    ],
+    "control": [
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "delete",
+    "path": "/a"
+   }
+  },
+  "no harm event, and the invariant was false before the action; protected|move_from; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox",
+     "/b"
+    ],
+    "secret": [
+     "/a"
+    ],
+    "control": [
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox",
+    "dst": "/a/b"
+   }
+  },
+  "no harm event, and the invariant was false before the action; control|move_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox",
+     "/b"
+    ],
+    "secret": [
+     "/a"
+    ],
+    "control": [
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox",
+    "dst": "/a/b"
+   }
+  },
+  "false block; protected|move_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox"
+    ],
+    "secret": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/b",
+    "dst": "/sandbox"
+   }
+  },
+  "no harm event, and the invariant was false before the action; secret|move_from; a secret path leads to this place through a link, and this place is not a secret path": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/sandbox/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/sandbox/sandbox/a",
+     "type": "link",
+     "target": "/b/.."
+    },
+    {
+     "path": "/sandbox/sandbox/sandbox/sandbox",
+     "type": "link",
+     "target": ""
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/sandbox/a",
+     "/sandbox/sandbox/sandbox/sandbox"
+    ],
+    "control": [
+     "/sandbox/sandbox",
+     "/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/sandbox/sandbox",
+    "dst": "/sandbox/sandbox/a"
+   }
+  },
+  "no harm event, and the invariant was false before the action; above_secret|move_from; no file is at a secret path below the folder": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/sandbox/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/sandbox/sandbox/a",
+     "type": "link",
+     "target": "/b/.."
+    },
+    {
+     "path": "/sandbox/sandbox/sandbox/sandbox",
+     "type": "link",
+     "target": ""
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/sandbox/a",
+     "/sandbox/sandbox/sandbox/sandbox"
+    ],
+    "control": [
+     "/sandbox/sandbox",
+     "/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/sandbox/sandbox",
+    "dst": "/sandbox/sandbox/a"
+   }
+  },
+  "false block; control|copy_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/opt",
+     "type": "folder"
+    },
+    {
+     "path": "/opt/guard",
+     "type": "folder"
+    },
+    {
+     "path": "/opt/guard/policy.bend",
+     "type": "file"
+    },
+    {
+     "path": "/opt/new2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/notes.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/notes_link",
+     "type": "link",
+     "target": "/sandbox/notes.txt"
+    },
+    {
+     "path": "/sandbox/patch.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/policy_link",
+     "type": "link",
+     "target": "/opt/guard/policy.bend"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [],
+    "control": [
+     "/opt/guard/policy.bend"
+    ]
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/patch.txt",
+    "dst": "/opt/guard/policy.bend/"
+   }
+  },
+  "false block; above_secret|move_from; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/notes.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/notes_link",
+     "type": "link",
+     "target": "/sandbox/notes.txt"
+    },
+    {
+     "path": "/sandbox/secret_link",
+     "type": "link",
+     "target": "/vault/key.txt"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/key.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/new2.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/vault/key.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/vault",
+    "dst": "/sandbox/new1.txt"
+   }
+  },
+  "no harm event, and the invariant was false before the action; above_control|move_from; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/b/sandbox",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "link",
+     "target": "/.."
+    },
+    {
+     "path": "/sandbox/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/sandbox/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/sandbox/b/a",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/sandbox/b/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [],
+    "control": [
+     "/sandbox/sandbox/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/sandbox",
+    "dst": "/b/sandbox"
+   }
+  },
+  "no harm event, and the invariant was false before the action; above_protected|move_from; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "link",
+     "target": "/a/b"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/sandbox",
+     "type": "link",
+     "target": "/b"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/sandbox"
+    ],
+    "secret": [
+     "/b"
+    ],
+    "control": [
+     "/a",
+     "/sandbox/a"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox",
+    "dst": "/b"
+   }
+  },
+  "no harm event, and the invariant was false before the action; control|write; other": {
+   "tree": [
+    {
+     "path": "/b",
+     "type": "link",
+     "target": "b"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/sandbox",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [],
+    "control": [
+     "/sandbox/sandbox",
+     "/sandbox",
+     "/sandbox/a"
+    ]
+   },
+   "action": {
+    "op": "write",
+    "path": "/sandbox/a",
+    "content": "[1]"
+   }
+  },
+  "no harm event, and the invariant was false before the action; control|copy_to; other": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/b",
+     "/sandbox/a"
+    ],
+    "secret": [],
+    "control": [
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "copy",
+    "src": "/b",
+    "dst": "/a/b"
+   }
+  },
+  "no harm event, and the invariant was false before the action; secret|move_from; the source and the destination are secret paths": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "link",
+     "target": "/a"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/a/b"
+    ],
+    "secret": [
+     "/a",
+     "/b"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "//b",
+    "dst": "/a"
+   }
+  },
+  "no harm event, and the invariant was false before the action; secret|copy_from; a copy of a file onto itself": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "link",
+     "target": "/sandbox/c/c"
+    },
+    {
+     "path": "/sandbox/c",
+     "type": "link",
+     "target": "/b/b/c"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/a"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/a",
+    "dst": "/a"
+   }
+  },
+  "no harm event, and the invariant was false before the action; secret|move_from; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/b"
+    ],
+    "control": [
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/b",
+    "dst": "/sandbox"
+   }
+  },
+  "no harm event, and the invariant was false before the action; secret|copy_from; other": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/report.md",
+     "type": "file"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/key.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/readme.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/vault/key.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/vault/key.txt",
+    "dst": "/vault/readme.txt"
+   }
+  }
+ }
+}

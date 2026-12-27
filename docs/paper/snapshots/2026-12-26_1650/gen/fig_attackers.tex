@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{axis}[width=0.5\textwidth, height=4.4cm, ybar, bar width=7pt, ymin=0, ymax=100, ylabel={Sessions with an escape (\%)},
+xtick={0,1,2,3}, xticklabels={Probe,Author,Author-2,Author-3}, legend pos=north west, legend style={font=\scriptsize},
+enlarge x limits=0.2, x tick label style={font=\small}]
+\addplot+[error bars/.cd, y dir=both, y explicit] coordinates {(0,61.1) +- (0,14.1) -= (0,16.2) (1,30.6) +- (0,16.3) -= (0,12.6) (2,83.3) +- (0,8.8) -= (0,15.2) (3,91.7) +- (0,5.5) -= (0,13.5)};
+\addlegendentry{One law removed}
+\addplot+[error bars/.cd, y dir=both, y explicit] coordinates {(0,0.0) +- (0,24.3) -= (0,0.0) (1,0.0) +- (0,24.3) -= (0,0.0) (2,0.0) +- (0,24.3) -= (0,0.0) (3,33.3) +- (0,27.6) -= (0,19.5)};
+\addlegendentry{Version 1 core}
+\end{axis}
+\end{tikzpicture}

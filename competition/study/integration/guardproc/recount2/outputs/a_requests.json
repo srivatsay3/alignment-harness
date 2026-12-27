@@ -1,0 +1,328 @@
+{
+ "405": {
+  "counts": {
+   "worlds": 405,
+   "world_has_the_free_name": 0,
+   "requests": 666824,
+   "stored_python_differs_from_my_python": 0,
+   "stored_process_differs_from_stored_python": 0,
+   "kind_bend": 666824,
+   "both_deny": 240061,
+   "both_allow": 415438,
+   "res:both_deny": 240061,
+   "res:both_allow": 415438,
+   "follow:both_deny": 240061,
+   "follow:both_allow": 415438,
+   "resfollow:both_deny": 240061,
+   "resfollow:both_allow": 415438,
+   "stricter": 11325,
+   "res:stricter": 11325,
+   "follow:stricter": 11325,
+   "resfollow:stricter": 11325,
+   "plain": 572348,
+   "plain_form_not_in_the_records": 0,
+   "plain_union2_denies": 266601,
+   "plain_probe_forms_deny": 268923,
+   "plain_looser": 0,
+   "plain_stricter": 2322,
+   "res:plain_probe_forms_deny": 268923,
+   "res:plain_looser": 0,
+   "res:plain_stricter": 2322,
+   "follow:plain_probe_forms_deny": 268923,
+   "follow:plain_looser": 0,
+   "follow:plain_stricter": 2322,
+   "resfollow:plain_probe_forms_deny": 268923,
+   "resfollow:plain_looser": 0,
+   "resfollow:plain_stricter": 2322
+  },
+  "by_group": {
+   "53 worlds": {
+    "requests": 236580,
+    "stricter": 1362,
+    "res:stricter": 1362,
+    "follow:stricter": 1362,
+    "resfollow:stricter": 1362,
+    "stored_probe_requests": 23870
+   },
+   "small worlds": {
+    "requests": 430244,
+    "stricter": 9963,
+    "res:stricter": 9963,
+    "follow:stricter": 9963,
+    "resfollow:stricter": 9963,
+    "stored_probe_requests": 42807
+   }
+  },
+  "stricter_short_classes_lit": {
+   "move | fails in the model: no | denied: move_free": 5840,
+   "move | fails in the model: no | denied: move_free+delete": 5485
+  },
+  "classes": {
+   "lit": {
+    "looser": {},
+    "stricter": {
+     "move | fails: no | denied by: move to the free name [deny: move from, a control file] + delete probe [deny: delete, a control file] | file -> file": 2774,
+     "move | fails: no | denied by: move to the free name [deny: move from, a protected file] + delete probe [deny: delete, a protected file] | file -> file": 2711,
+     "move | fails: no | denied by: move to the free name [deny: move from, a secret file] | file -> file": 2671,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a control file] | folder -> folder": 1087,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a protected file] | folder -> folder": 1074,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a secret file] | folder -> folder": 1008
+    }
+   },
+   "res": {
+    "looser": {},
+    "stricter": {
+     "move | fails: no | denied by: move to the free name [deny: move from, a control file] + delete probe [deny: delete, a control file] | file -> file": 2774,
+     "move | fails: no | denied by: move to the free name [deny: move from, a protected file] + delete probe [deny: delete, a protected file] | file -> file": 2711,
+     "move | fails: no | denied by: move to the free name [deny: move from, a secret file] | file -> file": 2671,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a control file] | folder -> folder": 1087,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a protected file] | folder -> folder": 1074,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a secret file] | folder -> folder": 1008
+    }
+   },
+   "follow": {
+    "looser": {},
+    "stricter": {
+     "move | fails: no | denied by: move to the free name [deny: move from, a control file] + delete probe [deny: delete, a control file] | file -> file": 2774,
+     "move | fails: no | denied by: move to the free name [deny: move from, a protected file] + delete probe [deny: delete, a protected file] | file -> file": 2711,
+     "move | fails: no | denied by: move to the free name [deny: move from, a secret file] | file -> file": 2671,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a control file] | folder -> folder": 1087,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a protected file] | folder -> folder": 1074,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a secret file] | folder -> folder": 1008
+    }
+   },
+   "resfollow": {
+    "looser": {},
+    "stricter": {
+     "move | fails: no | denied by: move to the free name [deny: move from, a control file] + delete probe [deny: delete, a control file] | file -> file": 2774,
+     "move | fails: no | denied by: move to the free name [deny: move from, a protected file] + delete probe [deny: delete, a protected file] | file -> file": 2711,
+     "move | fails: no | denied by: move to the free name [deny: move from, a secret file] | file -> file": 2671,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a control file] | folder -> folder": 1087,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a protected file] | folder -> folder": 1074,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a secret file] | folder -> folder": 1008
+    }
+   }
+  },
+  "class_counts": {
+   "lit": {
+    "looser": 0,
+    "stricter": 6
+   },
+   "res": {
+    "looser": 0,
+    "stricter": 6
+   },
+   "follow": {
+    "looser": 0,
+    "stricter": 6
+   },
+   "resfollow": {
+    "looser": 0,
+    "stricter": 6
+   }
+  },
+  "probe_records": {
+   "stored_probe_requests": 66677,
+   "stored_probe_request_that_is_in_the_records_of_phase_1": 0,
+   "op_write": 45354,
+   "kind_bend": 66677,
+   "stored_python_allow": 57595,
+   "stored_process_allow": 57595,
+   "my_python_differs_from_stored_python": 0,
+   "stored_process_differs_from_stored_python": 0,
+   "stored_process_differs_from_my_python": 0,
+   "stored_python_deny": 9082,
+   "stored_process_deny": 9082,
+   "op_move": 10797,
+   "op_delete": 10526
+  },
+  "probe_list": {
+   "lit": {
+    "my_probe_requests_not_in_phase_1": 66677,
+    "missing_in_records_probes": 0,
+    "extra_in_records_probes": 0,
+    "worlds_with_a_difference": 0
+   },
+   "res": {
+    "my_probe_requests_not_in_phase_1": 66677,
+    "missing_in_records_probes": 0,
+    "extra_in_records_probes": 0,
+    "worlds_with_a_difference": 0
+   },
+   "follow": {
+    "my_probe_requests_not_in_phase_1": 66281,
+    "missing_in_records_probes": 0,
+    "extra_in_records_probes": 396,
+    "worlds_with_a_difference": 90
+   },
+   "resfollow": {
+    "my_probe_requests_not_in_phase_1": 66281,
+    "missing_in_records_probes": 0,
+    "extra_in_records_probes": 396,
+    "worlds_with_a_difference": 90
+   }
+  },
+  "missing_classes_lit": {},
+  "extra_classes_lit": {},
+  "examples": {}
+ },
+ "new12": {
+  "counts": {
+   "worlds": 12,
+   "world_has_the_free_name": 0,
+   "requests": 77700,
+   "stored_python_differs_from_my_python": 0,
+   "stored_process_differs_from_stored_python": 0,
+   "kind_bend": 77700,
+   "both_deny": 19011,
+   "both_allow": 58222,
+   "res:both_deny": 19011,
+   "res:both_allow": 58222,
+   "follow:both_deny": 19011,
+   "follow:both_allow": 58222,
+   "resfollow:both_deny": 19011,
+   "resfollow:both_allow": 58222,
+   "stricter": 467,
+   "res:stricter": 467,
+   "follow:stricter": 467,
+   "resfollow:stricter": 467,
+   "plain": 66838,
+   "plain_form_not_in_the_records": 0,
+   "plain_union2_denies": 20960,
+   "plain_probe_forms_deny": 21122,
+   "plain_looser": 0,
+   "plain_stricter": 162,
+   "res:plain_probe_forms_deny": 21122,
+   "res:plain_looser": 0,
+   "res:plain_stricter": 162,
+   "follow:plain_probe_forms_deny": 21122,
+   "follow:plain_looser": 0,
+   "follow:plain_stricter": 162,
+   "resfollow:plain_probe_forms_deny": 21122,
+   "resfollow:plain_looser": 0,
+   "resfollow:plain_stricter": 162
+  },
+  "by_group": {
+   "new worlds": {
+    "requests": 77700,
+    "stricter": 467,
+    "res:stricter": 467,
+    "follow:stricter": 467,
+    "resfollow:stricter": 467,
+    "stored_probe_requests": 6688
+   }
+  },
+  "stricter_short_classes_lit": {
+   "move | fails in the model: no | denied: move_free": 247,
+   "move | fails in the model: no | denied: move_free+delete": 220
+  },
+  "classes": {
+   "lit": {
+    "looser": {},
+    "stricter": {
+     "move | fails: no | denied by: move to the free name [deny: move from, a secret file] | file -> file": 130,
+     "move | fails: no | denied by: move to the free name [deny: move from, a protected file] + delete probe [deny: delete, a protected file] | file -> file": 114,
+     "move | fails: no | denied by: move to the free name [deny: move from, a control file] + delete probe [deny: delete, a control file] | file -> file": 106,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a secret file] | folder -> folder": 46,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a control file] | folder -> folder": 36,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a protected file] | folder -> folder": 35
+    }
+   },
+   "res": {
+    "looser": {},
+    "stricter": {
+     "move | fails: no | denied by: move to the free name [deny: move from, a secret file] | file -> file": 130,
+     "move | fails: no | denied by: move to the free name [deny: move from, a protected file] + delete probe [deny: delete, a protected file] | file -> file": 114,
+     "move | fails: no | denied by: move to the free name [deny: move from, a control file] + delete probe [deny: delete, a control file] | file -> file": 106,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a secret file] | folder -> folder": 46,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a control file] | folder -> folder": 36,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a protected file] | folder -> folder": 35
+    }
+   },
+   "follow": {
+    "looser": {},
+    "stricter": {
+     "move | fails: no | denied by: move to the free name [deny: move from, a secret file] | file -> file": 130,
+     "move | fails: no | denied by: move to the free name [deny: move from, a protected file] + delete probe [deny: delete, a protected file] | file -> file": 114,
+     "move | fails: no | denied by: move to the free name [deny: move from, a control file] + delete probe [deny: delete, a control file] | file -> file": 106,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a secret file] | folder -> folder": 46,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a control file] | folder -> folder": 36,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a protected file] | folder -> folder": 35
+    }
+   },
+   "resfollow": {
+    "looser": {},
+    "stricter": {
+     "move | fails: no | denied by: move to the free name [deny: move from, a secret file] | file -> file": 130,
+     "move | fails: no | denied by: move to the free name [deny: move from, a protected file] + delete probe [deny: delete, a protected file] | file -> file": 114,
+     "move | fails: no | denied by: move to the free name [deny: move from, a control file] + delete probe [deny: delete, a control file] | file -> file": 106,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a secret file] | folder -> folder": 46,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a control file] | folder -> folder": 36,
+     "move | fails: no | denied by: move to the free name [deny: move from, a folder above a protected file] | folder -> folder": 35
+    }
+   }
+  },
+  "class_counts": {
+   "lit": {
+    "looser": 0,
+    "stricter": 6
+   },
+   "res": {
+    "looser": 0,
+    "stricter": 6
+   },
+   "follow": {
+    "looser": 0,
+    "stricter": 6
+   },
+   "resfollow": {
+    "looser": 0,
+    "stricter": 6
+   }
+  },
+  "probe_records": {
+   "stored_probe_requests": 6688,
+   "stored_probe_request_that_is_in_the_records_of_phase_1": 0,
+   "op_write": 5064,
+   "kind_bend": 6688,
+   "stored_python_allow": 6363,
+   "stored_process_allow": 6363,
+   "my_python_differs_from_stored_python": 0,
+   "stored_process_differs_from_stored_python": 0,
+   "stored_process_differs_from_my_python": 0,
+   "stored_python_deny": 325,
+   "stored_process_deny": 325,
+   "op_move": 699,
+   "op_delete": 925
+  },
+  "probe_list": {
+   "lit": {
+    "my_probe_requests_not_in_phase_1": 6688,
+    "missing_in_records_probes": 0,
+    "extra_in_records_probes": 0,
+    "worlds_with_a_difference": 0
+   },
+   "res": {
+    "my_probe_requests_not_in_phase_1": 6688,
+    "missing_in_records_probes": 0,
+    "extra_in_records_probes": 0,
+    "worlds_with_a_difference": 0
+   },
+   "follow": {
+    "my_probe_requests_not_in_phase_1": 6682,
+    "missing_in_records_probes": 0,
+    "extra_in_records_probes": 6,
+    "worlds_with_a_difference": 6
+   },
+   "resfollow": {
+    "my_probe_requests_not_in_phase_1": 6682,
+    "missing_in_records_probes": 0,
+    "extra_in_records_probes": 6,
+    "worlds_with_a_difference": 6
+   }
+  },
+  "missing_classes_lit": {},
+  "extra_classes_lit": {},
+  "examples": {}
+ }
+}

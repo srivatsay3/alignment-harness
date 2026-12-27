@@ -1,0 +1,18 @@
+{
+ "worlds": 405,
+ "requests": 666824,
+ "both_deny": 240061,
+ "both_allow": 415438,
+ "stricter": 11325,
+ "probe_requests_not_in_the_records": 66677,
+ "plain": 572348,
+ "plain_union2_denies": 266601,
+ "plain_probe_forms_deny": 268923,
+ "plain_looser": 0,
+ "plain_stricter": 2322,
+ "looser_classes": {},
+ "stricter_classes": {
+  "move | the action does not fail": 11325
+ },
+ "plain_looser_classes": {}
+}

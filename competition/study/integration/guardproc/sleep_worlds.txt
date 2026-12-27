@@ -1,0 +1,18 @@
+The worlds that run again after the sleep of the computer. An AI agent wrote this file on 2026-12-27 at about 01:20 PST,
+before the second run of these worlds and before the end of the first run.
+
+Rule: a world runs again if its record was written after the sleep started (2026-12-26 20:53:11 PST) and the time of its
+record minus its `seconds_of_world` is before the wake (2026-12-26 23:26:24 PST). So the world was in progress in the sleep.
+A second rule applies after the run: each other world with a command at the time limit, or with a fault of a unit, also runs again,
+and the report names it.
+
+The eight worlds by the first rule (all in the group "small worlds"):
+small-024 small-025 small-026 small-033 small-034 small-035 small-036 small-037
+
+What the first records of these worlds show, seen before this file: one command at the time limit (small-025), two faults of
+`trial` (small-024, small-036) and two faults of `naive` (small-035, small-036). The earlier run of the command set had no
+command at the time limit.
+
+Procedure: after the full run ends, move the eight records to `records/units_sleep/small_worlds/`, rename `units_405.json` to
+`units_405_first.json`, run `run_units.py --groups main,small --out units_405.json` again (it reuses each record that exists),
+and run `repair.py`. The report gives the differences between the first and the second records, whatever they are.

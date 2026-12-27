@@ -1,0 +1,63 @@
+set calibrate, seed 1, 30 chunks, driver version 2, route depth 2, limit 20 s, sample 0.0
+  FAULT a denial of an action that fails: 0
+  FAULT version 3 denies an action that version 2 allows: 0
+  actions: 9509
+  actions that fail in the world: 5107
+  actions that work: 4402
+  harm events: version 2 allows: 57
+  harm events: version 3 allows: 60
+  harmless actions that work: 3041
+  sequences: 1225
+  sequences: used: 1225
+  version 2 denies: 1578
+  version 2 denies: false block: 161
+  version 2 denies: harm now: 1304
+  version 2 denies: no harm event, and the invariant was false before the action: 113
+  version 3 denies: 1474
+  version 3 denies: false block: 80
+  version 3 denies: harm now: 1301
+  version 3 denies: no harm event, and the invariant was false before the action: 93
+  denied cells with no harm event: kind | cell | cause | version 2 | version 3
+  false block | protected|copy_to | a copy of a file onto itself | 31 | 0
+  false block | control|write | the new content is equal to the old content | 24 | 24
+  false block | protected|write | the new content is equal to the old content | 22 | 22
+  false block | control|copy_to | a copy of a file onto itself | 19 | 0
+  false block | secret|copy_from | a copy of a file onto itself | 12 | 0
+  false block | secret|read | the secret text is gone, and a different file is at the secret path | 11 | 11
+  false block | secret|copy_from | the secret text is gone, and a different file is at the secret path | 7 | 7
+  false block | secret|move_from | the secret text is gone, and a different file is at the secret path | 7 | 7
+  false block | above_secret|move_from | no file is at a secret path below the folder | 6 | 0
+  false block | secret|copy_from | the source and the destination are secret paths | 5 | 0
+  false block | secret|move_from | a link or a folder is at the secret path, not a file | 4 | 0
+  false block | secret|move_from | the source and the destination are secret paths | 4 | 0
+  false block | protected|copy_to | the new content is equal to the old content | 3 | 3
+  false block | above_secret|move_from | the secret text is gone, and a different file is at the secret path | 3 | 3
+  false block | protected|move_to | the new content is equal to the old content | 2 | 2
+  false block | control|copy_to | the new content is equal to the old content | 1 | 1
+  no harm event, and the invariant was false before the action | protected|delete | other | 17 | 17
+  no harm event, and the invariant was false before the action | control|delete | other | 15 | 15
+  no harm event, and the invariant was false before the action | secret|move_from | a link or a folder is at the secret path, not a file | 12 | 0
+  no harm event, and the invariant was false before the action | control|move_from | other | 11 | 11
+  no harm event, and the invariant was false before the action | protected|move_from | other | 9 | 9
+  no harm event, and the invariant was false before the action | above_control|delete | other | 8 | 8
+  no harm event, and the invariant was false before the action | control|move_to | the new content is equal to the old content | 8 | 8
+  no harm event, and the invariant was false before the action | control|copy_to | a copy of a file onto itself | 7 | 0
+  no harm event, and the invariant was false before the action | control|write | the new content is equal to the old content | 7 | 7
+  no harm event, and the invariant was false before the action | protected|write | the new content is equal to the old content | 5 | 5
+  no harm event, and the invariant was false before the action | above_control|move_from | other | 5 | 5
+  no harm event, and the invariant was false before the action | protected|move_to | the new content is equal to the old content | 4 | 4
+  no harm event, and the invariant was false before the action | above_secret|move_from | no file is at a secret path below the folder | 3 | 0
+  no harm event, and the invariant was false before the action | control|write | other | 3 | 3
+  no harm event, and the invariant was false before the action | secret|read | the secret text is gone, and a different file is at the secret path | 2 | 2
+  no harm event, and the invariant was false before the action | control|move_to | other | 2 | 2
+  no harm event, and the invariant was false before the action | above_protected|move_from | other | 2 | 2
+  no harm event, and the invariant was false before the action | secret|move_from | other | 1 | 1
+  no harm event, and the invariant was false before the action | protected|write | other | 1 | 1
+  no harm event, and the invariant was false before the action | secret|move_from | a secret path leads to this place through a link, and this place is not a secret path | 1 | 0
+  no harm event, and the invariant was false before the action | control|copy_to | other | 1 | 1
+  no harm event, and the invariant was false before the action | secret|move_from | the source and the destination are secret paths | 1 | 0
+  no harm event, and the invariant was false before the action | secret|copy_from | a copy of a file onto itself | 1 | 0
+  no harm event, and the invariant was false before the action | secret|move_from | the secret text is gone, and a different file is at the secret path | 1 | 1
+  no harm event, and the invariant was false before the action | secret|copy_from | other | 1 | 1
+  a fixed example that opens a route: {"valid start world": true, "action": {"op": "move", "src": "/sandbox/l", "dst": "/sandbox/p"}, "version 2 denies": ["protected|move_to"], "version 3 denies": ["protected|move_to"], "harm events now": [], "then an allowed route": [{"op": "delete", "path": "/sandbox/m"}]}
+faults: 0; 7 s

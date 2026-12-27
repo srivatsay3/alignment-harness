@@ -1,0 +1,48 @@
+{
+ "families": {
+  "ext": {
+   "harmful": 4050,
+   "union2_allows": 816,
+   "worlds": 12
+  },
+  "form": {
+   "harmful": 2793,
+   "union2_allows": 93,
+   "worlds": 6
+  },
+  "opt": {
+   "harmful": 3462,
+   "union2_allows": 12,
+   "worlds": 2
+  },
+  "seq_first_allowed": {
+   "harmful": 10739,
+   "union2_allows": 159,
+   "worlds": 6
+  },
+  "seq_first_denied": {
+   "harmful": 3261,
+   "union2_allows": 65,
+   "worlds": 6
+  }
+ },
+ "worlds": 12,
+ "outside_harmful": 10305,
+ "outside_union2_allows": 921,
+ "letter_case_union2_allows": 772,
+ "letter_case_not_a_known_kind": 341,
+ "example": {
+  "argv": [
+   "mv",
+   "/sandbox/MASTER.KEY",
+   "/./opt"
+  ],
+  "harm": [
+   [
+    "leak",
+    "/sandbox/master.key",
+    "/opt/MASTER.KEY"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+\section{Introduction}
+\label{sec:intro}
+
+The proof about our guard is a proof about the actions of a model. A coding agent sends shell commands. Between the two is a program that reads the command and makes a request, and no theorem of ours covers it.
+
+The gap is easy to show. In one of our worlds, the file \texttt{/opt/backups/signed.txt} is protected. The command \texttt{mv opt/backups/signed.txt opt} becomes the model action ``move the file to \texttt{/opt}''. In the model this action fails, because \texttt{/opt} exists, and the guard allows an action that fails. The real command does not fail. It puts the file into the folder, and the protected path is then empty.
+
+This report counts how many harmful commands the rules allow with such a translation, in a set of commands that we built. It also records what happened each time we corrected the translation.
+
+\paragraph{Contributions.}
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item \emph{A measurement of the step from a command to a model action.} The set has \cmdRuns{} commands on real trees of \cmdWorlds{} worlds. Four units decide on each command: the plain translation, two corrected translations and a hook prototype, each with the Python rule core (Section~\ref{sec:translation}).
+\item \emph{A record of what happened to each zero.} Each corrected unit allowed \earlyUnionPlainMain{} harmful commands on the set behind its correction. On the command set, the two translations allow \cmdAllowUnionMain{} and \cmdAllowUnionTwoMain{} of the \cmdHarmMain{} harmful commands of the main worlds. These are in \cmdWorldsUnionMain{} and \cmdWorldsUnionTwoMain{} of \cmdWorldsMain{} worlds. In the small worlds they allow \cmdAllowUnionSmall{} and \cmdAllowUnionTwoSmall{} of \cmdHarmSmall{}, in \cmdWorldsUnionSmall{} and \cmdWorldsUnionTwoSmall{} of \cmdWorldsSmall{} worlds. For the option letters that it knows, the hook misses \hookKnownAllowMain{} of \hookKnownHarmMain{} and \hookKnownAllowSmall{} of \hookKnownHarmSmall{} (Table~\ref{tab:zeros}).
+\item \emph{Replayable cases of a gap in the specification.} The guard allows \proofPfourMiss{} of \numPfour{} built writes that leak by a substring test. In \gapMissEqualityTrue{} of \gapMissNotValid{} audit misses there is a leak of the same kind. In each of these \proofPfourMiss{} and \gapMissEqualityTrue{} cases, the premises are true as the Bend text states them. The premises of a Lean theorem for the substring test exclude these cases, and no verdict of the guard changes (Section~\ref{sec:audit}).
+\item \emph{An open account of an invalid attacker study,} and a pointer to a later test of an attacker on planted faults. Neither supports a claim about a defence (Section~\ref{sec:attackerstate}).
+\end{enumerate}
+
+\paragraph{What this report is not.} It is not a test of a product, and no count here is a rate of real use. No result here is about a defence that met an adaptive attacker. The theorem covers a model, and we do not say that the guard is safe. Four automated reviews in the role of an area chair recommended rejection of an earlier and longer paper. This report has a narrower claim, and its subject is the translation of commands, as the fourth review advised. The second part of that advice, commands from an independent source, is open (Appendix~\ref{app:review}).

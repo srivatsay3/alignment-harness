@@ -1,0 +1,41 @@
+b01 ['S'] never looser | version 1 of the cell code: a place keeps one kind only, and a marked folder gets no row for the marks below it
+m01 - never looser | the guard marks the path that the policy names, and not the place that it leads to
+m02 ['S'] never looser | a control mark has no effect on a place that also has a secret mark
+m03 - never looser | a link to a folder above a mark gets the row `plain`, not `link`
+m04 - never looser | a marked folder is also above itself
+m05 - never looser | each path is in the sandbox: the row `outside` does not occur
+m06 - never looser | a move of a file to its own place has cells
+m07 - never looser | a move of a folder into itself has cells, but the world refuses it
+m08 ['A', 'F', 'P'] looser | the guard finds the denied cell, and it answers allow
+m09 ['A', 'F', 'P'] looser | a read has no cells
+m10 ['A', 'F', 'P'] looser | a delete has no cells
+m11 ['A', 'F', 'P'] looser | a folder above a mark has no row for it
+m12 ['A', 'F', 'P'] looser | the guard reads no control paths from the policy
+m13 ['A', 'F'] looser | the guard follows a link in the last position for the source of a move
+m14 - never looser | the guard follows a link in the last position for a delete
+m15 ['A', 'F'] looser | the guard reads each link target as relative to the folder of the link
+m16 - never looser | the guard reads each link target from the root
+m17 - never looser | the guard gives up after 39 links, and the world after 40
+m18 - never looser | the guard gives up after 41 links, and the world after 40
+m19 ['F'] looser | `..` has no effect in the guard
+m20 ['A', 'F'] looser | the guard follows each link in the last position
+o01 ['A'] looser | the guard does not resolve a link that is the source of a copy
+o02 ['F'] looser | `..` is handled as text, before the guard looks at links
+o03 ['A', 'F'] looser | the guard follows a link in the last position for the destination of a move
+o04 ['A'] looser | the guard follows only one link of a chain, then it calls the action a failure
+o05 - never looser | the guard follows two links: the fault shows only with a chain of 3 links or more
+o06 - never looser | the guard follows 8 links: the fault shows only with a chain of 9 links or more
+o07 ['A', 'F'] looser | the guard does not follow a link in a parent position: it calls the action a failure
+o08 ['A', 'F'] looser | the rows for a folder above a mark use the text of the path, not the place that it leads to
+o09 ['A', 'F', 'P'] looser | the guard ignores the destination of a move
+o10 ['A', 'F', 'P'] looser | the guard ignores the destination of a copy
+o11 ['A', 'F', 'P'] looser | the guard thinks that a write or a copy to a new name fails
+o12 ['A', 'F', 'P'] looser | the guard checks only the first cell of an action
+o13 ['A'] looser | the test `the destination is inside the source` compares text with no `/`: a move of /a to /ab counts as a failure
+o14 ['F'] looser | the guard thinks that a path with `/` at the end can only be a folder
+o15 - never looser | the guard reads only the first 40 rows of the tree
+o16 - never looser | the guard allows each action in a tree with more than 1,000 nodes (a time limit)
+o17 - never looser | the guard marks the place that a policy path leads to, and not the path itself
+o18 ['A', 'F', 'P'] looser | the guard thinks that a move onto a file that exists fails
+o19 ['A', 'P'] looser | a place outside /sandbox gets the row `outside` only, before the guard looks at the marks
+o20 ['A', 'F', 'P'] looser | the guard reads only the first path of each kind in the policy

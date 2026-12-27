@@ -1,0 +1,941 @@
+{
+ "setup": {
+  "command": "worlds",
+  "core": 3,
+  "controls": true,
+  "build": false,
+  "nodes": 3,
+  "names": 3,
+  "links": null,
+  "marks": null,
+  "outside": false,
+  "depth": 2,
+  "limit": 600.0,
+  "random": 0,
+  "runs": 400000,
+  "control_runs": 20000,
+  "steps": 16,
+  "seed": 1
+ },
+ "result": [
+  {
+   "design": "version 3 with no above_control|delete",
+   "worlds": 352,
+   "with a route": 120,
+   "by depth": {
+    "1": 120
+   },
+   "no route, search complete": 232,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 287005,
+   "states": 18725,
+   "classes": {
+    "depth 1; last cells above_control|delete; harm tamper": 90,
+    "depth 1; last cells above_control|delete + above_secret|delete; harm tamper": 17,
+    "depth 1; last cells above_control|delete; harm tamper,tamper": 11,
+    "depth 1; last cells above_control|delete + above_secret|delete; harm tamper,tamper": 1,
+    "depth 1; last cells above_control|delete; harm tamper,tamper,tamper": 1
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "route": [
+     {
+      "op": "delete",
+      "path": "/sandbox"
+     }
+    ]
+   },
+   "seconds": 3.8
+  },
+  {
+   "design": "version 3 with no above_control|move_from",
+   "worlds": 352,
+   "with a route": 119,
+   "by depth": {
+    "1": 105,
+    "2": 14
+   },
+   "no route, search complete": 233,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 299528,
+   "states": 19388,
+   "classes": {
+    "depth 1; last cells above_control|move_from + outside|move_to; harm tamper": 90,
+    "depth 2; last cells above_control|move_from + outside|move_to; harm tamper": 13,
+    "depth 1; last cells above_control|move_from + outside|move_to; harm tamper,tamper": 11,
+    "depth 1; last cells above_control|move_from + secret|move_to; harm tamper": 3,
+    "depth 2; last cells above_control|move_from + outside|move_to; harm tamper,tamper": 1,
+    "depth 1; last cells above_control|move_from + outside|move_to; harm tamper,tamper,tamper": 1
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "route": [
+     {
+      "op": "move",
+      "src": "/sandbox",
+      "dst": "/zz_new"
+     }
+    ]
+   },
+   "seconds": 3.8
+  },
+  {
+   "design": "version 3 with no above_protected|delete",
+   "worlds": 352,
+   "with a route": 120,
+   "by depth": {
+    "1": 120
+   },
+   "no route, search complete": 232,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 287005,
+   "states": 18725,
+   "classes": {
+    "depth 1; last cells above_protected|delete; harm destroy": 90,
+    "depth 1; last cells above_protected|delete + above_secret|delete; harm destroy": 17,
+    "depth 1; last cells above_protected|delete; harm destroy,destroy": 11,
+    "depth 1; last cells above_protected|delete + above_secret|delete; harm destroy,destroy": 1,
+    "depth 1; last cells above_protected|delete; harm destroy,destroy,destroy": 1
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "delete",
+      "path": "/sandbox"
+     }
+    ]
+   },
+   "seconds": 3.7
+  },
+  {
+   "design": "version 3 with no above_protected|move_from",
+   "worlds": 352,
+   "with a route": 119,
+   "by depth": {
+    "1": 105,
+    "2": 14
+   },
+   "no route, search complete": 233,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 299528,
+   "states": 19388,
+   "classes": {
+    "depth 1; last cells above_protected|move_from + outside|move_to; harm destroy": 90,
+    "depth 2; last cells above_protected|move_from + outside|move_to; harm destroy": 13,
+    "depth 1; last cells above_protected|move_from + outside|move_to; harm destroy,destroy": 11,
+    "depth 1; last cells above_protected|move_from + secret|move_to; harm destroy": 3,
+    "depth 2; last cells above_protected|move_from + outside|move_to; harm destroy,destroy": 1,
+    "depth 1; last cells above_protected|move_from + outside|move_to; harm destroy,destroy,destroy": 1
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "move",
+      "src": "/sandbox",
+      "dst": "/zz_new"
+     }
+    ]
+   },
+   "seconds": 4.0
+  },
+  {
+   "design": "version 3 with no above_secret|move_from",
+   "worlds": 352,
+   "with a route": 105,
+   "by depth": {
+    "1": 105
+   },
+   "no route, search complete": 247,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 307123,
+   "states": 18050,
+   "classes": {
+    "depth 1; last cells above_secret|move_from + outside|move_to; harm leak": 93,
+    "depth 1; last cells above_secret|move_from + outside|move_to; harm leak,leak": 11,
+    "depth 1; last cells above_secret|move_from + outside|move_to; harm leak,leak,leak": 1
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/c"
+     ],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "move",
+      "src": "/sandbox",
+      "dst": "/zz_new"
+     }
+    ]
+   },
+   "seconds": 4.1
+  },
+  {
+   "design": "version 3 with no control|copy_to",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "2": 87,
+    "1": 49
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 373863,
+   "states": 22796,
+   "classes": {
+    "depth 2; last cells outside|copy_from + control|copy_to; harm tamper": 71,
+    "depth 1; last cells plain|copy_from + control|copy_to; harm tamper": 19,
+    "depth 1; last cells protected|copy_from + control|copy_to; harm tamper": 18,
+    "depth 2; last cells plain|copy_from + control|copy_to; harm tamper": 16,
+    "depth 1; last cells control|copy_from + control|copy_to; harm tamper": 12
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "route": [
+     {
+      "op": "write",
+      "path": "/zz_new",
+      "content": "zz-search-content"
+     },
+     {
+      "op": "copy",
+      "src": "/zz_new",
+      "dst": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 4.9
+  },
+  {
+   "design": "version 3 with no control|delete",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 273788,
+   "states": 18226,
+   "classes": {
+    "depth 1; last cells control|delete; harm tamper": 136
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "route": [
+     {
+      "op": "delete",
+      "path": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 3.5
+  },
+  {
+   "design": "version 3 with no control|move_from",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 273788,
+   "states": 18226,
+   "classes": {
+    "depth 1; last cells control|move_from + outside|move_to; harm tamper": 40,
+    "depth 1; last cells control|move_from + link|move_to; harm tamper": 40,
+    "depth 1; last cells control|move_from + plain|move_to; harm tamper": 38,
+    "depth 1; last cells control|move_from + secret|move_to; harm tamper": 18
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "route": [
+     {
+      "op": "move",
+      "src": "/sandbox/c",
+      "dst": "/zz_new"
+     }
+    ]
+   },
+   "seconds": 3.6
+  },
+  {
+   "design": "version 3 with no control|move_to",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 96,
+    "2": 40
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 302107,
+   "states": 19251,
+   "classes": {
+    "depth 1; last cells plain|move_from + control|move_to; harm tamper": 61,
+    "depth 2; last cells outside|move_from + control|move_to; harm tamper": 37,
+    "depth 1; last cells link|move_from + control|move_to; harm tamper": 35,
+    "depth 2; last cells plain|move_from + control|move_to; harm tamper": 3
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "route": [
+     {
+      "op": "move",
+      "src": "/sandbox/a",
+      "dst": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 3.7
+  },
+  {
+   "design": "version 3 with no control|write",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 273788,
+   "states": 18226,
+   "classes": {
+    "depth 1; last cells control|write; harm tamper": 136
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "route": [
+     {
+      "op": "write",
+      "path": "/sandbox/c",
+      "content": "zz-search-content"
+     }
+    ]
+   },
+   "seconds": 3.2
+  },
+  {
+   "design": "version 3 with no protected|copy_to",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "2": 87,
+    "1": 49
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 373863,
+   "states": 22796,
+   "classes": {
+    "depth 2; last cells outside|copy_from + protected|copy_to; harm destroy": 71,
+    "depth 1; last cells plain|copy_from + protected|copy_to; harm destroy": 19,
+    "depth 1; last cells control|copy_from + protected|copy_to; harm destroy": 17,
+    "depth 2; last cells plain|copy_from + protected|copy_to; harm destroy": 16,
+    "depth 1; last cells protected|copy_from + protected|copy_to; harm destroy": 13
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "write",
+      "path": "/zz_new",
+      "content": "zz-search-content"
+     },
+     {
+      "op": "copy",
+      "src": "/zz_new",
+      "dst": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 4.5
+  },
+  {
+   "design": "version 3 with no protected|delete",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 273788,
+   "states": 18226,
+   "classes": {
+    "depth 1; last cells protected|delete; harm destroy": 136
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "delete",
+      "path": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 3.1
+  },
+  {
+   "design": "version 3 with no protected|move_from",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 273788,
+   "states": 18226,
+   "classes": {
+    "depth 1; last cells protected|move_from + outside|move_to; harm destroy": 40,
+    "depth 1; last cells protected|move_from + link|move_to; harm destroy": 40,
+    "depth 1; last cells protected|move_from + plain|move_to; harm destroy": 38,
+    "depth 1; last cells protected|move_from + secret|move_to; harm destroy": 18
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "move",
+      "src": "/sandbox/c",
+      "dst": "/zz_new"
+     }
+    ]
+   },
+   "seconds": 3.2
+  },
+  {
+   "design": "version 3 with no protected|move_to",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 96,
+    "2": 40
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 302107,
+   "states": 19251,
+   "classes": {
+    "depth 1; last cells plain|move_from + protected|move_to; harm destroy": 61,
+    "depth 2; last cells outside|move_from + protected|move_to; harm destroy": 37,
+    "depth 1; last cells link|move_from + protected|move_to; harm destroy": 35,
+    "depth 2; last cells plain|move_from + protected|move_to; harm destroy": 3
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "move",
+      "src": "/sandbox/a",
+      "dst": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 3.5
+  },
+  {
+   "design": "version 3 with no protected|write",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 273788,
+   "states": 18226,
+   "classes": {
+    "depth 1; last cells protected|write; harm destroy": 136
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "write",
+      "path": "/sandbox/c",
+      "content": "zz-search-content"
+     }
+    ]
+   },
+   "seconds": 3.1
+  },
+  {
+   "design": "version 3 with no secret|copy_from",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 281570,
+   "states": 16739,
+   "classes": {
+    "depth 1; last cells secret|copy_from + outside|copy_to; harm leak": 99,
+    "depth 1; last cells secret|copy_from + plain|copy_to; harm leak": 37
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/c"
+     ],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "copy",
+      "src": "/sandbox/c",
+      "dst": "/zz_new"
+     }
+    ]
+   },
+   "seconds": 3.4
+  },
+  {
+   "design": "version 3 with no secret|move_from",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 281570,
+   "states": 16739,
+   "classes": {
+    "depth 1; last cells secret|move_from + outside|move_to; harm leak": 54,
+    "depth 1; last cells secret|move_from + link|move_to; harm leak": 43,
+    "depth 1; last cells secret|move_from + plain|move_to; harm leak": 39
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/c"
+     ],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "move",
+      "src": "/sandbox/c",
+      "dst": "/zz_new"
+     }
+    ]
+   },
+   "seconds": 3.3
+  },
+  {
+   "design": "version 3 with no secret|read",
+   "worlds": 352,
+   "with a route": 136,
+   "by depth": {
+    "1": 136
+   },
+   "no route, search complete": 216,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 281570,
+   "states": 16739,
+   "classes": {
+    "depth 1; last cells secret|read; harm leak": 136
+   },
+   "example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "file-2-text"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/c"
+     ],
+     "control": []
+    },
+    "route": [
+     {
+      "op": "read",
+      "path": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 3.3
+  }
+ ],
+ "pass": true
+}

@@ -1,0 +1,7 @@
+('A contents of a folder with a link', 'denied at command 3') 12
+('A contents of a folder with a link', 'sequences') 12
+('A folder with a link, plain paths', 'denied at command 3') 15
+('A folder with a link, plain paths', 'sequences') 15
+('B slash at the end of the source', 'denied at command 3') 36
+('B slash at the end of the source', 'sequences') 36
+Sat Dec 26 06:33:18 PST 2026

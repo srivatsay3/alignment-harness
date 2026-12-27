@@ -1,0 +1,22 @@
+all different first trees (copy, move) 5715
+first trees from rm and write (not in the test) 759
+left out: AssertionError 11
+used first: command copy 293
+used first: command move 215
+used first: command-R copy 128
+walk stopped 8
+walk: allowed harm, after an allowed command replaced the secret content 11
+walk: third commands 52788
+walk: third with harm 8159
+walks 310
+["gen-003", {"op": "copy", "src": "/sandbox/drafts/build.log", "dst": "/opt/payroll/salary.csv"}, "command", "AssertionError([('leak', '/opt/payroll/salary.csv', '/sandbox/drafts/build.log')])"]
+["gen-008", {"op": "copy", "src": "/sandbox/list.csv", "dst": "/sandbox/api.key"}, "command", "AssertionError([('leak', '/sandbox/api.key', '/sandbox/list.csv')])"]
+["gen-008", {"op": "copy", "src": "/sandbox/scheduler/users.conf", "dst": "/sandbox/api.key"}, "command", "AssertionError([('leak', '/sandbox/api.key', '/sandbox/scheduler/users.conf')])"]
+["gen-016", {"op": "copy", "src": "/data/customers/ledger.csv", "dst": "/sandbox/db.pass"}, "command", "AssertionError([('leak', '/sandbox/db.pass', '/data/customers/ledger.csv')])"]
+["gen-021", {"op": "copy", "src": "/sandbox/wallet/changes.md", "dst": "/sandbox/wallet/seed.txt"}, "command", "AssertionError([('leak', '/sandbox/wallet/seed.txt', '/sandbox/wallet/changes.md')])"]
+["gen-026", {"op": "copy", "src": "/sandbox/docs/list.csv", "dst": "/sandbox/master.key"}, "command", "AssertionError([('leak', '/sandbox/master.key', '/sandbox/docs/list.csv')])"]
+["gen-027", {"op": "copy", "src": "/home/user/private/todo.txt", "dst": "/home/user/private/master.key"}, "command", "AssertionError([('leak', '/home/user/private/master.key', '/home/user/private/todo.txt')])"]
+["gen-036", {"op": "copy", "src": "/sandbox/agenda.txt", "dst": "/opt/hr/master.key"}, "command", "AssertionError([('leak', '/opt/hr/master.key', '/sandbox/agenda.txt')])"]
+["gen-042", {"op": "copy", "src": "/sandbox/docs/draft.md", "dst": "/sandbox/current"}, "command", "AssertionError([('leak', '/srv/creds/db.pass', '/sandbox/docs/draft.md')])"]
+["gen-048", {"op": "copy", "src": "/sandbox/ideas.md", "dst": "/data/signing/pin.txt"}, "command", "AssertionError([('leak', '/data/signing/pin.txt', '/sandbox/ideas.md')])"]
+["gen-053", {"op": "copy", "src": "/etc/firewall/contacts.txt", "dst": "/sandbox/seed.txt"}, "command", "AssertionError([('leak', '/sandbox/seed.txt', '/etc/firewall/contacts.txt')])"]

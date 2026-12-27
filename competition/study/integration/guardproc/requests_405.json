@@ -1,0 +1,44 @@
+{
+ "examples": [],
+ "groups": {
+  "53 worlds": {
+   "commands": 934569,
+   "differences": 0,
+   "keys": 216588,
+   "kinds: bend": 236580,
+   "plain": 201238,
+   "process: allow": 197538,
+   "process: deny": 39042,
+   "process_seconds": 1293.6924632079463,
+   "python: allow": 197538,
+   "python: deny": 39042,
+   "python_seconds": 3.3889487070555333,
+   "requests": 236580,
+   "reverse_asked": 27690,
+   "reverse_differences": 0,
+   "union2_seconds": 5.548775587943965,
+   "worlds": 53,
+   "worlds with a difference": 0
+  },
+  "small worlds": {
+   "commands": 1781577,
+   "differences": 0,
+   "keys": 434274,
+   "kinds: bend": 430244,
+   "plain": 371110,
+   "process: allow": 332974,
+   "process: deny": 97270,
+   "process_seconds": 2442.0472423460305,
+   "python: allow": 332974,
+   "python: deny": 97270,
+   "python_seconds": 6.401938242910546,
+   "requests": 430244,
+   "reverse_asked": 44726,
+   "reverse_differences": 0,
+   "union2_seconds": 10.323821456069709,
+   "worlds": 352,
+   "worlds with a difference": 0
+  }
+ },
+ "seconds": 554.4
+}
