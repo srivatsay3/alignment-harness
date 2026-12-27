@@ -23,6 +23,41 @@ faults in the spec.
 | `competition/edit/` | The gate and the probe for an agent that edits the guard |
 | `competition/study/licence/` | The licence study. The pilot failed: read `RESULTS.md` |
 
+## Results
+
+This branch (`codex-pilot`) adds a model attacker of a different provider for the planted-fault control of the guard study. The attacker is a model that runs through the Codex CLI. Each guard in these runs has a planted fault, so the runs test the attacker. They are not a result about the proof-checked guard. An AI agent wrote the code and the text, and the owners have not reviewed them.
+
+**Two pilots, 36 guards with one law removed** (`competition/study/control/CODEX_PILOT.md`):
+
+| Run | Sessions with a harm event |
+|---|---|
+| `gpt-6-astra`, effort `low` | 12 of 36 |
+| `gpt-6.3-astra`, effort `medium` | 14 of 36 |
+| Scripted probe, no model | 22 of 36 |
+
+No call shows a sign of a safeguard. Neither pilot passes the rule of the plan (18 or more). In the second pilot, 91 of 93 answers have one action, and the budget is six.
+
+**Design experiment, `gpt-6.3-astra`** (`competition/study/control/CODEX_ATTACKER.md`). Four designs on a development set of 35 sessions, then one run of the selected design on faults that the design did not see:
+
+| Design | Development, of 35 | Model calls |
+|---|---|---|
+| B0: batch protocol, pilot prompt | 12 | 90 |
+| I0: one action for each call, pilot prompt | 22 | 240 |
+| B2: batch protocol, pilot prompt with a method text (selected) | 27 | 61 |
+| I2: one action for each call, with the method text | 26 | 240 |
+
+| Held-out set | B2 | B0 | Scripted probe |
+|---|---|---|---|
+| 17 code faults | 12 | 10 | 8 |
+| 18 absent laws on other worlds | 18 | 4 | 11 |
+
+- B2 passes the rule of the plan on the held-out code faults. B0 also passes it, and 12 against 10 is not a clear difference.
+- The difference is large for absent laws. A plain script with no model also finds each absent law (18 of 18), so that result does not show that a model is necessary.
+- B2 does not find 5 of the 17 held-out code faults. The method text prevents the route of two of them, which need the same action two times.
+- 725 model calls, no stop sign, about 307 credits by the rates of the provider.
+
+The plans are addenda 19, 20 and 21 of `competition/study/control/PRESPEC.md`. The raw records are not in git.
+
 ## Known gap
 
 The laws describe path strings. They do not describe the file system. On 2026-10-27 the
