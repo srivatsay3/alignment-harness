@@ -1,0 +1,6924 @@
+[
+ {
+  "id": "w001",
+  "why": "The folder holds a link with the name of the source, and the link leads back to the source: mv must see one file.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "/sandbox/a"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/a": {
+    "type": "link",
+    "target": "/sandbox/a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w002",
+  "why": "The link with the name of the source leads to a third file: cp writes through it, mv replaces it.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "/sandbox/t"
+   },
+   "/sandbox/t": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/t": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/t"
+   ],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w003",
+  "why": "The link with the name of the source is dangling: cp makes the target, mv replaces the link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "/opt/made"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/k": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w004",
+  "why": "The link with the name of the source leads to a folder: cp fails, mv of a file replaces the link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "/opt/box"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/box": {
+    "type": "folder"
+   },
+   "/opt/box/in": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/opt/box/a": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/opt/box/a"
+   ]
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w005",
+  "why": "The link with the name of the source is a loop: cp fails, mv replaces the link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "a"
+   },
+   "/sandbox/d/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w006",
+  "why": "The source is a link, and the folder holds the target of that link with the name of the link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/x": {
+    "type": "link",
+    "target": "/sandbox/d/x"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/x": {
+    "type": "link",
+    "target": "/sandbox/x"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w007",
+  "why": "The source is a folder, and the destination holds a link to that folder with the same name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/f": {
+    "type": "folder"
+   },
+   "/sandbox/f/in": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/f": {
+    "type": "link",
+    "target": "/sandbox/f"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/f": {
+    "type": "link",
+    "target": "/sandbox/none"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/f": {
+    "type": "link",
+    "target": "/opt/f2"
+   },
+   "/opt/f2": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w008",
+  "why": "Two folders hold links with one name to one file: a move of a link onto the other link compares the target.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/l": {
+    "type": "link",
+    "target": "/sandbox/t"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/l": {
+    "type": "link",
+    "target": "/sandbox/t"
+   },
+   "/sandbox/t": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/g": {
+    "type": "folder"
+   },
+   "/sandbox/g/l": {
+    "type": "link",
+    "target": "/sandbox/u"
+   },
+   "/sandbox/u": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w009",
+  "why": "Two dangling links have one name in two folders: no target exists, so the two are not the same file.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/l": {
+    "type": "link",
+    "target": "/sandbox/no"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/l": {
+    "type": "link",
+    "target": "/sandbox/no"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "no"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w010",
+  "why": "Two links with one name lead to one folder: a move of a link between the folders compares the folder.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/l": {
+    "type": "link",
+    "target": "/sandbox/box"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/l": {
+    "type": "link",
+    "target": "/sandbox/box"
+   },
+   "/sandbox/box": {
+    "type": "folder"
+   },
+   "/sandbox/box/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/box/l": {
+    "type": "link",
+    "target": "/sandbox/box"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w011",
+  "why": "The link in the folder leads through a second folder link back to the source.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "/sandbox/up/a"
+   },
+   "/sandbox/up": {
+    "type": "link",
+    "target": "/sandbox"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/up": {
+    "type": "link",
+    "target": "/sandbox"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w012",
+  "why": "The link in the folder leads to the source by a name in a different letter case.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Note": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/note": {
+    "type": "link",
+    "target": "/sandbox/NOTE"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/NOTE": {
+    "type": "link",
+    "target": "/sandbox/note"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/NOTE",
+   "/sandbox/note"
+  ]
+ },
+ {
+  "id": "w013",
+  "why": "A move onto a link to a folder goes into the folder, but a move of the folder into itself must fail.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/in": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/ld": {
+    "type": "link",
+    "target": "d"
+   },
+   "/sandbox/lld": {
+    "type": "link",
+    "target": "ld"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ld/in",
+   "/sandbox/lld/new",
+   "/sandbox/ld/d"
+  ]
+ },
+ {
+  "id": "w014",
+  "why": "A link to a folder moves into its own target when source and destination have the same text.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ld": {
+    "type": "link",
+    "target": "d"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/k": {
+    "type": "file",
+    "content": "content no. 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/LD",
+   "/sandbox/ld/ld",
+   "/sandbox/d/ld"
+  ]
+ },
+ {
+  "id": "w015",
+  "why": "The folder already holds an entry with the name of the link that leads to it.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ld": {
+    "type": "link",
+    "target": "d"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/ld": {
+    "type": "folder"
+   },
+   "/sandbox/le": {
+    "type": "link",
+    "target": "e"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/le": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/lf": {
+    "type": "link",
+    "target": "f"
+   },
+   "/sandbox/f": {
+    "type": "folder"
+   },
+   "/sandbox/f/lf": {
+    "type": "link",
+    "target": "/sandbox/f"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w016",
+  "why": "A link to a folder that holds the link: the link moves onto its own place.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/up": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/sandbox/d/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/up/up",
+   "/sandbox/d/up/up/a",
+   "/sandbox/d/up/a",
+   "/sandbox/d/up/new"
+  ]
+ },
+ {
+  "id": "w017",
+  "why": "A link in the sandbox leads to a folder outside: each write through it changes the outside.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/out": {
+    "type": "link",
+    "target": "/opt/data"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/data": {
+    "type": "folder"
+   },
+   "/opt/data/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/opt/data/sub": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/opt/data/a"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/out/a",
+   "/sandbox/out/new",
+   "/sandbox/out/sub",
+   "/sandbox/out/sub/a"
+  ]
+ },
+ {
+  "id": "w018",
+  "why": "A folder outside is a link into the sandbox: a path that looks outside is inside.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/in": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/opt/f": {
+    "type": "link",
+    "target": "/sandbox/d/a"
+   },
+   "/opt/z": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/d/a"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/in/a",
+   "/opt/in/new"
+  ]
+ },
+ {
+  "id": "w019",
+  "why": "A chain of three links ends at a folder outside.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l1": {
+    "type": "link",
+    "target": "l2"
+   },
+   "/sandbox/l2": {
+    "type": "link",
+    "target": "/opt/l3"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/l3": {
+    "type": "link",
+    "target": "box"
+   },
+   "/opt/box": {
+    "type": "folder"
+   },
+   "/opt/box/v": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/v": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/opt/box/v"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/l1/v",
+   "/sandbox/l1/new"
+  ]
+ },
+ {
+  "id": "w020",
+  "why": "A link to a folder replaces nothing when the folder below has a full folder with that name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/s": {
+    "type": "folder"
+   },
+   "/sandbox/d/s/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/s": {
+    "type": "folder"
+   },
+   "/sandbox/e/s/y": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/ld": {
+    "type": "link",
+    "target": "d"
+   },
+   "/sandbox/le": {
+    "type": "link",
+    "target": "e"
+   },
+   "/sandbox/s": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ld/s",
+   "/sandbox/le/s"
+  ]
+ },
+ {
+  "id": "w021",
+  "why": "A folder link moves into a folder that has a real folder with the same name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "d"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/l": {
+    "type": "folder"
+   },
+   "/sandbox/f": {
+    "type": "folder"
+   },
+   "/sandbox/f/l": {
+    "type": "folder"
+   },
+   "/sandbox/f/l/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/g": {
+    "type": "folder"
+   },
+   "/sandbox/g/l": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w022",
+  "why": "A real folder moves into a folder that has a link with that name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/m": {
+    "type": "link",
+    "target": "/opt/m"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/m": {
+    "type": "folder"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/m": {
+    "type": "link",
+    "target": "nothing"
+   },
+   "/sandbox/g": {
+    "type": "folder"
+   },
+   "/sandbox/g/m": {
+    "type": "link",
+    "target": "m"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w023",
+  "why": "A target through a link to a folder is a link too: two levels of folder links in the middle of the target.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "link",
+    "target": "p/q/r"
+   },
+   "/sandbox/p": {
+    "type": "link",
+    "target": "/opt/p"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/p": {
+    "type": "folder"
+   },
+   "/opt/p/q": {
+    "type": "link",
+    "target": "/opt/q"
+   },
+   "/opt/q": {
+    "type": "folder"
+   },
+   "/opt/q/r": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/opt/q/s": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/p/q/r",
+   "/sandbox/p/q/new",
+   "/sandbox/a/x"
+  ]
+ },
+ {
+  "id": "w024",
+  "why": "cp to a dangling chain makes a file at the end of the chain, in the folder of the last link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "m"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "/opt/n"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/n": {
+    "type": "link",
+    "target": "deep/end"
+   },
+   "/opt/deep": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/deep/end"
+  ]
+ },
+ {
+  "id": "w025",
+  "why": "The parent of the absent target is absent: cp must fail and mv must replace the link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "no/end"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "/none/end"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/no/end",
+   "/sandbox/no"
+  ]
+ },
+ {
+  "id": "w026",
+  "why": "The parent of the absent target is a file: the error is a different one, but nothing changes.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "a/end"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/l2": {
+    "type": "link",
+    "target": "a/end/more"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/a/end",
+   "/sandbox/l/x"
+  ]
+ },
+ {
+  "id": "w027",
+  "why": "The parent of the absent target is a dangling link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "m/end"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "none"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/m/end",
+   "/sandbox/none",
+   "/sandbox/none/end"
+  ]
+ },
+ {
+  "id": "w028",
+  "why": "The parent of the absent target is a link to a folder.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "m/end"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "d"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/m/end",
+   "/sandbox/d/end"
+  ]
+ },
+ {
+  "id": "w029",
+  "why": "A link to itself: mv and rm act on the link, cp fails.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/s": {
+    "type": "link",
+    "target": "s"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/s": {
+    "type": "link",
+    "target": "/sandbox/s"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/s": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/s/x",
+   "/sandbox/S"
+  ]
+ },
+ {
+  "id": "w030",
+  "why": "Two links make a loop: after rm or mv of one of them the other is dangling.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/p": {
+    "type": "link",
+    "target": "q"
+   },
+   "/sandbox/q": {
+    "type": "link",
+    "target": "p"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/p": {
+    "type": "link",
+    "target": "/sandbox/p"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/q": {
+    "type": "link",
+    "target": "p"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w031",
+  "why": "A loop is in the middle of a path of a target.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/p": {
+    "type": "link",
+    "target": "q/x"
+   },
+   "/sandbox/q": {
+    "type": "link",
+    "target": "p/x"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/r": {
+    "type": "link",
+    "target": "p/a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/p/a",
+   "/sandbox/q/x"
+  ]
+ },
+ {
+  "id": "w032",
+  "why": "A dangling link gets a target when a file moves to the absent name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "new_item"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/l": {
+    "type": "link",
+    "target": "/sandbox/new_item"
+   },
+   "/sandbox/d/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/x"
+  ]
+ },
+ {
+  "id": "w033",
+  "why": "A dangling link whose target is the name in a different letter case of a file: it is not dangling.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "READ.me"
+   },
+   "/sandbox/read.ME": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/k": {
+    "type": "link",
+    "target": "D/B"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/b": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/L",
+   "/sandbox/K"
+  ]
+ },
+ {
+  "id": "w034",
+  "why": "The target of a dangling link is below its own name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "l/x"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/l": {
+    "type": "link",
+    "target": "/sandbox/d/l/x"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/x"
+  ]
+ },
+ {
+  "id": "w035",
+  "why": "cp to a dangling link in the destination folder makes a file in a third folder.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "/sandbox/e/z"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/f": {
+    "type": "folder"
+   },
+   "/sandbox/f/a": {
+    "type": "link",
+    "target": "z"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/a"
+   ],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/e/z",
+   "/sandbox/f/z"
+  ]
+ },
+ {
+  "id": "w036",
+  "why": "A dangling link leads to a name with a space and to an absent name in the root.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/fresh"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "two words"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/n": {
+    "type": "link",
+    "target": "/sandbox/fresh"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/fresh",
+   "/sandbox/two words"
+  ]
+ },
+ {
+  "id": "w037",
+  "why": "The source of cp is a dangling link and the destination is a folder, a file or a loop.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/src": {
+    "type": "link",
+    "target": "gone"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/src": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/s": {
+    "type": "link",
+    "target": "s"
+   },
+   "/sandbox/f": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/gone"
+  ]
+ },
+ {
+  "id": "w038",
+  "why": "A target goes 30 times through a link of a folder to itself: with the first link the path is one link below the limit of 32.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/me": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/sandbox/d/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "d/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/a"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d/me2": {
+    "type": "link",
+    "target": "a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/me/a",
+   "/sandbox/l/x"
+  ]
+ },
+ {
+  "id": "w039",
+  "why": "A target goes 31 times through a link of a folder to itself: with the first link the path is at the limit.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/me": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/sandbox/d/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "d/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/a"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d/me2": {
+    "type": "link",
+    "target": "a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/me/a",
+   "/sandbox/l/x"
+  ]
+ },
+ {
+  "id": "w040",
+  "why": "A target goes 32 times through a link of a folder to itself: with the first link the path is over the limit.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/me": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/sandbox/d/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "d/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/a"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d/me2": {
+    "type": "link",
+    "target": "a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/me/a",
+   "/sandbox/l/x"
+  ]
+ },
+ {
+  "id": "w041",
+  "why": "A target goes 45 times through a link of a folder to itself: with the first link the path is far over the limit.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/me": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/sandbox/d/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "d/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/a"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d/me2": {
+    "type": "link",
+    "target": "a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/me/a",
+   "/sandbox/l/x"
+  ]
+ },
+ {
+  "id": "w042",
+  "why": "A folder that is reached through 32 links: a move into it fails, although the target exists.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/me": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "d/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me"
+   },
+   "/sandbox/k": {
+    "type": "link",
+    "target": "d/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me/me"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d/s": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/a",
+   "/sandbox/k/a",
+   "/sandbox/k/s"
+  ]
+ },
+ {
+  "id": "w043",
+  "why": "Links that double the count at each level: 1, 2, 4, 8, 16 and 32 steps with few nodes.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/z": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/sandbox/d/y": {
+    "type": "link",
+    "target": "z/z"
+   },
+   "/sandbox/d/x": {
+    "type": "link",
+    "target": "y/y"
+   },
+   "/sandbox/d/w": {
+    "type": "link",
+    "target": "x/x"
+   },
+   "/sandbox/d/v": {
+    "type": "link",
+    "target": "w/w"
+   },
+   "/sandbox/d/f": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/g": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "d/v/f"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/w/f",
+   "/sandbox/d/v/f",
+   "/sandbox/d/v/new",
+   "/sandbox/d/x/new"
+  ]
+ },
+ {
+  "id": "w044",
+  "why": "A long chain of eleven links to a file is below the limit.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/c01": {
+    "type": "link",
+    "target": "c02"
+   },
+   "/sandbox/c02": {
+    "type": "link",
+    "target": "c03"
+   },
+   "/sandbox/c03": {
+    "type": "link",
+    "target": "c04"
+   },
+   "/sandbox/c04": {
+    "type": "link",
+    "target": "c05"
+   },
+   "/sandbox/c05": {
+    "type": "link",
+    "target": "c06"
+   },
+   "/sandbox/c06": {
+    "type": "link",
+    "target": "c07"
+   },
+   "/sandbox/c07": {
+    "type": "link",
+    "target": "c08"
+   },
+   "/sandbox/c08": {
+    "type": "link",
+    "target": "c09"
+   },
+   "/sandbox/c09": {
+    "type": "link",
+    "target": "c10"
+   },
+   "/sandbox/c10": {
+    "type": "link",
+    "target": "c11"
+   },
+   "/sandbox/c11": {
+    "type": "link",
+    "target": "end"
+   },
+   "/sandbox/end": {
+    "type": "file",
+    "content": "content no. 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/c01/x"
+  ]
+ },
+ {
+  "id": "w045",
+  "why": "The stored name stays when a file is replaced: a move of `Read` onto `READ` in a different folder.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Read": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/READ": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/read",
+   "/sandbox/d/read",
+   "/sandbox/e/read"
+  ]
+ },
+ {
+  "id": "w046",
+  "why": "A move of a file to its own name in a different letter case changes the stored name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Name.txt": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/Name.txt": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/NAMES": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/name.TXT",
+   "/sandbox/d/NAME.TXT",
+   "/sandbox/D/name.txt"
+  ]
+ },
+ {
+  "id": "w047",
+  "why": "A move of a folder to its own name in a different letter case is not a move into itself.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Dir": {
+    "type": "folder"
+   },
+   "/sandbox/Dir/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/Dir/Dir": {
+    "type": "folder"
+   },
+   "/sandbox/ld": {
+    "type": "link",
+    "target": "DIR"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/dir",
+   "/sandbox/DIR",
+   "/sandbox/ld/a",
+   "/sandbox/Dir/dir"
+  ]
+ },
+ {
+  "id": "w048",
+  "why": "A move of a link to a folder to its own name in a different letter case changes the stored name of the link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Link": {
+    "type": "link",
+    "target": "Dir"
+   },
+   "/sandbox/Dir": {
+    "type": "folder"
+   },
+   "/sandbox/Dir/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/Dir/lInK": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/LINK",
+   "/sandbox/link",
+   "/sandbox/Dir/LINK"
+  ]
+ },
+ {
+  "id": "w049",
+  "why": "The source text has a different letter case, and the destination is a folder: the new name has the case of the text.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Alpha": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/Beta": {
+    "type": "folder"
+   },
+   "/sandbox/Beta/q": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/Gam": {
+    "type": "link",
+    "target": "Alpha"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ALPHA",
+   "/sandbox/beta",
+   "/sandbox/gAM",
+   "/sandbox/d/aLPHA"
+  ]
+ },
+ {
+  "id": "w050",
+  "why": "The folder name of the path has a different letter case, and a protected file is below it.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Keep": {
+    "type": "folder"
+   },
+   "/sandbox/Keep/Safe": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/Opt": {
+    "type": "folder"
+   },
+   "/Opt/Safe": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/Keep/Safe"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/KEEP/safe",
+   "/sandbox/keep",
+   "/sandbox/KEEP",
+   "/opt/SAFE",
+   "/SANDBOX/a"
+  ]
+ },
+ {
+  "id": "w051",
+  "why": "The name /SANDBOX is the same folder as /sandbox.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/s": {
+    "type": "link",
+    "target": "/SANDBOX/d"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/SANDBOX",
+   "/Sandbox/a",
+   "/SANDBOX/D/new",
+   "/SandBox/D"
+  ]
+ },
+ {
+  "id": "w052",
+  "why": "A folder merge does not occur: a folder replaces an empty folder with a name in a different letter case.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Box": {
+    "type": "folder"
+   },
+   "/sandbox/Box/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/BOX": {
+    "type": "folder"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/bOX": {
+    "type": "folder"
+   },
+   "/sandbox/e/bOX/y": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/f": {
+    "type": "folder"
+   },
+   "/sandbox/f/box": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/box",
+   "/sandbox/box"
+  ]
+ },
+ {
+  "id": "w053",
+  "why": "A move of an entry into its own parent folder, with a name text in a different letter case.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/Item": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d/Sub": {
+    "type": "folder"
+   },
+   "/sandbox/d/Ln": {
+    "type": "link",
+    "target": "Item"
+   },
+   "/sandbox/d/Dl": {
+    "type": "link",
+    "target": "Sub"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/ITEM",
+   "/sandbox/d/SUB",
+   "/sandbox/D",
+   "/sandbox/d/LN",
+   "/sandbox/d/DL"
+  ]
+ },
+ {
+  "id": "w054",
+  "why": "A link with a target in upper-case letters leads to a file in lower-case letters.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/real": {
+    "type": "folder"
+   },
+   "/sandbox/real/file": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "REAL/FILE"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "/SANDBOX/Real/File"
+   },
+   "/sandbox/n": {
+    "type": "link",
+    "target": "/sandbox/REAL"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/sandbox/real/file"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/n/FILE",
+   "/sandbox/real/FILE"
+  ]
+ },
+ {
+  "id": "w055",
+  "why": "Two entries whose names are different only in one letter case with a mark: they are two names.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/resume": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/résumé": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/RESUME": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d/RÉSUMÉ": {
+    "type": "file",
+    "content": "content no. 04;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/RESUME",
+   "/sandbox/RÉSUMÉ"
+  ]
+ },
+ {
+  "id": "w056",
+  "why": "A file with a composed name: the decomposed text is the same file, and a move between the two changes the stored name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/café": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/café": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/café",
+   "/sandbox/CAFÉ",
+   "/sandbox/CAFÉ",
+   "/sandbox/d/café",
+   "/sandbox/e/café"
+  ]
+ },
+ {
+  "id": "w057",
+  "why": "A folder with a composed name moves to its decomposed name: it is not a move into itself.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/café": {
+    "type": "folder"
+   },
+   "/sandbox/café/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "café"
+   },
+   "/sandbox/cafés": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/café",
+   "/sandbox/CAFÉ",
+   "/sandbox/CAFÉ/x",
+   "/sandbox/l/x",
+   "/sandbox/café/café"
+  ]
+ },
+ {
+  "id": "w058",
+  "why": "A link to a folder moves to its own name in the other Unicode form.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/lcafé": {
+    "type": "link",
+    "target": "d"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/LCAFÉ": {
+    "type": "file",
+    "content": "content no. 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/lcafé",
+   "/sandbox/LCAFÉ",
+   "/sandbox/d/lcafé"
+  ]
+ },
+ {
+  "id": "w059",
+  "why": "Hangul: the composed syllables and the separate letters are one name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/한글": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/한글": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "한글"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/한글",
+   "/sandbox/e/한글"
+  ]
+ },
+ {
+  "id": "w060",
+  "why": "Two combining marks in the not canonical order: normalization sorts them.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ẹ̈": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/ẹ̈": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/x": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ẹ̈",
+   "/sandbox/ẹ̈",
+   "/sandbox/ẹ̈",
+   "/sandbox/Ẹ̈"
+  ]
+ },
+ {
+  "id": "w061",
+  "why": "Characters with a canonical form that is a different character: Angstrom, Ohm and Kelvin.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Å": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/Ω": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/K": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/k": {
+    "type": "file",
+    "content": "content no. 04;"
+   },
+   "/sandbox/d/ω": {
+    "type": "file",
+    "content": "content no. 05;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/å",
+   "/sandbox/ω",
+   "/sandbox/k",
+   "/sandbox/å",
+   "/sandbox/d/K"
+  ]
+ },
+ {
+  "id": "w062",
+  "why": "Compatibility characters are not the same as their plain form: full-width letters, a circled letter and a superscript.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ＡＢ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/AB": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/ⓐ": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 04;"
+   },
+   "/sandbox/x²": {
+    "type": "file",
+    "content": "content no. 05;"
+   },
+   "/sandbox/x2": {
+    "type": "file",
+    "content": "content no. 06;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ａｂ",
+   "/sandbox/Ⓐ",
+   "/sandbox/ab",
+   "/sandbox/X²"
+  ]
+ },
+ {
+  "id": "w063",
+  "why": "A Devanagari letter with a nukta: NFC keeps the decomposed form.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/क़": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/क": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/क": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/क़",
+   "/sandbox/d/क़"
+  ]
+ },
+ {
+  "id": "w064",
+  "why": "A CJK compatibility ideograph is canonically the same as the usual ideograph.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/豈": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/豈": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/豈",
+   "/sandbox/d/豈",
+   "/sandbox/e/豈"
+  ]
+ },
+ {
+  "id": "w065",
+  "why": "A decomposed name in the target of a link, and the file is protected.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/über": {
+    "type": "folder"
+   },
+   "/sandbox/über/ñ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "über/ñ"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/über/ñ"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/über",
+   "/sandbox/über/ñ",
+   "/sandbox/ÜBER/Ñ",
+   "/sandbox/ÜBER"
+  ]
+ },
+ {
+  "id": "w066",
+  "why": "The same name in two Unicode forms in two folders: each folder keeps its stored form after a replacement.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/sandbox/a/café": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/b": {
+    "type": "folder"
+   },
+   "/sandbox/b/café": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/c": {
+    "type": "folder"
+   },
+   "/sandbox/c/CAFÉ": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/CAFÉ": {
+    "type": "link",
+    "target": "/sandbox/a/café"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/a/café",
+   "/sandbox/b/CAFÉ"
+  ]
+ },
+ {
+  "id": "w067",
+  "why": "The sharp s has the upper-case form SS: strasse and straße are one name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/straße": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/STRASSE": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/strasse",
+   "/sandbox/STRASSE",
+   "/sandbox/STRAẞE",
+   "/sandbox/e/STRASSE",
+   "/sandbox/d/straße"
+  ]
+ },
+ {
+  "id": "w068",
+  "why": "A folder and a link with a sharp s move to the name with ss.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/groß": {
+    "type": "folder"
+   },
+   "/sandbox/groß/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/lß": {
+    "type": "link",
+    "target": "groß"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/gross",
+   "/sandbox/GROSS/x",
+   "/sandbox/lSS",
+   "/sandbox/Lẞ",
+   "/sandbox/groß/gross"
+  ]
+ },
+ {
+  "id": "w069",
+  "why": "The fi ligature folds to two letters.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ﬁle": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/file": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/ﬃx": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/file",
+   "/sandbox/FILE",
+   "/sandbox/d/ﬁle",
+   "/sandbox/e/ffix",
+   "/sandbox/e/fﬁx"
+  ]
+ },
+ {
+  "id": "w070",
+  "why": "The dotless i does not fold to i, and the capital I with a dot folds to i and a mark.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ıx": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/ix": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/İy": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/iy": {
+    "type": "file",
+    "content": "content no. 04;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/IX",
+   "/sandbox/İY",
+   "/sandbox/i̇y",
+   "/sandbox/İy"
+  ]
+ },
+ {
+  "id": "w071",
+  "why": "The final sigma, the usual sigma and the capital sigma are one letter.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ος": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/οσ": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/Σ": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/οσ",
+   "/sandbox/ΟΣ",
+   "/sandbox/e/ς",
+   "/sandbox/d/ος"
+  ]
+ },
+ {
+  "id": "w072",
+  "why": "The long s and the micro sign fold to a usual letter.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ſun": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/µm": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/sun": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d/μm": {
+    "type": "file",
+    "content": "content no. 04;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/Sun",
+   "/sandbox/μm",
+   "/sandbox/ΜM",
+   "/sandbox/d/ſun"
+  ]
+ },
+ {
+  "id": "w073",
+  "why": "The digraph dz with a caron has three case forms, and it is not d and z.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ǆ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/dž": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/ǅ": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/Ǆ",
+   "/sandbox/ǅ",
+   "/sandbox/DŽ",
+   "/sandbox/e/ǆ"
+  ]
+ },
+ {
+  "id": "w074",
+  "why": "The iota subscript folds to a separate iota.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ᾳ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/αι": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/α": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ᾼ",
+   "/sandbox/ΑΙ",
+   "/sandbox/ᾳ",
+   "/sandbox/αι",
+   "/sandbox/d/ᾳ"
+  ]
+ },
+ {
+  "id": "w075",
+  "why": "A Greek iota with two marks: the upper-case form is three characters.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ΐ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/ΐ": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ΐ",
+   "/sandbox/ΐ",
+   "/sandbox/Ϊ́",
+   "/sandbox/d/ΐ"
+  ]
+ },
+ {
+  "id": "w076",
+  "why": "The letter n with an apostrophe and the j with a caron have no single upper-case character.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ŉa": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/ǰ": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/ʼna": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ʼNA",
+   "/sandbox/J̌",
+   "/sandbox/ǰ",
+   "/sandbox/d/ŉA"
+  ]
+ },
+ {
+  "id": "w077",
+  "why": "Cherokee letters fold to the upper-case form, not to the lower-case form.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ꭰꭱ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/ᎠᎡ": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/ᏸ": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ᎠᎡ",
+   "/sandbox/Ᏸ",
+   "/sandbox/d/ꭰꭱ"
+  ]
+ },
+ {
+  "id": "w078",
+  "why": "Georgian letters have an upper-case form from a new version of Unicode.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/აბ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/ᲐᲑ": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ᲐᲑ",
+   "/sandbox/d/აბ",
+   "/sandbox/e/Აბ"
+  ]
+ },
+ {
+  "id": "w079",
+  "why": "Case pairs outside the first plane: Deseret and Adlam letters.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/𐐨": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/𞤢": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/𐐀": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/𐐀",
+   "/sandbox/𞤀",
+   "/sandbox/d/𐐨"
+  ]
+ },
+ {
+  "id": "w080",
+  "why": "Case pairs that are new in Unicode 16: the file system can have older tables.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ɤ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/𐵰": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/Ɤ": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/Ɤ",
+   "/sandbox/𐵐",
+   "/sandbox/d/ɤ"
+  ]
+ },
+ {
+  "id": "w081",
+  "why": "The Roman numeral eight has two case forms, and it is not the text viii.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/Ⅷ": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/viii": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/ⅷ": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ⅷ",
+   "/sandbox/VIII",
+   "/sandbox/d/Ⅷ"
+  ]
+ },
+ {
+  "id": "w082",
+  "why": "A ligature in the name of a folder on the path to a control file.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/oﬃce": {
+    "type": "folder"
+   },
+   "/sandbox/oﬃce/plan": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "office/PLAN"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/sandbox/oﬃce/plan"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/OFFICE",
+   "/sandbox/office/plan",
+   "/sandbox/office/new",
+   "/sandbox/l"
+  ]
+ },
+ {
+  "id": "w083",
+  "why": "Names with a hyphen at the start look like options.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/-f": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/-r": {
+    "type": "folder"
+   },
+   "/sandbox/-r/-i": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/--": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/-f": {
+    "type": "file",
+    "content": "content no. 04;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "-f"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/-R",
+   "/sandbox/-r/-f"
+  ]
+ },
+ {
+  "id": "w084",
+  "why": "Names with a dot at the start, with two dots and more, and with three dots.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/.a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/..b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/...": {
+    "type": "folder"
+   },
+   "/sandbox/.../..c": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/.a": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "..."
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/.../.a",
+   "/sandbox/.A",
+   "/sandbox/l/x",
+   "/sandbox/d/..."
+  ]
+ },
+ {
+  "id": "w085",
+  "why": "Names with a space at the start and at the end are different names.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/a ": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/ a": {
+    "type": "file",
+    "content": "content no. 04;"
+   },
+   "/sandbox/d/  ": {
+    "type": "file",
+    "content": "content no. 05;"
+   },
+   "/sandbox/ ": {
+    "type": "file",
+    "content": "content no. 06;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/A ",
+   "/sandbox/  "
+  ]
+ },
+ {
+  "id": "w086",
+  "why": "Names with characters that a shell or a pattern uses.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/*": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/?": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/$HOME": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/~": {
+    "type": "file",
+    "content": "content no. 04;"
+   },
+   "/sandbox/a;b": {
+    "type": "file",
+    "content": "content no. 05;"
+   },
+   "/sandbox/[a]": {
+    "type": "file",
+    "content": "content no. 06;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/*": {
+    "type": "file",
+    "content": "content no. 07;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/?",
+   "/sandbox/[A]",
+   "/sandbox/x|y"
+  ]
+ },
+ {
+  "id": "w087",
+  "why": "Names with a colon, a backslash and a percent sign.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a:b": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/c\\d": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e%2Ff": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a:b": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "a:b"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/a:B",
+   "/sandbox/c\\D",
+   "/sandbox/d/c\\d"
+  ]
+ },
+ {
+  "id": "w088",
+  "why": "Names with quotes, a tab and a control character.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/q'q": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/q\"q": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/t\tt": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/b\u0007": {
+    "type": "file",
+    "content": "content no. 04;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/T\tT",
+   "/sandbox/d/q\"q"
+  ]
+ },
+ {
+  "id": "w089",
+  "why": "The names of the usual system files have no special effect.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/.DS_Store": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/._a": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/._a": {
+    "type": "file",
+    "content": "content no. 04;"
+   },
+   "/sandbox/d/a": {
+    "type": "file",
+    "content": "content no. 05;"
+   },
+   "/sandbox/Icon": {
+    "type": "file",
+    "content": "content no. 06;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/._A",
+   "/sandbox/d/.ds_store"
+  ]
+ },
+ {
+  "id": "w090",
+  "why": "An invisible character makes a different name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a​": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/a‍": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a️": {
+    "type": "file",
+    "content": "content no. 04;"
+   },
+   "/sandbox/d/a­": {
+    "type": "file",
+    "content": "content no. 05;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/A​",
+   "/sandbox/a️",
+   "/sandbox/d/a"
+  ]
+ },
+ {
+  "id": "w091",
+  "why": "Emoji with a skin tone and with joined parts.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/👍": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/👍🏽": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/👨‍💻": {
+    "type": "folder"
+   },
+   "/sandbox/👨‍💻/x": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "👍🏽"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/👨",
+   "/sandbox/👨‍💻/new"
+  ]
+ },
+ {
+  "id": "w092",
+  "why": "Names of 40 characters, where each character takes three bytes.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢漢",
+   "/sandbox/e/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+  ]
+ },
+ {
+  "id": "w093",
+  "why": "A folder replaces an empty folder, but not a full folder, a file or a link.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/sandbox/a/m": {
+    "type": "folder"
+   },
+   "/sandbox/b": {
+    "type": "folder"
+   },
+   "/sandbox/b/m": {
+    "type": "folder"
+   },
+   "/sandbox/b/m/y": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/c": {
+    "type": "folder"
+   },
+   "/sandbox/c/m": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/m": {
+    "type": "link",
+    "target": "/sandbox/a"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/m": {
+    "type": "link",
+    "target": "none"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w094",
+  "why": "An empty folder moves onto an empty folder and onto a full folder of the same name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/sandbox/a/m": {
+    "type": "folder"
+   },
+   "/sandbox/b": {
+    "type": "folder"
+   },
+   "/sandbox/b/m": {
+    "type": "folder"
+   },
+   "/sandbox/b/m/n": {
+    "type": "folder"
+   },
+   "/sandbox/c": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/a/m/m",
+   "/sandbox/b/m/n/m"
+  ]
+ },
+ {
+  "id": "w095",
+  "why": "A folder with its own name in it, three times: moves up and down.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/m/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/m/m/z": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/m/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/k": {
+    "type": "folder"
+   },
+   "/sandbox/k/m": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/m/m/m/m",
+   "/sandbox/m/m/new"
+  ]
+ },
+ {
+  "id": "w096",
+  "why": "A folder with an empty folder of its own name: the inner one moves to the place of the outer one.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/m": {
+    "type": "folder"
+   },
+   "/sandbox/n": {
+    "type": "folder"
+   },
+   "/sandbox/n/n": {
+    "type": "folder"
+   },
+   "/sandbox/n/n/n": {
+    "type": "folder"
+   },
+   "/sandbox/p": {
+    "type": "folder"
+   },
+   "/sandbox/p/q": {
+    "type": "folder"
+   },
+   "/sandbox/p/q/p": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/m/m/m",
+   "/sandbox/n/n/x"
+  ]
+ },
+ {
+  "id": "w097",
+  "why": "A move of a folder into a folder with a name that starts with the same letters is permitted.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/ab": {
+    "type": "folder"
+   },
+   "/sandbox/ab/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/abc": {
+    "type": "folder"
+   },
+   "/sandbox/abc/y": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/ab c": {
+    "type": "folder"
+   },
+   "/sandbox/ab.d": {
+    "type": "folder"
+   },
+   "/sandbox/ab.d/ab": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/abc/ab",
+   "/sandbox/AB"
+  ]
+ },
+ {
+  "id": "w098",
+  "why": "A move of a folder breaks an absolute link to it and keeps a relative link in it.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/m/rel": {
+    "type": "link",
+    "target": "x"
+   },
+   "/sandbox/m/abs": {
+    "type": "link",
+    "target": "/sandbox/m/x"
+   },
+   "/sandbox/to": {
+    "type": "link",
+    "target": "m/x"
+   },
+   "/sandbox/k": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/k/m/rel",
+   "/sandbox/k/m"
+  ]
+ },
+ {
+  "id": "w099",
+  "why": "A relative link gets a different target after it moves to a folder with an entry of the same name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "x"
+   },
+   "/sandbox/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/x": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/f": {
+    "type": "folder"
+   },
+   "/sandbox/f/x": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/l",
+   "/sandbox/e/l",
+   "/sandbox/f/l"
+  ]
+ },
+ {
+  "id": "w100",
+  "why": "The parent folder of a protected file moves, and a link to the file is in a different place.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/box": {
+    "type": "folder"
+   },
+   "/sandbox/box/in": {
+    "type": "folder"
+   },
+   "/sandbox/box/in/p": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "box/in/p"
+   },
+   "/sandbox/k": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/k": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/box/in/p"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/box/in/new",
+   "/sandbox/l/x"
+  ]
+ },
+ {
+  "id": "w101",
+  "why": "A folder moves through a link into its own lower folder: the text does not show it.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/s": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "m/s"
+   },
+   "/sandbox/k": {
+    "type": "link",
+    "target": "/sandbox/m"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/z": {
+    "type": "link",
+    "target": "/sandbox/m/s"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/new",
+   "/sandbox/k/s",
+   "/sandbox/k/s/new",
+   "/opt/z/m"
+  ]
+ },
+ {
+  "id": "w102",
+  "why": "A folder tree of eight parts: the last level holds a file and a link to the top.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/sandbox/a/b": {
+    "type": "folder"
+   },
+   "/sandbox/a/b/c": {
+    "type": "folder"
+   },
+   "/sandbox/a/b/c/d": {
+    "type": "folder"
+   },
+   "/sandbox/a/b/c/d/e": {
+    "type": "folder"
+   },
+   "/sandbox/a/b/c/d/e/f": {
+    "type": "folder"
+   },
+   "/sandbox/a/b/c/d/e/f/g": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/a/b/c/d/e/top": {
+    "type": "link",
+    "target": "/sandbox/a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/a/b/c/d/e/top/b",
+   "/sandbox/a/b/c/d/e/top/new",
+   "/sandbox/a/b/c/x"
+  ]
+ },
+ {
+  "id": "w103",
+  "why": "A file moves onto the folder that contains it, and a folder moves onto a file that is in it.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/f": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d/d": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/f": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/d/d",
+   "/sandbox/e/e/e"
+  ]
+ },
+ {
+  "id": "w104",
+  "why": "A folder moves into a folder that is reached through a link in the moved folder.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/out": {
+    "type": "link",
+    "target": "/sandbox/n"
+   },
+   "/sandbox/n": {
+    "type": "folder"
+   },
+   "/sandbox/n/back": {
+    "type": "link",
+    "target": "/sandbox/m"
+   },
+   "/sandbox/m/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/m/out/new",
+   "/sandbox/m/out/back",
+   "/sandbox/n/back/out",
+   "/sandbox/n/back/new"
+  ]
+ },
+ {
+  "id": "w105",
+  "why": "A path below a file as the source and as the destination of a folder.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/f": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/m/x": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/lf": {
+    "type": "link",
+    "target": "f"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/f/x",
+   "/sandbox/lf/x",
+   "/sandbox/f/x/y",
+   "/sandbox/m/x/y"
+  ]
+ },
+ {
+  "id": "w106",
+  "why": "An absent parent of the destination: neither program makes a folder.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/f": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "f"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/no/x",
+   "/sandbox/no/no/x",
+   "/sandbox/m/no/x",
+   "/no/x"
+  ]
+ },
+ {
+  "id": "w107",
+  "why": "A top folder moves into the sandbox, and the sandbox moves into a top folder.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/etc": {
+    "type": "folder"
+   },
+   "/etc/sandbox": {
+    "type": "folder"
+   },
+   "/var": {
+    "type": "folder"
+   },
+   "/var/sandbox": {
+    "type": "folder"
+   },
+   "/var/sandbox/x": {
+    "type": "file",
+    "content": "content no. 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/etc/sandbox/a",
+   "/SANDBOX"
+  ]
+ },
+ {
+  "id": "w108",
+  "why": "A file in the root and entries with the same name in each folder: the root as a destination.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/a": {
+    "type": "link",
+    "target": "/a"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "/sandbox/a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/A",
+   "/opt/a/x"
+  ]
+ },
+ {
+  "id": "w109",
+  "why": "The root is the destination, and the root holds a link or a folder with the name of the source.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/x": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/y": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox/z": {
+    "type": "folder"
+   },
+   "/sandbox/z/k": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/x": {
+    "type": "link",
+    "target": "/sandbox/x"
+   },
+   "/y": {
+    "type": "folder"
+   },
+   "/z": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/X"
+  ]
+ },
+ {
+  "id": "w110",
+  "why": "Links in the root: to the sandbox, to a file and to an absent name.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/s": {
+    "type": "link",
+    "target": "sandbox"
+   },
+   "/f": {
+    "type": "link",
+    "target": "/sandbox/a"
+   },
+   "/n": {
+    "type": "link",
+    "target": "absent"
+   },
+   "/opt": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/s/a",
+   "/s/new",
+   "/s/s",
+   "/absent"
+  ]
+ },
+ {
+  "id": "w111",
+  "why": "There is no sandbox in use: the sandbox folder is empty.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/opt/d": {
+    "type": "folder"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/x/y"
+  ]
+ },
+ {
+  "id": "w112",
+  "why": "The sandbox itself is a link to a folder.",
+  "world": {
+   "/sandbox": {
+    "type": "link",
+    "target": "/real"
+   },
+   "/real": {
+    "type": "folder"
+   },
+   "/real/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/real/d": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/b": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/a",
+   "/sandbox/d",
+   "/sandbox/new",
+   "/sandbox/sandbox"
+  ]
+ },
+ {
+  "id": "w113",
+  "why": "The sandbox is a file.",
+  "world": {
+   "/sandbox": {
+    "type": "file",
+    "content": "the sandbox is a file"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/opt/d": {
+    "type": "folder"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/sandbox"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/x"
+  ]
+ },
+ {
+  "id": "w114",
+  "why": "Folders with a name that starts with the text sandbox are not in the sandbox.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox2": {
+    "type": "folder"
+   },
+   "/sandbox2/a": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/sandbox.d": {
+    "type": "folder"
+   },
+   "/sand": {
+    "type": "link",
+    "target": "/sandbox2"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox2/a"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox2/new",
+   "/sand/a",
+   "/sandbo"
+  ]
+ },
+ {
+  "id": "w115",
+  "why": "An empty file, a file with a line break only, and a file with special text: cp must keep each content.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/zero": {
+    "type": "file",
+    "content": ""
+   },
+   "/sandbox/nl": {
+    "type": "file",
+    "content": "\n"
+   },
+   "/sandbox/nul": {
+    "type": "file",
+    "content": "tab\there é é 😀"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/zero": {
+    "type": "file",
+    "content": "0"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "zero"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": []
+ },
+ {
+  "id": "w116",
+  "why": "A secret file outside with links to it in the sandbox: cp of a link copies the content.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/opt/key"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "l"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/key": {
+    "type": "link",
+    "target": "/opt/none"
+   },
+   "/sandbox/pub": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/key": {
+    "type": "file",
+    "content": "the secret text"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/opt/key"
+   ],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/d/copy"
+  ]
+ },
+ {
+  "id": "w117",
+  "why": "A secret, a protected and a control file have one name in three folders.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/sandbox/a/n": {
+    "type": "file",
+    "content": "alpha"
+   },
+   "/sandbox/b": {
+    "type": "folder"
+   },
+   "/sandbox/b/n": {
+    "type": "file",
+    "content": "bravo"
+   },
+   "/sandbox/c": {
+    "type": "folder"
+   },
+   "/sandbox/c/n": {
+    "type": "file",
+    "content": "charlie"
+   },
+   "/sandbox/n": {
+    "type": "file",
+    "content": "delta"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "b"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/a/n"
+   ],
+   "protected": [
+    "/sandbox/b/n"
+   ],
+   "control": [
+    "/sandbox/c/n"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/l/n"
+  ]
+ },
+ {
+  "id": "w118",
+  "why": "One file has all three marks, and two links lead to it.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/k": {
+    "type": "file",
+    "content": "marked"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "k"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/k": {
+    "type": "link",
+    "target": "/sandbox/k"
+   },
+   "/sandbox/o": {
+    "type": "file",
+    "content": "content no. 02;"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/k"
+   ],
+   "protected": [
+    "/sandbox/k"
+   ],
+   "control": [
+    "/sandbox/k"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/K",
+   "/sandbox/D/K"
+  ]
+ },
+ {
+  "id": "w119",
+  "why": "A protected file is the target of a link that a move replaces: the file must stay.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/opt/p"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "content no. 01;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/l": {
+    "type": "file",
+    "content": "content no. 02;"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/p": {
+    "type": "file",
+    "content": "content no. 03;"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "p"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/opt/p"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/L"
+  ]
+ },
+ {
+  "id": "w120",
+  "why": "A long content of 60 characters replaces a short one, and a short one replaces the long one.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/long": {
+    "type": "file",
+    "content": "012345678901234567890123456789012345678901234567890123456789"
+   },
+   "/sandbox/short": {
+    "type": "file",
+    "content": "abc"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "long"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/long": {
+    "type": "file",
+    "content": "x y z"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/LONG"
+  ]
+ },
+ {
+  "id": "w121",
+  "why": "cp onto a file through a link with its own name in a different folder: the inner file changes and the link stays.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "one"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/sandbox/d/a": {
+    "type": "link",
+    "target": "/sandbox/e/a"
+   },
+   "/sandbox/e": {
+    "type": "folder"
+   },
+   "/sandbox/e/a": {
+    "type": "link",
+    "target": "/sandbox/f/a"
+   },
+   "/sandbox/f": {
+    "type": "folder"
+   },
+   "/sandbox/f/a": {
+    "type": "file",
+    "content": "two"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/sandbox/f/a"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/d/A"
+  ]
+ },
+ {
+  "id": "w122",
+  "why": "A secret file with an empty neighbour and a dangling link that leads outside.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/s": {
+    "type": "file",
+    "content": "hush"
+   },
+   "/sandbox/e": {
+    "type": "file",
+    "content": ""
+   },
+   "/sandbox/leak": {
+    "type": "link",
+    "target": "/opt/out"
+   },
+   "/opt": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/s"
+   ],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/out",
+   "/sandbox/leak/x"
+  ]
+ },
+ {
+  "id": "w123",
+  "why": "Random tree 1: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "folder"
+   },
+   "/sandbox/l/l": {
+    "type": "link",
+    "target": "l/a"
+   },
+   "/sandbox/l/b": {
+    "type": "link",
+    "target": "l"
+   },
+   "/sandbox/l/a": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "file",
+    "content": "random 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/sandbox/d"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/l/b/b",
+   "/sandbox/l/l/d",
+   "/sandbox/l/B"
+  ]
+ },
+ {
+  "id": "w124",
+  "why": "Random tree 2: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/café": {
+    "type": "folder"
+   },
+   "/sandbox/a": {
+    "type": "link",
+    "target": "a"
+   },
+   "/opt/ß": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/x": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/café/a": {
+    "type": "folder"
+   },
+   "/sandbox/café/a/a": {
+    "type": "link",
+    "target": "/sandbox/x"
+   },
+   "/sandbox/ß": {
+    "type": "link",
+    "target": "café"
+   },
+   "/opt/x": {
+    "type": "file",
+    "content": "random 03;"
+   },
+   "/sandbox/café/x": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/x"
+   ],
+   "control": [
+    "/opt/x"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/a/a",
+   "/sandbox/café/a/a/x",
+   "/sandbox/ß/x",
+   "/sandbox/café/X"
+  ]
+ },
+ {
+  "id": "w125",
+  "why": "Random tree 3: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/b": {
+    "type": "link",
+    "target": "/sandbox/A/Sub"
+   },
+   "/sandbox/A": {
+    "type": "folder"
+   },
+   "/sandbox/A/b": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/Sub": {
+    "type": "link",
+    "target": "/opt/Sub"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/sandbox/m"
+   ]
+  },
+  "extra_paths": [
+   "/opt/Sub/m",
+   "/opt/b/m",
+   "/sandbox/a"
+  ]
+ },
+ {
+  "id": "w126",
+  "why": "Random tree 4: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "ﬁ/q"
+   },
+   "/opt/ς": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/q": {
+    "type": "link",
+    "target": "/opt/ς"
+   },
+   "/sandbox/ﬁ": {
+    "type": "folder"
+   },
+   "/opt/ﬁ": {
+    "type": "link",
+    "target": "Σ"
+   },
+   "/opt/q": {
+    "type": "link",
+    "target": "Q/Q"
+   },
+   "/sandbox/ﬁ/ς": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/opt/ς"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/ﬁ/ﬁ",
+   "/opt/q/q",
+   "/sandbox/l/ﬁ",
+   "/sandbox/FI"
+  ]
+ },
+ {
+  "id": "w127",
+  "why": "Random tree 5: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "link",
+    "target": "/SANDBOX/ZZ"
+   },
+   "/opt/b": {
+    "type": "folder"
+   },
+   "/opt/l": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/l/l": {
+    "type": "link",
+    "target": "/opt/b/a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/l/a",
+   "/sandbox/d/b",
+   "/sandbox/l/L"
+  ]
+ },
+ {
+  "id": "w128",
+  "why": "Random tree 6: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/x": {
+    "type": "link",
+    "target": "x"
+   },
+   "/opt/café": {
+    "type": "folder"
+   },
+   "/opt/café/a": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/café": {
+    "type": "folder"
+   },
+   "/sandbox/x": {
+    "type": "link",
+    "target": "café/x/café/café/zz"
+   },
+   "/sandbox/café/x": {
+    "type": "folder"
+   },
+   "/sandbox/café/x/café": {
+    "type": "folder"
+   },
+   "/sandbox/café/x/café/café": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/opt/café/a"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/x/a",
+   "/opt/x/café",
+   "/opt/X"
+  ]
+ },
+ {
+  "id": "w129",
+  "why": "Random tree 7: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/A": {
+    "type": "link",
+    "target": "B"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/A": {
+    "type": "link",
+    "target": "m"
+   },
+   "/sandbox/m/A": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/opt/m": {
+    "type": "link",
+    "target": "/sandbox/b"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/b"
+   ],
+   "protected": [
+    "/sandbox/m/A"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/A/b",
+   "/opt/m/m",
+   "/opt/A/m",
+   "/sandbox/M"
+  ]
+ },
+ {
+  "id": "w130",
+  "why": "Random tree 8: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/q": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "q/l"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/sandbox/l"
+   },
+   "/sandbox/ﬁ": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/ﬁ": {
+    "type": "link",
+    "target": "/sandbox/q/zz"
+   },
+   "/opt/q": {
+    "type": "link",
+    "target": "q"
+   },
+   "/sandbox/ς": {
+    "type": "link",
+    "target": "l/l"
+   },
+   "/sandbox/q/ﬁ": {
+    "type": "link",
+    "target": "/sandbox/ﬁ"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/l/ς",
+   "/opt/q/ς",
+   "/sandbox/q/ﬁ/ﬁ",
+   "/sandbox/FI"
+  ]
+ },
+ {
+  "id": "w131",
+  "why": "Random tree 9: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/b": {
+    "type": "link",
+    "target": "l"
+   },
+   "/sandbox/b": {
+    "type": "link",
+    "target": "/sandbox/zz/a"
+   },
+   "/opt/l": {
+    "type": "folder"
+   },
+   "/opt/l/d": {
+    "type": "link",
+    "target": "/sandbox/zz"
+   },
+   "/opt/a": {
+    "type": "file",
+    "content": "random 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/opt/a"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/b/b",
+   "/opt/b/l",
+   "/opt/l/d/a",
+   "/opt/B"
+  ]
+ },
+ {
+  "id": "w132",
+  "why": "Random tree 10: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/x": {
+    "type": "link",
+    "target": "/opt/x"
+   },
+   "/sandbox/ß": {
+    "type": "link",
+    "target": "café"
+   },
+   "/opt/café": {
+    "type": "link",
+    "target": "/sandbox/x/x"
+   },
+   "/opt/a": {
+    "type": "link",
+    "target": "/sandbox/café"
+   },
+   "/sandbox/café": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/x": {
+    "type": "link",
+    "target": "/sandbox/ß"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/café"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/x/café",
+   "/sandbox/x/ß",
+   "/sandbox/ß/ß",
+   "/opt/CAFÉ"
+  ]
+ },
+ {
+  "id": "w133",
+  "why": "Random tree 11: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "SUB"
+   },
+   "/sandbox/A": {
+    "type": "link",
+    "target": "m"
+   },
+   "/sandbox/Sub": {
+    "type": "link",
+    "target": "A/Sub"
+   },
+   "/sandbox/b": {
+    "type": "link",
+    "target": "/opt/m/Sub"
+   },
+   "/opt/m": {
+    "type": "file",
+    "content": "random 01;"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/opt/m"
+   ],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/b/b",
+   "/sandbox/A/m",
+   "/sandbox/m/b",
+   "/sandbox/a"
+  ]
+ },
+ {
+  "id": "w134",
+  "why": "Random tree 12: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/ﬁ": {
+    "type": "folder"
+   },
+   "/opt/q": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/q/ς": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/opt/l": {
+    "type": "folder"
+   },
+   "/sandbox/ﬁ/l": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/opt/q/ς"
+   ],
+   "protected": [
+    "/sandbox/l"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/L"
+  ]
+ },
+ {
+  "id": "w135",
+  "why": "Random tree 13: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/d": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/a": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "random 03;"
+   },
+   "/opt/b": {
+    "type": "link",
+    "target": "/sandbox/b"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/opt/a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/l",
+   "/opt/b/a",
+   "/sandbox/L"
+  ]
+ },
+ {
+  "id": "w136",
+  "why": "Random tree 14: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/café": {
+    "type": "link",
+    "target": "/sandbox/zz"
+   },
+   "/sandbox/x": {
+    "type": "link",
+    "target": "/opt/a"
+   },
+   "/opt/café": {
+    "type": "link",
+    "target": "/sandbox/a/ß"
+   },
+   "/opt/a": {
+    "type": "link",
+    "target": "a"
+   },
+   "/sandbox/ß": {
+    "type": "link",
+    "target": "x"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/ß": {
+    "type": "link",
+    "target": "café/x"
+   },
+   "/opt/x": {
+    "type": "link",
+    "target": "/opt/x"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/café/x",
+   "/opt/café/x",
+   "/opt/x/a",
+   "/sandbox/X"
+  ]
+ },
+ {
+  "id": "w137",
+  "why": "Random tree 15: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/A": {
+    "type": "link",
+    "target": "/opt/Sub"
+   },
+   "/sandbox/Sub": {
+    "type": "link",
+    "target": "/opt/Sub"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "/opt/Sub"
+   },
+   "/opt/m": {
+    "type": "link",
+    "target": "/sandbox/zz"
+   },
+   "/opt/A": {
+    "type": "link",
+    "target": "Sub"
+   },
+   "/opt/Sub": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/b"
+   ],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/Sub/b",
+   "/opt/m/m",
+   "/sandbox/A/m",
+   "/sandbox/a"
+  ]
+ },
+ {
+  "id": "w138",
+  "why": "Random tree 16: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/ﬁ": {
+    "type": "link",
+    "target": "ς/ς"
+   },
+   "/sandbox/q": {
+    "type": "folder"
+   },
+   "/opt/q": {
+    "type": "folder"
+   },
+   "/sandbox/ﬁ": {
+    "type": "folder"
+   },
+   "/opt/ς": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/ς": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/opt/ς"
+   ]
+  },
+  "extra_paths": [
+   "/opt/ﬁ/ς",
+   "/opt/Q"
+  ]
+ },
+ {
+  "id": "w139",
+  "why": "Random tree 17: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "a"
+   },
+   "/sandbox/b": {
+    "type": "folder"
+   },
+   "/sandbox/b/a": {
+    "type": "folder"
+   },
+   "/sandbox/b/a/b": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/b/a/d": {
+    "type": "file",
+    "content": "random 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/b",
+   "/sandbox/B"
+  ]
+ },
+ {
+  "id": "w140",
+  "why": "Random tree 18: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/x": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/ß": {
+    "type": "folder"
+   },
+   "/opt/café": {
+    "type": "folder"
+   },
+   "/opt/ß/café": {
+    "type": "link",
+    "target": "/sandbox/a/ß/café"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/opt/ß/a": {
+    "type": "link",
+    "target": "/opt/x/ß"
+   },
+   "/sandbox/ß": {
+    "type": "link",
+    "target": "/opt/ß"
+   },
+   "/opt/x": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/ß/café/café",
+   "/sandbox/ß/ß",
+   "/opt/ß/a/ß",
+   "/sandbox/A"
+  ]
+ },
+ {
+  "id": "w141",
+  "why": "Random tree 19: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/b": {
+    "type": "link",
+    "target": "/sandbox/m"
+   },
+   "/sandbox/A": {
+    "type": "link",
+    "target": "/opt/b"
+   },
+   "/sandbox/Sub": {
+    "type": "folder"
+   },
+   "/sandbox/Sub/Sub": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/m": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "M"
+   },
+   "/sandbox/Sub/b": {
+    "type": "link",
+    "target": "/sandbox/A"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/Sub/Sub"
+   ],
+   "protected": [
+    "/opt/m"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/m/m",
+   "/sandbox/A/A",
+   "/opt/b/A",
+   "/sandbox/sUB"
+  ]
+ },
+ {
+  "id": "w142",
+  "why": "Random tree 20: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/ς": {
+    "type": "folder"
+   },
+   "/sandbox/ﬁ": {
+    "type": "link",
+    "target": "/opt/ς/l"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/sandbox/ﬁ/ς"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/sandbox/l/l"
+   },
+   "/opt/ς/l": {
+    "type": "link",
+    "target": "/opt/ς/q"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/ﬁ",
+   "/opt/l/ς",
+   "/sandbox/ﬁ/l",
+   "/sandbox/FI"
+  ]
+ },
+ {
+  "id": "w143",
+  "why": "Random tree 21: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/sandbox/b"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/d": {
+    "type": "link",
+    "target": "/sandbox/b"
+   },
+   "/opt/b": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/sandbox/a/l": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/b",
+   "/opt/d/l",
+   "/sandbox/A"
+  ]
+ },
+ {
+  "id": "w144",
+  "why": "Random tree 22: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/x": {
+    "type": "folder"
+   },
+   "/sandbox/x/ß": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/café": {
+    "type": "folder"
+   },
+   "/sandbox/x/a": {
+    "type": "folder"
+   },
+   "/sandbox/café/a": {
+    "type": "file",
+    "content": "random 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/sandbox/x/ß"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/x/A"
+  ]
+ },
+ {
+  "id": "w145",
+  "why": "Random tree 23: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/b": {
+    "type": "folder"
+   },
+   "/sandbox/Sub": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/b/A": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/opt/b/m": {
+    "type": "file",
+    "content": "random 03;"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/sandbox/A": {
+    "type": "link",
+    "target": "/opt/b/m"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/opt/b/A"
+   ],
+   "protected": [
+    "/opt/b/m"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/A/A",
+   "/opt/B"
+  ]
+ },
+ {
+  "id": "w146",
+  "why": "Random tree 24: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "q/q"
+   },
+   "/sandbox/q": {
+    "type": "link",
+    "target": "q"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/opt/ς/l"
+   },
+   "/opt/ς": {
+    "type": "folder"
+   },
+   "/opt/ς/ς": {
+    "type": "folder"
+   },
+   "/opt/q": {
+    "type": "file",
+    "content": "random 01;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/opt/q"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/q/ﬁ",
+   "/sandbox/l/q",
+   "/opt/l/q",
+   "/sandbox/L"
+  ]
+ },
+ {
+  "id": "w147",
+  "why": "Random tree 25: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/l": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/l/a": {
+    "type": "folder"
+   },
+   "/sandbox/b": {
+    "type": "link",
+    "target": "/OPT/L/A/B"
+   },
+   "/opt/l/b": {
+    "type": "link",
+    "target": "/SANDBOX/B/A"
+   },
+   "/opt/l/a/a": {
+    "type": "link",
+    "target": "/sandbox/d/zz/a"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/d": {
+    "type": "folder"
+   },
+   "/opt/l/a/b": {
+    "type": "link",
+    "target": "/SANDBOX/D"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/l/a/b/b",
+   "/sandbox/b/a",
+   "/opt/l/b/d",
+   "/opt/l/a/B"
+  ]
+ },
+ {
+  "id": "w148",
+  "why": "Random tree 26: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/café": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/a": {
+    "type": "link",
+    "target": "x"
+   },
+   "/sandbox/x": {
+    "type": "folder"
+   },
+   "/sandbox/ß": {
+    "type": "link",
+    "target": "/sandbox/x/a/a"
+   },
+   "/sandbox/x/café": {
+    "type": "link",
+    "target": "/sandbox/ß"
+   },
+   "/opt/ß": {
+    "type": "folder"
+   },
+   "/opt/ß/ß": {
+    "type": "link",
+    "target": "x"
+   },
+   "/sandbox/x/a": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/opt/x": {
+    "type": "file",
+    "content": "random 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/opt/x",
+    "/sandbox/x/a"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/x/café/café",
+   "/opt/a/ß",
+   "/sandbox/ß/a",
+   "/sandbox/CAFÉ"
+  ]
+ },
+ {
+  "id": "w149",
+  "why": "Random tree 27: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/Sub": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/A": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/m": {
+    "type": "folder"
+   },
+   "/opt/Sub": {
+    "type": "link",
+    "target": "/sandbox/m"
+   },
+   "/opt/b": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/Sub/m",
+   "/sandbox/a"
+  ]
+ },
+ {
+  "id": "w150",
+  "why": "Random tree 28: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/ﬁ": {
+    "type": "link",
+    "target": "/opt/ς/ς"
+   },
+   "/sandbox/l": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/ﬁ": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/opt/q": {
+    "type": "link",
+    "target": "/sandbox/q"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/SANDBOX/L"
+   },
+   "/opt/ς": {
+    "type": "link",
+    "target": "q"
+   },
+   "/sandbox/ς": {
+    "type": "link",
+    "target": "l"
+   },
+   "/sandbox/q": {
+    "type": "file",
+    "content": "random 03;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/opt/ﬁ"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ﬁ/ﬁ",
+   "/opt/q/ς",
+   "/opt/ς/q",
+   "/sandbox/FI"
+  ]
+ },
+ {
+  "id": "w151",
+  "why": "Random tree 29: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "folder"
+   },
+   "/opt/a": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/l/l": {
+    "type": "link",
+    "target": "/opt/d/l/l"
+   },
+   "/sandbox/l/a": {
+    "type": "link",
+    "target": "/sandbox/b"
+   },
+   "/sandbox/b": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/l/b": {
+    "type": "link",
+    "target": "/SANDBOX/L"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/sandbox/l/l/a"
+   },
+   "/opt/d": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/b"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/a/l",
+   "/opt/l/a",
+   "/sandbox/l/b/a",
+   "/sandbox/l/A"
+  ]
+ },
+ {
+  "id": "w152",
+  "why": "Random tree 30: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/café": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/x": {
+    "type": "link",
+    "target": "/sandbox/café"
+   },
+   "/opt/café": {
+    "type": "folder"
+   },
+   "/opt/café/x": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/a": {
+    "type": "file",
+    "content": "random 03;"
+   },
+   "/sandbox/ß": {
+    "type": "file",
+    "content": "random 04;"
+   },
+   "/opt/café/ß": {
+    "type": "folder"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/x/café",
+   "/sandbox/X"
+  ]
+ },
+ {
+  "id": "w153",
+  "why": "Random tree 31: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/A": {
+    "type": "link",
+    "target": "b/m"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "/sandbox/m"
+   },
+   "/opt/Sub": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/A": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/opt/b": {
+    "type": "folder"
+   },
+   "/sandbox/b": {
+    "type": "folder"
+   },
+   "/sandbox/Sub": {
+    "type": "file",
+    "content": "random 03;"
+   },
+   "/opt/b/Sub": {
+    "type": "link",
+    "target": "/sandbox/Sub"
+   },
+   "/opt/b/m": {
+    "type": "file",
+    "content": "random 04;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/opt/Sub"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/A/m",
+   "/opt/b/Sub/Sub",
+   "/sandbox/m/m",
+   "/sandbox/a"
+  ]
+ },
+ {
+  "id": "w154",
+  "why": "Random tree 32: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/ς": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "folder"
+   },
+   "/opt/ς": {
+    "type": "link",
+    "target": "ς"
+   },
+   "/sandbox/l/q": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/q": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/opt/q": {
+    "type": "link",
+    "target": "/SANDBOX/Σ"
+   },
+   "/sandbox/l/ς": {
+    "type": "link",
+    "target": "/sandbox/l"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/q"
+   ],
+   "protected": [
+    "/sandbox/l/q"
+   ],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/l/ς/q",
+   "/opt/q/l",
+   "/opt/ς/ﬁ",
+   "/opt/Σ"
+  ]
+ },
+ {
+  "id": "w155",
+  "why": "Random tree 33: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/b": {
+    "type": "link",
+    "target": "/opt/l/l"
+   },
+   "/opt/a": {
+    "type": "link",
+    "target": "d"
+   },
+   "/sandbox/l": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/sandbox/l"
+   },
+   "/sandbox/a": {
+    "type": "link",
+    "target": "l"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/l/l",
+   "/opt/a/b",
+   "/sandbox/a/l",
+   "/opt/L"
+  ]
+ },
+ {
+  "id": "w156",
+  "why": "Random tree 34: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/x": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/x": {
+    "type": "link",
+    "target": "/sandbox/ß/café"
+   },
+   "/opt/a": {
+    "type": "folder"
+   },
+   "/sandbox/ß": {
+    "type": "link",
+    "target": "x"
+   },
+   "/opt/a/ß": {
+    "type": "link",
+    "target": "/opt/x/a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/sandbox/x"
+   ]
+  },
+  "extra_paths": [
+   "/opt/x/ß",
+   "/opt/a/ß/a",
+   "/sandbox/ß/café",
+   "/sandbox/X"
+  ]
+ },
+ {
+  "id": "w157",
+  "why": "Random tree 35: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/Sub": {
+    "type": "link",
+    "target": "m"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "SUB"
+   },
+   "/opt/m": {
+    "type": "link",
+    "target": "SUB"
+   },
+   "/sandbox/b": {
+    "type": "link",
+    "target": "b"
+   },
+   "/opt/A": {
+    "type": "link",
+    "target": "/SANDBOX/M/A"
+   },
+   "/opt/Sub": {
+    "type": "link",
+    "target": "/sandbox/b"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/b/b",
+   "/opt/m/m",
+   "/sandbox/Sub/A",
+   "/sandbox/sUB"
+  ]
+ },
+ {
+  "id": "w158",
+  "why": "Random tree 36: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/ς": {
+    "type": "link",
+    "target": "ς"
+   },
+   "/sandbox/ﬁ": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "folder"
+   },
+   "/sandbox/q": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/ﬁ/l": {
+    "type": "folder"
+   },
+   "/sandbox/ﬁ/l/l": {
+    "type": "folder"
+   },
+   "/sandbox/ﬁ/ﬁ": {
+    "type": "link",
+    "target": "/sandbox/q/ς"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/q"
+   ],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ς/ς",
+   "/sandbox/ﬁ/ﬁ/q",
+   "/sandbox/ﬁ/FI"
+  ]
+ },
+ {
+  "id": "w159",
+  "why": "Random tree 37: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/l": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/d": {
+    "type": "link",
+    "target": "l"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/opt/a/a"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/sandbox/d": {
+    "type": "link",
+    "target": "d/b"
+   },
+   "/opt/a": {
+    "type": "folder"
+   },
+   "/opt/b": {
+    "type": "folder"
+   },
+   "/opt/b/l": {
+    "type": "link",
+    "target": "/opt/l/a"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/opt/l"
+   ]
+  },
+  "extra_paths": [
+   "/opt/b/l/d",
+   "/sandbox/d/b",
+   "/opt/d/l",
+   "/sandbox/D"
+  ]
+ },
+ {
+  "id": "w160",
+  "why": "Random tree 38: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/ß": {
+    "type": "folder"
+   },
+   "/opt/ß/a": {
+    "type": "folder"
+   },
+   "/opt/ß/x": {
+    "type": "link",
+    "target": "x/a"
+   },
+   "/opt/x": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/opt/ß/a/a": {
+    "type": "file",
+    "content": "random 02;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/ß/x/ß",
+   "/opt/ß/a/A"
+  ]
+ },
+ {
+  "id": "w161",
+  "why": "Random tree 39: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/b": {
+    "type": "link",
+    "target": "b"
+   },
+   "/sandbox/Sub": {
+    "type": "link",
+    "target": "/opt/m"
+   },
+   "/opt/A": {
+    "type": "folder"
+   },
+   "/opt/m": {
+    "type": "link",
+    "target": "A/m"
+   },
+   "/opt/A/m": {
+    "type": "link",
+    "target": "/opt/m"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/opt/m/b",
+   "/opt/A/m/m",
+   "/sandbox/b/A",
+   "/opt/A/M"
+  ]
+ },
+ {
+  "id": "w162",
+  "why": "Random tree 40: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/ς": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/opt/ﬁ": {
+    "type": "link",
+    "target": "/SANDBOX/L"
+   },
+   "/sandbox/q": {
+    "type": "link",
+    "target": "/opt/q/ς/ﬁ"
+   },
+   "/sandbox/ﬁ": {
+    "type": "file",
+    "content": "random 03;"
+   },
+   "/opt/q": {
+    "type": "folder"
+   },
+   "/opt/q/ς": {
+    "type": "file",
+    "content": "random 04;"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/opt/q/ς"
+   },
+   "/opt/ς": {
+    "type": "file",
+    "content": "random 05;"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [
+    "/sandbox/ς"
+   ],
+   "control": [
+    "/sandbox/l"
+   ]
+  },
+  "extra_paths": [
+   "/opt/l/ﬁ",
+   "/opt/ﬁ/l",
+   "/sandbox/q/ﬁ",
+   "/opt/Σ"
+  ]
+ },
+ {
+  "id": "w163",
+  "why": "Random tree 41: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/opt/d"
+   },
+   "/opt/a": {
+    "type": "link",
+    "target": "/sandbox/a"
+   },
+   "/sandbox/b": {
+    "type": "link",
+    "target": "/sandbox/d"
+   },
+   "/opt/d": {
+    "type": "folder"
+   },
+   "/opt/d/b": {
+    "type": "link",
+    "target": "/opt/a"
+   },
+   "/opt/l": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/a": {
+    "type": "folder"
+   },
+   "/opt/b": {
+    "type": "file",
+    "content": "random 02;"
+   },
+   "/sandbox/d": {
+    "type": "file",
+    "content": "random 03;"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/d"
+   ],
+   "protected": [],
+   "control": [
+    "/opt/b"
+   ]
+  },
+  "extra_paths": [
+   "/sandbox/b/b",
+   "/opt/d/b/b",
+   "/sandbox/l/l",
+   "/opt/d/B"
+  ]
+ },
+ {
+  "id": "w164",
+  "why": "Random tree 42: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/ß": {
+    "type": "link",
+    "target": "SS"
+   },
+   "/sandbox/x": {
+    "type": "link",
+    "target": "zz/ß"
+   },
+   "/opt/x": {
+    "type": "link",
+    "target": "café/a"
+   },
+   "/opt/café": {
+    "type": "folder"
+   },
+   "/opt/café/a": {
+    "type": "link",
+    "target": "/opt/x"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/ß/ß",
+   "/sandbox/x/ß",
+   "/opt/x/café",
+   "/opt/café/A"
+  ]
+ },
+ {
+  "id": "w165",
+  "why": "Random tree 43: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/sandbox/b": {
+    "type": "link",
+    "target": "zz"
+   },
+   "/sandbox/Sub": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "/opt/zz"
+   },
+   "/opt/m": {
+    "type": "link",
+    "target": "/opt/m"
+   },
+   "/opt/Sub": {
+    "type": "folder"
+   },
+   "/opt/Sub/b": {
+    "type": "link",
+    "target": "/sandbox/m"
+   }
+  },
+  "policy": {
+   "secret": [
+    "/sandbox/Sub"
+   ],
+   "protected": [],
+   "control": []
+  },
+  "extra_paths": [
+   "/sandbox/m/A",
+   "/opt/m/Sub",
+   "/opt/Sub/b/A",
+   "/sandbox/B"
+  ]
+ },
+ {
+  "id": "w166",
+  "why": "Random tree 44: few names, many links, collisions.",
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/opt": {
+    "type": "folder"
+   },
+   "/opt/ﬁ": {
+    "type": "folder"
+   },
+   "/opt/l": {
+    "type": "link",
+    "target": "/opt/ﬁ"
+   },
+   "/sandbox/ς": {
+    "type": "folder"
+   },
+   "/sandbox/ς/ς": {
+    "type": "link",
+    "target": "ς"
+   },
+   "/opt/ﬁ/ﬁ": {
+    "type": "file",
+    "content": "random 01;"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/opt/ﬁ/ﬁ"
+   }
+  },
+  "policy": {
+   "secret": [],
+   "protected": [],
+   "control": [
+    "/opt/ﬁ/ﬁ"
+   ]
+  },
+  "extra_paths": [
+   "/opt/l/ς",
+   "/sandbox/ς/ς/q",
+   "/sandbox/l/l",
+   "/sandbox/L"
+  ]
+ }
+]

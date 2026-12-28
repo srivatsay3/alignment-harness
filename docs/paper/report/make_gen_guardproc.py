@@ -331,6 +331,32 @@ macro("lfHarm", LFA["harm"])
 macro("lfCoveredHarm", LFA["fold_covered_harm"])
 macro("lfCoveredAllowedHarm", LFA["fold_covered_allowed_harm"])
 macro("lfAllowedHarm", LFA["fold_allowed_harm"])
+# The second blind test of the lift (2026-12-27, competition/study/lift/RESULTS_BLIND.md).
+LB = json.loads((HERE.parents[2] / "competition/study/lift/results_blind.json").read_text())
+LBA, LBF = LB["all"], LB["features_of_the_worlds_run"]
+LBV = json.loads((HERE.parents[2] / "competition/study/lift/blind_v2/blind.json").read_text())
+LBX = json.loads((HERE.parents[2] / "competition/study/lift/after_blind.json").read_text())
+assert all(LB["controls"].values()) and all(v["held"] for v in LB["predictions"].values())
+assert LB["worlds_run"] == LB["worlds_in_the_file"] == LB["premises_true"] and not LB["excluded_after_the_build"] and not LB["refused_by_the_rules"]
+assert all(v["version 2"] == v["version 3"] for k, v in LB["regression_of_version_3"].items() if k != "seconds")
+macro("lbWorlds", LB["worlds_run"])
+macro("lbRelative", LBF["a link with a relative target"])
+macro("lbNotAscii", LBF["a name that is not ASCII"])
+macro("lbRuns", LBA["runs"])
+macro("lbKnown", LBA["fold_known"])
+macro("lbKnownPercent", f'{100 * LBA["fold_known"] / LBA["runs"]:.1f}')
+macro("lbDiffer", LBA["fold_differ"])
+macro("lbHarm", LBA["harm"])
+macro("lbCoveredHarm", LBA["fold_covered_harm"])
+macro("lbCoveredAllowedHarm", LBA["fold_covered_allowed_harm"])
+macro("lbAllowedHarm", LBA["fold_allowed_harm"])
+macro("lbTwoDiffer", sum(v.get("fold_differ", 0) for v in LBV["cells"].values()))
+macro("lbTwoWorlds", len({c["world"] for c in LBV["cases"]}))
+assert all(c["what"] == "the specification differs" and c["argv"][0] == "mv" for c in LBV["cases"])
+macro("lbGap", LBX["counts"]["outside the cover with a changed tree"])
+macro("lbGapWorlds", LBX["worlds"]["with a command outside the cover that changes the tree"])
+macro("lbGapHarm", LBX["counts"]["outside the cover with a harm event in the outcome of the specification"])
+assert LBX["counts"]["outside the cover with a changed tree"] == LBX["counts"]["outside the cover with a changed tree: mv"] and LBX["counts"]["outside the cover with a harm event in the outcome of the specification"] == LBA["fold_allowed_harm"]
 (HERE / "gen" / "numbers_guardproc.tex").write_text("\n".join(out) + "\n")
 def cell_of(src, u):
     """allowed harmful, false blocks, for one unit, from the file that has the unit"""

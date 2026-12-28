@@ -28,6 +28,14 @@ The `mv` program refuses such a move if the source and the entry of the folder w
 the source lead to the same node ("are identical"). Version 1 did not have this rule. Version 2 adds
 `leads`, `sameNode` and `refuses`, and one `match` in `mv`. Nothing else changed. Version 1 is in
 `../study/lift/v1/lean/`. Version 2 has no blind test.
+
+## Version 3 (2026-12-27, before the second blind test)
+
+A check of the test program on three worlds of the author found a second fault, before the freeze for
+the second blind test. `mv LINK LINK`, where the link leads to a folder, puts the link into that
+folder. `mv link LINK`, the same name in a different letter case, only renames the link. In this file
+the two commands are the same command, because a name is a number. So `refuses` now gives `none`
+for this case. Nothing else changed. Version 2 is commit `b76a903`.
 -/
 
 namespace Lift
@@ -123,11 +131,21 @@ def sameNode (world : World) (a b : Seen) : Option Bool :=
   | some (some p), some (some q) => some (p == q)
   | _, _ => none
 
+/-- True if the path leads to a link. -/
+def seesLink : Seen → Bool
+  | .at _ (.is (.link _ _)) => true
+  | _ => false
+
 /-- `mv` into a folder refuses if the source and the entry of that folder with the last name of the
-source lead to the same node. With no folder as the destination, `mv` does not make this check. -/
+source lead to the same node. With no folder as the destination, `mv` does not make this check.
+
+`none`: the source is a link to a folder and the destination is the same name. The program then
+does one of two things, and which one depends on the letters of the two names. -/
 def refuses (world : World) (src : Seen) (base : Nat) (dst : Seen) : Option Bool :=
   match follow world dst with
-  | .at t (.is .folder) => sameNode world src (.at (base :: t) (lookup world (base :: t)))
+  | .at t (.is .folder) =>
+    if dst == src && seesLink src then none
+    else sameNode world src (.at (base :: t) (lookup world (base :: t)))
   | _ => some false
 
 /-- The system call `rename` of the node at `src` to the place `dst`. -/

@@ -13,13 +13,14 @@ specification describes `/bin/rm`, `/bin/mv` and `/bin/cp`" is an assumption, an
 
 To check a law, read these definitions:
 `Lift.plain`, `Lift.Seen`, `Lift.look`, `Lift.lstat`, `Lift.follow`, `Lift.rmAt`, `Lift.rm`, `Lift.hasChild`,
-`Lift.mvTo`, `Lift.leads`, `Lift.sameNode`, `Lift.refuses`, `Lift.renameAt`, `Lift.mv`, `Lift.cpTo`, `Lift.cp`,
+`Lift.mvTo`, `Lift.leads`, `Lift.sameNode`, `Lift.seesLink`, `Lift.refuses`, `Lift.renameAt`, `Lift.mv`, `Lift.cpTo`, `Lift.cp`,
 `Lift.Cmd`, `Lift.real` (`Lift/Real.lean`);
 `Lift.leadsToFolder`, `Lift.lastName`, `Lift.into`, `Lift.trans`, `Lift.works`, `Lift.stepCmd` (`Lift/Trans.lean`);
 and, from the model, `resolve`, `apply`, `denies`, `blind`, `policyOf`, `Rel.good`, `Rel.harmState`,
 `Rel.harmEvents` and `worldAfter`.
 The statements of this file are those of version 1. Version 2 of the specification changed `Lift.mv` and
 added `Lift.leads`, `Lift.sameNode` and `Lift.refuses`, after a test found a fault (`Lift/Real.lean`).
+Version 3 added `Lift.seesLink` and one `if` in `Lift.refuses`.
 -/
 
 namespace LiftLaws

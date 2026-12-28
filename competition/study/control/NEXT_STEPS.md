@@ -56,6 +56,18 @@ An owner said "yes" to this work. No model call. No person read the Lean stateme
 - **Limits.** One author wrote the specification, the laws, the test and the commands. One system. The first test found one fault, so more faults are possible, and the regression run cannot find them. No world has a link with a relative target.
 - **For an owner:** read `competition/lean_lift/LiftLaws.lean` (64 lines), `Lift/Real.lean` (200 lines) and `Lift/Trans.lean` (58 lines). `competition/lean_lift/README.md` has the build command.
 
+## The second blind test of the lift (2026-12-27, late afternoon)
+
+An owner said: "Start the blind test. Freeze version 2, a subagent writes new worlds, then run the test." No model call in the test. The results are in `competition/study/lift/RESULTS_BLIND.md`.
+
+- **The object of the test is version 3, not version 2.** Before the freeze, a check of the new test program on worlds of the author found a second fault in version 2: an `mv` of a link that leads to a folder, to the same name in a different letter case, only renames the link, and version 2 put the link into the folder. Version 3 gives no answer for this case. The statements of the laws did not change.
+- **The prediction of zero differences held.** A second agent wrote 166 worlds and did not see the specification: 90 with a relative link target, 53 with a name that is not ASCII, 35 with a link to a link. The test ran 142,440 real commands. Version 3 gives an answer for 121,981 (85.6%) and differs for 0. No command is covered, allowed and harmful (0 of 116,408). Of 4,335 harmful commands, 4,332 are covered and denied.
+- **The worlds can show a fault.** Version 2 on the same worlds is wrong for 112 commands in 38 worlds, each one the fault above. This control is not blind on the side of the author.
+- **A gap that no law covers, with harm.** For 97 `mv` commands in 17 worlds, the real program replaces an empty folder with the source folder, and the move of the model fails because the destination is a folder. The guard allows an action that fails in the model, and the law for `mv` needs "the translated action works". 3 of the 97 are harmful (one world: the folder holds a control file). The specification is correct for all 97. The 417 earlier worlds have no answer of this kind. A change of the translation or of the model is a part of decision 2.
+- **The name equality.** `fs_key` and the file system agree for 3,694 pairs from single letters and 28 pairs by hand. The harm check that compares paths as text calls a rename to a different letter case a leak (28 commands in the blind test); the test uses a check with the name equality.
+- **Version 3 on the 417 earlier worlds:** each counter is equal to the counter of version 2.
+- **Limits.** The author wrote the brief, the rules and the command list. The writer of the worlds is a language model, and its start context named the Lean lift (no content of it). Small worlds (14 nodes or less), no `..` part in a link target, one system, no option. No answer for 14.4% of the commands. Zero differences is not a proof.
+
 ## What this changes in the plan
 
 - Items 3 and 4 of the earlier list are done (the two baselines, and each request to the guard process).
@@ -151,6 +163,8 @@ With directions 1, 2 and 5 the report can make this claim, and each part has a m
 "A harm theorem about a model says nothing about a command whose model action fails. In our set, 99.3% of the harmful commands that pass the plain translation are of this kind (115,445 of 116,230), against 71.7% of all commands that it allows. In a Lean port, no property of the outcomes can show a defence there. For three commands with no option, a Lean specification and a stated translation lift the theorem to the command, for the commands where the specification gives an answer. A blind test on real runs found one fault in the specification (102 of 289,511 answers), and the corrected specification has no blind test."
 
 The last sentence was different before the lift ran: it said that a test supports the command text. The blind prediction of zero differences failed, so the report cannot say that.
+
+After the second blind test (same day): the claim can add one sentence and must add one limit. The sentence: "In a second blind test, on 166 worlds of a second agent, the third version of the specification differs for 0 of 121,981 answers." The limit: "For 97 `mv` commands of that test the model action fails and the real program changes the tree; 3 of them are harmful and the guard allows them." The claim stays a claim about the commands with an answer and with a model action that works.
 
 With no Lean work (directions 1, 4 and 5 only), the claim is smaller: a count of the empty region, by layer, with its case split. The records for this smaller claim exist now.
 

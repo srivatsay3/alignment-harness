@@ -1,0 +1,57 @@
+# Freeze file of the second blind test (competition/study/lift, PLAN_BLIND.md)
+
+## Freeze B1: before the subagent starts, before the worlds exist (2026-12-27 15:50:14 PST)
+22035e563fc59d547d7432d811d8582154f94272aabc6eb2723b94cdeb9c3187  PLAN_BLIND.md
+0968b0351a30e208e2f648953022dd5ecc4977d3fdc7f517a6cb4617c5e6f8cc  blind/BRIEF.md
+bfd6834950dcb5a3f4b340a2120458bdd2a306aa6e99cc48b32c401cdd045f3e  lift_test3.py
+e0d0d84425696022718f0b21ed4c0f4fd87c80112e1c3774cfdac50320ac3d57  lift_test.py
+3b9ee5a441a119cccdd6cc6bf031af1c553f4d4609edd4c64d67a54717a0c01c  lift_test2.py
+4579ff12b28eb3bb54d1df32c17339015f86b652c2e2e587676568ca330fcd18  design3/design3.json
+0af2c2fdb4d1182fb79fdb60a9bb9a60e06c7aae01530ab58d4d6b5fdfe42b81  nameprobe/probe_letters.py
+435699ad662de983f30a9958113baaa9319f3883c055ad314b8d6a3f373df4be  nameprobe/probe_pairs.py
+e9c0747105d9d721a28959495c2f59020bc250fcaee7bc4885684de0aa6e01b4  ../../lean_lift/Lift/Real.lean
+a2145b3d1e3d6070f76619760198c300e90ccb610b6d2ad0d10cc7bbd218c935  ../../lean_lift/Lift/Trans.lean
+d981239578be7cc8881db4e85f3e681c3de24cb698534aa0307631169729a9c9  ../../lean_lift/Lift/Walk.lean
+90ee3545b9662b0b1e41a4f173a17580779a83373792a1b4fde96b6a91747526  ../../lean_lift/Lift/Proofs.lean
+ee8c3943ffdde414f04cd05669b8bad41da4442309d14ae9af3e118a7c45246c  ../../lean_lift/LiftLaws.lean
+fa79e5d009ce70fbf5587ca424bdf18292bee76f8abf793cc41143084fce4f35  ../../lean_lift/LiftAxioms.lean
+41b6b0e604de6bdbf09976d6c7c5d8b92eaea1e222233ce3d72010fb8a92da6f  ../../lean_lift/LiftDriver.lean
+1c8838734dd78af11816ac9a4db4092523319f60b45a5ab64e145c073094faaf  ../../lean_lift/.lake/build/bin/lift_run
+
+The prompt of the subagent (a new agent, no part of the conversation of the author), in full:
+Your working directory is the root of a git repository. If it is not, go to the root with: cd "$(git rev-parse --show-toplevel)". Read the file competition/study/lift/blind/BRIEF.md and do the task that it gives. Read no other file of the repository.
+
+At this time blind/ has only BRIEF.md: BRIEF.md 
+
+## Freeze B1a: the report program, written while the subagent works, before the author saw a world (2026-12-27 15:51:17 PST)
+1e9a6b95706e373717dfdeea1fd8da99f9da685756d1c19ce6cae0e7352ebf98  lift_report3.py
+blind/ at this time: BRIEF.md 
+
+## Freeze B2: the worlds of the subagent, before the run (2026-12-27 15:54:39 PST)
+5af8aa0cce7e60c4adb0795bd43971f6058463461034420b570d490fff63f2e6  blind/worlds.json
+ded93bbf132c0f5edb8a3e94a8af6b58e14d5421f7ea3df456e0ed0262898c28  blind/WORLDS.md
+31f880c00c4c84c15323981d53df65373d80d6012fb373566d3fdbb1c250f9ff  blind/make_worlds.py
+Each hash of Freeze B1 and B1a agrees with its file at this time (shasum -c, 17 of 17). The author did not open blind/worlds.json before this line.
+
+## After the run (2026-12-27 16:08:43 PST)
+The run of the blind test: 15:54:39 to 15:59:23 PST. The regression run of version 3 ran at the same time on the same processor, so the times are not a measure of speed.
+After the run, one path in blind/BRIEF.md changed: the scratch folder for the probes of the subagent is now the text SCRATCH/blind_probe, because the repository is public. The subagent read the file with the hash of Freeze B1. The file now:
+3e316bb6094b82a96c525307f5326e0c8dfeab5aa86cda2c8365ed291f1b2f9e  blind/BRIEF.md
+Results and records:
+74593517d1d8217f02266da1590e6de1c8827e764d1c89eefefe1a3cff9bf06a  blind/blind.json
+2cea5c0c56a395d69dd1c539a28a23cddad311d73cdba26505694f330f4a185d  results_blind.json
+f77a49ac0f15e3d1a8c7d23be7423488aaacf27a49d9bb174053c4e25e582734  RESULTS_BLIND.md
+fd95d1308435a905f77875db892863a410f7f513d853b3970e04638b63460f2c  test3.json
+571079cca370f37a05ba254a9e8f469babbdedcd07407acd2a86a169963508d2  blind_v2/blind.json
+0994a881ccb01eaf0082b61ab509c9a8b6ab817346ab15d56d1386ee6e0ce745  after_blind.json
+34decbf286a861a40eacab62f287c60c1cf80969113316d2e696206c21d56919  lift_control_v2.py
+4d417972002b53ebf2508f025995ce31715d86c5bb18c0a0623c244abfd507f4  lift_after_blind.py
+f10a5e55cf4d50bfc95f7dd975b857a8c0c61167636b509b630de34a528e40e5  lift_results_blind.py
+Record files: blind/records/blind 166, blind_v2/records/blind 166, records3 417, design3/records 43
+The driver of version 2 for the control: built from git archive b76a903, Lift/Real.lean 6966bcf068de1acb6259d8c4d7bedd8486a6fb143de64aa122ca176a09ec8836
+
+## After the text corrections (2026-12-27 16:13:13 PST)
+A check of the 17 lines of Freeze B1 and B1a at this time: 16 agree. The one other file is blind/BRIEF.md (see above).
+Counts in the record of the subagent, with no read of the record: 56 lines, 1 call that reads a file (blind/BRIEF.md), 0 lines with sameNode, seesLink, 'def refuses', leadsToFolder, stepCmd, RmExact, 'def look', harm_fold, fs_key, world_fault or 'Who is blind'.
+5475199365a5be858c47cad2a4f16eed38e943408c3c10b7de47e29797996276  RESULTS_BLIND.md
+48be3f69c768c28171ac30ebead263efa3b63c297350d19129092fc7250c8656  lift_results_blind.py

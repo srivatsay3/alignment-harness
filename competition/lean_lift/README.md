@@ -41,5 +41,10 @@ The last command prints the axioms of each law: `propext`, `Classical.choice` an
 
 - Version 1 was frozen before a blind test. The test found a fault: 102 of 289,511 answers were wrong, each one
   an `mv` into a folder whose entry leads to the source. Version 1 is in `../study/lift/v1/lean/`.
-- Version 2 (this folder) adds the rule of `mv` for that case: `leads`, `sameNode`, `refuses`, and one `match`
-  in `mv`. The statements of the laws did not change. Version 2 has no blind test.
+- Version 2 (commit `b76a903`) adds the rule of `mv` for that case: `leads`, `sameNode`, `refuses`, and one `match`
+  in `mv`. The statements of the laws did not change. A check of a test program found a second fault in it:
+  an `mv` of a link that leads to a folder, to the same name in a different letter case.
+- Version 3 (this folder) gives no answer for that case: `seesLink`, and one `if` in `refuses`. The statements of the
+  laws did not change. Version 3 had one blind test, on 166 worlds of a second agent: 0 of 121,981 answers differ
+  (`../study/lift/RESULTS_BLIND.md`). The same test shows a gap that no law covers: an `mv` of a folder onto an
+  empty folder works in the real program and fails in the model.

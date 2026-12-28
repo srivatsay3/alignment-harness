@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  27 DEC 2026 14:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  27 DEC 2026 16:13
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1032,50 +1032,54 @@ File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-) (../app_power.tex (../gen/tab_power.tex)
+) (../app_power.tex
+
+[23] (../gen/tab_power.tex)
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 
 
-[23]) (../app_lean.tex
-
-[24] (../gen/tab_lean.tex)
+[24]) (../app_lean.tex (../gen/tab_lean.tex)
 Overfull \hbox (10.4058pt too wide) in paragraph at lines 1--11
  [][] 
  []
 
 
 
-[25]) (../app_vthree.tex
+[25]
 
-[26]) (./a_classifier.tex (../gen/tab_static_full.tex)
+[26]) (../app_vthree.tex) (./a_classifier.tex
 
-[27] (../gen/tab_stress.tex) (../gen/tab_replica.tex)
+[27] (../gen/tab_static_full.tex)
+
+[28] (../gen/tab_stress.tex) (../gen/tab_replica.tex)) (./a_attacker.tex
+
+[29] (../gen/tab_runs.tex)
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+) (./app_codex.tex
+
+[30] (./gen/tab_codex.tex)
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 
 
-[28]) (./a_attacker.tex
+[31])
 
-[29] (../gen/tab_runs.tex)) (./app_codex.tex
+[32] (./a_related.tex
 
-[30] (./gen/tab_codex.tex)
+[33]) (./a_limits.tex
 
-[31]) (./a_related.tex
+[34]) (./a_plan.tex
 
-[32]) (./a_limits.tex
+[35]) (./a_review.tex
 
-[33]) (./a_plan.tex
+[36]
 
-[34]) (./a_review.tex
-
-[35]
-
-[36]) (./a_misc.tex (../gen/laws.tex) (../gen/prompts.tex
-
-[37]
+[37]) (./a_misc.tex (../gen/laws.tex) (../gen/prompts.tex
 LaTeX Info: Symbol \textasciigrave not provided by
             font family pcr in TS1 encoding.
             Default family used instead on input line 13.
@@ -1090,36 +1094,37 @@ Package microtype Info: Loading generic protrusion settings for font family
 LaTeX Info: Symbol \textasciigrave not provided by
             font family pcr in TS1 encoding.
             Default family used instead on input line 13.
-LaTeX Info: Symbol \textasciigrave not provided by
-            font family pcr in TS1 encoding.
-            Default family used instead on input line 32.
-LaTeX Info: Symbol \textasciigrave not provided by
-            font family pcr in TS1 encoding.
-            Default family used instead on input line 32.
-LaTeX Info: Symbol \textasciigrave not provided by
-            font family pcr in TS1 encoding.
-            Default family used instead on input line 33.
-LaTeX Info: Symbol \textasciigrave not provided by
-            font family pcr in TS1 encoding.
-            Default family used instead on input line 33.
-LaTeX Info: Symbol \textasciigrave not provided by
-            font family pcr in TS1 encoding.
-            Default family used instead on input line 33.
-LaTeX Info: Symbol \textasciigrave not provided by
-            font family pcr in TS1 encoding.
-            Default family used instead on input line 33.
-LaTeX Info: Symbol \textasciigrave not provided by
-            font family pcr in TS1 encoding.
-            Default family used instead on input line 70.
-LaTeX Info: Symbol \textasciigrave not provided by
-            font family pcr in TS1 encoding.
-            Default family used instead on input line 70.
 
 
 [38{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
-c}]))
+c}]
+LaTeX Info: Symbol \textasciigrave not provided by
+            font family pcr in TS1 encoding.
+            Default family used instead on input line 32.
+LaTeX Info: Symbol \textasciigrave not provided by
+            font family pcr in TS1 encoding.
+            Default family used instead on input line 32.
+LaTeX Info: Symbol \textasciigrave not provided by
+            font family pcr in TS1 encoding.
+            Default family used instead on input line 33.
+LaTeX Info: Symbol \textasciigrave not provided by
+            font family pcr in TS1 encoding.
+            Default family used instead on input line 33.
+LaTeX Info: Symbol \textasciigrave not provided by
+            font family pcr in TS1 encoding.
+            Default family used instead on input line 33.
+LaTeX Info: Symbol \textasciigrave not provided by
+            font family pcr in TS1 encoding.
+            Default family used instead on input line 33.
+LaTeX Info: Symbol \textasciigrave not provided by
+            font family pcr in TS1 encoding.
+            Default family used instead on input line 70.
+LaTeX Info: Symbol \textasciigrave not provided by
+            font family pcr in TS1 encoding.
+            Default family used instead on input line 70.
+)
 
-[39]
+[39])
 
 [40] (./report.aux)
  ***********
@@ -1130,13 +1135,13 @@ Package rerunfilecheck Info: File `report.out' has not changed.
 (rerunfilecheck)             Checksum: F862854671E371DC8288053886535B1E;7210.
  ) 
 Here is how much of TeX's memory you used:
- 38753 strings out of 473190
- 850755 string characters out of 5715801
- 2152925 words of memory out of 5000000
- 60416 multiletter control sequences out of 15000+600000
+ 38770 strings out of 473190
+ 850929 string characters out of 5715801
+ 1993628 words of memory out of 5000000
+ 60432 multiletter control sequences out of 15000+600000
  633667 words of font info for 417 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,11n,101p,2992b,1972s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,11n,101p,2992b,1962s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb
 ></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><
 /usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></u
@@ -1150,10 +1155,10 @@ xlive/2025/texmf-dist/fonts/type1/urw/courier/ucrb8a.pfb></usr/local/texlive/20
 -dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2025/texmf-dist/font
 s/type1/urw/times/utmr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/ur
 w/times/utmri8a.pfb>
-Output written on report.pdf (40 pages, 328250 bytes).
+Output written on report.pdf (40 pages, 330041 bytes).
 PDF statistics:
- 1064 PDF objects out of 1200 (max. 8388607)
- 984 compressed objects within 10 object streams
- 413 named destinations out of 1000 (max. 500000)
+ 1065 PDF objects out of 1200 (max. 8388607)
+ 985 compressed objects within 10 object streams
+ 414 named destinations out of 1000 (max. 500000)
  60229 words of extra memory for PDF output out of 61914 (max. 10000000)
 
