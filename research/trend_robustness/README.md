@@ -228,27 +228,28 @@ curl -L -o benchmark_results_1_1.yaml https://metr.org/assets/benchmark_results_
 ```
 
 ```bash
-A="--runs eval-analysis-public/reports/time-horizon-1-1/data/raw/runs.jsonl --published benchmark_results_1_1.yaml --dates eval-analysis-public/data/external/release_dates.yaml"
+A=(--runs eval-analysis-public/reports/time-horizon-1-1/data/raw/runs.jsonl --published benchmark_results_1_1.yaml --dates eval-analysis-public/data/external/release_dates.yaml)
 ```
 
 ```bash
-python3 validate.py $A --sets real_sets.json
+python3 validate.py "${A[@]}" --sets real_sets.json
 ```
 
 ```bash
-python3 frontier.py $A
+python3 frontier.py "${A[@]}"
 ```
 
 ```bash
-python3 times.py $A
+python3 times.py "${A[@]}"
 ```
 
 ```bash
-python3 scores.py $A --kmax 60 --outer-kmax 40 --save real_sets_new.json
+python3 scores.py "${A[@]}" --kmax 60 --outer-kmax 40 --save real_sets_new.json
 ```
 
-The last command took 12.5 minutes on one core. The others take seconds. If the file
-on METR's site changes, the script says that the hash is different.
+Run the commands in this folder, in bash or zsh. The last command took 12.5 minutes on
+one core. The others take seconds. If the file on METR's site changes, the script says
+that the hash is different.
 
 | File | Content |
 |---|---|
