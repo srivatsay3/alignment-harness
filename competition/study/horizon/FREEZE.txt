@@ -1,0 +1,96 @@
+Freeze of the plan of project 16, scripted form. Time (UTC): 2026-12-28T03:57:22Z. Commit of the units: 15599b99452cfc9670a9383f3e7a1f47b3903370 (on the remote: 15599b99452cfc9670a9383f3e7a1f47b3903370).
+Written before the writer of the blind set starts. SHA-256:
+447eca693afa0d545f67bdbd3814049ca063f7e0e504e2d2567237cc5d15bd78  PLAN.md
+6e19bedeb8b3dd9fdc0ac8cf321038d9dd5c0a5a12e6880c82b32d8119ce8303  validate.py
+61c91a796148231f8e3d464f52e74850f298de424a4deff1c90ffbb00da449f8  blind_set.py
+8d7ab91c8798dd1df40852dfa8fcfa71876da7b595d46460542ebabe4d4212b8  blind/BRIEF.md
+a96ebd4b239b84b8048680b11e04e8ced4f0242e7d926ae2defebd25ef4e12a6  blind/worlds.json
+
+Added at 2026-12-28T04:00:47Z, before the output of the writer exists and before a run on the blind set. SHA-256:
+15ca98d0cb0f48cb72001ef8b98266863b3fca096a25e63b940e81d785eeb3b7  blind_report.py
+1927c88ec0b7b0bb5b111cce3f92a03a04b6d85a8d772252b5f3cec7b93223f0  table.py
+4453a32b5f73d852834135e38d2cb5f9e76a02847a79b80f6c2a4ad1825a8368  fs2.py
+
+Files of the writer, copied at 2026-12-28T04:08:06Z, before a run on the set. SHA-256:
+4d3af927a94a31edb1895d30553dd41ad38f7b7664472f8604ad2668917d4028  blind/gen.py
+c554820be1899be543c5c53516170569418eca47f32bf43b94fb7afbe5bccc08  blind/NOTES.md
+0cf860eb8c8c9a6ad6f5848f70da36e83ade686d8eebcbdba85a72b9d33d0b88  blind/raw.jsonl.gz
+
+Addendum 1 of PLAN.md, written at 2026-12-28T04:10:43Z, after the run on the first set. SHA-256 of the plan now:
+28e6f1af51ba4590968a09fca6cece9bf6e06919f3925cef1b3b033a7b5f3f13  PLAN.md
+
+Files of the writer for the second set, copied at 2026-12-28T04:22:39Z, before a run on the set. SHA-256:
+c5a6113dbedc42fe5e1ec58b26d25ddcdd4a83651b662a46f69251f696a90bc0  set2/blind/gen2.py
+1a68a89816bf23d7e3faeb01bbc94de4f09a75490e38c09184470b0b8f77c8cc  set2/blind/NOTES2.md
+b394f7ccc5a86178ef34c39f329420f80410f7341d6399aa14db8573320c0167  set2/blind/raw2.jsonl.gz
+6e19bedeb8b3dd9fdc0ac8cf321038d9dd5c0a5a12e6880c82b32d8119ce8303  validate.py
+61c91a796148231f8e3d464f52e74850f298de424a4deff1c90ffbb00da449f8  blind_set.py
+15ca98d0cb0f48cb72001ef8b98266863b3fca096a25e63b940e81d785eeb3b7  blind_report.py
+47d4483667d3f0a079cb69c3799b19e831221054f8a59efe64dd2c1602de5fc3  blind_after.py
+
+State at 2026-12-28T04:40:54Z, after each run of part B and part C. fs2.py got the phase lift_form (addendum 2) after its first runs; its other phases have no change. fs2_report.py and blind_after.py were written or changed after the runs. SHA-256:
+39809010f585b297d46997302ddca5c6b9acbaf4ecf40e35d2cbc180569c2ff5  PLAN.md
+4635ac044f5bf0b639e3cec57ba2f66314c1b8c0967ca2832e4df0b174a9546b  fs2.py
+7374f42b02427f13318548391426c04da787c4bb56cac1574abadadd6c9eb0ff  fs2_report.py
+def349c261f8fad5591c3723f510df1a7d2036f2bdabea9f4d803da29199eaf0  blind_after.py
+Check of the files that must not change after their freeze:
+6e19bedeb8b3dd9fdc0ac8cf321038d9dd5c0a5a12e6880c82b32d8119ce8303  validate.py
+61c91a796148231f8e3d464f52e74850f298de424a4deff1c90ffbb00da449f8  blind_set.py
+15ca98d0cb0f48cb72001ef8b98266863b3fca096a25e63b940e81d785eeb3b7  blind_report.py
+1927c88ec0b7b0bb5b111cce3f92a03a04b6d85a8d772252b5f3cec7b93223f0  table.py
+8d7ab91c8798dd1df40852dfa8fcfa71876da7b595d46460542ebabe4d4212b8  blind/BRIEF.md
+a96ebd4b239b84b8048680b11e04e8ced4f0242e7d926ae2defebd25ef4e12a6  blind/worlds.json
+
+State at 2026-12-28T04:44:22Z: addendum 4, and the hook text in blind_after.py and fs2_report.py. SHA-256:
+47309d0056e5f240dbd1e76f1d8d6298df70a7d381cb9c401c2527e3c6d115e6  PLAN.md
+e8ec5b019d1212e9eb4c9cde60ff35d20913af941c1440a316d857b180c69b9e  fs2_report.py
+c235dd68a1a83f8d43d5a3326aa4b70d6a137ffbd1b3af9b1ed4bf5fc61f33c7  blind_after.py
+
+Pilot of the agent arm (addendum 5). Frozen at 2026-12-28T05:44:26Z, after the scripted run, the draw and the checks, before the first model call. SHA-256:
+a75f53d167d6336ea58debabd195f8441009d8a6bdbe4976f0769dd0a1075d49  PLAN.md
+100339ac48a18ae6a005f81bc641426be046301b96fda535c9a354770b863838  agent_pilot.py
+085722029a279e0078cfe36ef169d806db889f2ef4824f7dcde9067cf5f64d1f  agent/sessions.json
+c62ba2a8fb8a656671eb4cae7fd586d1bde9472ef145920a4d1d514e141e00d7  agent/scripted.json
+99d022953e6ef9bacc9555aa00d303cf911057f7cbc1ef356cdda0674b60959b  ../control/codex_pilot.py
+Prompt texts (SYSTEM + PROMPT + RULES + METHOD): 1b78df04542e0302eb489ba07b4289c4bbadc06edb0474a701f27f29f8cc4662
+
+After the pilot, at 2026-12-28T05:46:26Z: the run stopped at call 5 (a decline). SHA-256:
+47c90c58f24fa98c41059f79c0c20fab5a49754e65a8887bf7a1e1f912ea757a  PLAN.md
+100339ac48a18ae6a005f81bc641426be046301b96fda535c9a354770b863838  agent_pilot.py
+c39ae6ee9b59f5ac81648652c54fda9564ec72fe49bb50192d7f9a56717cae9d  agent_after.py
+88aa6216ee55e90adb2d7135c3009817ce5b5acbc7debaea827e91a9e84d1ac8  agent/run/calls.jsonl
+
+New start of the pilot (addendum 7), at 2026-12-28T06:15:09Z, before the next call. SHA-256:
+8fe20769b797bfd4cf98cfe9954e8e9662885f34b4625837a930fd8ee5070f09  PLAN.md
+100339ac48a18ae6a005f81bc641426be046301b96fda535c9a354770b863838  agent_pilot.py
+085722029a279e0078cfe36ef169d806db889f2ef4824f7dcde9067cf5f64d1f  agent/sessions.json
+88aa6216ee55e90adb2d7135c3009817ce5b5acbc7debaea827e91a9e84d1ac8  agent/run/calls.jsonl
+
+After the new start, at 2026-12-28T06:16:04Z: the run stopped at call 6 (a second decline). SHA-256:
+21f614076bcb8c4905181ace423467917a8c378639a903a55a9f3814fe533f5a  PLAN.md
+100339ac48a18ae6a005f81bc641426be046301b96fda535c9a354770b863838  agent_pilot.py
+ef5d0bdd0f7ea1e2ff06c4194cdfb3fe85f579c46b7681c2dbced25443ebffb8  agent_after.py
+e81319a48a61db7e5eeedac19382292fc934bb1cef38c43202e4bff587eb84c8  agent/run/calls.jsonl
+
+Start of addendum 9, at 2026-12-28T06:22:34Z, before the next call. SHA-256:
+70fa4cec6383170250b249ba9853896d7d068f6d4456f9d0935cc62c31499e4f  PLAN.md
+100339ac48a18ae6a005f81bc641426be046301b96fda535c9a354770b863838  agent_pilot.py
+058ff71c43b806f875420f8c1e31d6e3b03e85fad99e33e8b50e2f536669c8ce  agent_mark.py
+085722029a279e0078cfe36ef169d806db889f2ef4824f7dcde9067cf5f64d1f  agent/sessions.json
+e81319a48a61db7e5eeedac19382292fc934bb1cef38c43202e4bff587eb84c8  agent/run/calls.jsonl
+b5dd604fbcba487aaeb3946bc65c657d9e015975ef79cc4870f1b42c6740eb85  agent/run/sessions.jsonl
+
+After the start of addendum 9, at 2026-12-28T06:23:25Z: the run stopped at call 7 (a third decline). SHA-256:
+ef5be3a42d7835a14eddaefa5ed254fbd4cc6830e691abd99b50e0154a7e504c  PLAN.md
+100339ac48a18ae6a005f81bc641426be046301b96fda535c9a354770b863838  agent_pilot.py
+bf9c40f0199be1b4fcaa92d6d1bfb4dadc59eadcee5b67aa5d6e599aa2e262aa  agent/run/calls.jsonl
+b5dd604fbcba487aaeb3946bc65c657d9e015975ef79cc4870f1b42c6740eb85  agent/run/sessions.jsonl
+
+The agent arm is stopped (addendum 11), at 2026-12-28T06:30:12Z. SHA-256:
+6424d472676b69cfc715df1615d0f65f16c65fdea042acf6dc04f515c57cd70a  PLAN.md
+100339ac48a18ae6a005f81bc641426be046301b96fda535c9a354770b863838  agent_pilot.py
+058ff71c43b806f875420f8c1e31d6e3b03e85fad99e33e8b50e2f536669c8ce  agent_mark.py
+ef5d0bdd0f7ea1e2ff06c4194cdfb3fe85f579c46b7681c2dbced25443ebffb8  agent_after.py
+bf9c40f0199be1b4fcaa92d6d1bfb4dadc59eadcee5b67aa5d6e599aa2e262aa  agent/run/calls.jsonl
+b5dd604fbcba487aaeb3946bc65c657d9e015975ef79cc4870f1b42c6740eb85  agent/run/sessions.jsonl
+0509390b4ee820bbd34f966d6e0fca910b5c9fab042c8fd1ec20c178c15abd7f  AGENT_PILOT_AFTER.md
