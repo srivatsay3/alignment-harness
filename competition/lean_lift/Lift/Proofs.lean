@@ -278,15 +278,38 @@ theorem step_cases {marks : List Mark} {world : World} {c : Cmd} {o : Outcome}
   · left
     simpa using h.symm
   · rename_i allowed
+    have allowed : denies (blind world) (policyOf marks) (trans world c) = false := by
+      simp only [deniesCmd, Bool.or_eq_true, not_or, Bool.not_eq_true] at allowed
+      exact allowed.1
     split at h
     · rename_i hw
       cases lift world c o h hw with
       | inl e => exact .inl e
-      | inr e => exact .inr ⟨e, by simpa using allowed⟩
+      | inr e => exact .inr ⟨e, allowed⟩
     · split at h
       · left
         simpa using h.symm
       · simp at h
+
+/-- Behind the guard on a command, a step is a deny or the answer of the specification. -/
+theorem step_is_spec : StepIsSpec := by
+  intro marks world c
+  unfold stepCmd
+  split
+  · rfl
+  · rename_i allowed
+    split
+    · rfl
+    · rename_i hw
+      have out : outside world c = false := by
+        simp only [deniesCmd, Bool.or_eq_true, not_or, Bool.not_eq_true] at allowed
+        exact allowed.2
+      cases hr : real world c with
+      | none => rfl
+      | some o =>
+        cases o with
+        | failed => rfl
+        | did w e => simp [outside, hw, hr, saysDid] at out
 
 theorem fresh_trans (rel : Nat → Nat → Bool) (marks : List Mark) (world : World) (c : Cmd) :
     Rel.fresh rel marks (trans world c) = true := by

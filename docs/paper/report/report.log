@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  27 DEC 2026 16:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  27 DEC 2026 16:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1028,13 +1028,9 @@ File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 
 [21]
 
-[22]) (./a_audit.tex (../gen/tab_gap.tex)
+[22]) (./a_audit.tex
 
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-) (../app_power.tex
-
-[23] (../gen/tab_power.tex)
+[23] (../gen/tab_gap.tex)) (../app_power.tex (../gen/tab_power.tex)
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
@@ -1053,9 +1049,9 @@ Overfull \hbox (10.4058pt too wide) in paragraph at lines 1--11
 
 [27] (../gen/tab_static_full.tex)
 
-[28] (../gen/tab_stress.tex) (../gen/tab_replica.tex)) (./a_attacker.tex
+[28] (../gen/tab_stress.tex) (../gen/tab_replica.tex)
 
-[29] (../gen/tab_runs.tex)
+[29]) (./a_attacker.tex (../gen/tab_runs.tex)
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
@@ -1063,13 +1059,9 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 
 [30] (./gen/tab_codex.tex)
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+[31]
 
-
-
-[31])
-
-[32] (./a_related.tex
+[32]) (./a_related.tex
 
 [33]) (./a_limits.tex
 
@@ -1135,13 +1127,13 @@ Package rerunfilecheck Info: File `report.out' has not changed.
 (rerunfilecheck)             Checksum: F862854671E371DC8288053886535B1E;7210.
  ) 
 Here is how much of TeX's memory you used:
- 38770 strings out of 473190
- 850929 string characters out of 5715801
- 1993628 words of memory out of 5000000
- 60432 multiletter control sequences out of 15000+600000
+ 38778 strings out of 473190
+ 851037 string characters out of 5715801
+ 2047670 words of memory out of 5000000
+ 60440 multiletter control sequences out of 15000+600000
  633667 words of font info for 417 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,11n,101p,2992b,1962s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,11n,101p,3359b,1962s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb
 ></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><
 /usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></u
@@ -1155,7 +1147,7 @@ xlive/2025/texmf-dist/fonts/type1/urw/courier/ucrb8a.pfb></usr/local/texlive/20
 -dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2025/texmf-dist/font
 s/type1/urw/times/utmr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/ur
 w/times/utmri8a.pfb>
-Output written on report.pdf (40 pages, 330041 bytes).
+Output written on report.pdf (40 pages, 330510 bytes).
 PDF statistics:
  1065 PDF objects out of 1200 (max. 8388607)
  985 compressed objects within 10 object streams

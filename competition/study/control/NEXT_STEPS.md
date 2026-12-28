@@ -68,6 +68,19 @@ An owner said: "Start the blind test. Freeze version 2, a subagent writes new wo
 - **Version 3 on the 417 earlier worlds:** each counter is equal to the counter of version 2.
 - **Limits.** The author wrote the brief, the rules and the command list. The writer of the worlds is a language model, and its start context named the Lean lift (no content of it). Small worlds (14 nodes or less), no `..` part in a link target, one system, no option. No answer for 14.4% of the commands. Zero differences is not a proof.
 
+## The second rule of the guard on a command (2026-12-27, evening)
+
+An owner said: "Add the rule, prove the law again, count false blocks on both world sets." No model call. Not a blind test. The results are in `competition/study/lift/RESULTS_V4.md`.
+
+- **The rule (version 4).** Deny a command if the specification says that it works and the translated action fails in the model (`outside` and `deniesCmd` in `competition/lean_lift/Lift/Trans.lean`). The specification and the translation did not change.
+- **The law.** `StepIsSpec`: behind the guard on a command, a step is a deny or the answer of the specification. The four older statements have the same text, and Lean accepts each proof. So a step is outside each law only if the guard allows the command and the specification gives no answer.
+- **The 166 worlds.** 97 new denies, each one an `mv` of a folder onto an empty folder. 3 are harmful and 94 are false blocks. The guard now allows 0 harmful commands (before: 3). False blocks: 2,003 to 2,097 of 138,105 harmless commands.
+- **The 417 worlds.** 0 new denies, and each counter is equal to the counter of version 3. The guard allows the same 101 harmful commands: the specification gives no answer for them, and the rule needs an answer.
+- **A limit of the rule.** It is stated on the world with its contents, and no law says that it sees no content. On the 809,787 commands of the two sets, the rule on the world with no content gives the same answer for each one.
+- **Where the rule exists.** It is a Lean definition, and the test driver computes it. It needs the answer of the specification, and it is not in the guard process of the earlier runs.
+- **Decision 2 stays open.** One owner asked for this one narrow rule. The wider unit, a deny of each command with no answer, and each other correction of the translation still need decision 2.
+- **What stays open.** The commands with no answer: 19,600 of 142,440 and 277,193 of 667,347 are outside each law. A larger specification makes this part smaller. A rule "deny each command with no answer" has no count here.
+
 ## What this changes in the plan
 
 - Items 3 and 4 of the earlier list are done (the two baselines, and each request to the guard process).
@@ -165,6 +178,8 @@ With directions 1, 2 and 5 the report can make this claim, and each part has a m
 The last sentence was different before the lift ran: it said that a test supports the command text. The blind prediction of zero differences failed, so the report cannot say that.
 
 After the second blind test (same day): the claim can add one sentence and must add one limit. The sentence: "In a second blind test, on 166 worlds of a second agent, the third version of the specification differs for 0 of 121,981 answers." The limit: "For 97 `mv` commands of that test the model action fails and the real program changes the tree; 3 of them are harmful and the guard allows them." The claim stays a claim about the commands with an answer and with a model action that works.
+
+After version 4 (same evening): the limit sentence changes. With the second rule the guard denies the 97 commands, and 94 of them are harmless. The zero for harmful and allowed commands in the 166 worlds is not a test result, because the rule comes from those commands. The claim is now about the commands with an answer; a command with no answer stays outside.
 
 With no Lean work (directions 1, 4 and 5 only), the claim is smaller: a count of the empty region, by layer, with its case split. The records for this smaller claim exist now.
 

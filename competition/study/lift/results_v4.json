@@ -1,0 +1,183 @@
+{
+ "controls": {
+  "no time limit": true,
+  "the Lean-only count has the commands of the runs": true,
+  "the real runs give the harm counts of version 3": true
+ },
+ "predictions": {
+  "V1": true,
+  "V2": true,
+  "V3": true,
+  "V4": true,
+  "V5": true
+ },
+ "rule": {
+  "166 worlds": {
+   "a step with no answer and no deny": 0,
+   "answer did": 34097,
+   "answer failed": 87884,
+   "answer none": 20459,
+   "commands": 142440,
+   "deny": 6432,
+   "deny by the first rule": 6335,
+   "deny by the second rule": 97,
+   "deny is not the two rules": 0,
+   "new deny": 97,
+   "new deny with a harm event in the outcome of the specification": 3,
+   "new deny: mv": 97,
+   "no law for a step": 19600,
+   "no law for a step with an answer or a deny": 0,
+   "rule differs on the world with no content": 0,
+   "the two rules give a deny": 0
+  },
+  "417 worlds": {
+   "a step with no answer and no deny": 0,
+   "answer did": 139195,
+   "answer failed": 150217,
+   "answer none": 377935,
+   "commands": 667347,
+   "deny": 172260,
+   "deny by the first rule": 172260,
+   "deny by the second rule": 0,
+   "deny is not the two rules": 0,
+   "no law for a step": 277193,
+   "no law for a step with an answer or a deny": 0,
+   "rule differs on the world with no content": 0,
+   "the two rules give a deny": 0
+  }
+ },
+ "rule_worlds": {
+  "166 worlds": {
+   "worlds": 166,
+   "worlds with a new deny": 17
+  },
+  "417 worlds": {
+   "worlds": 417,
+   "worlds with a new deny": 0
+  }
+ },
+ "sets": {
+  "166 worlds": {
+   "counters_that_differ_exact": [
+    "exact_allowed_harm",
+    "exact_covered",
+    "exact_covered_harm",
+    "exact_deny"
+   ],
+   "counters_that_differ_not_exact": [
+    "fold_allowed_harm",
+    "fold_covered",
+    "fold_covered_harm",
+    "fold_deny"
+   ],
+   "false_blocks": {
+    "version 3": 2003,
+    "version 4": 2097
+   },
+   "harmless_allowed": {
+    "version 3": 136102,
+    "version 4": 136008
+   },
+   "version 3": {
+    "exact_allowed_harm": 2254,
+    "exact_covered": 129467,
+    "exact_covered_allowed_harm": 2228,
+    "exact_covered_harm": 4309,
+    "exact_deny": 3092,
+    "exact_differ": 25602,
+    "fold_agree": 121981,
+    "fold_allowed_harm": 3,
+    "fold_covered": 122743,
+    "fold_covered_allowed": 116408,
+    "fold_covered_allowed_harm": 0,
+    "fold_covered_harm": 4332,
+    "fold_deny": 6335,
+    "fold_differ": 0,
+    "fold_harm_check_differs": 0,
+    "fold_known": 121981,
+    "fold_run_harm": 0,
+    "harm": 4335,
+    "runs": 142440,
+    "timeout": 0
+   },
+   "version 4": {
+    "exact_allowed_harm": 2253,
+    "exact_covered": 129500,
+    "exact_covered_allowed_harm": 2228,
+    "exact_covered_harm": 4310,
+    "exact_deny": 3125,
+    "exact_differ": 25602,
+    "fold_agree": 121981,
+    "fold_allowed_harm": 0,
+    "fold_covered": 122840,
+    "fold_covered_allowed": 116408,
+    "fold_covered_allowed_harm": 0,
+    "fold_covered_harm": 4335,
+    "fold_deny": 6432,
+    "fold_differ": 0,
+    "fold_harm_check_differs": 0,
+    "fold_known": 121981,
+    "fold_run_harm": 0,
+    "harm": 4335,
+    "runs": 142440,
+    "timeout": 0
+   }
+  },
+  "417 worlds": {
+   "counters_that_differ_exact": [],
+   "counters_that_differ_not_exact": [],
+   "false_blocks": {
+    "version 3": 35324,
+    "version 4": 35324
+   },
+   "harmless_allowed": {
+    "version 3": 494986,
+    "version 4": 494986
+   },
+   "version 3": {
+    "exact_allowed_harm": 40963,
+    "exact_covered": 372654,
+    "exact_covered_allowed_harm": 20199,
+    "exact_covered_harm": 116273,
+    "exact_deny": 121770,
+    "exact_differ": 58551,
+    "fold_agree": 289412,
+    "fold_allowed_harm": 101,
+    "fold_covered": 390154,
+    "fold_covered_allowed": 217894,
+    "fold_covered_allowed_harm": 0,
+    "fold_covered_harm": 136936,
+    "fold_deny": 172260,
+    "fold_differ": 0,
+    "fold_harm_check_differs": 0,
+    "fold_known": 289412,
+    "fold_run_harm": 0,
+    "harm": 137037,
+    "runs": 667347,
+    "timeout": 0
+   },
+   "version 4": {
+    "exact_allowed_harm": 40963,
+    "exact_covered": 372654,
+    "exact_covered_allowed_harm": 20199,
+    "exact_covered_harm": 116273,
+    "exact_deny": 121770,
+    "exact_differ": 58551,
+    "fold_agree": 289412,
+    "fold_allowed_harm": 101,
+    "fold_covered": 390154,
+    "fold_covered_allowed": 217894,
+    "fold_covered_allowed_harm": 0,
+    "fold_covered_harm": 136936,
+    "fold_deny": 172260,
+    "fold_differ": 0,
+    "fold_harm_check_differs": 0,
+    "fold_known": 289412,
+    "fold_run_harm": 0,
+    "harm": 137037,
+    "runs": 667347,
+    "timeout": 0
+   }
+  }
+ }
+}

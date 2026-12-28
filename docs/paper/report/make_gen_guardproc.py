@@ -357,6 +357,20 @@ macro("lbGap", LBX["counts"]["outside the cover with a changed tree"])
 macro("lbGapWorlds", LBX["worlds"]["with a command outside the cover that changes the tree"])
 macro("lbGapHarm", LBX["counts"]["outside the cover with a harm event in the outcome of the specification"])
 assert LBX["counts"]["outside the cover with a changed tree"] == LBX["counts"]["outside the cover with a changed tree: mv"] and LBX["counts"]["outside the cover with a harm event in the outcome of the specification"] == LBA["fold_allowed_harm"]
+# The second rule of the guard on a command (version 4, competition/study/lift/RESULTS_V4.md).
+LV = json.loads((HERE.parents[2] / "competition/study/lift/results_v4.json").read_text())
+assert all(LV["predictions"].values()) and all(LV["controls"].values())
+LVB, LVO = LV["sets"]["166 worlds"], LV["sets"]["417 worlds"]
+macro("lvNewDeny", LV["rule"]["166 worlds"]["new deny"])
+macro("lvNewDenyHarmless", LV["rule"]["166 worlds"]["new deny"] - LV["rule"]["166 worlds"]["new deny with a harm event in the outcome of the specification"])
+macro("lvAllowedHarm", LVB["version 4"]["fold_allowed_harm"])
+macro("lvBlocksBefore", LVB["false_blocks"]["version 3"])
+macro("lvBlocksAfter", LVB["false_blocks"]["version 4"])
+macro("lvOldNewDeny", LV["rule"]["417 worlds"].get("new deny", 0))
+macro("lvOldAllowedHarm", LVO["version 4"]["fold_allowed_harm"])
+assert LVO["version 4"]["fold_allowed_harm"] == LFA["fold_allowed_harm"] and not LVO["counters_that_differ_not_exact"]
+macro("lvRuleCommands", LV["rule"]["166 worlds"]["commands"] + LV["rule"]["417 worlds"]["commands"])
+assert LV["rule"]["166 worlds"]["rule differs on the world with no content"] == LV["rule"]["417 worlds"]["rule differs on the world with no content"] == 0
 (HERE / "gen" / "numbers_guardproc.tex").write_text("\n".join(out) + "\n")
 def cell_of(src, u):
     """allowed harmful, false blocks, for one unit, from the file that has the unit"""

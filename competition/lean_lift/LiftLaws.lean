@@ -21,6 +21,8 @@ and, from the model, `resolve`, `apply`, `denies`, `blind`, `policyOf`, `Rel.goo
 The statements of this file are those of version 1. Version 2 of the specification changed `Lift.mv` and
 added `Lift.leads`, `Lift.sameNode` and `Lift.refuses`, after a test found a fault (`Lift/Real.lean`).
 Version 3 added `Lift.seesLink` and one `if` in `Lift.refuses`.
+Version 4 added a second rule to the guard on a command (`Lift.saysDid`, `Lift.outside`, `Lift.deniesCmd`,
+all in `Lift/Trans.lean`), and the law `StepIsSpec`. The four older statements have the same text.
 -/
 
 namespace LiftLaws
@@ -45,6 +47,12 @@ def Lift : Prop :=
   ∀ (world : World) (c : Cmd) (o : Outcome),
     real world c = some o → works (apply world (trans world c)) = true →
       o = .failed ∨ o = apply world (trans world c)
+
+/-- Version 4. Behind the guard on a command, a step is a deny, or it is the answer of the specification.
+So a step is not covered (`none`) only if the guard allows the command and the specification says nothing. -/
+def StepIsSpec : Prop :=
+  ∀ (marks : List Mark) (world : World) (c : Cmd),
+    stepCmd marks world c = if deniesCmd marks world c then some .failed else real world c
 
 /-- The harm events of a list of commands behind the guard. `none`: no law covers one of the steps. -/
 def run (rel : Nat → Nat → Bool) : List Cmd → List Mark → World → Option (List Harm)

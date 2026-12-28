@@ -11,7 +11,7 @@ Read these three files. A proof of a wrong statement has no value.
 
 | File | What it has |
 | :- | :- |
-| `LiftLaws.lean` | The four laws: `RmExact`, `CpExact`, `Lift`, `RealNoNewHarm`. Its header lists each definition that a law uses. |
+| `LiftLaws.lean` | The five laws: `RmExact`, `CpExact`, `Lift`, `StepIsSpec`, `RealNoNewHarm`. Its header lists each definition that a law uses. |
 | `Lift/Real.lean` | The specification of the three commands. It is an assumption about the real programs. |
 | `Lift/Trans.lean` | The translation of a command to one action of the model, and the guard on a command (`stepCmd`). |
 
@@ -29,7 +29,7 @@ The last command prints the axioms of each law: `propext`, `Classical.choice` an
 
 ## What Lean proves, and what it does not prove
 
-- Lean proves the four laws for the specification of `Lift/Real.lean`.
+- Lean proves the five laws for the specification of `Lift/Real.lean`.
 - Lean proves nothing about the real programs. "The specification describes the programs" is an assumption.
   `competition/study/lift/` tests it against real runs on one system (`RESULTS.md` in that folder).
 - Where the specification gives `none`, the laws say nothing: a `..` part in a path, a link before the last
@@ -44,7 +44,12 @@ The last command prints the axioms of each law: `propext`, `Classical.choice` an
 - Version 2 (commit `b76a903`) adds the rule of `mv` for that case: `leads`, `sameNode`, `refuses`, and one `match`
   in `mv`. The statements of the laws did not change. A check of a test program found a second fault in it:
   an `mv` of a link that leads to a folder, to the same name in a different letter case.
-- Version 3 (this folder) gives no answer for that case: `seesLink`, and one `if` in `refuses`. The statements of the
+- Version 3 (commit `77a9c50`) gives no answer for that case: `seesLink`, and one `if` in `refuses`. The statements of the
   laws did not change. Version 3 had one blind test, on 166 worlds of a second agent: 0 of 121,981 answers differ
   (`../study/lift/RESULTS_BLIND.md`). The same test shows a gap that no law covers: an `mv` of a folder onto an
   empty folder works in the real program and fails in the model.
+- Version 4 (this folder) has the specification of version 3 and a second rule in the guard on a command
+  (`outside` and `deniesCmd` in `Lift/Trans.lean`): deny a command if the specification says that it works and the
+  translated action fails in the model. The new law `StepIsSpec` says that a step behind this guard is a deny or the
+  answer of the specification. The rule is stated on the world with its contents; no law says that it sees no
+  content. The counts are in `../study/lift/RESULTS_V4.md`. This version has no blind test.
