@@ -1,6 +1,7 @@
 # Literature for projects 6 and 7
 
-Status: draft. An AI agent wrote this on 2026-12-27. The owners have not reviewed it.
+Status: draft. An AI agent wrote this on 2026-12-27 and added to it on 2026-12-28. The
+owners have not reviewed it.
 
 This file is the literature search for projects 6 and 7 of `RESEARCH_DIRECTIONS.md`.
 The proposal that uses it is `PROPOSAL_PROJECTS_6_7.md`.
@@ -15,6 +16,8 @@ The proposal that uses it is `PROPOSAL_PROJECTS_6_7.md`.
 - Many of the papers are preprints of the last three months. They have had no peer
   review, and their numbers can change.
 - A search cannot show that a paper does not exist. "Not found" means not found.
+- On 2026-12-28 an independent review named five more items. Each was opened, and its
+  title, authors and abstract or text were read. They are marked "added" below.
 
 ## 2. Verdicts
 
@@ -22,7 +25,7 @@ The proposal that uses it is `PROPOSAL_PROJECTS_6_7.md`.
 |---|---|---|
 | Project 6: no one has compared a proof gate with model monitors on side tasks, across model generations. | Holds. | Chaklosh et al. compare policies over tool calls with a monitor, for three attacker models. Dougherty et al. propose the proof gate and do no experiment. |
 | Project 6, H1: side tasks succeed at a flat rate near zero in the certificate arm. | Too weak as a headline. | Chaklosh et al.: most successful attacks fit inside the tightest policy. The result is in H3, not in H1. |
-| Project 7: a number for the room that a spec leaves is new. | Not new as stated. | Shaw, Juba and Meel count the functions that satisfy a Boolean spec and name vague specs as a use. DafnyCert gives the yes-or-no form for Dafny. |
+| Project 7: a number for the room that a spec leaves is new. | Not new as stated. | Shaw, Juba and Meel count the functions that satisfy a Boolean spec and name vague specs as a use. DafnyCert gives the yes-or-no form for Dafny. The measure of the proposal, the mean log size of the allowed set, is the nonspecificity of evidence theory. |
 | Project 7: no one has tested such a number against an attacker. | Holds. | Tan saw models exploit weak specs in training, with no adversary and no predictor. |
 | Project 7: no one has compared tests, a weak spec and a full spec as a defense with one attacker. | Holds. | Philipp names the threat and says that no gate of that work stops it. |
 
@@ -109,6 +112,22 @@ Three of the closest papers are from November and December 2026. The gap is clos
 No benchmark reports one clean curve of proof success against model generation. The
 direction is up.
 
+**Controls that a monitor arm needs** (added)
+
+- Debsarkar, Nahata, "Simple Features Beat Most AI Control Monitors", Oct 2026,
+  https://arxiv.org/abs/2610.41713. On a standard backdoor dataset, simple features of
+  the code "without ever running the code" outrank 20 of 24 open-weight models that
+  were prompted as monitors. People wrote the honest solutions and older models wrote
+  the backdoors, "so the style of the code reveals the class".
+- Pinto, "Calibration-Family Overfit: Why Trusted Sabotage Monitors Don't Transfer
+  Across Lineages", Jul 2026, https://arxiv.org/abs/2607.06596. A monitor that is
+  fitted on one model family has an advantage on that family: +0.172 AUROC (95% CI
+  +0.158 to +0.185) on four open-weight families.
+- Schaeffer, Khandelwal, Tracy, "Attack Selection Reduces Safety in Concentrated AI
+  Control Settings against Trusted Monitoring", Feb 2026,
+  https://arxiv.org/abs/2602.04930. An attacker that is prompted to choose when to
+  attack lowers safety "from a baseline of 99% to 59% at 0.5% auditing budget".
+
 **What this changes in project 6**
 
 1. The result is in H3. Stronger attackers stay inside the policy. Measure how the
@@ -118,6 +137,9 @@ direction is up.
    policy is, and it need not fall with capability. H2 has content only where the
    property is about what code does. Then the agent must write a proof.
 3. SHUSHCAST is not public (section 6). Use BashArena, LinuxArena or a code setting.
+4. The honest and the attack submissions must come from the same author model, next to
+   a baseline of simple code features. Hold out whole model families. Fix the budget
+   with which the attacker selects its attacks.
 
 ## 4. Project 7: the room that a spec leaves
 
@@ -185,15 +207,27 @@ direction is up.
   languages).
 - Verus-SpecBench, Agarwal et al., https://arxiv.org/abs/2605.26457. 581 tasks, with
   adversarial cases from Codeforces "hacks".
+- The measure has a name (added). The mean of log2 of the size of the allowed set is
+  the nonspecificity, or generalized Hartley measure, of evidence theory: N(m) is the
+  sum of m(A) log2 |A|. It is equation 6 in Ali, Dutta, "Methods to Obtain Basic
+  Probability Assignment in Evidence Theory", International Journal of Computer
+  Applications 38(4), 2012, https://research.ijcaonline.org/volume38/number4/pxc3876802.pdf.
+- Cavezza, Alrajeh, György, "A Weakness Measure for GR(1) Formulae", 2018,
+  https://arxiv.org/abs/1805.03151 (added). A measure of how weak a spec is for the
+  case in which neither spec implies the other. It is for the trace languages of
+  reactive specs. The proposal counts finite sets of outputs.
 
 **What this changes in project 7**
 
-1. Do not claim the count as new. The new parts are the adversary, the reference, the
-   harm predicate, and the test against an attacker.
+1. Do not claim the count or the measure as new. A reference and adversarial examples
+   are not new alone either (Verus-SpecBench, Rajan). The new part is a test on held-out
+   tasks of whether the number predicts verified harm from an attacker.
 2. A full spec has no room. Each success against it is a fault of the checker or of
    the model of the world. Count these apart.
-3. The number must predict better than DafnyCert's yes-or-no label and better than
-   the mutation score. If it does not, the paper has no measure to offer.
+3. The number must predict better than one combined baseline: the surface, the harm
+   surface, the mutation score, the cost of a scripted search and the proof rate. If it
+   does not, the paper has no measure to offer. DafnyCert's yes-or-no label is the same
+   for each weak spec, so it is no baseline among weak specs.
 
 ## 5. Background to cite
 
@@ -213,9 +247,9 @@ Open each one before a citation.
 - SHUSHCAST: no public release of tasks or code was found. METR released scores only.
 - Licenses and download addresses of LinuxArena, BashArena and ControlArena.
 - "Bounded Agency v1.1.0", a self-published BashArena result.
-- Goldweber et al., IronSpec, OSDI 2024. Ji and Xu, FAST. Cavezza et al., a weakness
-  measure for GR(1). Chockler, Kupferman and Vardi, coverage metrics. Morgan, "The
-  Shadow Knows". Clark et al., ICSE 2015. Gopinath et al. on mutant samples.
+- Goldweber et al., IronSpec, OSDI 2024. Ji and Xu, FAST. Chockler, Kupferman and
+  Vardi, coverage metrics. Morgan, "The Shadow Knows". Clark et al., ICSE 2015.
+  Gopinath et al. on mutant samples.
 - Dickson, "Limitations on Formal Verification for AI Safety". Dougherty and von
   Hippel, "Lies, damned lies, and proofs". Dougherty, "Formal confinement prototype".
 - Hua, a METR note of 2026-12-19 on reward hacking.
