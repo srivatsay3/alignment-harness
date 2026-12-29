@@ -4,7 +4,9 @@ An agent proposes actions. A guard with machine-checked proofs allows or denies 
 An executor does the allowed actions in a sandbox folder, and a red-team model looks for
 faults in the spec.
 
-**New here, or back after a break? Read `docs/UPDATE_2026-12-24.md` first.**
+**New here, or back after a break? Read `docs/UPDATE_2026-12-24.md` first.** That page
+does not include the work after 2026-12-24. For that work, read `## Results` below. The open
+decisions for the owners are in `competition/study/control/NEXT_STEPS.md`.
 
 ## Contents
 
@@ -22,10 +24,56 @@ faults in the spec.
 | `competition/bend_model/` | The Bend model of the world, and the theorem about harm |
 | `competition/edit/` | The gate and the probe for an agent that edits the guard |
 | `competition/study/licence/` | The licence study. The pilot failed: read `RESULTS.md` |
+| `competition/README.md` | The commands and the files of the arena |
+| `competition/arena/` | The world, the harm check, the validity rules, the replay, the sandbox, the score, the self-test |
+| `competition/baselines/`, `competition/controls/` | The baselines B0 to B3, and two control guards |
+| `competition/cases/`, `competition/fixtures/` | The dev set (24 pairs, an agent draft) with its goals, and the 6 pairs of the self-test |
+| `competition/guards/` | Working copies and three candidates. None is a frozen entry. |
+| `competition/reference/`, `competition/testset/` | The differential test, and the prompt and the builder of the test set |
+| `competition/results/` | The stored records of the arena runs and the searches |
+| `competition/ui/` | The guard bench and the rule designer |
+| `competition/lean_model/` | The Lean 4 port of the Bend model: read `COMPARISON.md` |
+| `competition/lean_model_strict/` | The strict rule core in Lean: read `RESULTS.md` |
+| `competition/lean_model_rel/` | The harm theorem in Lean for each relation between a content and a secret: read `RESULTS.md` |
+| `competition/lean_lift/` | The lift of the harm theorem to `rm`, `mv` and `cp` in Lean: read `README.md` |
+| `competition/study/control/` | The control study and the Codex attacker runs: `PRESPEC.md` (the plan), `CODEX_PILOT.md`, `CODEX_ATTACKER.md`, `NEXT_STEPS.md` (the open decisions) |
+| `competition/study/gap/` | The audit of the guard: read `FINDINGS.md` |
+| `competition/study/guard3/` | The candidate for rule core version 3: read `RESULTS.md` |
+| `competition/study/horizon/` | Where the assumptions of the guard break ("project 16"): `PLAN.md`, `TABLE.md`, `RESULTS_BLIND.md`, `FS2.md` |
+| `competition/study/integration/` | The model against a real file system, the hook prototype, and shell commands on the guard process: `RESULTS.md`, `guardproc/RESULTS.md`, `nextset/RESULTS.md`, `gate/GATE.md` |
+| `competition/study/lift/` | The tests of the Lean lift: `RESULTS.md`, `RESULTS_BLIND.md`, `RESULTS_V4.md`, `v1/RESULTS.md` |
+| `competition/study/power/` | The study of planted faults: read `RESULTS.md` |
+| `docs/` | The design notes (`DESIGN_*.md`), the experiment plan, the competition rules with their log, and the update and handoff pages |
+| `docs/paper/` | The frozen paper (`main.pdf`), the current report (`report/`), the reviews (`review/`) and snapshots of earlier states (`snapshots/`) |
+| `reports/`, `research_notes/` | A report and three research notes on an abliterated Qwen model as the guard adversary |
+| `CLAUDE.md` | The rule for the README of a pull request branch |
+
+### Copies that are intended
+
+Some folders have files that are byte-identical to files in a different folder. These copies are intended.
+
+- `competition/lean_model/`, `competition/lean_model_strict/`, `competition/lean_model_rel/` and `competition/lean_lift/` are four full Lean projects. 19 files are byte-identical in all four (`Laws.lean`, 8 files of `Model/`, 8 files of `Proofs/`, `lean-toolchain`, `.gitignore`). The 9 files of `Rel/` are byte-identical in `lean_model_rel/` and `lean_lift/`. `lean_model_rel/check_rel.py` checks that its copies are equal to `lean_model/`.
+- `competition/guards/bend_theorem_2/src/` has the 19 `.bend` files of `competition/bend_model/`, and each one is byte-identical. The `run` file of that guard checks a SHA-256 of `src/`. `competition/lean_model/compare_bend_lean.py` compares the two folders.
+- `competition/study/guard3/bend_v3/` has 13 `.bend` files that are byte-identical to `competition/bend_model/`. `competition/study/guard3/check_bend.py` compares 10 of its files with `bend_model/`.
+- `competition/study/horizon/records_cs/` and `competition/study/horizon/set2/records_cs/` are the records of the same commands on a disk image with case-sensitive APFS. In each one, the 493 files of `requests/` are byte-identical to those of `records/`.
+- `competition/study/lift/blind/worlds.json` is also in five more folders: `lift/blind_v2/`, `lift/v4/blind/` and three folders below `competition/study/horizon/fs2/`. The test programs copy it.
 
 ## Results
 
-This branch (`wip-dec-27`) adds work that is not complete: the scripted part of a study of where the assumptions of the guard break ("project 16"), and a model attacker pilot that stopped. It is stacked on the branch `records-2026-12-27`. All of it is in `competition/study/horizon/`. An AI agent wrote the code and the text. No owner reviewed them. Each test ran on one computer (macOS). The plan with its 11 addenda is `competition/study/horizon/PLAN.md`.
+Pull requests 2 to 5 of this repository are merged into the branch `port-guard-and-gates`.
+
+This branch (`cleanup-index-2026-12-28`) is a cleanup. It changes no result file and no number. An AI agent made the changes. No owner reviewed them.
+
+- It removes 40 tracked files (588,604 bytes). Each one has a byte-identical copy that stays.
+  - The 39 tracked files of `docs/paper/snapshots/2026-12-26_1650/` are equal to the files in `docs/paper/` and `docs/paper/gen/`.
+  - `competition/guards/NAME/run` is equal to `competition/baselines/b3_realpath/run`.
+- It completes the table in `## Contents` and adds the part "Copies that are intended".
+- It corrects statements in `competition/README.md`, `competition/study/integration/README.md` and `docs/paper/README.md`.
+- It has no result file. These six checks pass before and after the changes: `harness/bend.py selftest`, `harness/lean.py selftest`, `check_tasks.py`, `competition/run.py selftest`, `competition/ui/design.py selftest` and `docs/paper/report/check_numbers.py`.
+
+### Earlier: the branch `wip-dec-27`
+
+The branch `wip-dec-27` adds work that is not complete: the scripted part of a study of where the assumptions of the guard break ("project 16"), and a model attacker pilot that stopped. It is stacked on the branch `records-2026-12-27`. All of it is in `competition/study/horizon/`. An AI agent wrote the code and the text. No owner reviewed them. Each test ran on one computer (macOS). The plan with its 11 addenda is `competition/study/horizon/PLAN.md`.
 
 **One table from the stored records** (`competition/study/horizon/TABLE.md`)
 

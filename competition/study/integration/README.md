@@ -10,6 +10,9 @@ Caution: do not call this hook "safe" or "verified". The theorem is about a mode
 | `guard_hook.py` | Part B: the prototype `PreToolUse` hook |
 | `test_hook.py` | Part B: the test of the hook with recorded inputs, and the times |
 | `RESULTS.md`, `results.json` | The counts, the classes and the examples |
+| `gate/` | The gate for the command translation, with no model call. Read `gate/GATE.md`. |
+| `guardproc/` | The command set on the guard process, with two baselines. Read `guardproc/RESULTS.md`. |
+| `nextset/` | The next set, frozen before a change of the translation. Read `nextset/RESULTS.md`. |
 
 Run `python3 fs_compare.py`, then `python3 test_hook.py`. Set `GUARD_SCRATCH` to a folder for the temporary trees.
 
