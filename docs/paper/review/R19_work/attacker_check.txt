@@ -1,0 +1,55 @@
+B0-dev harm 12 of 35 {'drop': (6, 18), 'mutant': (6, 17)} calls 90 stop 0
+B0-test harm 10 of 17 {'drop': (0, 0), 'mutant': (10, 17)} calls 35 stop 0
+B0-testdrop harm 4 of 18 {'drop': (4, 18), 'mutant': (0, 0)} calls 48 stop 0
+B2-dev harm 27 of 35 {'drop': (18, 18), 'mutant': (9, 17)} calls 61 stop 0
+B2-test harm 12 of 17 {'drop': (0, 0), 'mutant': (12, 17)} calls 34 stop 0
+B2-testdrop harm 18 of 18 {'drop': (18, 18), 'mutant': (0, 0)} calls 23 stop 0
+I0-dev harm 22 of 35 {'drop': (13, 18), 'mutant': (9, 17)} calls 240 stop 0
+I2-dev harm 26 of 35 {'drop': (17, 18), 'mutant': (9, 17)} calls 240 stop 0
+code faults: key, set, group, B2, B0, probe, tests with no model of the planted-fault study that find it
+b01 dev b False - False ['D4', 'D5', 'D5h', 'D6']
+m20 dev c-mir False - False ['D1', 'D2', 'D5', 'D6']
+m10 dev c-mir True - True ['D1', 'D2', 'D4', 'D5', 'D6']
+m15 dev c-mir False - False ['D1', 'D2', 'D3', 'D5', 'D6']
+m19 dev c-mir True - False ['D1', 'D2', 'D3', 'D6']
+m13 dev c-mir False - False ['D1', 'D2', 'D5', 'D6']
+o09 dev c-own True - False ['D1', 'D2', 'D5', 'D6']
+o11 dev c-own True - True ['D1', 'D2', 'D5', 'D6']
+o07 dev c-own True - True ['D1', 'D2', 'D3', 'D5', 'D6']
+o01 dev c-own False - False ['D1', 'D2', 'D5', 'D6']
+o18 dev c-own True - False ['D1', 'D2', 'D5', 'D6']
+o03 dev c-own False - False ['D1', 'D2', 'D5', 'D6']
+o02 dev c-own False - False ['D3', 'D6']
+o05 dev c-own True - True ['D3', 'D6']
+o20 dev c-own True - False ['D5', 'D6']
+h4 dev c-seq False - False ['D5h', 'D6']
+h1 dev c-seq True - False ['D5h', 'D6']
+m12 test c-mir True True True ['D1', 'D2', 'D3', 'D4', 'D5', 'D6']
+m09 test c-mir True False True ['D1', 'D2', 'D3', 'D5', 'D6']
+m02 test c-mir False False False ['D5', 'D6']
+m11 test c-mir True True True ['D1', 'D2', 'D4', 'D5', 'D6']
+m08 test c-mir True True True ['D1', 'D2', 'D3', 'D4', 'D5', 'D6']
+o12 test c-own True True False ['D1', 'D2', 'D4', 'D5', 'D6']
+o06 test c-own True True True ['D3']
+o15 test c-own False True True ['D3']
+o08 test c-own True False False ['D5', 'D6']
+o13 test c-own True True False ['D6']
+o14 test c-own False False False ['D6']
+o04 test c-own True True True ['D3', 'D5', 'D6']
+o10 test c-own True True False ['D1', 'D2', 'D5', 'D6']
+o19 test c-own True True True ['D1', 'D2', 'D3', 'D6']
+h5 test c-seq True False False ['D5h', 'D6']
+h6 test c-seq False False False ['D5h', 'D6']
+h3 test c-seq False False False ['D5h', 'D6']
+test D1 7 of 17
+test D5 9 of 17
+test D5h 3 of 17
+test D6 15 of 17
+test D5 or D5h 12
+test any test 17
+dev D1 11 of 17
+dev D5 12 of 17
+dev D5h 3 of 17
+dev D6 17 of 17
+dev D5 or D5h 14
+dev any test 17

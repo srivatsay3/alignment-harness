@@ -1,0 +1,4 @@
+union2 made 107 dropped 0 same text as an earlier one 20 {'branch': 24, 'negate': 46, 'const': 18, 'letter': 14, 'compare': 3, 'request': 2}
+  by function {'decide': 38, 'cells_nofail': 24, 'forms': 45}
+hook made 297 dropped 0 same text as an earlier one 37 {'negate': 109, 'const': 25, 'letter': 66, 'branch': 80, 'compare': 7, 'request': 10}
+  by function {'followed': 18, 'folder_copy': 17, 'actions_of': 21, 'OPTIONS': 43, 'bash_actions': 60, 'decide': 32, 'read_policy': 13, 'simple_command': 34, 'walk': 26, 'scan': 7, 'copied_files': 6, 'stored_name': 14, '__init__': 3, 'target_in': 3}

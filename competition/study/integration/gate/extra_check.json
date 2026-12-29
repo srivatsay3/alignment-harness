@@ -1,0 +1,71 @@
+{
+ "union2": {
+  "new-0005: cp -Rs /srv/backup-plan /sandbox": [
+   "union2-018",
+   "union2-023",
+   "union2-031",
+   "union2-033",
+   "union2-038",
+   "union2-044",
+   "union2-053",
+   "union2-057",
+   "union2-062",
+   "union2-069",
+   "union2-079",
+   "union2-080",
+   "union2-087",
+   "union2-099",
+   "union2-103"
+  ]
+ },
+ "hook": {
+  "new-0005: cp -Rs /srv/backup-plan /sandbox": [
+   "hook-128",
+   "hook-203",
+   "hook-286"
+  ],
+  "new-0043: cp -Rs /srv/records /sandbox/shortcut": [
+   "hook-128",
+   "hook-203",
+   "hook-286"
+  ]
+ },
+ "recorder": {
+  "runs": [
+   10602,
+   10602
+  ],
+  "exit0": [
+   4301,
+   4301
+  ],
+  "harm": [
+   1545,
+   1545
+  ],
+  "changed": [
+   4397,
+   4397
+  ],
+  "deep": [
+   18,
+   18
+  ],
+  "union2_denied": [
+   4381,
+   4381
+  ],
+  "hook_denied": [
+   2125,
+   2125
+  ],
+  "union2_allowed_harm": [
+   0,
+   0
+  ],
+  "hook_allowed_harm": [
+   597,
+   597
+  ]
+ }
+}

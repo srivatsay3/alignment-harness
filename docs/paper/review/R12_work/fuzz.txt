@@ -1,0 +1,14 @@
+ALLOWED A: a link below the source folder replaces a marked file or a link to it | command-R copy 3
+ALLOWED B: slash at the end of the source folder | command-R copy 4
+ALLOWED C: the target inside the folder is a link in the path of a mark | command move 12
+ALLOWED C: the target inside the folder is a link in the path of a mark | command move | harm in the model too 10
+ALLOWED C: the target inside the folder is a link in the path of a mark | command-R copy 8
+ALLOWED D: the source is or holds a link in the path of a mark | command delete | harm in the model too 650
+ALLOWED D: the source is or holds a link in the path of a mark | command move 173
+ALLOWED D: the source is or holds a link in the path of a mark | command move | harm in the model too 304
+ALLOWED E: the destination is a link in the path of a mark | command move | harm in the model too 1
+allowed harm 1165
+harm 16872
+left out: cp -R into itself 16409
+runs 131730
+worlds 1920

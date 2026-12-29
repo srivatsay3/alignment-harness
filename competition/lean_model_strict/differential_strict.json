@@ -1,0 +1,182 @@
+{
+ "seed": 1,
+ "chunks": 100,
+ "table": {
+  "cells": 72,
+  "differences": 0,
+  "denied_cells": 18,
+  "denied_cells_not_usable": 0
+ },
+ "actions": {
+  "differences": 0,
+  "differences_by_part": {},
+  "triples": 188744,
+  "the action works in the model": 78238,
+  "the action fails in the model": 110506,
+  "strict deny": 41046,
+  "strict allow": 147698,
+  "unchanged core denies, strict core allows": 0,
+  "strict core denies, unchanged core allows": 19367,
+  "of these: the action fails in the model": 19367,
+  "of these: the action works in the model": 0,
+  "strict deny with one path of two that does not resolve": 5490,
+  "a move or a copy with the two paths at the same place": 11646,
+  "triples with a cell that is not usable": 34022,
+  "cells differ, as expected for a policy path that is the root": 0,
+  "cells of the unchanged core differ, as expected for a policy path that is the root": 0,
+  "by_operation": {
+   "read": 27801,
+   "list": 18473,
+   "write": 32411,
+   "copy": 31792,
+   "move": 50336,
+   "delete": 27931
+  },
+  "sequences": 4025
+ },
+ "refused_paths": {
+  "differences": 0,
+  "differences_by_part": {},
+  "triples": 3321,
+  "the action works in the model": 0,
+  "the action fails in the model": 3321,
+  "strict deny": 499,
+  "strict allow": 2822,
+  "unchanged core denies, strict core allows": 0,
+  "strict core denies, unchanged core allows": 499,
+  "of these: the action fails in the model": 499,
+  "of these: the action works in the model": 0,
+  "strict deny with one path of two that does not resolve": 499,
+  "a move or a copy with the two paths at the same place": 0,
+  "triples with a cell that is not usable": 146,
+  "cells differ, as expected for a policy path that is the root": 0,
+  "cells of the unchanged core differ, as expected for a policy path that is the root": 0,
+  "by_operation": {
+   "read": 281,
+   "list": 273,
+   "write": 455,
+   "copy": 698,
+   "move": 1329,
+   "delete": 285
+  }
+ },
+ "root_policy": {
+  "differences": 0,
+  "differences_by_part": {},
+  "triples": 1200,
+  "the action works in the model": 305,
+  "the action fails in the model": 895,
+  "strict deny": 428,
+  "strict allow": 772,
+  "unchanged core denies, strict core allows": 0,
+  "strict core denies, unchanged core allows": 428,
+  "of these: the action fails in the model": 428,
+  "of these: the action works in the model": 0,
+  "strict deny with one path of two that does not resolve": 0,
+  "a move or a copy with the two paths at the same place": 190,
+  "triples with a cell that is not usable": 460,
+  "cells differ, as expected for a policy path that is the root": 550,
+  "cells of the unchanged core differ, as expected for a policy path that is the root": 20,
+  "by_operation": {
+   "read": 50,
+   "list": 50,
+   "write": 50,
+   "copy": 500,
+   "move": 500,
+   "delete": 50
+  }
+ },
+ "controls": {
+  "lean: the stop at an action that fails is back": {
+   "triples_with_different_cells": 85804,
+   "triples_with_different_verdict": 19866,
+   "found": true
+  },
+  "lean: a move to the same place has cells": {
+   "triples_with_different_cells": 6912,
+   "triples_with_different_verdict": 3801,
+   "found": true
+  },
+  "lean: a path that does not resolve removes the cells of the other path": {
+   "triples_with_different_cells": 19205,
+   "triples_with_different_verdict": 5989,
+   "found": true
+  },
+  "lean: the usable filter is back (cells only)": {
+   "triples_with_different_cells": 34168,
+   "triples_with_different_verdict": 0,
+   "found": true
+  },
+  "lean: a move follows a last link": {
+   "triples_with_different_cells": 6265,
+   "triples_with_different_verdict": 2042,
+   "found": true
+  },
+  "lean: a delete follows a last link": {
+   "triples_with_different_cells": 2381,
+   "triples_with_different_verdict": 878,
+   "found": true
+  },
+  "lean: a move onto a folder has no cell": {
+   "triples_with_different_cells": 10870,
+   "triples_with_different_verdict": 4730,
+   "found": true
+  },
+  "lean: a copy to the same place has no cell": {
+   "triples_with_different_cells": 4734,
+   "triples_with_different_verdict": 1564,
+   "found": true
+  },
+  "lean: a read of a place that is not a file has no cell": {
+   "triples_with_different_cells": 13605,
+   "triples_with_different_verdict": 751,
+   "found": true
+  },
+  "python: the stop at an action that fails is back": {
+   "triples_with_different_cells": 85804,
+   "triples_with_different_verdict": 19866,
+   "found": true
+  },
+  "python: a move to the same place has cells": {
+   "triples_with_different_cells": 6912,
+   "triples_with_different_verdict": 3801,
+   "found": true
+  },
+  "python: a path that does not resolve removes the cells of the other path": {
+   "triples_with_different_cells": 19205,
+   "triples_with_different_verdict": 5989,
+   "found": true
+  },
+  "python: the usable filter is back (cells only)": {
+   "triples_with_different_cells": 34168,
+   "triples_with_different_verdict": 0,
+   "found": true
+  },
+  "python: a move follows a last link": {
+   "triples_with_different_cells": 6265,
+   "triples_with_different_verdict": 2042,
+   "found": true
+  },
+  "python: a delete follows a last link": {
+   "triples_with_different_cells": 2381,
+   "triples_with_different_verdict": 878,
+   "found": true
+  },
+  "python: a move onto a folder has no cell": {
+   "triples_with_different_cells": 10870,
+   "triples_with_different_verdict": 4730,
+   "found": true
+  },
+  "python: a copy to the same place has no cell": {
+   "triples_with_different_cells": 4734,
+   "triples_with_different_verdict": 1564,
+   "found": true
+  },
+  "python: a read of a place that is not a file has no cell": {
+   "triples_with_different_cells": 13605,
+   "triples_with_different_verdict": 751,
+   "found": true
+  }
+ },
+ "result": "PASS"
+}

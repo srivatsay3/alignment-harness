@@ -1,0 +1,56 @@
+{
+ "counters_compared": 41755,
+ "counters_that_differ": 10,
+ "differences": {
+  "small-024.json": {
+   "small worlds|B|cp|RL|/.|/ : trial_fault": [
+    1,
+    0
+   ]
+  },
+  "small-025.json": {
+   "small worlds|B|cp|RL|/.|/. : timeout": [
+    1,
+    0
+   ]
+  },
+  "small-035.json": {
+   "small worlds|B|cp|RL|/.|- : naive_denied": [
+    1,
+    0
+   ],
+   "small worlds|B|cp|RL|/.|- : naive_fault": [
+    1,
+    0
+   ]
+  },
+  "small-036.json": {
+   "small worlds|A|rm|RP|| : naive_denied": [
+    1,
+    0
+   ],
+   "small worlds|A|rm|RP|| : naive_denied_ok": [
+    1,
+    0
+   ],
+   "small worlds|A|rm|RP|| : naive_fault": [
+    1,
+    0
+   ],
+   "small worlds|A|rm|RP|| : trial_denied": [
+    1,
+    0
+   ],
+   "small worlds|A|rm|RP|| : trial_denied_ok": [
+    1,
+    0
+   ],
+   "small worlds|A|rm|RP|| : trial_fault": [
+    1,
+    0
+   ]
+  }
+ },
+ "worlds": 8,
+ "worlds_that_differ": 4
+}

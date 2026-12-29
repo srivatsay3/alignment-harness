@@ -1,0 +1,24 @@
+{
+ "difference_examples": [],
+ "differences": 0,
+ "kinds": {
+  "bend": 6688
+ },
+ "ops": {
+  "delete": 925,
+  "move": 699,
+  "write": 5064
+ },
+ "process": {
+  "allow": 6363,
+  "deny": 325
+ },
+ "python": {
+  "allow": 6363,
+  "deny": 325
+ },
+ "requests": 6688,
+ "seconds": 20.8,
+ "skipped": [],
+ "worlds": 12
+}

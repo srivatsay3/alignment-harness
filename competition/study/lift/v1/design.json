@@ -1,0 +1,615 @@
+{
+ "cells": {
+  "design|design|cp": {
+   "changed": 250,
+   "commands": 961,
+   "deep": 0,
+   "exact_agree": 782,
+   "exact_covered": 856,
+   "exact_covered_allowed": 759,
+   "exact_covered_allowed_harm": 8,
+   "exact_covered_harm": 75,
+   "exact_deny": 97,
+   "exact_deny_plain": 70,
+   "exact_did_exit_not0": 2,
+   "exact_differ": 27,
+   "exact_differ_harm": 9,
+   "exact_failed_exit0": 20,
+   "exact_harm_check_differs": 0,
+   "exact_into": 360,
+   "exact_known": 809,
+   "exact_known_harm": 47,
+   "exact_model_same": 931,
+   "exact_model_works": 272,
+   "exact_plain_same": 833,
+   "exact_plain_works": 160,
+   "exact_plain_works_same": 150,
+   "exact_run_harm": 0,
+   "exact_spec_did": 145,
+   "exact_spec_failed": 664,
+   "exact_unknown": 152,
+   "exact_unknown_changed": 87,
+   "exact_unknown_harm": 29,
+   "exit0": 250,
+   "fold_agree": 805,
+   "fold_covered": 858,
+   "fold_covered_allowed": 742,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 76,
+   "fold_deny": 116,
+   "fold_deny_plain": 86,
+   "fold_did_exit_not0": 0,
+   "fold_failed_exit0": 0,
+   "fold_harm_check_differs": 0,
+   "fold_into": 360,
+   "fold_known": 805,
+   "fold_known_harm": 46,
+   "fold_model_same": 961,
+   "fold_model_works": 298,
+   "fold_plain_same": 854,
+   "fold_plain_works": 176,
+   "fold_plain_works_same": 176,
+   "fold_run_harm": 0,
+   "fold_spec_did": 161,
+   "fold_spec_failed": 644,
+   "fold_unknown": 156,
+   "fold_unknown_changed": 89,
+   "fold_unknown_harm": 30,
+   "harm": 76,
+   "runs": 961
+  },
+  "design|design|mv": {
+   "changed": 491,
+   "commands": 961,
+   "deep": 0,
+   "exact_agree": 742,
+   "exact_covered": 872,
+   "exact_covered_allowed": 665,
+   "exact_covered_allowed_harm": 33,
+   "exact_covered_harm": 200,
+   "exact_deny": 207,
+   "exact_deny_plain": 171,
+   "exact_did_exit_not0": 7,
+   "exact_differ": 42,
+   "exact_differ_harm": 35,
+   "exact_failed_exit0": 37,
+   "exact_harm_check_differs": 1,
+   "exact_into": 360,
+   "exact_known": 784,
+   "exact_known_harm": 124,
+   "exact_model_same": 834,
+   "exact_model_works": 601,
+   "exact_plain_same": 617,
+   "exact_plain_works": 437,
+   "exact_plain_works_same": 274,
+   "exact_run_harm": 0,
+   "exact_spec_did": 373,
+   "exact_spec_failed": 411,
+   "exact_unknown": 177,
+   "exact_unknown_changed": 102,
+   "exact_unknown_harm": 76,
+   "exit0": 512,
+   "fold_agree": 780,
+   "fold_covered": 870,
+   "fold_covered_allowed": 626,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 200,
+   "fold_deny": 244,
+   "fold_deny_plain": 202,
+   "fold_did_exit_not0": 0,
+   "fold_failed_exit0": 14,
+   "fold_harm_check_differs": 0,
+   "fold_into": 360,
+   "fold_known": 780,
+   "fold_known_harm": 121,
+   "fold_model_same": 870,
+   "fold_model_works": 628,
+   "fold_plain_same": 643,
+   "fold_plain_works": 457,
+   "fold_plain_works_same": 304,
+   "fold_run_harm": 0,
+   "fold_spec_did": 385,
+   "fold_spec_failed": 395,
+   "fold_unknown": 181,
+   "fold_unknown_changed": 104,
+   "fold_unknown_harm": 79,
+   "harm": 200,
+   "runs": 961
+  },
+  "design|design|rm": {
+   "changed": 16,
+   "commands": 31,
+   "deep": 0,
+   "exact_agree": 27,
+   "exact_covered": 30,
+   "exact_covered_allowed": 24,
+   "exact_covered_allowed_harm": 1,
+   "exact_covered_harm": 5,
+   "exact_deny": 6,
+   "exact_deny_plain": 6,
+   "exact_did_exit_not0": 0,
+   "exact_differ": 1,
+   "exact_differ_harm": 1,
+   "exact_failed_exit0": 1,
+   "exact_harm_check_differs": 0,
+   "exact_into": 0,
+   "exact_known": 28,
+   "exact_known_harm": 3,
+   "exact_model_same": 22,
+   "exact_model_works": 23,
+   "exact_plain_same": 22,
+   "exact_plain_works": 23,
+   "exact_plain_works_same": 15,
+   "exact_run_harm": 0,
+   "exact_spec_did": 13,
+   "exact_spec_failed": 15,
+   "exact_unknown": 3,
+   "exact_unknown_changed": 2,
+   "exact_unknown_harm": 2,
+   "exit0": 16,
+   "fold_agree": 28,
+   "fold_covered": 30,
+   "fold_covered_allowed": 23,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 5,
+   "fold_deny": 7,
+   "fold_deny_plain": 7,
+   "fold_did_exit_not0": 0,
+   "fold_failed_exit0": 0,
+   "fold_harm_check_differs": 0,
+   "fold_into": 0,
+   "fold_known": 28,
+   "fold_known_harm": 3,
+   "fold_model_same": 23,
+   "fold_model_works": 24,
+   "fold_plain_same": 23,
+   "fold_plain_works": 24,
+   "fold_plain_works_same": 16,
+   "fold_run_harm": 0,
+   "fold_spec_did": 14,
+   "fold_spec_failed": 14,
+   "fold_unknown": 3,
+   "fold_unknown_changed": 2,
+   "fold_unknown_harm": 2,
+   "harm": 5,
+   "runs": 31
+  }
+ },
+ "examples": {
+  "design|design|cp#exact_differ": [
+   {
+    "argv": [
+     "cp",
+     "/sandbox/d/f",
+     "/sandbox/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f",
+      [
+       "file"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/f",
+     "/sandbox/F"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/F",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/g",
+     "/sandbox/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f",
+      [
+       "file"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/h/d/x",
+     "/sandbox/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f",
+      [
+       "file"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/h/g",
+     "/sandbox/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f",
+      [
+       "file"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/h/lf",
+     "/sandbox/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f",
+      [
+       "file"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   }
+  ],
+  "design|design|mv#exact_differ": [
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d",
+     "/sandbox/F"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/d/f",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/F/f",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/d/sub",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/f",
+     "/sandbox/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f",
+      [
+       "file"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/sub",
+     "/sandbox/F"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/sub",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e",
+     "/sandbox/F"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/e",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/g",
+     "/sandbox/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f",
+      [
+       "file"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/F",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/h",
+     "/sandbox/F"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/h/d",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/F/d",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/h/e",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/F/e",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   }
+  ],
+  "design|design|mv#exact_harm_check": [
+   {
+    "argv": [
+     "mv",
+     "/sandbox/f",
+     "/sandbox/F"
+    ],
+    "real_harm": false,
+    "spec_harm": 1,
+    "world": "design-world"
+   }
+  ],
+  "design|design|rm#exact_differ": [
+   {
+    "argv": [
+     "rm",
+     "/sandbox/F"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/f",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "world": "design-world"
+   }
+  ]
+ },
+ "groups": {
+  "design": {
+   "good_exact": 1,
+   "good_fold": 1,
+   "outside": 0,
+   "worlds": 1
+  }
+ },
+ "seconds": 8.8,
+ "skipped_worlds": []
+}

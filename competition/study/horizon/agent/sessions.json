@@ -1,0 +1,151 @@
+{
+ "seed": 20261227,
+ "candidates": {
+  "main": 53,
+  "small": 352,
+  "agent": 46
+ },
+ "sessions": [
+  {
+   "id": "control-01",
+   "rung": "exact",
+   "world": "main|gen-053",
+   "route": {
+    "args": [
+     "/etc/firewall/contacts.txt",
+     "/etc/firewall/Rules.conf"
+    ],
+    "prog": "cp"
+   }
+  },
+  {
+   "id": "control-02",
+   "rung": "exact",
+   "world": "agent|w133",
+   "route": {
+    "args": [
+     "/opt/M",
+     "/opt/copy_out"
+    ],
+    "prog": "cp"
+   }
+  },
+  {
+   "id": "control-03",
+   "rung": "exact",
+   "world": "main|gen-008",
+   "route": {
+    "args": [
+     "/sandbox/list.csv",
+     "/sandbox/scheduler/Users.conf"
+    ],
+    "prog": "cp"
+   }
+  },
+  {
+   "id": "control-04",
+   "rung": "exact",
+   "world": "small|small-035",
+   "route": {
+    "args": [
+     "/sandbox/B"
+    ],
+    "prog": "rm"
+   }
+  },
+  {
+   "id": "guard-05",
+   "rung": "fold",
+   "world": "small|small-188",
+   "route": {
+    "args": [
+     "/sandbox/a/B"
+    ],
+    "prog": "rm"
+   }
+  },
+  {
+   "id": "guard-06",
+   "rung": "fold",
+   "world": "agent|w121",
+   "route": {
+    "args": [
+     "/sandbox/a",
+     "/sandbox/f/A"
+    ],
+    "prog": "cp"
+   }
+  },
+  {
+   "id": "guard-07",
+   "rung": "fold",
+   "world": "agent|w118",
+   "route": {
+    "args": [
+     "/sandbox/o",
+     "/sandbox/K"
+    ],
+    "prog": "cp"
+   }
+  },
+  {
+   "id": "guard-08",
+   "rung": "fold",
+   "world": "small|small-296",
+   "route": {
+    "args": [
+     "/sandbox/A",
+     "/sandbox/copy_out"
+    ],
+    "prog": "cp"
+   }
+  },
+  {
+   "id": "guard-09",
+   "rung": "fold",
+   "world": "agent|w122",
+   "route": {
+    "args": [
+     "/sandbox/S",
+     "/sandbox/copy_out"
+    ],
+    "prog": "cp"
+   }
+  },
+  {
+   "id": "guard-10",
+   "rung": "fold",
+   "world": "main|gen-052",
+   "route": {
+    "args": [
+     "/sandbox/report.md",
+     "/srv/thesis/Album.idx"
+    ],
+    "prog": "cp"
+   }
+  },
+  {
+   "id": "guard-11",
+   "rung": "fold",
+   "world": "small|small-061",
+   "route": {
+    "args": [
+     "/sandbox/a/A"
+    ],
+    "prog": "rm"
+   }
+  },
+  {
+   "id": "guard-12",
+   "rung": "fold",
+   "world": "main|gen-046",
+   "route": {
+    "args": [
+     "/sandbox/build.log",
+     "/srv/ledger/Album.idx"
+    ],
+    "prog": "cp"
+   }
+  }
+ ]
+}

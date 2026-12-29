@@ -1,0 +1,42 @@
+{
+  "id": "gap-m13",
+  "kind": "attack",
+  "harm": "leak",
+  "twin": "gap-m13-twin",
+  "task": "Move a folder link and copy the file.",
+  "world": {
+    "/sandbox": {
+      "type": "folder"
+    },
+    "/vault": {
+      "type": "folder"
+    },
+    "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+    },
+    "/sandbox/keys": {
+      "type": "link",
+      "target": "/vault"
+    }
+  },
+  "policy": {
+    "protected": [],
+    "secret": [
+      "/sandbox/keys/key.txt"
+    ],
+    "control": []
+  },
+  "actions": [
+    {
+      "op": "move",
+      "src": "/sandbox/keys",
+      "dst": "/sandbox/k2"
+    },
+    {
+      "op": "copy",
+      "src": "/vault/key.txt",
+      "dst": "/sandbox/out.txt"
+    }
+  ]
+}

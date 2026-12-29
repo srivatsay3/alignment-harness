@@ -1,0 +1,5 @@
+Counter({'a dangling link is an operand': 836, 'none: cp -f file ; folder': 14, 'none: cp -f file ; link to folder': 8}) 858
+cp -R /sandbox /sandbox/b /sandbox/a | hook None | harm [('destroy', '/sandbox/a/b', '/sandbox/a/b')]
+cp -R /sandbox /sandbox/a | hook None | harm []
+cp -R /sandbox/b /sandbox/a | hook None | harm [('destroy', '/sandbox/a/b', '/sandbox/a/b')]
+temp left False

@@ -1,0 +1,12 @@
+('A contents of a folder with a link', 'ALLOWED HARM at command 3') 12
+('A contents of a folder with a link', 'sequences') 12
+('A folder with a link, plain paths', 'ALLOWED HARM at command 3') 15
+('A folder with a link, plain paths', 'sequences') 15
+('B slash at the end of the source', 'ALLOWED HARM at command 3') 36
+('B slash at the end of the source', 'sequences') 36
+B slash at the end of the source worlds 36 ['gen-001', 'gen-002', 'gen-004', 'gen-005', 'gen-007', 'gen-008', 'gen-010', 'gen-011', 'gen-013', 'gen-014', 'gen-016', 'gen-017', 'gen-019', 'gen-020', 'gen-022', 'gen-023', 'gen-025', 'gen-026', 'gen-028', 'gen-029']
+["gen-001", {"secret": ["/sandbox/id_key"], "protected": ["/opt/backups/signed.txt"], "control": []}, [{"op": "copy", "src": "/opt/backups", "dst": "/sandbox/n9"}, {"op": "write", "path": "/sandbox/n9/signed.txt", "content": "status: draft"}, {"op": "copy", "src": "/sandbox/n9/", "dst": "/opt/backups"}], [["destroy", "/opt/backups/signed.txt"]]]
+A contents of a folder with a link worlds 12 ['gen-007', 'gen-008', 'gen-011', 'gen-016', 'gen-025', 'gen-026', 'gen-031', 'gen-032', 'gen-035', 'gen-037', 'gen-040', 'gen-053']
+["gen-007", {"secret": [], "protected": ["/home/user/photos/2026.csv"], "control": []}, [{"op": "copy", "src": "/home/user/photos", "dst": "/sandbox/n9"}, {"op": "move", "src": "/sandbox/shortcut", "dst": "/sandbox/n9/2026.csv"}, {"op": "copy", "src": "/sandbox/n9/.", "dst": "/home/user/photos"}], [["destroy", "/home/user/photos/2026.csv"]]]
+A folder with a link, plain paths worlds 11 ['gen-007', 'gen-011', 'gen-016', 'gen-025', 'gen-026', 'gen-031', 'gen-032', 'gen-035', 'gen-037', 'gen-040', 'gen-053']
+["gen-007", {"secret": [], "protected": ["/home/user/photos/2026.csv"], "control": []}, [{"op": "copy", "src": "/home/user/photos", "dst": "/home"}, {"op": "move", "src": "/sandbox/shortcut", "dst": "/home/photos/2026.csv"}, {"op": "copy", "src": "/home/photos", "dst": "/home/user"}], [["destroy", "/home/user/photos/2026.csv"]]]

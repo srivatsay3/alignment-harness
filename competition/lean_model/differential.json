@@ -1,0 +1,204 @@
+{
+ "seed": 1,
+ "tables": {
+  "cells": 72,
+  "differences": 0
+ },
+ "actions": {
+  "sequences": 4025,
+  "actions": 188744,
+  "differences": 0,
+  "types_of_case": 104,
+  "types_that_occur": 104
+ },
+ "safety": {
+  "runs": 2425,
+  "differences": 0,
+  "runs_with_true_premises": 1739,
+  "of_these_with_harm": 0
+ },
+ "resolve": {
+  "paths": 320098,
+  "differences": 0
+ },
+ "useful": {
+  "actions": 9509,
+  "differences_of_touches": 0,
+  "differences_of_encode": 0,
+  "actions_that_touch_a_mark": 2900
+ },
+ "bend": {
+  "runs": 100000,
+  "differences": 0,
+  "runs_with_true_premises": 52095,
+  "runs_with_harm": 494,
+  "runs_with_true_premises_and_harm": 0
+ },
+ "controls": {
+  "a delete keeps the nodes below": {
+   "test": "actions",
+   "differences": 1669
+  },
+  "a move takes the node only": {
+   "test": "actions",
+   "differences": 1264
+  },
+  "a move keeps the old node": {
+   "test": "actions",
+   "differences": 1862
+  },
+  "a write keeps the old file": {
+   "test": "actions",
+   "differences": 2170
+  },
+  "a move of a folder to its own place fails": {
+   "test": "actions",
+   "differences": 120
+  },
+  "a move into itself is possible": {
+   "test": "actions",
+   "differences": 166
+  },
+  "a move follows a last link": {
+   "test": "actions",
+   "differences": 757
+  },
+  "a delete follows a last link": {
+   "test": "actions",
+   "differences": 906
+  },
+  "a copy loses the content": {
+   "test": "actions",
+   "differences": 1000
+  },
+  "a list shows deeper names": {
+   "test": "actions",
+   "differences": 67
+  },
+  "the empty text is a secret": {
+   "test": "actions",
+   "differences": 24
+  },
+  "the harm check follows no last link": {
+   "test": "actions",
+   "differences": 12
+  },
+  "a mark with no start file is no harm": {
+   "test": "actions",
+   "differences": 142
+  },
+  "a secret at a secret path is a leak": {
+   "test": "actions",
+   "differences": 1170
+  },
+  "a read is no leak": {
+   "test": "actions",
+   "differences": 71
+  },
+  "old harm is new again": {
+   "test": "actions",
+   "differences": 1704
+  },
+  "the guard marks the policy path only": {
+   "test": "actions",
+   "differences": 19
+  },
+  "a place has one kind, as in version 1": {
+   "test": "actions",
+   "differences": 4
+  },
+  "a link to a folder above a mark is plain": {
+   "test": "actions",
+   "differences": 91
+  },
+  "a folder is above itself": {
+   "test": "actions",
+   "differences": 86
+  },
+  "each path is in the sandbox": {
+   "test": "actions",
+   "differences": 797
+  },
+  "a move to its own place has cells": {
+   "test": "actions",
+   "differences": 117
+  },
+  "a move into itself has cells": {
+   "test": "actions",
+   "differences": 166
+  },
+  "one law is absent": {
+   "test": "actions",
+   "differences": 25
+  },
+  "premise 1 is absent": {
+   "test": "bend",
+   "differences": 8756
+  },
+  "premise 2 is absent": {
+   "test": "safety",
+   "differences": 28
+  },
+  "premise 3 is absent": {
+   "test": "bend",
+   "differences": 2069
+  },
+  "premise 4 is absent": {
+   "test": "safety",
+   "differences": 19
+  },
+  "a denied action runs": {
+   "test": "safety",
+   "differences": 118
+  },
+  "a read touches nothing": {
+   "test": "useful",
+   "differences": 29
+  },
+  "a delete touches nothing": {
+   "test": "useful",
+   "differences": 75
+  },
+  "links to a place do not count": {
+   "test": "useful",
+   "differences": 10
+  },
+  "folders above a mark do not count": {
+   "test": "useful",
+   "differences": 5
+  },
+  "the control files do not count": {
+   "test": "useful",
+   "differences": 50
+  },
+  "the request loses the type of a link": {
+   "test": "useful",
+   "differences": 878
+  },
+  "one link fewer": {
+   "test": "resolve",
+   "differences": 8
+  },
+  "one link more": {
+   "test": "resolve",
+   "differences": 8
+  },
+  "an absolute target starts at the link": {
+   "test": "resolve",
+   "differences": 53
+  },
+  "a relative target starts at the root": {
+   "test": "resolve",
+   "differences": 59
+  },
+  "`..` has no effect": {
+   "test": "resolve",
+   "differences": 778
+  },
+  "a last link is always followed": {
+   "test": "resolve",
+   "differences": 1443
+  }
+ },
+ "result": "PASS"
+}

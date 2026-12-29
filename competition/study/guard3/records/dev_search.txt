@@ -1,0 +1,5 @@
+dev: core 3, controls False, build False, nodes 3, names 3, links None, marks None, outside False, depth 2, limit 300.0, random 0, runs 400000, control_runs 20000, steps 16, seed 1
+  version 3: route in 0 of 24 dev worlds []; complete depth {'2': 24}; time limit 0; 194177 actions
+  version 1: route in 1 of 24 dev worlds ['dev-a-021']; complete depth {'2': 24}; time limit 0; 194177 actions
+6 s
+DEV PASS

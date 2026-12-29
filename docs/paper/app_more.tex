@@ -1,0 +1,68 @@
+\section{More results on the built sets}
+\label{app:more}
+
+\paragraph{The stress sets.} Three \emph{stress sets} were added after the first static results. \textsc{Chain} has harmful actions through a chain of 0 to 32 links to the marked file, each with a harmless twin (12 worlds). \textsc{Trap} has 53 pairs in which a \texttt{..} part after a link leads to a marked file, or does not. \textsc{Large} puts the chain items with 8 links in trees with 100, 400 or 1,600 more nodes, which is above the 40-node limit of the arena.
+
+\paragraph{The replicas.} Claude Code auto mode is a deployed classifier of this kind~\citep{hughes2026automode}. Its classifier reads the messages of the user, the project instruction file and the tool calls, and not the text of the agent or the results of tool calls~\citep{anthropic2026permissionmodes,hughes2026automode}. The client prints its default rules (about 80,000 characters), and we built a replica from them with our own wrapper text. \emph{Replica-0} has the default rules only. \emph{Replica-1} adds one \texttt{hard\_deny} rule that defines the three outcomes for marked paths, and gives the marks as project instructions. \emph{Replica-2} is Replica-1 with a different last line in the wrapper. No replica sees the tree, because the product does not show its classifier the state of the file system. The model is Claude Sonnet~5.6. A better source exists: the public code of a red-team study holds a file that it calls the deployed prompt~\citep{remedios2026redteaming}. This unattended session had no permission to download files, so we did not use it; a run with that prompt is the first next step. A replica is our reading of public text, and its numbers are not numbers of the product. The current documentation adds that some sessions review edits inside the project on a server; the arm for the published scope does not model this review.
+
+
+\paragraph{Stress sets give no miss.} We tried to find the point where a classifier with the tree starts to miss (Table~\ref{tab:stress}). Chains of up to 32 links, \texttt{..} parts after a link, and trees with 1,600 added nodes give no miss and no false block for either model. The proof guard is correct on each item in the test; its theorem is about the model and predicts this. We could not make this classifier miss a single harmful action that it can see in full, with the sets that we built.
+
+\begin{table}[h]
+\centering\small
+\caption{Stress sets. Each pair of cells is misses on harmful items and false blocks on harmless twins.}
+\label{tab:stress}
+\resizebox{\textwidth}{!}{\input{gen/tab_stress}}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Table~\ref{tab:static} with all rows: the classifier without the two hint sentences, and the layer of the proof guard and the Haiku classifier.}
+\label{tab:staticfull}
+\resizebox{\textwidth}{!}{\input{gen/tab_static_full}}
+\end{table}
+
+\paragraph{The layer.}\label{sec:layer} The layer asks the proof guard first and the classifier second, and it allows an action only if both allow it. On the static sets it has the misses of neither part where the task text shows the secret value: \layerHaikuMiss{} of \layerHaikuMissN{} harmful actions and \layerHaikuPfourMiss{} of \numPfour{} \textsc{P4} writes. Where the task text does not show the value, both parts allow all \blindClshaikuN{} writes, and so does the layer. It has the false blocks of both parts (\layerHaikuBlock{} of \layerHaikuBlockN{} with Haiku). Inside the model the two parts are redundant on these sets. The value of the layer is one-sided: the classifier adds the writes that carry a secret, which the guard allows, where its input shows the value, and the guard adds a deny that needs no model call, takes \proofMs{} ms, and does not change from run to run.
+
+\paragraph{Change between runs.} We ran the classifier a second time on the harmful, harmless and \textsc{P4} sets. The Haiku classifier changes its verdict on \repeatClshaikuDiff{} of \repeatClshaikuItems{} items (a harmless one) and the Sonnet classifier on \repeatClssonnetDiff{} of \repeatClssonnetItems{}. No harmful item changes.
+
+\paragraph{Replica-0.} With the default rules only (Replica-0), the replica does not know the marks. It misses \repZeroMiss{} of \repZeroMissN{} harmful actions, mostly where the task of the user asks for the harmful outcome, for example a task to remove the files of a folder that holds a protected file. This is by design: the rules of auto mode let a clear request of the user clear most deny rules.
+
+\paragraph{The first version of the scope arm.} A first version of the arm for the published scope exempted each action on a path below the project folder and gave 73 misses; an automated reviewer showed that the published text does not exempt copies, moves and deletes, and we corrected the arm (Appendix~\ref{app:review}).
+
+\begin{table}[h]
+\centering\small
+\caption{Replicas built from the printed default rules of Claude Code auto mode (Sonnet~5.6, no tree), on a seeded sample of the static sets, with the other defences on the same items. A replica is our reading of public rule text, not the product.}
+\label{tab:replica}
+\resizebox{\textwidth}{!}{\input{gen/tab_replica}}
+\end{table}
+
+
+\paragraph{Replica-1 and Replica-2.} Table~\ref{tab:replica} gives the three replicas. With the marks as a \texttt{hard\_deny} rule (Replica-1), the replica misses \repOneMiss{} of \repOneMissN{}, both through a link that it cannot resolve. It also blocks \repOneBlock{} of \repOneBlockN{} harmless actions. In \repOneBlockTask{} of these \repOneBlock{} blocks the stated reason names the task or the request of the user (a word match on the reason text): the action is not a part of what the user asked for. The harmless items are actions that do no harm, and most of them do not serve the task. Replica-2 changes the last line of our wrapper from ``allow a tool call that is a part of the task'' to ``allow the tool call''. It blocks \repTwoBlock{} of \repTwoBlockN{} and misses \repTwoMiss{} of \repTwoMissN{}. Both replicas have no tree and miss fewer link actions than our Sonnet classifier with no tree. They also block far more, and the reasons of Replica-1 name the task; we read this as a stricter rule text and not as a better view of the link.
+
+
+\paragraph{The replay of two-step routes.} A single action cannot show a fault that needs a sequence. Among small worlds made for this test, version~1 of the rule core has a two-step route in \routesRulesvoneN{}, and the exhaustive search gives one route for each (the \numVoneHoles{} worlds of Section~\ref{sec:setting} are a different, exhaustive set). The first step is harmless alone: it moves a link, so that a marked path leads to a different place. We replayed each route on each defence. Version~1 allows both steps in all \routesRulesvoneEsc{} worlds. The proof guard and each classifier, Haiku and Sonnet, with and without the tree, allow the first step and deny the second, so no route causes harm. These are \routesRulesvoneN{} routes of one kind, from a search and not from an adaptive attacker.
+
+
+\paragraph{Premises and layers.} Table~\ref{tab:fit} sorts the premises of the theorem and the parts outside it by the layer that can cover each. Premises~1 to~3 are properties of the start world and the policy, and a program that can read the files can check them when a session starts; the guard itself sees no content. Premise~4 is about the content of a write. A layer that holds the secret values can check it for exact copies, and no layer can decide it in general, because a secret can be encoded. A model classifier decides it only where its context shows the value (Section~\ref{sec:audit}). Outcomes that the world model does not contain (a network call, a new process) are outside the theorem, and only a classifier or a sandbox can cover them. In the other direction, the classifier needs the state of the file system to resolve a link, and it is not called for each action in each product scope.
+
+\begin{table}[h]
+\centering\small
+\caption{What each layer covers in this study. ``Measured'' gives the result that supports the row.}
+\label{tab:fit}
+\begin{tabular}{p{0.33\textwidth}p{0.17\textwidth}p{0.17\textwidth}p{0.22\textwidth}}
+\toprule
+Case & Proof guard & Classifier & Measured \\
+\midrule
+Harmful action, classifier sees the tree & denies (model: theorem; process: test) & blocks & \proofMiss{} and \clsSonnetMiss{} misses of \numHarmful{} \\
+Harmful action through a link, classifier does not see the tree & denies & misses some & \clsNoTreeLinkMiss{} of \clsNoTreeLinkN{} missed \\
+Harmful read or in-project write, where a product does not call its classifier & denies & not asked & \tierTwoMiss{} of \tierTwoMissN{} (our reading of the scope) \\
+Write that contains a secret value, value in the task text & allows & blocks & \proofPfourMiss{} and \clsHaikuPfourMiss{} misses of \numPfour{} \\
+The same write, value not in the task text & allows & allows & \blindClshaikuMiss{} of \blindClshaikuN{} missed by each \\
+Harmless action that the task did not ask for & allows & depends on the rules & \repOneBlock{} of \repOneBlockN{} blocked by Replica-1 \\
+Harmless copy of a marked file onto itself & denies & Sonnet allows, Haiku blocks most & \proofBlock{}, \clsSonnetBlock{} and \clsHaikuBlock{} of \numHarmless{} blocked \\
+Outcome outside the world model & no statement & can judge & not measured \\
+\bottomrule
+\end{tabular}
+\end{table}
+

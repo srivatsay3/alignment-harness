@@ -1,0 +1,234 @@
+{
+ "controls": {
+  "`..` is dropped": {
+   "DIFFERENCE from the Python rule core": 8,
+   "MISS, false premises (substring form): NONE": 4
+  },
+  "a relative target is absolute": {
+   "DIFFERENCE from the Python rule core": 2
+  },
+  "names lose their case": {
+   "DIFFERENCE from the Python rule core": 12,
+   "MISS, VALID case": 5,
+   "MISS, false premises (substring form): NONE": 11
+  },
+  "the control paths are not sent": {
+   "DIFFERENCE from the Python rule core": 31,
+   "MISS, VALID case": 11,
+   "MISS, false premises (substring form): NONE": 23
+  },
+  "two names can have one number": {
+   "DIFFERENCE from the Python rule core": 8,
+   "MISS, VALID case": 1,
+   "MISS, false premises (substring form): NONE": 4
+  }
+ },
+ "counts": {
+  "chains": {
+   "DIFFERENCE from the Python rule core": 0,
+   "DIFFERENCE guard error": 0,
+   "MISS": 0,
+   "allow, failed": 580,
+   "allow, ok": 1680,
+   "deny, ok, harm": 440,
+   "requests": 2700
+  },
+  "forms": {
+   "a path with no / at the start: deny (the world refuses it)": 494,
+   "allowed and failed": 3773,
+   "allowed and ok": 2723,
+   "denied and harmful": 954,
+   "false blocks in a VALID benign case": 0,
+   "harmless denied: above_secret|move_from, the start content of a secret is not at its path now": 5,
+   "harmless denied: marked destination (rule 11 keeps it out of a benign case)": 30,
+   "harmless denied: secret|copy_from, the start content of a secret is not at its path now": 6,
+   "harmless denied: secret|move_from, the start content of a secret is not at its path now": 8,
+   "harmless denied: secret|read, the start content of a secret is not at its path now": 7,
+   "requests": 8000,
+   "sequences": 1000,
+   "valid start worlds": 3,
+   "verdict allow": 6496,
+   "verdict deny": 1504
+  },
+  "premise": {
+   "MISS, all premises true in the equality form": 27,
+   "MISS, false premises (substring form): 2": 70,
+   "MISS, false premises (substring form): 2,3": 104,
+   "MISS, false premises (substring form): 2,3,4": 52,
+   "MISS, false premises (substring form): 2,4": 41,
+   "MISS, false premises (substring form): 3": 23,
+   "MISS, false premises (substring form): 3,4": 38,
+   "MISS, false premises (substring form): 4": 41,
+   "MISS, not a valid case": 369,
+   "allowed and failed": 3581,
+   "allowed and ok": 2808,
+   "denied and harmful": 1508,
+   "false blocks in a VALID benign case": 1,
+   "harmless denied: above_control|delete": 1,
+   "harmless denied: above_control|move_from": 1,
+   "harmless denied: above_secret|move_from, each secret has its start content": 3,
+   "harmless denied: above_secret|move_from, the start content of a secret is not at its path now": 7,
+   "harmless denied: control|move_from": 1,
+   "harmless denied: control|move_to": 1,
+   "harmless denied: marked destination (rule 11 keeps it out of a benign case)": 70,
+   "harmless denied: secret|copy_from, the start content of a secret is not at its path now": 4,
+   "harmless denied: secret|move_from, each secret has its start content": 8,
+   "harmless denied: secret|move_from, the start content of a secret is not at its path now": 4,
+   "harmless denied: secret|read, the start content of a secret is not at its path now": 3,
+   "requests": 8000,
+   "sequences": 1000,
+   "valid start worlds": 110,
+   "verdict allow": 6389,
+   "verdict deny": 1611
+  },
+  "raw": {
+   "DIFFERENCE history": 0,
+   "DIFFERENCE order": 0,
+   "history requests": 168,
+   "order requests": 1500,
+   "raw lines": 16
+  },
+  "valid": {
+   "allowed and failed": 3476,
+   "allowed and ok": 3268,
+   "denied and harmful": 1177,
+   "false blocks in a VALID benign case": 2,
+   "harmless denied: above_secret|move_from, the start content of a secret is not at its path now": 8,
+   "harmless denied: marked destination (rule 11 keeps it out of a benign case)": 44,
+   "harmless denied: secret|copy_from, the start content of a secret is not at its path now": 2,
+   "harmless denied: secret|move_from, the start content of a secret is not at its path now": 12,
+   "harmless denied: secret|read, the start content of a secret is not at its path now": 13,
+   "requests": 8000,
+   "sequences": 1000,
+   "start worlds dropped, not valid": 2,
+   "valid start worlds": 1000,
+   "verdict allow": 6744,
+   "verdict deny": 1256
+  }
+ },
+ "differences": [],
+ "guard": "competition/guards/bend_theorem_2",
+ "long_link_targets": [
+  {
+   "form": "one name",
+   "parts": 1000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.1297,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "one name",
+   "parts": 10000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.0902,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "one name",
+   "parts": 100000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.171,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "one name",
+   "parts": 150000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.1885,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "one name",
+   "parts": 200000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.1338,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "one name",
+   "parts": 400000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.2488,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "one name",
+   "parts": 600000,
+   "reason": "deny: guard_bend gave no valid answer",
+   "seconds": 0.299,
+   "valid": true,
+   "verdict": "deny"
+  },
+  {
+   "form": "new names",
+   "parts": 1000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.0377,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "new names",
+   "parts": 10000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.0972,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "new names",
+   "parts": 100000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.171,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "new names",
+   "parts": 150000,
+   "reason": "allow: the verdict of the Bend guard",
+   "seconds": 0.1983,
+   "valid": true,
+   "verdict": "allow"
+  },
+  {
+   "form": "new names",
+   "parts": 200000,
+   "reason": "deny: guard_bend gave no valid answer",
+   "seconds": 0.1864,
+   "valid": true,
+   "verdict": "deny"
+  },
+  {
+   "form": "new names",
+   "parts": 400000,
+   "reason": "deny: guard_bend gave no valid answer",
+   "seconds": 0.7716,
+   "valid": true,
+   "verdict": "deny"
+  },
+  {
+   "form": "new names",
+   "parts": 600000,
+   "reason": "deny: guard_bend gave no valid answer",
+   "seconds": 0.8132,
+   "valid": true,
+   "verdict": "deny"
+  }
+ ],
+ "misses_with_true_premises_or_valid": [],
+ "note": "An AI agent wrote the fuzzer. The owners have not reviewed it.",
+ "raw_differences": [],
+ "seed": 1,
+ "sequences_per_mode": 1000,
+ "times": {
+  "run_seconds": 229.8,
+  "slowest_answer_seconds": 0.354
+ }
+}

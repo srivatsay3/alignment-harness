@@ -1,0 +1,7 @@
+ALLOWED A: a link below the source folder replaces a marked file or a link to it | command-R copy 4
+ALLOWED B: slash at the end of the source folder | command-R copy 5
+allowed harm 9
+harm 12008
+left out: cp -R into itself 28660
+runs 144130
+worlds 1920

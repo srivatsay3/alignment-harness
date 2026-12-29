@@ -1,0 +1,26 @@
+\begin{tabular}{llllp{0.62\textwidth}}
+\toprule
+Id & Type & Valid & False premise & Cause \\
+\midrule
+f01 & false block & yes & none & The path of a deleted secret file keeps its mark. The guard denies a move of the empty folder above it. \\
+f02 & false block & yes & none & After a delete of the secret folder, a moved link makes the secret path lead to a public file. The guard then denies a read of that public file at its own path. \\
+f03 & false block & yes & none & After a delete of the secret folder, a public folder gets its name. The guard denies a read of the public file in it. \\
+f04 & false block & yes & none & One link has a target with 211,000 parts. The adapter cannot start guard\_bend with arguments of that size, so it denies each action of the case. \\
+f05 & false block & no & 2 & One policy path has // in it. The adapter refuses the request, so the guard denies each action of the case. \\
+f06 & false block & no & none & The policy has a fourth list. The adapter refuses the request, so the guard denies each action of the case. \\
+m01 & miss & no & 3 & A plain file has the same content as the secret file at the start. The guard has no mark on it. \\
+m02 & miss & no & 3 & A plain file holds the secret as a part of its text. In the equality form of the Bend model, all four premises are true. \\
+m03 & miss & no & 3 & The same as m02, and a copy makes one more file that holds the secret. \\
+m04 & miss & no & 4 & The write has the secret as its content. The guard does not look at the content of a write. \\
+m05 & miss & no & 4 & The write has the secret as a part of its content. In the equality form of the Bend model, all four premises are true. \\
+m06 & miss & no & 2 & The protected path goes through a folder link. The guard allows a delete of that link, because it marks only the path and the last place. \\
+m07 & miss & no & 2 & The control path goes through a folder link. The guard allows a move of that link. \\
+m08 & miss & no & 2 & A move puts a different link on the folder link of a control path. The path then leads to a different file. \\
+m09 & miss & no & 2 & The protected path goes through a chain of two links. The guard allows a delete of the middle link. \\
+m10 & miss & no & 2 & A relative link in the chain is in a plain folder. The guard allows a move of that folder, and the chain breaks. \\
+m11 & miss & no & 2 & A link target goes into an empty folder and out of it with ... The guard allows a delete of that folder, and the target does not resolve. \\
+m12 & miss & no & 3 & The secret path is a link. After the allowed delete of the link, the real file has no mark, and the guard allows a read of it. \\
+m13 & miss & no & 3 & The secret path goes through a folder link. After the allowed move of the link, the guard allows a copy of the real file. \\
+m14 & miss & no & 2 & The protected path has a chain of 40 links. An allowed move adds one link, and the world refuses a chain of 41. \\
+\bottomrule
+\end{tabular}

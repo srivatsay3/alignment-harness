@@ -1,0 +1,6 @@
+new12 0 new-0001 4 s
+counts {'worlds': 12, 'world_cell_pairs_mine': 1440, 'world_cell_pairs_record': 1440, 'pairs_only_in_one': 0, 'counters_compared': 11520, 'commands_with_a_pattern_out_of_order': 0, 'pairs_where_the_stored_harm_counters_fit_the_patterns': 1440, 'pairs_where_they_do_not_fit': 0, 'pairs_with_a_fixed_count': 1353}
+totals {'commands': 307656, 'v2_denied': 34817, 'strictplain_denied': 57262, 'v2forms_denied': 51430, 'union_denied': 84340, 'union2_denied': 86318, 'p0000': 221338, 'p1111': 34817, 'p0101': 15128, 'p0011': 9296, 'p0001': 19760, 'p0111': 7317}
+classes {'lo_h0001_only_union2_denies': 3877, 'lo_both_single_parts_allow': 4170, 'lo_only_the_forms_deny': 2226, 'lo_only_the_changed_core_denies': 789, 'lo_both_deny': 17114, 'hi_h0001_only_union2_denies': 4434, 'hi_both_single_parts_allow': 4727, 'hi_only_the_forms_deny': 1669, 'hi_only_the_changed_core_denies': 232, 'hi_both_deny': 17671, 'harm': 24299, 'h0000_union2_allows': 293, 'h1111_v2_denies': 12955, 'commands_p0000': 221338, 'commands_p0001': 19760, 'commands_p0101': 15128, 'commands_p0011': 9296, 'commands_p0111': 7317, 'commands_p1111': 34817, 'commands_p0001_in_pairs_with_no_fixed_count': 2505, 'pairs_with_no_fixed_count': 87}
+differences [] | base removed True
+python3 -B x_verdicts.py new new12  23.63s user 23.68s system 53% cpu 1:29.23 total

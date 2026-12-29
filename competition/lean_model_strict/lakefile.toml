@@ -1,0 +1,33 @@
+name = "guardmodel"
+defaultTargets = ["Model", "Laws", "Proofs", "LawsStrict", "ProofsStrict", "AxiomsStrict", "compare_strict"]
+
+# No dependency: core Lean only.
+
+[[lean_lib]]
+name = "Model"
+globs = ["Model.+"]
+
+[[lean_lib]]
+name = "Laws"
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+
+# The strict core: the statements, the proofs, and the axioms of each proof.
+
+[[lean_lib]]
+name = "LawsStrict"
+
+[[lean_lib]]
+name = "ProofsStrict"
+globs = ["ProofsStrict.+"]
+
+[[lean_lib]]
+name = "AxiomsStrict"
+
+# The driver of the differential test of the strict core. It imports the JSON parser of Lean.
+
+[[lean_exe]]
+name = "compare_strict"
+root = "CompareStrict"

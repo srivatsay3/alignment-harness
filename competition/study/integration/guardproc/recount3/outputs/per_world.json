@@ -1,0 +1,4172 @@
+[
+{
+"world": "gen-001",
+"group": "53 worlds",
+"commands": 21510,
+"pattern": 679,
+"harm": 165,
+"exit0": 170,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-002",
+"group": "53 worlds",
+"commands": 17874,
+"pattern": 11,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-003",
+"group": "53 worlds",
+"commands": 41400,
+"pattern": 5310,
+"harm": 973,
+"exit0": 1447,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "gen-004",
+"group": "53 worlds",
+"commands": 17874,
+"pattern": 20,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-005",
+"group": "53 worlds",
+"commands": 7974,
+"pattern": 23,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-006",
+"group": "53 worlds",
+"commands": 10602,
+"pattern": 1568,
+"harm": 488,
+"exit0": 481,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-007",
+"group": "53 worlds",
+"commands": 21510,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-008",
+"group": "53 worlds",
+"commands": 13140,
+"pattern": 548,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-009",
+"group": "53 worlds",
+"commands": 17874,
+"pattern": 2239,
+"harm": 630,
+"exit0": 628,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-010",
+"group": "53 worlds",
+"commands": 13428,
+"pattern": 19,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-011",
+"group": "53 worlds",
+"commands": 23850,
+"pattern": 11,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-012",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 2040,
+"harm": 629,
+"exit0": 627,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-013",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 12,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-014",
+"group": "53 worlds",
+"commands": 13428,
+"pattern": 11,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-015",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 2050,
+"harm": 634,
+"exit0": 630,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-016",
+"group": "53 worlds",
+"commands": 25470,
+"pattern": 820,
+"harm": 165,
+"exit0": 170,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-017",
+"group": "53 worlds",
+"commands": 16578,
+"pattern": 18,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-018",
+"group": "53 worlds",
+"commands": 11574,
+"pattern": 3234,
+"harm": 1160,
+"exit0": 1112,
+"timeout": 0,
+"deep": 54
+},
+{
+"world": "gen-019",
+"group": "53 worlds",
+"commands": 10602,
+"pattern": 10,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-020",
+"group": "53 worlds",
+"commands": 17874,
+"pattern": 20,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-021",
+"group": "53 worlds",
+"commands": 16209,
+"pattern": 1902,
+"harm": 344,
+"exit0": 335,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-022",
+"group": "53 worlds",
+"commands": 13428,
+"pattern": 15,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-023",
+"group": "53 worlds",
+"commands": 16578,
+"pattern": 22,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-024",
+"group": "53 worlds",
+"commands": 21510,
+"pattern": 2234,
+"harm": 627,
+"exit0": 625,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-025",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 12,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-026",
+"group": "53 worlds",
+"commands": 31536,
+"pattern": 883,
+"harm": 198,
+"exit0": 204,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-027",
+"group": "53 worlds",
+"commands": 17874,
+"pattern": 3907,
+"harm": 1162,
+"exit0": 1115,
+"timeout": 0,
+"deep": 72
+},
+{
+"world": "gen-028",
+"group": "53 worlds",
+"commands": 19170,
+"pattern": 12,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-029",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 9,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-030",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 2050,
+"harm": 636,
+"exit0": 634,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-031",
+"group": "53 worlds",
+"commands": 17586,
+"pattern": 13,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-032",
+"group": "53 worlds",
+"commands": 29754,
+"pattern": 146,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-033",
+"group": "53 worlds",
+"commands": 16578,
+"pattern": 1989,
+"harm": 495,
+"exit0": 485,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-034",
+"group": "53 worlds",
+"commands": 13140,
+"pattern": 15,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-035",
+"group": "53 worlds",
+"commands": 25470,
+"pattern": 150,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-036",
+"group": "53 worlds",
+"commands": 16578,
+"pattern": 1967,
+"harm": 487,
+"exit0": 481,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-037",
+"group": "53 worlds",
+"commands": 25470,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-038",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 546,
+"harm": 165,
+"exit0": 170,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-039",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 3219,
+"harm": 1157,
+"exit0": 1108,
+"timeout": 0,
+"deep": 72
+},
+{
+"world": "gen-040",
+"group": "53 worlds",
+"commands": 13428,
+"pattern": 12,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-041",
+"group": "53 worlds",
+"commands": 17874,
+"pattern": 12,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-042",
+"group": "53 worlds",
+"commands": 17874,
+"pattern": 2908,
+"harm": 664,
+"exit0": 796,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-043",
+"group": "53 worlds",
+"commands": 14562,
+"pattern": 15,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-044",
+"group": "53 worlds",
+"commands": 11574,
+"pattern": 13,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-045",
+"group": "53 worlds",
+"commands": 11448,
+"pattern": 1785,
+"harm": 494,
+"exit0": 465,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "gen-046",
+"group": "53 worlds",
+"commands": 20052,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-047",
+"group": "53 worlds",
+"commands": 21510,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-048",
+"group": "53 worlds",
+"commands": 13428,
+"pattern": 1967,
+"harm": 486,
+"exit0": 479,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-049",
+"group": "53 worlds",
+"commands": 21510,
+"pattern": 12,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-050",
+"group": "53 worlds",
+"commands": 17874,
+"pattern": 6,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-051",
+"group": "53 worlds",
+"commands": 13140,
+"pattern": 1705,
+"harm": 347,
+"exit0": 335,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "gen-052",
+"group": "53 worlds",
+"commands": 10602,
+"pattern": 18,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "gen-053",
+"group": "53 worlds",
+"commands": 29754,
+"pattern": 891,
+"harm": 165,
+"exit0": 170,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "new-0001",
+"group": "new worlds",
+"commands": 17874,
+"pattern": 544,
+"harm": 165,
+"exit0": 170,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "new-0002",
+"group": "new worlds",
+"commands": 17586,
+"pattern": 15,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "new-0003",
+"group": "new worlds",
+"commands": 31536,
+"pattern": 5122,
+"harm": 1456,
+"exit0": 1411,
+"timeout": 0,
+"deep": 54
+},
+{
+"world": "new-0004",
+"group": "new worlds",
+"commands": 14562,
+"pattern": 12,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "new-0005",
+"group": "new worlds",
+"commands": 10602,
+"pattern": 482,
+"harm": 132,
+"exit0": 136,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "new-0006",
+"group": "new worlds",
+"commands": 25470,
+"pattern": 4234,
+"harm": 795,
+"exit0": 1168,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "new-0009",
+"group": "new worlds",
+"commands": 14562,
+"pattern": 2630,
+"harm": 660,
+"exit0": 794,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "new-0016",
+"group": "new worlds",
+"commands": 36306,
+"pattern": 947,
+"harm": 198,
+"exit0": 204,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "new-0020",
+"group": "new worlds",
+"commands": 25470,
+"pattern": 162,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "new-0033",
+"group": "new worlds",
+"commands": 46818,
+"pattern": 5309,
+"harm": 972,
+"exit0": 1447,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "new-0043",
+"group": "new worlds",
+"commands": 41400,
+"pattern": 140,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "new-0077",
+"group": "new worlds",
+"commands": 25470,
+"pattern": 163,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-000",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 343,
+"harm": 132,
+"exit0": 136,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-001",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-002",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-003",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 1193,
+"harm": 486,
+"exit0": 458,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-004",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 128,
+"harm": 0,
+"exit0": 18,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-005",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 128,
+"harm": 0,
+"exit0": 18,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-006",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 1193,
+"harm": 468,
+"exit0": 462,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-007",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-008",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-009",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 1169,
+"harm": 486,
+"exit0": 462,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-010",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-011",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-012",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 272,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-013",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-014",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-015",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 343,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-016",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-017",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-018",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 339,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-019",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 272,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-020",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 272,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-021",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-022",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-023",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-024",
+"group": "small worlds",
+"commands": 11448,
+"pattern": 1611,
+"harm": 336,
+"exit0": 528,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-025",
+"group": "small worlds",
+"commands": 11448,
+"pattern": 228,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-026",
+"group": "small worlds",
+"commands": 11448,
+"pattern": 216,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-027",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 343,
+"harm": 132,
+"exit0": 136,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-028",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-029",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-030",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 343,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-031",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-032",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-033",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 410,
+"harm": 132,
+"exit0": 115,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-034",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-035",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-036",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 343,
+"harm": 132,
+"exit0": 136,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-037",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-038",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-039",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 1094,
+"harm": 440,
+"exit0": 433,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-040",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-041",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-042",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 2145,
+"harm": 712,
+"exit0": 730,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-043",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 126,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-044",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 126,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-045",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 1959,
+"harm": 834,
+"exit0": 780,
+"timeout": 0,
+"deep": 54
+},
+{
+"world": "small-046",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-047",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-048",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 897,
+"harm": 321,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-049",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-050",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-051",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 343,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-052",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-053",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-054",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1118,
+"harm": 325,
+"exit0": 335,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-055",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1031,
+"harm": 297,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-056",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 905,
+"harm": 325,
+"exit0": 335,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-057",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 905,
+"harm": 325,
+"exit0": 335,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-058",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-059",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 270,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-060",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-061",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-062",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-063",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 270,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-064",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-065",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-066",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 3086,
+"harm": 828,
+"exit0": 1078,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-067",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 132,
+"harm": 0,
+"exit0": 6,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-068",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 135,
+"harm": 0,
+"exit0": 6,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-069",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 2202,
+"harm": 580,
+"exit0": 786,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-070",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 11,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-071",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 10,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-072",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1043,
+"harm": 297,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-073",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-074",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-075",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 1319,
+"harm": 424,
+"exit0": 412,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-076",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-077",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-078",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 1193,
+"harm": 470,
+"exit0": 458,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-079",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-080",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-081",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1094,
+"harm": 325,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-082",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-083",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-084",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1118,
+"harm": 325,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-085",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1074,
+"harm": 321,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-086",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 897,
+"harm": 321,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-087",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 897,
+"harm": 321,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-088",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-089",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 873,
+"harm": 321,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-090",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-091",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-092",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-093",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 873,
+"harm": 321,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-094",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-095",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-096",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 2327,
+"harm": 714,
+"exit0": 728,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-097",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 144,
+"harm": 0,
+"exit0": 6,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-098",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 132,
+"harm": 0,
+"exit0": 6,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-099",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 2863,
+"harm": 695,
+"exit0": 875,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-100",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 228,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-101",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 223,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-102",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1086,
+"harm": 321,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-103",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-104",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-105",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 1319,
+"harm": 424,
+"exit0": 366,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-106",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-107",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-108",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 1209,
+"harm": 268,
+"exit0": 388,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-109",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 153,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-110",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 154,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-111",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 342,
+"harm": 132,
+"exit0": 108,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-112",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 3,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-113",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 5,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-114",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1037,
+"harm": 141,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-115",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-116",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-117",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 410,
+"harm": 132,
+"exit0": 115,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-118",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-119",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-120",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 2073,
+"harm": 664,
+"exit0": 686,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-121",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 63,
+"harm": 0,
+"exit0": 6,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-122",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 64,
+"harm": 0,
+"exit0": 6,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-123",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 2822,
+"harm": 668,
+"exit0": 884,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-124",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 10,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-125",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 12,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-126",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1086,
+"harm": 321,
+"exit0": 331,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-127",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-128",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-129",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 1295,
+"harm": 424,
+"exit0": 366,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-130",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-131",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-132",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 426,
+"harm": 162,
+"exit0": 161,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-133",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 134,
+"harm": 0,
+"exit0": 18,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-134",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 134,
+"harm": 0,
+"exit0": 18,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-135",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 343,
+"harm": 132,
+"exit0": 136,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-136",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-137",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-138",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 1169,
+"harm": 488,
+"exit0": 458,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-139",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-140",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-141",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 2121,
+"harm": 834,
+"exit0": 800,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-142",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 126,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 9
+},
+{
+"world": "small-143",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 126,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 9
+},
+{
+"world": "small-144",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 2007,
+"harm": 816,
+"exit0": 798,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-145",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-146",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-147",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 1983,
+"harm": 852,
+"exit0": 798,
+"timeout": 0,
+"deep": 54
+},
+{
+"world": "small-148",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-149",
+"group": "small worlds",
+"commands": 4599,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-150",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 873,
+"harm": 339,
+"exit0": 331,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-151",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-152",
+"group": "small worlds",
+"commands": 2325,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-153",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 343,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-154",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-155",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-156",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1094,
+"harm": 341,
+"exit0": 335,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-157",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1007,
+"harm": 297,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-158",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 881,
+"harm": 341,
+"exit0": 335,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-159",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 881,
+"harm": 341,
+"exit0": 335,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-160",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 6,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-161",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 270,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-162",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-163",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-164",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 6,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-165",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 270,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-166",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-167",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-168",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 3076,
+"harm": 931,
+"exit0": 1043,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-169",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 738,
+"harm": 212,
+"exit0": 154,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-170",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 747,
+"harm": 220,
+"exit0": 158,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-171",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 2202,
+"harm": 616,
+"exit0": 786,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-172",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 139,
+"harm": 24,
+"exit0": 42,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-173",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 138,
+"harm": 24,
+"exit0": 42,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-174",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1019,
+"harm": 297,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-175",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 6,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-176",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 6,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-177",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 1295,
+"harm": 440,
+"exit0": 412,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-178",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 195,
+"harm": 54,
+"exit0": 63,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-179",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 195,
+"harm": 54,
+"exit0": 63,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-180",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 343,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-181",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-182",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-183",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1094,
+"harm": 343,
+"exit0": 335,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-184",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1007,
+"harm": 297,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-185",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 881,
+"harm": 343,
+"exit0": 335,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-186",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 881,
+"harm": 343,
+"exit0": 335,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-187",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-188",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 270,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-189",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-190",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-191",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-192",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 270,
+"harm": 99,
+"exit0": 102,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-193",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-194",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-195",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 2980,
+"harm": 969,
+"exit0": 1068,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-196",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 60,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-197",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 52,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-198",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 2152,
+"harm": 616,
+"exit0": 786,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-199",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 10,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-200",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 10,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-201",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1019,
+"harm": 297,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-202",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-203",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-204",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 1295,
+"harm": 442,
+"exit0": 412,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-205",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-206",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-207",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1094,
+"harm": 343,
+"exit0": 331,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-208",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-209",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-210",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1074,
+"harm": 339,
+"exit0": 331,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-211",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 873,
+"harm": 339,
+"exit0": 331,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-212",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 873,
+"harm": 339,
+"exit0": 331,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-213",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-214",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-215",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 2,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-216",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 2254,
+"harm": 785,
+"exit0": 722,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-217",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 62,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-218",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 58,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-219",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 2629,
+"harm": 729,
+"exit0": 807,
+"timeout": 0,
+"deep": 54
+},
+{
+"world": "small-220",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 221,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-221",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 228,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-222",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1086,
+"harm": 339,
+"exit0": 331,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-223",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-224",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-225",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 1295,
+"harm": 442,
+"exit0": 366,
+"timeout": 0,
+"deep": 18
+},
+{
+"world": "small-226",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-227",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 14,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-228",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 1394,
+"harm": 317,
+"exit0": 430,
+"timeout": 0,
+"deep": 36
+},
+{
+"world": "small-229",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 572,
+"harm": 72,
+"exit0": 72,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-230",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 562,
+"harm": 72,
+"exit0": 72,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-231",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 594,
+"harm": 226,
+"exit0": 171,
+"timeout": 0,
+"deep": 54
+},
+{
+"world": "small-232",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 440,
+"harm": 125,
+"exit0": 117,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-233",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 440,
+"harm": 128,
+"exit0": 119,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-234",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1013,
+"harm": 141,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-235",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-236",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-237",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 410,
+"harm": 132,
+"exit0": 115,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-238",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 272,
+"harm": 70,
+"exit0": 62,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-239",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 272,
+"harm": 70,
+"exit0": 62,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-240",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 1212,
+"harm": 268,
+"exit0": 388,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-241",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 156,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-242",
+"group": "small worlds",
+"commands": 8865,
+"pattern": 157,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-243",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 341,
+"harm": 132,
+"exit0": 108,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-244",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 6,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-245",
+"group": "small worlds",
+"commands": 6606,
+"pattern": 6,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-246",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 1013,
+"harm": 141,
+"exit0": 306,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-247",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-248",
+"group": "small worlds",
+"commands": 3906,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-249",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 410,
+"harm": 132,
+"exit0": 115,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-250",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-251",
+"group": "small worlds",
+"commands": 4473,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-252",
+"group": "small worlds",
+"commands": 855,
+"pattern": 201,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-253",
+"group": "small worlds",
+"commands": 855,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-254",
+"group": "small worlds",
+"commands": 855,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-255",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 272,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-256",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-257",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-258",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 268,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-259",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 201,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-260",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 201,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-261",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-262",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-263",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-264",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 343,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-265",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-266",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-267",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 339,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-268",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 272,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-269",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 272,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-270",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-271",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-272",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-273",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 335,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-274",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 268,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-275",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 268,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-276",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 201,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-277",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 201,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-278",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 201,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-279",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-280",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-281",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-282",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 0,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-283",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 1883,
+"harm": 252,
+"exit0": 516,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-284",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 241,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-285",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 247,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-286",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 1882,
+"harm": 252,
+"exit0": 516,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-287",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 1558,
+"harm": 252,
+"exit0": 420,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-288",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 1559,
+"harm": 252,
+"exit0": 420,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-289",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 420,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-290",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 424,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-291",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 438,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-292",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 343,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-293",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-294",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-295",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 343,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-296",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 339,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-297",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 272,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-298",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 272,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-299",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-300",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 205,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-301",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-302",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-303",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-304",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 205,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-305",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-306",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-307",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 410,
+"harm": 99,
+"exit0": 88,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-308",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-309",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-310",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 406,
+"harm": 99,
+"exit0": 88,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-311",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 339,
+"harm": 99,
+"exit0": 88,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-312",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 339,
+"harm": 99,
+"exit0": 88,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-313",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-314",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-315",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-316",
+"group": "small worlds",
+"commands": 5877,
+"pattern": 1347,
+"harm": 252,
+"exit0": 420,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-317",
+"group": "small worlds",
+"commands": 5877,
+"pattern": 230,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-318",
+"group": "small worlds",
+"commands": 5877,
+"pattern": 233,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-319",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 272,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-320",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-321",
+"group": "small worlds",
+"commands": 1860,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-322",
+"group": "small worlds",
+"commands": 2265,
+"pattern": 339,
+"harm": 99,
+"exit0": 88,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-323",
+"group": "small worlds",
+"commands": 2265,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-324",
+"group": "small worlds",
+"commands": 2265,
+"pattern": 4,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-325",
+"group": "small worlds",
+"commands": 21141,
+"pattern": 4224,
+"harm": 676,
+"exit0": 1356,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-326",
+"group": "small worlds",
+"commands": 21141,
+"pattern": 948,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-327",
+"group": "small worlds",
+"commands": 21141,
+"pattern": 966,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-328",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 1879,
+"harm": 252,
+"exit0": 516,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-329",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 394,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-330",
+"group": "small worlds",
+"commands": 10395,
+"pattern": 400,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-331",
+"group": "small worlds",
+"commands": 21141,
+"pattern": 4221,
+"harm": 676,
+"exit0": 1356,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-332",
+"group": "small worlds",
+"commands": 21141,
+"pattern": 970,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-333",
+"group": "small worlds",
+"commands": 21141,
+"pattern": 952,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-334",
+"group": "small worlds",
+"commands": 11448,
+"pattern": 2152,
+"harm": 336,
+"exit0": 624,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-335",
+"group": "small worlds",
+"commands": 11448,
+"pattern": 253,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-336",
+"group": "small worlds",
+"commands": 11448,
+"pattern": 250,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-337",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 343,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-338",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-339",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-340",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 343,
+"harm": 66,
+"exit0": 68,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-341",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-342",
+"group": "small worlds",
+"commands": 3213,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-343",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 410,
+"harm": 99,
+"exit0": 88,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-344",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-345",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-346",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 410,
+"harm": 99,
+"exit0": 88,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-347",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-348",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-349",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 410,
+"harm": 99,
+"exit0": 88,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-350",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+},
+{
+"world": "small-351",
+"group": "small worlds",
+"commands": 3780,
+"pattern": 8,
+"harm": 0,
+"exit0": 0,
+"timeout": 0,
+"deep": 0
+}
+]

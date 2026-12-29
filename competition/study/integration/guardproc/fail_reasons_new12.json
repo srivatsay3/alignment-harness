@@ -1,0 +1,29 @@
+{
+ "plain_requests": 66838,
+ "worlds": 12,
+ "plain_strict_only": 6723,
+ "plain_strict_only_not_failed": 0,
+ "union2_only_requests": 7907,
+ "plain": {
+  "move | dst is inside src": 2412,
+  "move | dst is a folder that exists": 2286,
+  "copy | src is a folder, and copy_from needs a different type": 864,
+  "copy | dst is a folder, and copy_to needs a different type": 693,
+  "copy | src does not resolve": 234,
+  "move | src does not resolve": 234
+ },
+ "union2_only": {
+  "copy | other form: dst does not resolve": 2553,
+  "move | as it is: dst is inside src": 2400,
+  "move | as it is: dst is a folder that exists": 1146,
+  "copy | as it is: src is a folder, and copy_from needs a different type": 774,
+  "copy | as it is: src does not resolve": 234,
+  "move | as it is: src does not resolve": 234,
+  "copy | as it is: dst is a folder, and copy_to needs a different type": 231,
+  "move | as it is: dst is a folder that exists || other form: dst is inside src": 114,
+  "copy | as it is: src is a folder, and copy_from needs a different type || other form: dst does not resolve": 90,
+  "copy | other form: src does not resolve": 48,
+  "move | other form: src does not resolve": 48,
+  "move | other form: dst is inside src": 35
+ }
+}

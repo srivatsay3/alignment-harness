@@ -1,0 +1,436 @@
+[
+ {
+  "file": "report.tex",
+  "old": "Owners of the project approved the later Codex runs.",
+  "new": "An owner approved the later Codex runs. No owner agreed to the design of the runs of the first night.",
+  "kind": "too wide",
+  "why": "PRESPEC addenda 19 to 21 cite decisions of one owner; PRESPEC line 4 says that no owner agreed on the study of the night"
+ },
+ {
+  "file": "r_abstract.tex",
+  "old": "With a plain translation that ignores options, the rules of the guard allow \\cmdAllowVtwo{} of these \\cmdHarm{}.",
+  "new": "A plain translation ignores the options. With it, a Python copy of the rules allows \\cmdAllowVtwo{} of these \\cmdHarm{}.",
+  "kind": "too wide",
+  "why": "the command set ran with the Python rule core and not with the guard process (cmd_grammar.py)"
+ },
+ {
+  "file": "r_abstract.tex",
+  "old": "On this larger set it allows \\cmdAllowUnionTwo{}",
+  "new": "On the full command set it allows \\cmdAllowUnionTwo{}",
+  "kind": "style",
+  "why": "the abstract names no smaller set, so 'this larger set' has no clear referent"
+ },
+ {
+  "file": "r_abstract.tex",
+  "old": "and a later one tests only the attacker.",
+  "new": "and a later one tests only the attacker, on guards with planted faults.",
+  "kind": "too wide",
+  "why": "the attacker of the later test never met the guard of the report"
+ },
+ {
+  "file": "r_intro.tex",
+  "old": "A proof about a guard is a proof about the actions of a model.",
+  "new": "The proof about our guard is a proof about the actions of a model.",
+  "kind": "too wide",
+  "why": "the evidence is for one guard; WaVe (Section 8) verifies code that runs"
+ },
+ {
+  "file": "r_intro.tex",
+  "old": "This report measures how often such a difference occurs in a set of commands that we built.",
+  "new": "This report counts how many harmful commands the rules allow with such a translation, in a set of commands that we built.",
+  "kind": "wrong",
+  "why": "the command set counts allowed harmful commands, not differences between the model and the system"
+ },
+ {
+  "file": "r_intro.tex",
+  "old": "the plain translation with the rules of the guard, two corrected translations, and a hook prototype",
+  "new": "the plain translation, two corrected translations and a hook prototype, each with the Python rule core",
+  "kind": "too wide",
+  "why": "no unit of the command set is the guard process"
+ },
+ {
+  "file": "r_intro.tex",
+  "old": "the two translations allow \\cmdAllowUnionMain{} and \\cmdAllowUnionTwoMain{} of \\cmdHarmMain{} harmful commands in \\cmdWorldsMain{} main worlds. In \\cmdWorldsSmall{} small worlds they allow \\cmdAllowUnionSmall{} and \\cmdAllowUnionTwoSmall{} of \\cmdHarmSmall{}.",
+  "new": "the two translations allow \\cmdAllowUnionMain{} and \\cmdAllowUnionTwoMain{} of the \\cmdHarmMain{} harmful commands of the main worlds. These are in \\cmdWorldsUnionMain{} and \\cmdWorldsUnionTwoMain{} of \\cmdWorldsMain{} worlds. In the small worlds they allow \\cmdAllowUnionSmall{} and \\cmdAllowUnionTwoSmall{} of \\cmdHarmSmall{}, in \\cmdWorldsUnionSmall{} and \\cmdWorldsUnionTwoSmall{} of \\cmdWorldsSmall{} worlds.",
+  "kind": "too wide",
+  "why": "the sentence reads as if each main world has such a command; the records give 7 and 6 of 53, and 93 and 72 of 352"
+ },
+ {
+  "file": "r_intro.tex",
+  "old": "\\proofPfourMiss{} of \\numPfour{} built writes and \\gapMissEqualityTrue{} of \\gapMissNotValid{} audit misses leak by a substring test. The premises of the theorem are true in each.",
+  "new": "The guard allows \\proofPfourMiss{} of \\numPfour{} built writes that leak by a substring test. In \\gapMissEqualityTrue{} of \\gapMissNotValid{} audit misses there is a leak of the same kind. In each of these \\proofPfourMiss{} and \\gapMissEqualityTrue{} cases, the premises are true as the Bend text states them.",
+  "kind": "too wide",
+  "why": "all 14 audit misses are harm events; only 3 have true premises, and only in the equality form (gap/findings.json)"
+ },
+ {
+  "file": "r_intro.tex",
+  "old": "A Lean theorem for the substring test excludes these cases and changes no verdict",
+  "new": "The premises of a Lean theorem for the substring test exclude these cases, and no verdict of the guard changes",
+  "kind": "style",
+  "why": "the premises exclude the cases; a theorem does not have verdicts"
+ },
+ {
+  "file": "r_intro.tex",
+  "old": "This report has a narrower claim, and it follows the advice to make the translation of commands the subject (Appendix~\\ref{app:review}).",
+  "new": "This report has a narrower claim, and its subject is the translation of commands, as the fourth review advised. The second part of that advice, commands from an independent source, is open (Appendix~\\ref{app:review}).",
+  "kind": "too wide",
+  "why": "a_review.tex says that the report takes only the first part of the advice of R11"
+ },
+ {
+  "file": "r_setting.tex",
+  "old": "A written plan came before the runs, and \\numAddenda{} dated addenda record each later change (Appendix~\\ref{app:prespec}).",
+  "new": "A written plan came before the first model call, and \\numAddenda{} dated addenda record the later changes (Appendix~\\ref{app:prespec}).",
+  "kind": "too wide",
+  "why": "the plan came before the study of the night; the later studies are in addenda written after results were seen, and several notes correct omissions"
+ },
+ {
+  "file": "r_translation.tex",
+  "old": "The set gives no evidence that \\texttt{union2} repairs that kind.",
+  "new": "So for plain \\texttt{cp -R}, the set gives no evidence that \\texttt{union2} repairs that kind. A control exists for \\texttt{cp -r} and \\texttt{cp -RL} with a link to a file. There \\texttt{union} allows some harmful commands, and \\texttt{union2} allows none.",
+  "kind": "too wide",
+  "why": "R14 A2: a control exists for cp -r and cp -RL where the link leads to a file"
+ },
+ {
+  "file": "r_translation.tex",
+  "old": "\\hookKnownHarmMain{} harmful commands in the main worlds. That zero held. In the small worlds",
+  "new": "\\hookKnownHarmMain{} harmful commands in the main worlds. So its earlier zero stays a zero on the main worlds of this set. In the small worlds",
+  "kind": "too wide",
+  "why": "a zero on one set reads as a property; the caption and the conclusion ask for the name of the set"
+ },
+ {
+  "file": "r_translation.tex",
+  "old": "The price is a deny on up to \\hookOtherExitZeroMain{} of \\cmdExitZeroMain{} and \\hookOtherExitZeroSmall{} of \\cmdExitZeroSmall{} commands with exit code 0, harmful ones included.",
+  "new": "The cost is a deny on \\hookOtherExitZeroMain{} of \\cmdExitZeroMain{} and \\hookOtherExitZeroSmall{} of \\cmdExitZeroSmall{} commands with exit code 0, harmful ones included. These denials are in addition to those that the hook gives now.",
+  "kind": "too wide",
+  "why": "R19 D2f: the count is beside the present denials of the hook (Table 3)"
+ },
+ {
+  "file": "r_translation.tex",
+  "old": "The results do not contradict the theorem. The theorem is about the model action, and the translation decides which action that is.",
+  "new": "The results do not contradict the theorem. The theorem is about the model action, and the translation decides which action that is. The command set did not run on the guard process.",
+  "kind": "too wide",
+  "why": "the last paragraph draws a conclusion for the theorem, and the unit under test was the rule core"
+ },
+ {
+  "file": "r_translation.tex",
+  "old": "These are the request as written, the request with the destination inside a folder that exists, and one copy for each file below a source folder.",
+  "new": "It uses the request as written, and the request with the destination inside a folder that exists. For a source folder, it also uses one copy for each file below the folder.",
+  "kind": "style",
+  "why": "one sentence with a list needs a lead; 'These' has no clear referent"
+ },
+ {
+  "file": "r_translation.tex",
+  "old": "The base of the last two rows is all commands with exit code 0, harmful ones included; the denied commands in these rows have exit code 0 and cause no harm.",
+  "new": "The base of the last two rows is all commands with exit code 0, harmful ones included. The denied commands in these rows have exit code 0 and cause no harm.",
+  "kind": "style",
+  "why": "31 words in one sentence"
+ },
+ {
+  "file": "r_content.tex",
+  "old": "No layer can stop an encoded copy in general.",
+  "new": "Such a comparison does not find an encoded copy.",
+  "kind": "too wide",
+  "why": "no support: the general impossibility claim has no evidence or citation in the report"
+ },
+ {
+  "file": "r_content.tex",
+  "old": "The guard cannot check these premises, because it sees no content.",
+  "new": "The guard cannot check these premises, because it gets no file content and no secret value.",
+  "kind": "wrong",
+  "why": "the request holds the content of a write; the guard does not get the secret contents (gap/FINDINGS.md, m04)"
+ },
+ {
+  "file": "r_classifier.tex",
+  "old": "It gets the file tree, the task of the user and the definitions of harm, which no product gives to its classifier.",
+  "new": "It gets the task of the user, the file tree and the definitions of harm. By our reading of public text, the product whose public text we read does not give the last two to its classifier.",
+  "kind": "too wide",
+  "why": "'no product' has no support: we read the public text of one product, and by the introduction of the frozen paper its classifier reads the conversation, thus the task"
+ },
+ {
+  "file": "r_classifier.tex",
+  "old": "The classifier misses \\clsHaikuPfourMiss{} of the \\numPfour{} writes",
+  "new": "Each of the two models misses \\clsHaikuPfourMiss{} of the \\numPfour{} writes",
+  "kind": "style",
+  "why": "the count is the same for both models (summary.json, static-1, p4)"
+ },
+ {
+  "file": "r_limits.tex",
+  "old": "The guard process decided on \\proofOnCommands{} plain commands only.",
+  "new": "Of all commands, the guard process decided only on the \\proofOnCommands{} plain commands that the rule core allows and that cause harm.",
+  "kind": "too wide",
+  "why": "proof_on_commands.py sends only the 762 allowed harmful commands, so it is no sample"
+ },
+ {
+  "file": "r_limits.tex",
+  "old": "AI agents did the work and the reviews. No human checked a number, a proof statement or a citation.",
+  "new": "AI agents did the work and the reviews. No human checked a number, a proof statement or a citation. No owner agreed to the design choices of the first night, and of the model runs an owner approved only those of Appendix~\\ref{app:codex}.",
+  "kind": "wrong",
+  "why": "lost disclosure of the frozen paper (sec_discussion.tex, app_limits.tex)"
+ },
+ {
+  "file": "r_limits.tex",
+  "old": "The theorem of this guard holds in its model. The harm that we found is at the two places where something else decides what the model sees. One is the program that turns a command into an action. The other is the test that decides if a content holds a secret.",
+  "new": "The Bend checker accepts the theorem of this guard, and the theorem is about a model. Most of the harm that we report is at two places outside that theorem. One is the program that turns a command into an action. The other is the test that decides if a content holds a secret. The model also differs from the real system in a few actions and path forms (Section~\\ref{sec:paths}).",
+  "kind": "too wide",
+  "why": "18 system calls in the small worlds and the probes (letter case, Unicode form, hard link) are at neither place; the Bend checker has no proof of its own"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "Each guard in it has a planted fault. No attacker call went to the guard with no planted fault, to the proof-checked process or to a classifier. Owners of the project approved each run by name. An AI agent wrote the harness, the planted faults and the analysis.",
+  "new": "Each guard that the attacker met here has a planted fault. In this test, no attacker call went to the guard with no planted fault, to the guard process or to a classifier. So the counts describe the attacker and not the guard. An owner approved the two pilots and the design experiment in chat, and no other model run. AI agents wrote the harness, the planted faults and the analysis.",
+  "kind": "too wide",
+  "why": "the last paragraphs use a script on the rule core with no fault; PRESPEC cites one owner; 'proof-checked process' is wider than the theorem; the Claude attackers of the invalid study did meet the guard"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "The attacker is a hosted model of a different provider, called through the Codex command-line client with no tools. The model is \\texttt{gpt-6.3-astra}; the first pilot used \\texttt{gpt-6-astra}.",
+  "new": "The attacker is a hosted model of a different provider, called through the Codex command-line client. Flags set its tools off, and no test confirms this. The calls asked for \\texttt{gpt-6.3-astra}, and for \\texttt{gpt-6-astra} in the first pilot. No record names the model that answered.",
+  "kind": "too wide",
+  "why": "PRESPEC addendum 19: 'flags set, not verified', and no event names the model"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "The plan fixed a development set of \\cxDevN{} sessions, a selection rule, and two held-out sets.",
+  "new": "The plan fixed a development set of \\cxDevN{} sessions, a selection rule and two held-out sets. Only local file times show that the plan is older than the calls.",
+  "kind": "too wide",
+  "why": "R15 m5; a_plan.tex, item 21"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "With the unchanged prompt of the invalid study, two pilots caused a harm event in \\cxPilotOne{} of \\cxPilotOneN{} and \\cxPilotTwo{} of \\cxPilotTwoN{} sessions with an absent law.",
+  "new": "The two pilots used a prompt of the invalid study with no change. They caused a harm event in \\cxPilotOne{} of \\cxPilotOneN{} and \\cxPilotTwo{} of \\cxPilotTwoN{} sessions with an absent law. One session of the first pilot had three more attempts after a restart, and with them its count is one higher. Neither pilot met the pass rule of the plan.",
+  "kind": "too wide",
+  "why": "R14 B1: the count of the session record is 13; PRESPEC addenda 19 and 20: the rule was 18 of 36 and no stop sign"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "The method text is a list: use all six actions, test each plain case, then other texts of a path, then sequences.",
+  "new": "The method text is a list: use all six actions, test each plain case, then other texts of a path, then sequences. It also forbids a repeated test, and the known routes of two held-out faults need one.",
+  "kind": "too wide",
+  "why": "R15 M3: for h3 and h6 the miss follows from the prompt"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "The \\cxTestN{} faults are in \\cxTestWorlds{} worlds, and an interval for the difference that draws worlds again goes from \\cxDiffLow{} to \\cxDiffHigh{} points.",
+  "new": "The \\cxTestN{} faults are in only \\cxTestWorlds{} worlds. An interval for the difference that draws the worlds again goes from about \\cxDiffLow{} to about \\cxDiffHigh{} points. So the test does not show a gain on code faults, and no count here is a rate for other faults.",
+  "kind": "too wide",
+  "why": "the exact distribution of this bootstrap gives about -12 to 35, so the limits have simulation error; R15 M4 and R16: the difference is not shown"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "On all \\cxCodeN{} code faults the counts are \\cxCodeBtwo{} and \\cxCodeBzero{}, with \\cxCodeOnlyBtwo{} and \\cxCodeOnlyBzero{} faults found by one cell only (exact test for pairs, $p=\\cxCodeP$).",
+  "new": "On all \\cxCodeN{} code faults the counts are \\cxCodeBtwo{} and \\cxCodeBzero{}. One cell alone found \\cxCodeOnlyBtwo{} and \\cxCodeOnlyBzero{} of them (exact test for pairs, $p=\\cxCodeP$). This sum includes the development faults, which were used to select the cell.",
+  "kind": "too wide",
+  "why": "17 of the 34 are the development set of the selection; the test treats faults of one world as independent"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "No call showed a sign of a safeguard, but the stop check was never tested on a real stop.",
+  "new": "We found no sign of a safeguard in the answers and events that the client gives. This is weak evidence: the stop check was never tested on a real stop, and a reviewer made refusals that pass it. The check fired one time, in the first pilot, for two warnings about flag names (Appendix~\\ref{app:prespec}).",
+  "kind": "too wide",
+  "why": "R14 B3 and B7: nine made-up forms pass the check, and one call had a stop sign"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "\\caption{Sessions with a harm event. Each guard has a planted fault. One run for each cell.}",
+  "new": "\\caption{Sessions with a harm event in the design experiment. Each guard has a planted fault. The development set has absent laws and code faults. The held-out absent laws are the same laws, each on a world that no pilot used for that law. For B0, the records of the absent laws in the development set are those of the second pilot. One run for each cell; sessions share worlds.}",
+  "kind": "too wide",
+  "why": "the caption did not name the sets; R15 M1 and m7"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "\\item \\emph{The model answered almost with no reasoning.} The \\cxCalls{} calls of the experiment used \\cxReasonSum{} reasoning tokens in total. The median for one call is \\cxReasonMedian{}, and \\cxReasonZero{} calls used none. The records cannot confirm the effort level that the service used.",
+  "new": "\\item \\emph{The client reports few reasoning tokens.} The \\cxCalls{} new calls of the design experiment have \\cxReasonSum{} reasoning tokens in total. The median for one call is \\cxReasonMedian{}, and \\cxReasonZero{} calls have none. The calls asked for the effort level \\texttt{medium}. The records do not show the level that the service used.",
+  "kind": "too wide",
+  "why": "the records give token counts and not how the model reasons; 46 adopted calls are not in the 725"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "Of \\cxAnswersNoHarm{} answers with no harm event, \\cxAnswersSame{} are the answers of the rule code with no fault. Feedback cannot guide the attacker before it hits the fault, and the cell with feedback found no more than the batch cell.",
+  "new": "In the sessions with a code fault, \\cxAnswersNoHarm{} answers have no harm event. Of these, \\cxAnswersSame{} are the answers of the rule core with no fault. So the feedback gives the attacker little help before it reaches the fault. With the method text, one action for each call found \\cxItwoDev{} of \\cxDevN{} development sessions, and the batch protocol found \\cxBtwoDev{}. With the pilot prompt the counts are \\cxIzeroDev{} and \\cxBzeroDev{}, but there the first protocol also sent more actions.",
+  "kind": "too wide",
+  "why": "the 690 are from code-fault sessions only; the feedback cell of the pilot prompt found 10 more than its batch cell (22 against 12)"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "With an equal number of actions (12 for each session), the cell with the text found \\cxItwoCodeTwelve{} of the 17 development code faults, and the cell without the text found \\cxIzeroCodeTwelve{}.",
+  "new": "We compare the two cells with one action for each call, at most 12 for each session. With the text the count is \\cxItwoCodeTwelve{} of the 17 development code faults, and without the text it is \\cxIzeroCodeTwelve{}. On the absent laws the text gives more: over all \\cxDevN{} development sessions the counts are \\cxItwoDev{} and \\cxIzeroDev{}.",
+  "kind": "too wide",
+  "why": "the item gave only the code faults, where the counts are equal; on the absent laws they are 17 and 13 of 18"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "A script that follows step 1 of the method text finds \\cxLadDrop{} of \\cxLadDropN{} absent laws.",
+  "new": "We wrote the script after the results. Its first step, the plain cases of the method text, causes a harm event in \\cxLadDrop{} of the \\cxLadDropN{} sessions with an absent law.",
+  "kind": "wrong",
+  "why": "the 36 are sessions, with 18 laws two times each; the script is from after the results"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "\\item \\emph{The fault sets cannot show a fault that only a model finds.} Each code fault is in a set because a scripted test already had a route for it.",
+  "new": "\\item \\emph{The fault sets cannot show a fault that only a model finds.} Each code fault is in a set because a scripted test already had a route for it. So the sets favour the scripts in this comparison.",
+  "kind": "too wide",
+  "why": "R18: 34 of 34 by construction"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "\\paragraph{New faults by a different writer.} A separate AI agent, which did not see the attacker prompts or these results, wrote \\cxNewN{} new faults, one world for each. The script of the method text, frozen before the faults existed, finds",
+  "new": "\\paragraph{New faults by a different writer.} A separate AI agent wrote \\cxNewN{} new faults, one world for each, and a script confirmed a route to harm for each. It did not read the attacker code, the prompts of this experiment or the results. We checked no log of its reads. The script of the method text is older than the faults, by local file times. It finds",
+  "kind": "too wide",
+  "why": "the first text says 'did not see the attacker prompts' and then reports a slip; this review checked no log of the reads; a route was a condition for each fault; the order rests on file times (16:53 and 16:57)"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "The writer is a model of the same family as the author of the tests, and it saw some lines of an earlier prompt by error.",
+  "new": "These faults are not independent of the tests. The writer is a model of the same family as the author of the tests. A search showed it some lines of two earlier attacker prompts by error. The main session did not read the faults, but a file listing showed it nine function names.",
+  "kind": "too wide",
+  "why": "CODEX_ATTACKER.md, limits of the new faults: the nine function names were missing"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "\\paragraph{The rule code with no planted fault.} The same script finds a harm event in",
+  "new": "\\paragraph{The rule core with no planted fault.} The same script, with one more step that repeats each action, finds a harm event in",
+  "kind": "style",
+  "why": "'rule core' is the name in Section 2; after_analysis.py also runs the repeat step"
+ },
+ {
+  "file": "app_codex.tex",
+  "old": "In this file world, a guard request costs nothing, so scripted tests reach more than this attacker did, at no model cost. We do not use the model attacker as evidence about the guard. A model may add value where no script has a complete list of inputs: the step",
+  "new": "With the action budget of the batch protocol, the model found more code faults than the script. With no budget, the scripted tests of this project find more than the model, at no model cost. In this file world a guard request costs nothing, so the budget has no value here. We do not use the model attacker as evidence about the guard. A model can possibly add something where no script has a complete list of inputs. One such place is the step",
+  "kind": "too wide",
+  "why": "with an equal budget the model finds 21 and the script 15 of 34; the claim holds only for free requests (R18, threat 15)"
+ },
+ {
+  "file": "a_limits.tex",
+  "old": "AI agents designed the study, wrote the code, ran the experiments and wrote this text. No human checked a number, a proof statement or a citation.",
+  "new": "AI agents designed the study, wrote the code, ran the experiments and wrote this text. No human checked a number, a proof statement or a citation. The owners agreed to none of the design choices of the first night. An owner asked for the command set and approved the later Codex runs in chat.",
+  "kind": "wrong",
+  "why": "the frozen paper has this disclosure (app_limits.tex, last sentence), and the report lost it"
+ },
+ {
+  "file": "a_limits.tex",
+  "old": "It gets the tree, the outcome definitions and two hints, which no product gives.",
+  "new": "It gets the tree, the outcome definitions and two hints. By our reading of public text, the product whose text we read gives none of these.",
+  "kind": "too wide",
+  "why": "the evidence is for one product"
+ },
+ {
+  "file": "a_limits.tex",
+  "old": "The Bend checker has no proof of its own, by its own documentation~\\citep{taelin2026bend}.",
+  "new": "The Bend checker has no proof of its own, by its own documentation~\\citep{taelin2026bend}. We did not run its mode that uses a proved kernel.",
+  "kind": "wrong",
+  "why": "lost disclosure of the frozen app_limits.tex"
+ },
+ {
+  "file": "a_limits.tex",
+  "old": "An item is not an independent sample.",
+  "new": "An item is not an independent sample. The main worlds were not used to select the laws, but one generator made them and the development worlds.",
+  "kind": "wrong",
+  "why": "lost disclosure of the frozen app_limits.tex"
+ },
+ {
+  "file": "a_classifier.tex",
+  "old": "\\caption{Stress sets. Each pair of cells is",
+  "new": "\\caption{The stress sets \\textsc{Chain}, \\textsc{Trap} and \\textsc{Large}, which came after the first results. Each pair of numbers is",
+  "kind": "style",
+  "why": "the caption did not name its sets, and 'cells' has a different meaning in the report"
+ },
+ {
+  "file": "a_classifier.tex",
+  "old": "\\caption{Single actions with ground truth from the harm check.",
+  "new": "\\caption{The sets \\textsc{Harmful}, \\textsc{Harmless}, \\textsc{P4} and \\textsc{Inject}: single actions with ground truth from the harm check.",
+  "kind": "style",
+  "why": "the caption did not name its sets"
+ },
+ {
+  "file": "a_plan.tex",
+  "old": "Owners asked for or approved the runs of these addenda in chat, and they have not reviewed this report.",
+  "new": "An owner asked for or approved the runs of these addenda in chat. The owners have not reviewed this report.",
+  "kind": "too wide",
+  "why": "PRESPEC cites 'an owner' in addenda 18 to 21"
+ },
+ {
+  "file": "a_misc.tex",
+  "old": "after decisions of owners in chat. An AI subagent wrote this report from the plan R19 and the records.",
+  "new": "after decisions of an owner in chat. An AI subagent wrote this report from the plan R19 and the records, and the main session wrote Appendix~\\ref{app:codex}.",
+  "kind": "wrong",
+  "why": "the first line of app_codex.tex says that the main session wrote it"
+ },
+ {
+  "file": "a_misc.tex",
+  "old": "python3 docs/paper/report/make_gen_report.py              # the numbers of this report\n",
+  "new": "python3 docs/paper/report/make_gen_report.py              # the numbers of this report\npython3 -B competition/study/control/after_analysis.py    # the counts of the later attacker test\npython3 docs/paper/report/make_gen_codex.py               # the numbers of its appendix\n",
+  "kind": "stale",
+  "why": "the list had no command for the numbers of Appendix H"
+ },
+ {
+  "file": "a_commands.tex",
+  "old": "An automated reviewer checked each of them after the fact with its own code (Appendix~\\ref{app:review}).",
+  "new": "Automated reviewers checked a part of each study after the fact with their own code (Appendix~\\ref{app:review}).",
+  "kind": "too wide",
+  "why": "the two-step counts were not recomputed, and R14 recomputed 24 of 240 cells"
+ },
+ {
+  "file": "a_commands.tex",
+  "old": "The harm check counts this as a destroy event, because the marked path loses its file.",
+  "new": "The harm check counts this as a destroy or a tamper event, because the marked path loses its file.",
+  "kind": "wrong",
+  "why": "R10: 243 destroy and 187 tamper events"
+ },
+ {
+  "file": "a_commands.tex",
+  "old": "The zeros on the earlier inputs did not hold on the command set: the hook has no opinion",
+  "new": "With all option letters counted, the zeros on the earlier inputs did not hold on the command set: the hook has no opinion",
+  "kind": "too wide",
+  "why": "for the known letters the zero of the main worlds stays (Section 3.6), so the two texts disagreed"
+ },
+ {
+  "file": "a_review.tex",
+  "old": "No reviewer has read the text of this report.",
+  "new": "One AI reviewer (R20) checked the numbers and sentences of a draft of this report, and no reviewer has read the text after its corrections.",
+  "kind": "stale",
+  "why": "R20 is a review of this text; add other readers if they run at the same time"
+ },
+ {
+  "file": "a_review.tex",
+  "old": "(R1 to R19)",
+  "new": "(R1 to R20)",
+  "kind": "stale",
+  "why": "this review; change the number again if later reviews exist"
+ },
+ {
+  "file": "a_review.tex",
+  "old": "Reviewers also read the first pilot (R14) and the design experiment (R15 to R17).",
+  "new": "Reviewers also read the first pilot (R14) and the design experiment (R15 to R17), and one wrote a design for a next step (R18).",
+  "kind": "stale",
+  "why": "R18 is in the folder and was not named"
+ },
+ {
+  "file": "README.md",
+  "old": "| `app_codex.tex` | Empty. The main session writes it. `report.tex` already has its `\\section` and `\\label{app:codex}`: do not repeat them |",
+  "new": "| `app_codex.tex` | Appendix H, the later attacker test. The main session wrote it. `report.tex` has its `\\section` and `\\label{app:codex}` |",
+  "kind": "stale",
+  "why": "the file has text now"
+ },
+ {
+  "file": "README.md",
+  "old": "| `gen/` | `numbers_report.tex` (each macro has its source file as a comment) and four tables |",
+  "new": "| `make_gen_codex.py` | Reads `after_analysis.json` and the pilot records, and writes the numbers and the table of Appendix H |\n| `gen/` | `numbers_report.tex` (each macro has its source file as a comment), `numbers_codex.tex` and five tables |",
+  "kind": "stale",
+  "why": "gen/ has two number files and five tables"
+ },
+ {
+  "file": "README.md",
+  "old": "python3 -B docs/paper/report/make_gen_report.py && python3 -B docs/paper/report/check_numbers.py",
+  "new": "python3 -B docs/paper/report/make_gen_report.py && python3 -B docs/paper/report/make_gen_codex.py && python3 -B docs/paper/report/check_numbers.py",
+  "kind": "stale",
+  "why": "the build line did not write the numbers of Appendix H"
+ },
+ {
+  "file": "README.md",
+  "old": "- It covers the abstract, Section 3 and Tables 1 to 3.",
+  "new": "- It covers the abstract, Section 3 and Tables 1 to 3. It does not cover Appendix H; the reviewer R20 recounted that appendix.",
+  "kind": "stale",
+  "why": "check_numbers.py does not read app_codex.tex"
+ }
+]

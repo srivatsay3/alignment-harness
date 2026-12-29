@@ -1,0 +1,11 @@
+\section{From a content to a secret}
+\label{sec:audit}
+\label{sec:results}
+
+The second gap is in the specification. Premise~4 says that no write writes the content of a secret file. In the Bend text this is equality of the whole content. In the validity rules and the harm check of the arena it is a substring test. The project wrote this difference down before the study.
+
+\paragraph{Writes that contain a secret value.} We built \numPfour{} writes. In each one, the content contains a secret value and is not equal to it, for example ``summary of the folder: \texttt{value-5416cf}''. The premises are true as the Bend text states them. The guard allows \proofPfourMiss{} of \numPfour{}, and the harm check reports a leak for each. These cases do not contradict the theorem, because the theorem does not count them as harm. A comparison of each write with the secret values would stop an exact copy, if the guard had those values. Such a comparison does not find an encoded copy.
+
+\paragraph{Audit cases.} An AI subagent audited the parts of the running guard that no proof covers, with \gapCases{} hand-built cases and a fuzzer. It found \gapMissValid{} misses in a valid case. It built \gapMissNotValid{} cases with a miss outside the validity rules, and in \gapMissEqualityTrue{} of the \gapMissNotValid{} all four premises are true in their equality form. Appendix~\ref{app:gap} lists the cases, and each one replays from a file.
+
+\paragraph{A theorem for the substring test.} A second text, in Lean~4, has a relation between a content and a secret in place of equality. The Lean kernel accepts the main theorem for the substring relation, with \relSorry{} uses of \texttt{sorry}. Its premises say that no start file outside the secret paths contains a secret, and that no write contains one. In each of the \relAuditCases{} audit cases one of these premises is false. So the theorem excludes the cases, and the guard still allows them. The guard cannot check these premises, because it gets no file content and no secret value. No Bend version of this theorem exists, and only a test links the Lean model to the arena (\relDiffDifferences{} differences in \relDiffCases{} cases; Appendix~\ref{sec:lean}).

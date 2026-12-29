@@ -1,0 +1,34 @@
+Sun Dec 27 03:07:25 PST 2026
+3904cbf0a4164da42c20090984a74a8bf0ea1cf191a6b4d9478dc436fdcec4a8  PLAN_PROBES.md
+8ec49fd1481625e6bb06a7e627601113f251e02922d5e7ca6e71dd594356d362  run_probes.py
+666ec33b0e41484a958adbf821e9503755b33b31d6d8b334015bdf37628316ba  probes.py
+bd4b3c725499ec9dc842c226b612af92e2abb7f02537f1d7da8cade3aed1e1a4  fail_reasons.py
+9ffce58fde373f7b263c5a87b3bef4c93f88cc64376c1199ef7eb7cf0e9bbd82  list_requests.py
+44066b83f26dd60795b7ea8f390f42b1ae2cb2201b6f4ae932498365186ee998  ../cmd_grammar.py
+92e222dc82b9b51070b281d7edd9ab295284a04bb5cb894aaeb33c86aff11d8c  ../strict_variant.py
+c398a4695fa83aafd8f32748cc77fa756896daacd4fc16df224b99361d2f6ee8  ../guard_hook.py
+320edd7451ceacdf680eaf4cac388eadd57edf9b643de6168e41726e9b6f8517  ../fs_compare.py
+Before this file: probes.py ran on the stored requests with the Python cores (probes_405.json, probes_new12.json). No run of run_probes.py. No guard process call for a probe request.
+
+Sun Dec 27 03:12:21 PST 2026
+The requests phase ran (probe_requests_405.json: 66,677 requests, 0 differences; probe_requests_new12.json: 6,688 requests, 0 differences).
+Written before a result of the units phase: probes_report.py
+74aec62a175d81075a0435df7ce1ce3a2355736e3f8abf72eafdec697a199daa  probes_report.py
+
+Sun Dec 27 03:34:33 PST 2026
+Amendment 1 of PLAN_PROBES.md, before a result of the units phase:
+6314928c95a2e2b0b5707c6fd9ec632b4b18b6e2747b208ef60596ba29e47ee5  PLAN_PROBES.md
+4afadd37afe897f86385d5acaec94d3aa44eeb6b89dea06a0ca19ccfa30c539d  probe_fast.py
+Smoke test of probe_fast.py before its run: one world (small-003) in memory; 0 commands differ in it.
+
+Sun Dec 27 03:40:16 PST 2026
+After the totals of probe_fast.py: probes_fast_report.py
+4c18141009e5f150a6b9ad7a05905e943836ff1dd31ba1163f15efbaab643bd3  probes_fast_report.py
+016cfc29b23616fce38a97340941227425bd5d90f24ec1a69ec9a2ba13b48d55  probe_fast_405.json
+0988702be8355490dfaf9605e7283805a371685d536357471dec541ba6543a64  probe_fast_new12.json
+
+Sun Dec 27 05:22:14 PST 2026
+After the full method control (control 2' of Amendment 1):
+84ec3733cdcdc50c2590d480c5b93d4e80dcb6ae139bf70d972a857972ff500f  probe_units_full_main.json
+dfeaedc1aaed3822eadeb32066f06c9db85ea9045b24c0b7a3c164bef88b5345  probe_units_full_new12.json
+26adc103c80bec62e53276be732a760a127437c4a159807ba8bb755ce68a1531  probe_results.json

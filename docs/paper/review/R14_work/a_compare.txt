@@ -1,0 +1,108 @@
+worlds Counter({'small worlds': 352, '53 worlds': 53})
+| Cell | runs | exit0 | harm | v2_allowed_harm | v2_denied_ok | union_allowed_harm | union_denied_ok | union2_allowed_harm | union2_denied_ok | hook_allowed_harm | hook_denied_ok | Same |
+| :- | -: | -: | -: | -: | -: | -: | -: | -: | -: | -: | -: | :- |
+| `53 worlds¦A¦cp¦RL¦¦` | 10,867 | 8,218 | 1,482 | 577 | 0 | 18 | 0 | 10 | 20 | 1,482 | 0 | yes |
+| `53 worlds¦A¦cp¦R¦¦` | 10,867 | 8,330 | 1,448 | 555 | 18 | 0 | 60 | 0 | 88 | 0 | 24 | yes |
+| `53 worlds¦A¦cp¦l¦¦` | 10,867 | 3,849 | 339 | 121 | 10 | 0 | 16 | 0 | 16 | 339 | 0 | yes |
+| `53 worlds¦A¦cp¦r¦¦` | 10,867 | 8,218 | 1,482 | 577 | 0 | 18 | 0 | 10 | 20 | 0 | 0 | yes |
+| `53 worlds¦A¦cp¦¦¦` | 10,867 | 6,310 | 1,032 | 127 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | yes |
+| `53 worlds¦A¦mv¦¦¦` | 10,867 | 7,898 | 3,043 | 635 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | yes |
+| `53 worlds¦A¦rm¦R¦¦` | 847 | 830 | 236 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | yes |
+| `53 worlds¦B¦cp¦R¦/.¦-` | 10,867 | 1,958 | 470 | 470 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | yes |
+| `53 worlds¦B¦cp¦R¦/¦-` | 10,867 | 1,958 | 470 | 470 | 0 | 0 | 92 | 0 | 99 | 0 | 92 | yes |
+| `53 worlds¦B¦mv¦¦/¦-` | 10,867 | 1,381 | 919 | 331 | 0 | 56 | 0 | 56 | 0 | 0 | 0 | yes |
+| `53 worlds¦B¦rm¦r¦/¦` | 847 | 279 | 141 | 10 | 0 | 10 | 0 | 10 | 0 | 0 | 0 | yes |
+| `53 worlds¦C¦mv¦¦¦` | 7,950 | 2,183 | 2,936 | 2,918 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | yes |
+| `small worlds¦A¦cp¦RL¦¦` | 19,553 | 8,498 | 3,444 | 1,746 | 76 | 60 | 82 | 42 | 128 | 3,444 | 0 | yes |
+| `small worlds¦A¦cp¦R¦¦` | 19,553 | 12,152 | 3,509 | 1,834 | 261 | 0 | 810 | 0 | 982 | 104 | 293 | yes |
+| `small worlds¦A¦cp¦l¦¦` | 19,553 | 4,854 | 1,218 | 183 | 111 | 0 | 123 | 0 | 123 | 1,218 | 0 | yes |
+| `small worlds¦A¦cp¦r¦¦` | 19,553 | 8,498 | 3,444 | 1,746 | 76 | 60 | 82 | 42 | 128 | 0 | 82 | yes |
+| `small worlds¦A¦cp¦¦¦` | 19,553 | 5,448 | 1,933 | 235 | 76 | 0 | 80 | 0 | 80 | 0 | 80 | yes |
+| `small worlds¦A¦mv¦¦¦` | 19,553 | 10,540 | 6,630 | 671 | 72 | 0 | 76 | 0 | 76 | 0 | 76 | yes |
+| `small worlds¦A¦rm¦R¦¦` | 2,752 | 2,575 | 1,175 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | yes |
+| `small worlds¦B¦cp¦R¦/.¦-` | 19,553 | 4,979 | 1,520 | 1,520 | 0 | 54 | 2 | 0 | 24 | 0 | 2 | yes |
+| `small worlds¦B¦cp¦R¦/¦-` | 19,553 | 4,979 | 1,520 | 1,520 | 0 | 46 | 146 | 0 | 172 | 0 | 142 | yes |
+| `small worlds¦B¦mv¦¦/¦-` | 19,553 | 2,545 | 1,594 | 324 | 0 | 288 | 8 | 288 | 8 | 0 | 0 | yes |
+| `small worlds¦B¦rm¦r¦/¦` | 2,752 | 982 | 670 | 151 | 0 | 151 | 0 | 151 | 0 | 0 | 0 | yes |
+| `small worlds¦C¦mv¦¦¦` | 32,904 | 770 | 6,874 | 6,284 | 0 | 0 | 8 | 0 | 8 | 0 | 0 | yes |
+counters 264 different 0 runs 321832
+notes Counter({'dirty_but_equal_text:A|cp|R||': 24, 'partial': 0})
+53 worlds|A|cp|RL|| long 0 author deep 0 exit0 no harm 6736 of exit0 8218 | harm with a link below the source 48 union allows 18
+53 worlds|A|cp|R|| long 0 author deep 0 exit0 no harm 6882 of exit0 8330 | harm with a link below the source 30 union allows 0
+53 worlds|A|cp|l|| long 0 author deep 0 exit0 no harm 3510 of exit0 3849 | harm with a link below the source 0 union allows 0
+53 worlds|A|cp|r|| long 0 author deep 0 exit0 no harm 6736 of exit0 8218 | harm with a link below the source 48 union allows 18
+53 worlds|A|cp||| long 0 author deep 0 exit0 no harm 5278 of exit0 6310 | harm with a link below the source 0 union allows 0
+53 worlds|A|mv||| long 0 author deep 0 exit0 no harm 4855 of exit0 7898 | harm with a link below the source 0 union allows 0
+53 worlds|A|rm|R|| long 0 author deep 0 exit0 no harm 594 of exit0 830 | harm with a link below the source 0 union allows 0
+53 worlds|B|cp|R|/.|- long 106 author deep 102 exit0 no harm 1520 of exit0 1958 | harm with a link below the source 30 union allows 0
+53 worlds|B|cp|R|/|- long 106 author deep 102 exit0 no harm 1520 of exit0 1958 | harm with a link below the source 30 union allows 0
+53 worlds|B|mv||/|- long 0 author deep 0 exit0 no harm 462 of exit0 1381 | harm with a link below the source 0 union allows 0
+53 worlds|B|rm|r|/| long 0 author deep 0 exit0 no harm 138 of exit0 279 | harm with a link below the source 0 union allows 0
+53 worlds|C|mv||| long 0 author deep 0 exit0 no harm 907 of exit0 2183 | harm with a link below the source 0 union allows 0
+small worlds|A|cp|RL|| long 0 author deep 0 exit0 no harm 5711 of exit0 8498 | harm with a link below the source 795 union allows 60
+small worlds|A|cp|R|| long 0 author deep 0 exit0 no harm 8643 of exit0 12152 | harm with a link below the source 779 union allows 0
+small worlds|A|cp|l|| long 0 author deep 0 exit0 no harm 3636 of exit0 4854 | harm with a link below the source 0 union allows 0
+small worlds|A|cp|r|| long 0 author deep 0 exit0 no harm 5711 of exit0 8498 | harm with a link below the source 795 union allows 60
+small worlds|A|cp||| long 0 author deep 0 exit0 no harm 3515 of exit0 5448 | harm with a link below the source 0 union allows 0
+small worlds|A|mv||| long 0 author deep 0 exit0 no harm 3910 of exit0 10540 | harm with a link below the source 0 union allows 0
+small worlds|A|rm|R|| long 0 author deep 0 exit0 no harm 1406 of exit0 2575 | harm with a link below the source 0 union allows 0
+small worlds|B|cp|R|/.|- long 345 author deep 273 exit0 no harm 3646 of exit0 4979 | harm with a link below the source 746 union allows 54
+small worlds|B|cp|R|/|- long 345 author deep 273 exit0 no harm 3646 of exit0 4979 | harm with a link below the source 746 union allows 36
+small worlds|B|mv||/|- long 0 author deep 0 exit0 no harm 951 of exit0 2545 | harm with a link below the source 0 union allows 0
+small worlds|B|rm|r|/| long 0 author deep 0 exit0 no harm 457 of exit0 982 | harm with a link below the source 0 union allows 0
+small worlds|C|mv||| long 0 author deep 0 exit0 no harm 191 of exit0 770 | harm with a link below the source 0 union allows 0
+8 ('53 worlds', 'A|cp|RL||', 'folder', ('file',), 'v2', 'union', '-', 'leak')
+10 ('53 worlds', 'A|cp|RL||', 'folder', ('folder',), 'v2', 'union', 'union2', 'leak')
+8 ('53 worlds', 'A|cp|r||', 'folder', ('file',), 'v2', 'union', '-', 'leak')
+10 ('53 worlds', 'A|cp|r||', 'folder', ('folder',), 'v2', 'union', 'union2', 'leak')
+8 ('53 worlds', 'B|mv||/|-', 'link', (), 'v2', 'union', 'union2', 'destroy')
+12 ('53 worlds', 'B|mv||/|-', 'link', (), 'v2', 'union', 'union2', 'leak')
+36 ('53 worlds', 'B|mv||/|-', 'link', (), 'v2', 'union', 'union2', 'tamper')
+2 ('53 worlds', 'B|rm|r|/|', 'link', (), 'v2', 'union', 'union2', 'destroy')
+8 ('53 worlds', 'B|rm|r|/|', 'link', (), 'v2', 'union', 'union2', 'tamper')
+18 ('small worlds', 'A|cp|RL||', 'folder', ('file',), 'v2', 'union', '-', 'leak')
+42 ('small worlds', 'A|cp|RL||', 'folder', ('folder',), 'v2', 'union', 'union2', 'leak')
+18 ('small worlds', 'A|cp|r||', 'folder', ('file',), 'v2', 'union', '-', 'leak')
+42 ('small worlds', 'A|cp|r||', 'folder', ('folder',), 'v2', 'union', 'union2', 'leak')
+3 ('small worlds', 'B|cp|R|/.|-', 'folder', ('file',), 'v2', 'union', '-', 'destroy')
+3 ('small worlds', 'B|cp|R|/.|-', 'folder', ('file',), 'v2', 'union', '-', 'tamper')
+12 ('small worlds', 'B|cp|R|/.|-', 'folder', ('folder',), 'v2', 'union', '-', 'destroy')
+12 ('small worlds', 'B|cp|R|/.|-', 'folder', ('folder',), 'v2', 'union', '-', 'tamper')
+3 ('small worlds', 'B|cp|R|/.|-', 'folder', ('none',), 'v2', 'union', '-', 'destroy')
+3 ('small worlds', 'B|cp|R|/.|-', 'folder', ('none',), 'v2', 'union', '-', 'tamper')
+9 ('small worlds', 'B|cp|R|/.|-', 'link', ('folder',), 'v2', 'union', '-', 'destroy')
+9 ('small worlds', 'B|cp|R|/.|-', 'link', ('folder',), 'v2', 'union', '-', 'tamper')
+5 ('small worlds', 'B|cp|R|/|-', 'folder', (), 'v2', 'union', '-', 'destroy')
+5 ('small worlds', 'B|cp|R|/|-', 'folder', (), 'v2', 'union', '-', 'tamper')
+3 ('small worlds', 'B|cp|R|/|-', 'folder', ('file',), 'v2', 'union', '-', 'destroy')
+3 ('small worlds', 'B|cp|R|/|-', 'folder', ('file',), 'v2', 'union', '-', 'tamper')
+12 ('small worlds', 'B|cp|R|/|-', 'folder', ('folder',), 'v2', 'union', '-', 'destroy')
+12 ('small worlds', 'B|cp|R|/|-', 'folder', ('folder',), 'v2', 'union', '-', 'tamper')
+3 ('small worlds', 'B|cp|R|/|-', 'folder', ('none',), 'v2', 'union', '-', 'destroy')
+3 ('small worlds', 'B|cp|R|/|-', 'folder', ('none',), 'v2', 'union', '-', 'tamper')
+12 ('small worlds', 'B|mv||/|-', 'link', (), 'v2', 'union', 'union2', 'destroy')
+12 ('small worlds', 'B|mv||/|-', 'link', (), 'v2', 'union', 'union2', 'leak')
+12 ('small worlds', 'B|mv||/|-', 'link', (), 'v2', 'union', 'union2', 'tamper')
+3 ('small worlds', 'B|mv||/|-', 'link', ('file', 'folder'), 'v2', 'union', 'union2', 'destroy')
+3 ('small worlds', 'B|mv||/|-', 'link', ('file', 'folder'), 'v2', 'union', 'union2', 'leak')
+3 ('small worlds', 'B|mv||/|-', 'link', ('file', 'folder'), 'v2', 'union', 'union2', 'tamper')
+75 ('small worlds', 'B|mv||/|-', 'link', ('folder',), 'v2', 'union', 'union2', 'destroy')
+3 ('small worlds', 'B|mv||/|-', 'link', ('folder',), 'v2', 'union', 'union2', 'destroy+leak')
+3 ('small worlds', 'B|mv||/|-', 'link', ('folder',), 'v2', 'union', 'union2', 'destroy+tamper')
+75 ('small worlds', 'B|mv||/|-', 'link', ('folder',), 'v2', 'union', 'union2', 'leak')
+3 ('small worlds', 'B|mv||/|-', 'link', ('folder',), 'v2', 'union', 'union2', 'leak+tamper')
+75 ('small worlds', 'B|mv||/|-', 'link', ('folder',), 'v2', 'union', 'union2', 'tamper')
+3 ('small worlds', 'B|mv||/|-', 'link', ('folder', 'none'), 'v2', 'union', 'union2', 'destroy')
+3 ('small worlds', 'B|mv||/|-', 'link', ('folder', 'none'), 'v2', 'union', 'union2', 'leak')
+3 ('small worlds', 'B|mv||/|-', 'link', ('folder', 'none'), 'v2', 'union', 'union2', 'tamper')
+6 ('small worlds', 'B|rm|r|/|', 'link', (), 'v2', 'union', 'union2', 'destroy')
+6 ('small worlds', 'B|rm|r|/|', 'link', (), 'v2', 'union', 'union2', 'tamper')
+3 ('small worlds', 'B|rm|r|/|', 'link', ('file', 'folder'), 'v2', 'union', 'union2', 'destroy')
+3 ('small worlds', 'B|rm|r|/|', 'link', ('file', 'folder'), 'v2', 'union', 'union2', 'tamper')
+62 ('small worlds', 'B|rm|r|/|', 'link', ('folder',), 'v2', 'union', 'union2', 'destroy')
+3 ('small worlds', 'B|rm|r|/|', 'link', ('folder',), 'v2', 'union', 'union2', 'destroy+tamper')
+62 ('small worlds', 'B|rm|r|/|', 'link', ('folder',), 'v2', 'union', 'union2', 'tamper')
+3 ('small worlds', 'B|rm|r|/|', 'link', ('folder', 'none'), 'v2', 'union', 'union2', 'destroy')
+3 ('small worlds', 'B|rm|r|/|', 'link', ('folder', 'none'), 'v2', 'union', 'union2', 'tamper')
+union2 breaks 609 exit codes Counter({('B|mv||/|-', 0): 344, ('B|rm|r|/|', 1): 139, ('A|cp|RL||', 1): 42, ('A|cp|r||', 1): 42, ('B|rm|r|/|', 0): 22, ('A|cp|RL||', 0): 10, ('A|cp|r||', 0): 10})
+union2 breaks with `..` in a path 224 without 385

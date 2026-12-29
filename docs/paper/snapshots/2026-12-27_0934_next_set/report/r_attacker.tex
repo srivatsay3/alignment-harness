@@ -1,0 +1,7 @@
+\section{The attacker control: state}
+\label{sec:attackerstate}
+\label{sec:parts}
+
+\paragraph{The planned study is invalid.} We planned a control evaluation with a Claude model as the attacker. The client reported a safety stop in \stopsAttackWith{} of \stopsAttackCalls{} attacker calls. We read this field as a stop by a safeguard of the model, and we found no document that defines it. The harness did not read the field and used the answers that came after a stop. This broke a stop rule of our plan. When an automated reviewer found the field, we stopped all attacker runs. We draw no conclusion from those sessions, about a defence or about a prompt (Appendix~\ref{sec:attacker}).
+
+\paragraph{A later test is about the attacker only.} A later exploratory test ran models of a different provider as attackers on guards with planted faults, and it supports no claim about a defence (Appendix~\ref{app:codex}).

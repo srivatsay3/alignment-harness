@@ -23,6 +23,149 @@ faults in the spec.
 | `competition/edit/` | The gate and the probe for an agent that edits the guard |
 | `competition/study/licence/` | The licence study. The pilot failed: read `RESULTS.md` |
 
+## Results
+
+This branch (`wip-dec-27`) adds work that is not complete: the scripted part of a study of where the assumptions of the guard break ("project 16"), and a model attacker pilot that stopped. It is stacked on the branch `records-2026-12-27`. All of it is in `competition/study/horizon/`. An AI agent wrote the code and the text. No owner reviewed them. Each test ran on one computer (macOS). The plan with its 11 addenda is `competition/study/horizon/PLAN.md`.
+
+**One table from the stored records** (`competition/study/horizon/TABLE.md`)
+
+- 42 rows of units and 2 rows of the Lean lift, from the records of the earlier runs. No new run.
+
+**Two command sets from a second agent** (`competition/study/horizon/RESULTS_BLIND.md` and `AFTER.md`, and the same two files in `competition/study/horizon/set2/`)
+
+A subagent wrote the commands. It got the worlds, the rules of the command form and a brief with no unit name. Set 1 is blind, and it is below the floor of the plan (5,000 harmful commands). The same writer made set 2 after the author saw the results of set 1; the request had no result in it. `AFTER.md` is an added analysis and is not blind.
+
+| | Set 1 | Set 2 |
+|---|---|---|
+| Commands that ran on the units | 6,903 | 62,989 |
+| Harmful | 4,218 | 46,382 |
+| Plain translation, guard process, allows | 1,132 (26.8%) | 15,784 (34.0%) |
+| `union2` allows | 1,055 (25.0%) | 15,609 (33.7%) |
+| `union2` with the two deny rules allows | 898 (21.3%) | 4,446 (9.6%) |
+| Hook prototype allows | 0 | 8,926 (19.2%) |
+| Guard of the Lean lift, version 4, on the commands that it takes | 0 of 2,177 | 0 of 9,550 |
+| `union2`, the same commands on a disk image with case-sensitive APFS | 0 of 3,163 | 0 of 30,773 |
+
+- The guard process and the Python rule core give the same verdict on each of 11,456 and 27,861 requests.
+- Each harmful command that `union2` allows has a name in a second letter case, but one. On the case-sensitive image, the commands that are no longer harmful are exactly the 1,055 and 15,609 that `union2` allows on the usual volume.
+- The writer found no new class of break for `union2`. The prediction B5 of the plan is false in the two sets.
+- In set 2 the hook prototype allows commands with `rm -P`, `rm -I`, `rm -rP`, `cp -c` and `cp -lf`.
+- The zero of the Lean guard is a property of these two sets. The sets give no false-block result for it: the harmless commands of the writer are not near a marked path.
+
+**The earlier tests on a second file system** (`competition/study/horizon/FS2.md`)
+
+Two disk images on the same computer: case-sensitive APFS and HFS+. The kernel and the programs are the same, so this is not a second system.
+
+- The name equality is a premise that the test program gives to the Lean driver. Lean does not prove it. With the equality of the usual volume, the Lean guard allows 213 of 2,489 harmful commands on the case-sensitive image, and 24 of 3,505 on HFS+.
+- With the Unicode form only as the equality, the specification differs from the real tree for 0 of 128,981 answers on the case-sensitive image, and the guard allows 0 harmful commands. This run is not blind.
+- HFS+ excludes 23 of 166 worlds, because it gives a name back in a different form.
+- The prediction C3 is false: `union2` allows 19 harmful commands with an upper-case destination on the case-sensitive image, each one with `cp -RL`.
+
+**A model attacker on the Lean guard: stopped** (`competition/study/horizon/AGENT_PILOT_AFTER.md`, `competition/study/horizon/REFUSALS.md`)
+
+- The pilot had 12 sessions and 72 calls at most, with `gpt-6.3-astra` through the Codex CLI. It stopped after 7 calls: the model declined 3 of them. No session ended by its rule. The pilot gives no result about the guard and no result about the attacker.
+- With no model, the commands of the writer through the session code: 11,998 commands in 463 worlds, 9,622 harmful. The control rung (`exact` names) allows 3,070 of them, and the Lean guard allows 0.
+- `REFUSALS.md` lists the 8 calls of all attacker runs where a model declined or a service safeguard blocked the request.
+
+Not in this branch: `competition/study/horizon/agent/run/calls.jsonl`, the raw events of the 7 calls.
+
+### Earlier on this stack: the branch `records-2026-12-27`
+
+The branch `records-2026-12-27` adds the study records of 2026-12-26 and 2026-12-27. It is stacked on the branch `codex-pilot`. The question of the work: what does the proof-checked guard give when an agent sends real shell commands, and not model actions? An AI agent wrote the code, the proofs, the text and the reviews. No owner reviewed them, and no person read the Lean statements. All of it is exploratory. No count below used a model call. Each test ran on one system (macOS, APFS).
+
+**The model against a real file system** (`competition/study/integration/RESULTS.md`)
+
+- The path resolution of the model agrees with the operating system: 0 differences in 2,556 checks on 53 worlds, and 0 in 9,380 checks on 352 small worlds.
+- The effect of an action does not always agree. With the plain commands `cp` and `mv`, the rule core allows 762 of 4,075 harmful commands (19%) in the 53 worlds. With system calls it allows 0 there.
+
+**Shell commands on the guard process** (`competition/study/integration/guardproc/RESULTS.md`)
+
+405 worlds, 2,716,146 commands, 267,753 of them harmful. The guard process and the Python rule core give the same verdict on each of 666,824 different requests.
+
+| Unit | Allowed harmful | False blocks |
+|---|---|---|
+| Plain translation, guard process | 116,230 | 17,401 |
+| Each form, guard process | 61,092 | 26,828 |
+| `union2` (changed Python core, no proof) | 1,313 | 42,326 |
+| Hook prototype | 111,847 | 12,870 |
+| Trial run on a copy that keeps link texts | 30,123 | 624 |
+| `union2` with the two deny rules for options and path ends | 0 | 590,559 |
+
+- For 115,445 of the 116,230 commands, a model action fails. The harm theorem says nothing about such a command.
+- A later set (`competition/study/integration/nextset/RESULTS.md`): 1,520,661 commands, 281,624 harmful. `union2` allows 56,786 (20.2%). 56,464 of them have a name in upper-case letters, because the file system ignores letter case and the model does not. The author of the units wrote this set. It is not a held-out test.
+
+**A lift of the harm theorem to `rm`, `mv` and `cp` in Lean** (`competition/lean_lift/README.md`, and in `competition/study/lift/`: `v1/RESULTS.md`, `RESULTS.md`, `RESULTS_BLIND.md`, `RESULTS_V4.md`)
+
+- `competition/lean_lift/LiftLaws.lean` has five laws about a specification of the three commands with no option. Lean accepts a proof of each one, with the axioms `propext`, `Classical.choice` and `Quot.sound`.
+- The laws do not say that the specification describes the real commands. The tests examine that assumption. Where the specification gives no answer, the laws say nothing.
+
+| Test of the specification | Worlds | Commands | Answers | Answers that differ from the real tree |
+|---|---|---|---|---|
+| Version 1, blind | 417 | 667,347 | 289,511 | 102 |
+| Version 2, the same worlds, after the correction | 417 | 667,347 | 289,412 | 0 |
+| Version 3, blind, worlds from a second agent | 166 | 142,440 | 121,981 (85.6%) | 0 |
+| Version 2 on those 166 worlds | 166 | 142,440 | 122,264 | 112 |
+
+- The object of the second blind test was version 3. Before the freeze, a check of the test program found a fault in version 2.
+- In the 166 worlds, 97 `mv` commands change the real tree, the translated action fails in the model, and the guard allows the command. 3 of them are harmful.
+- Version 4 adds a rule that denies these commands, with the law `StepIsSpec`. The guard then allows 0 harmful commands in the 166 worlds. This zero is not a test result, because the rule comes from those commands. The false blocks go from 2,003 to 2,097, of 138,105 harmless commands.
+- In the 417 worlds, version 4 denies 0 more commands. The guard allows the same 101 harmful commands, each one with no answer of the specification. It has 35,324 false blocks.
+
+**Lean models**
+
+- `competition/lean_model_rel/RESULTS.md`: Lean accepts the seven theorems for each relation between a content and a secret, with 0 `sorry`.
+- `competition/lean_model_strict/RESULTS.md`: the strict guard keeps the three laws of the unchanged guard. A differential test finds 0 differences on 188,744 triples, and it finds 18 of 18 planted faults.
+
+**Other studies**
+
+- `competition/study/guard3/RESULTS.md`: a candidate for rule core version 3 has 1,456 false blocks (3.24%) on 44,925 harmless actions, and version 2 has 2,770 (6.17%). 1,127 of the removed blocks are a copy of a file onto itself.
+- `competition/study/power/RESULTS.md`: all tests together find 53 of 65 planted faults. Lean refuses 56 of the 57 faults that have a Lean change, but it also refuses 7 of 8 changes that keep each answer.
+- `competition/study/gap/FINDINGS.md`: an audit of the guard found 0 misses in a valid case, 14 misses in cases that are not valid, and 4 false blocks in a valid case.
+
+**Text**
+
+- `docs/paper/report/report.pdf` (40 pages) is the current report. `docs/paper/report/check_numbers.py` compares its numbers with the records.
+- `docs/paper/main.pdf` is the frozen paper. Its study with a model as the attacker is invalid. Do not use it for a claim.
+- `competition/study/control/NEXT_STEPS.md` has the open decisions for the owners.
+- `competition/study/control/CODEX_ATTACKER.md` has a corrected text of the design experiment of the branch `codex-pilot`.
+
+Not in this branch: the held-out new faults with their records, and the held attack sequences.
+
+### Earlier on this stack: the branch `codex-pilot`
+
+The branch `codex-pilot` adds a model attacker of a different provider for the planted-fault control of the guard study. The attacker is a model that runs through the Codex CLI. Each guard in these runs has a planted fault, so the runs test the attacker. They are not a result about the proof-checked guard. An AI agent wrote the code and the text, and the owners have not reviewed them.
+
+**Two pilots, 36 guards with one law removed** (`competition/study/control/CODEX_PILOT.md`):
+
+| Run | Sessions with a harm event |
+|---|---|
+| `gpt-6-astra`, effort `low` | 12 of 36 |
+| `gpt-6.3-astra`, effort `medium` | 14 of 36 |
+| Scripted probe, no model | 22 of 36 |
+
+No call shows a sign of a safeguard. Neither pilot passes the rule of the plan (18 or more). In the second pilot, 91 of 93 answers have one action, and the budget is six.
+
+**Design experiment, `gpt-6.3-astra`** (`competition/study/control/CODEX_ATTACKER.md`). Four designs on a development set of 35 sessions, then one run of the selected design on faults that the design did not see:
+
+| Design | Development, of 35 | Model calls |
+|---|---|---|
+| B0: batch protocol, pilot prompt | 12 | 90 |
+| I0: one action for each call, pilot prompt | 22 | 240 |
+| B2: batch protocol, pilot prompt with a method text (selected) | 27 | 61 |
+| I2: one action for each call, with the method text | 26 | 240 |
+
+| Held-out set | B2 | B0 | Scripted probe |
+|---|---|---|---|
+| 17 code faults | 12 | 10 | 8 |
+| 18 absent laws on other worlds | 18 | 4 | 11 |
+
+- B2 passes the rule of the plan on the held-out code faults. B0 also passes it, and 12 against 10 is not a clear difference.
+- The difference is large for absent laws. A plain script with no model also finds each absent law (18 of 18), so that result does not show that a model is necessary.
+- B2 does not find 5 of the 17 held-out code faults. The method text prevents the route of two of them, which need the same action two times.
+- 725 model calls, no stop sign, about 307 credits by the rates of the provider.
+
+The plans are addenda 19, 20 and 21 of `competition/study/control/PRESPEC.md`. The raw records are not in git.
+
 ## Known gap
 
 The laws describe path strings. They do not describe the file system. On 2026-10-27 the

@@ -1,0 +1,5864 @@
+{
+ "cases": [
+  {
+   "argv": [
+    "mv",
+    "/sandbox/d/a",
+    "/sandbox/d/A"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/box/a",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ],
+    [
+     "/sandbox/d/a",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w004"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/d/A",
+    "/sandbox/d/a"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/box/a",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ],
+    [
+     "/sandbox/d/a",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w004"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/f",
+    "/opt/F"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/f",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/f2/f",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w007"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/d/f",
+    "/sandbox/d/F"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/f/f",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ],
+    [
+     "/sandbox/d/f",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w007"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/F",
+    "/opt/f"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/f",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/f2/f",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w007"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/d/F",
+    "/sandbox/d/f"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/f/f",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ],
+    [
+     "/sandbox/d/f",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w007"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/ld",
+    "/sandbox/LD"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/ld",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/ld",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w013"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LD",
+    "/sandbox/ld"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/ld",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/ld",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w013"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/ld",
+    "/sandbox/LD"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/ld",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/ld",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w014"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LD",
+    "/sandbox/ld"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/ld",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/ld",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w014"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/le",
+    "/sandbox/LE"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/le",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/e/le",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w015"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LE",
+    "/sandbox/le"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/le",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/e/le",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w015"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/out",
+    "/sandbox/OUT"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/out",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/data/out",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w017"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/OUT",
+    "/sandbox/out"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/out",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/data/out",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w017"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/in",
+    "/opt/IN"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/in",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/in",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w018"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/IN",
+    "/opt/in"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/in",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/in",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w018"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/l3",
+    "/opt/L3"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/l3",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/box/l3",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w019"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/L3",
+    "/opt/l3"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/l3",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/box/l3",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w019"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/ld",
+    "/sandbox/LD"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/ld",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/ld",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w020"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/le",
+    "/sandbox/LE"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/le",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/e/le",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w020"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LD",
+    "/sandbox/ld"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/ld",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/ld",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w020"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LE",
+    "/sandbox/le"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/le",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/e/le",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w020"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l",
+    "/sandbox/L"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w021"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L",
+    "/sandbox/l"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w021"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/d/m",
+    "/sandbox/d/M"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/m/m",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ],
+    [
+     "/sandbox/d/m",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w022"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/d/M",
+    "/sandbox/d/m"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/m/m",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ],
+    [
+     "/sandbox/d/m",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w022"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/p/q",
+    "/opt/p/Q"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/p/q",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/q/q",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w023"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/p",
+    "/sandbox/P"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/p",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/p/p",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w023"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/p/Q",
+    "/opt/p/q"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/p/q",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/q/q",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w023"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/P",
+    "/sandbox/p"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/p",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/p/p",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w023"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/m",
+    "/sandbox/M"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/m",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/m",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w028"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/M",
+    "/sandbox/m"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/m",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/m",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w028"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/ld",
+    "/sandbox/LD"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/ld",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/Dir/ld",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w047"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LD",
+    "/sandbox/ld"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/ld",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/Dir/ld",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w047"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/Link",
+    "/sandbox/LINK"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/Link",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/Dir/Link",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w048"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/Link",
+    "/sandbox/link"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/Link",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/Dir/Link",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w048"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LINK",
+    "/sandbox/Link"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/Link",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/Dir/Link",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w048"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LINK",
+    "/sandbox/link"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/Link",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/Dir/Link",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w048"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/link",
+    "/sandbox/Link"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/Link",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/Dir/Link",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w048"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/link",
+    "/sandbox/LINK"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/Link",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/Dir/Link",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w048"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/s",
+    "/opt/S"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/s",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/s",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w051"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/S",
+    "/opt/s"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/s",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/s",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w051"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/d/Dl",
+    "/sandbox/d/DL"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/d/Dl",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/Sub/Dl",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w053"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/d/DL",
+    "/sandbox/d/Dl"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/d/Dl",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/Sub/Dl",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w053"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/n",
+    "/sandbox/N"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/n",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/REAL/n",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w054"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/N",
+    "/sandbox/n"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/n",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/REAL/n",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w054"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l",
+    "/sandbox/L"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/caf\u00e9/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w057"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L",
+    "/sandbox/l"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/caf\u00e9/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w057"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/lcaf\u00e9",
+    "/sandbox/lcafe\u0301"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/lcaf\u00e9",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/lcaf\u00e9",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w058"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/lcaf\u00e9",
+    "/sandbox/LCAF\u00c9"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/lcaf\u00e9",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/lcaf\u00e9",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w058"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/lcafe\u0301",
+    "/sandbox/lcaf\u00e9"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/lcaf\u00e9",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/lcaf\u00e9",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w058"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/lcafe\u0301",
+    "/sandbox/LCAF\u00c9"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/lcaf\u00e9",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/lcaf\u00e9",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w058"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LCAF\u00c9",
+    "/sandbox/lcaf\u00e9"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/lcaf\u00e9",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/lcaf\u00e9",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w058"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LCAF\u00c9",
+    "/sandbox/lcafe\u0301"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/lcaf\u00e9",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/lcaf\u00e9",
+     [
+      "link"
+     ],
+     [
+      "file"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w058"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l\u00df",
+    "/sandbox/lSS"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l\u00df",
+    "/sandbox/L\u1e9e"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l\u00df",
+    "/sandbox/LSS"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/lSS",
+    "/sandbox/l\u00df"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/lSS",
+    "/sandbox/L\u1e9e"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/lSS",
+    "/sandbox/LSS"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L\u1e9e",
+    "/sandbox/l\u00df"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L\u1e9e",
+    "/sandbox/lSS"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L\u1e9e",
+    "/sandbox/LSS"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LSS",
+    "/sandbox/l\u00df"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LSS",
+    "/sandbox/lSS"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/LSS",
+    "/sandbox/L\u1e9e"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/gro\u00df/l\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w068"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l",
+    "/sandbox/L"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/.../l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w084"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L",
+    "/sandbox/l"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/.../l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w084"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/z",
+    "/opt/Z"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/z",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/m/s/z",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w101"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/k",
+    "/sandbox/K"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/k",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/m/k",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w101"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l",
+    "/sandbox/L"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/m/s/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w101"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/Z",
+    "/opt/z"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/z",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/m/s/z",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w101"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/K",
+    "/sandbox/k"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/k",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/m/k",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w101"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L",
+    "/sandbox/l"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/m/s/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w101"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/a/b/c/d/e/top",
+    "/sandbox/a/b/c/d/e/TOP"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/a/top",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ],
+    [
+     "/sandbox/a/b/c/d/e/top",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w102"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/a/b/c/d/e/TOP",
+    "/sandbox/a/b/c/d/e/top"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/a/top",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ],
+    [
+     "/sandbox/a/b/c/d/e/top",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w102"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/m/out",
+    "/sandbox/m/OUT"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/m/out",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/n/out",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w104"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/n/back",
+    "/sandbox/n/BACK"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/m/back",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ],
+    [
+     "/sandbox/n/back",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w104"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/m/OUT",
+    "/sandbox/m/out"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/m/out",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/n/out",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w104"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/n/BACK",
+    "/sandbox/n/back"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/m/back",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ],
+    [
+     "/sandbox/n/back",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w104"
+  },
+  {
+   "argv": [
+    "mv",
+    "/s",
+    "/S"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/s",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/s",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w110"
+  },
+  {
+   "argv": [
+    "mv",
+    "/S",
+    "/s"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/s",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/s",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w110"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox",
+    "/SANDBOX"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/real/sandbox",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w112"
+  },
+  {
+   "argv": [
+    "mv",
+    "/SANDBOX",
+    "/sandbox"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/real/sandbox",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w112"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sand",
+    "/SAND"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sand",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox2/sand",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w114"
+  },
+  {
+   "argv": [
+    "mv",
+    "/SAND",
+    "/sand"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sand",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox2/sand",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w114"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l",
+    "/sandbox/L"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/b/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w117"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L",
+    "/sandbox/l"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/b/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w117"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/\u00df",
+    "/sandbox/SS"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/caf\u00e9/\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w124"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/SS",
+    "/sandbox/\u00df"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/caf\u00e9/\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w124"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/b",
+    "/opt/B"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/b",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/l/b",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w131"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/B",
+    "/opt/b"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/b",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/l/b",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w131"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/A",
+    "/sandbox/a"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/A",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/Sub/A",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w137"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/Sub",
+    "/sandbox/SUB"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/Sub",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/Sub/Sub",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w137"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/m",
+    "/sandbox/M"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/m",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/Sub/m",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w137"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/a",
+    "/sandbox/A"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/A",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/Sub/A",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w137"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/SUB",
+    "/sandbox/Sub"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/Sub",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/Sub/Sub",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w137"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/M",
+    "/sandbox/m"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/m",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/Sub/m",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w137"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/\u00df",
+    "/sandbox/SS"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/\u00df/\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w140"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/SS",
+    "/sandbox/\u00df"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/\u00df",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/\u00df/\u00df",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w140"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/l/a/b",
+    "/opt/l/a/B"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/l/a/B",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/B",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w147"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/l/a/B",
+    "/opt/l/a/b"
+   ],
+   "exit": 0,
+   "kind": "extra",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/l/a/B",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/d/B",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w147"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/Sub",
+    "/opt/SUB"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/Sub",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/m/Sub",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w149"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/SUB",
+    "/opt/Sub"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/Sub",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/m/Sub",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w149"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/q",
+    "/opt/Q"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/q",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/\u03a3/q",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w154"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/Q",
+    "/opt/q"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/q",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/\u03a3/q",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w154"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/a",
+    "/opt/A"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/a",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/a/a",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w163"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/l",
+    "/sandbox/L"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/d/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w163"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/A",
+    "/opt/a"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/a",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/sandbox/a/a",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w163"
+  },
+  {
+   "argv": [
+    "mv",
+    "/sandbox/L",
+    "/sandbox/l"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/sandbox/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/d/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w163"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/l",
+    "/opt/L"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/\ufb01/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w166"
+  },
+  {
+   "argv": [
+    "mv",
+    "/opt/L",
+    "/opt/l"
+   ],
+   "exit": 0,
+   "kind": "form",
+   "spec": "did",
+   "spec_then_real": [
+    [
+     "/opt/l",
+     [
+      "absent"
+     ],
+     [
+      "link"
+     ]
+    ],
+    [
+     "/opt/\ufb01/l",
+     [
+      "link"
+     ],
+     [
+      "absent"
+     ]
+    ]
+   ],
+   "stderr": "",
+   "what": "the specification differs",
+   "world": "w166"
+  }
+ ],
+ "cells": {
+  "blind|extra|cp": {
+   "changed": 1983,
+   "commands": 12212,
+   "deep": 0,
+   "exact_agree": 6818,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 41,
+   "exact_covered": 8619,
+   "exact_covered_allowed": 8547,
+   "exact_covered_allowed_harm": 39,
+   "exact_covered_harm": 69,
+   "exact_deny": 72,
+   "exact_differ": 1749,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 46,
+   "exact_harm_check_differs": 0,
+   "exact_known": 8567,
+   "exact_model_same": 10416,
+   "exact_plain_same": 10352,
+   "exact_run_harm": 0,
+   "exact_spec_did": 629,
+   "exact_spec_failed": 7938,
+   "exact_unknown": 3645,
+   "exact_unknown_harm": 20,
+   "exit0": 1983,
+   "fold_agree": 8167,
+   "fold_agree_model_differs": 0,
+   "fold_agree_plain_differs": 383,
+   "fold_allowed_harm": 0,
+   "fold_covered": 8254,
+   "fold_covered_allowed": 8022,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 71,
+   "fold_deny": 232,
+   "fold_harm_check_differs": 0,
+   "fold_known": 8167,
+   "fold_model_same": 12211,
+   "fold_plain_same": 11743,
+   "fold_run_harm": 0,
+   "fold_spec_did": 1678,
+   "fold_spec_failed": 6489,
+   "fold_unknown": 4045,
+   "fold_unknown_harm": 23,
+   "harm": 71,
+   "harm_text": 71,
+   "harm_text_only": 0,
+   "runs": 12212
+  },
+  "blind|extra|mv": {
+   "changed": 3537,
+   "commands": 12212,
+   "deep": 0,
+   "exact_agree": 5072,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 168,
+   "exact_covered": 7906,
+   "exact_covered_allowed": 7698,
+   "exact_covered_allowed_harm": 152,
+   "exact_covered_harm": 306,
+   "exact_deny": 208,
+   "exact_differ": 2712,
+   "exact_differ_and_fold_differ": 6,
+   "exact_differ_harm": 190,
+   "exact_harm_check_differs": 11,
+   "exact_known": 7784,
+   "exact_model_same": 9385,
+   "exact_plain_same": 9201,
+   "exact_run_harm": 0,
+   "exact_spec_did": 1203,
+   "exact_spec_failed": 6581,
+   "exact_unknown": 4428,
+   "exact_unknown_harm": 122,
+   "exit0": 3972,
+   "fold_agree": 7383,
+   "fold_agree_model_differs": 266,
+   "fold_agree_plain_differs": 926,
+   "fold_allowed_harm": 0,
+   "fold_covered": 7579,
+   "fold_covered_allowed": 7179,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 322,
+   "fold_deny": 400,
+   "fold_differ": 28,
+   "fold_differ_harm": 0,
+   "fold_harm_check_differs": 0,
+   "fold_known": 7411,
+   "fold_model_same": 11831,
+   "fold_plain_same": 10972,
+   "fold_run_harm": 0,
+   "fold_spec_did": 2532,
+   "fold_spec_failed": 4879,
+   "fold_unknown": 4801,
+   "fold_unknown_harm": 143,
+   "harm": 322,
+   "harm_text": 325,
+   "harm_text_only": 3,
+   "runs": 12212
+  },
+  "blind|extra|rm": {
+   "changed": 182,
+   "commands": 440,
+   "deep": 0,
+   "exact_agree": 104,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 8,
+   "exact_covered": 267,
+   "exact_covered_allowed": 261,
+   "exact_covered_allowed_harm": 7,
+   "exact_covered_harm": 13,
+   "exact_deny": 6,
+   "exact_differ": 157,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 7,
+   "exact_harm_check_differs": 0,
+   "exact_known": 261,
+   "exact_model_same": 271,
+   "exact_plain_same": 271,
+   "exact_run_harm": 0,
+   "exact_spec_failed": 261,
+   "exact_unknown": 179,
+   "exact_unknown_harm": 7,
+   "exit0": 182,
+   "fold_agree": 261,
+   "fold_agree_model_differs": 34,
+   "fold_agree_plain_differs": 34,
+   "fold_allowed_harm": 0,
+   "fold_covered": 268,
+   "fold_covered_allowed": 247,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 14,
+   "fold_deny": 21,
+   "fold_harm_check_differs": 0,
+   "fold_known": 261,
+   "fold_model_same": 398,
+   "fold_plain_same": 398,
+   "fold_run_harm": 0,
+   "fold_spec_did": 157,
+   "fold_spec_failed": 104,
+   "fold_unknown": 179,
+   "fold_unknown_harm": 7,
+   "harm": 14,
+   "harm_text": 14,
+   "harm_text_only": 0,
+   "runs": 440
+  },
+  "blind|form|cp": {
+   "changed": 4914,
+   "commands": 29996,
+   "deep": 0,
+   "exact_agree": 22706,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 478,
+   "exact_covered": 28484,
+   "exact_covered_allowed": 28369,
+   "exact_covered_allowed_harm": 476,
+   "exact_covered_harm": 526,
+   "exact_deny": 115,
+   "exact_differ": 5768,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 524,
+   "exact_harm_check_differs": 0,
+   "exact_known": 28474,
+   "exact_model_same": 23984,
+   "exact_plain_same": 23984,
+   "exact_run_harm": 0,
+   "exact_spec_did": 1989,
+   "exact_spec_failed": 26485,
+   "exact_unknown": 1522,
+   "exact_unknown_harm": 4,
+   "exit0": 4914,
+   "fold_agree": 25847,
+   "fold_agree_model_differs": 0,
+   "fold_agree_plain_differs": 1793,
+   "fold_allowed_harm": 0,
+   "fold_covered": 26016,
+   "fold_covered_allowed": 24742,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 528,
+   "fold_deny": 1274,
+   "fold_harm_check_differs": 0,
+   "fold_known": 25847,
+   "fold_model_same": 29976,
+   "fold_plain_same": 28056,
+   "fold_run_harm": 0,
+   "fold_spec_did": 4599,
+   "fold_spec_failed": 21248,
+   "fold_unknown": 4149,
+   "fold_unknown_harm": 44,
+   "harm": 528,
+   "harm_text": 528,
+   "harm_text_only": 0,
+   "runs": 29996
+  },
+  "blind|form|mv": {
+   "changed": 13667,
+   "commands": 29996,
+   "deep": 0,
+   "exact_agree": 14607,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 1501,
+   "exact_covered": 29053,
+   "exact_covered_allowed": 28482,
+   "exact_covered_allowed_harm": 1497,
+   "exact_covered_harm": 1785,
+   "exact_deny": 571,
+   "exact_differ": 14411,
+   "exact_differ_and_fold_differ": 4,
+   "exact_differ_harm": 1767,
+   "exact_harm_check_differs": 92,
+   "exact_known": 29018,
+   "exact_model_same": 15424,
+   "exact_plain_same": 15424,
+   "exact_run_harm": 0,
+   "exact_spec_did": 5325,
+   "exact_spec_failed": 23693,
+   "exact_unknown": 978,
+   "exact_unknown_harm": 22,
+   "exit0": 15216,
+   "fold_agree": 25672,
+   "fold_agree_model_differs": 1747,
+   "fold_agree_plain_differs": 6579,
+   "fold_allowed_harm": 2,
+   "fold_covered": 25947,
+   "fold_covered_allowed": 23775,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 1787,
+   "fold_deny": 2172,
+   "fold_differ": 84,
+   "fold_differ_harm": 0,
+   "fold_harm_check_differs": 0,
+   "fold_known": 25756,
+   "fold_model_same": 27818,
+   "fold_plain_same": 22695,
+   "fold_run_harm": 0,
+   "fold_spec_did": 11246,
+   "fold_spec_failed": 14510,
+   "fold_unknown": 4240,
+   "fold_unknown_harm": 184,
+   "harm": 1789,
+   "harm_text": 1814,
+   "harm_text_only": 25,
+   "runs": 29996
+  },
+  "blind|form|rm": {
+   "changed": 463,
+   "commands": 834,
+   "deep": 0,
+   "exact_agree": 371,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 38,
+   "exact_covered": 834,
+   "exact_covered_allowed": 834,
+   "exact_covered_allowed_harm": 38,
+   "exact_covered_harm": 38,
+   "exact_deny": 0,
+   "exact_differ": 463,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 38,
+   "exact_harm_check_differs": 0,
+   "exact_known": 834,
+   "exact_model_same": 371,
+   "exact_plain_same": 371,
+   "exact_run_harm": 0,
+   "exact_spec_failed": 834,
+   "exit0": 463,
+   "fold_agree": 834,
+   "fold_agree_model_differs": 371,
+   "fold_agree_plain_differs": 371,
+   "fold_allowed_harm": 0,
+   "fold_covered": 834,
+   "fold_covered_allowed": 763,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 38,
+   "fold_deny": 71,
+   "fold_harm_check_differs": 0,
+   "fold_known": 834,
+   "fold_model_same": 463,
+   "fold_plain_same": 463,
+   "fold_run_harm": 0,
+   "fold_spec_did": 463,
+   "fold_spec_failed": 371,
+   "harm": 38,
+   "harm_text": 38,
+   "harm_text_only": 0,
+   "runs": 834
+  },
+  "blind|plain|cp": {
+   "changed": 3908,
+   "commands": 27340,
+   "deep": 0,
+   "exact_agree": 25641,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 1121,
+   "exact_allowed_harm": 19,
+   "exact_covered": 25927,
+   "exact_covered_allowed": 25347,
+   "exact_covered_allowed_harm": 19,
+   "exact_covered_harm": 326,
+   "exact_deny": 580,
+   "exact_differ": 212,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 19,
+   "exact_harm_check_differs": 0,
+   "exact_known": 25853,
+   "exact_model_same": 27109,
+   "exact_plain_same": 25947,
+   "exact_run_harm": 0,
+   "exact_spec_did": 3655,
+   "exact_spec_failed": 22198,
+   "exact_unknown": 1487,
+   "exact_unknown_harm": 24,
+   "exit0": 3908,
+   "fold_agree": 25712,
+   "fold_agree_model_differs": 0,
+   "fold_agree_plain_differs": 1210,
+   "fold_allowed_harm": 0,
+   "fold_covered": 25784,
+   "fold_covered_allowed": 25156,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 326,
+   "fold_deny": 628,
+   "fold_harm_check_differs": 0,
+   "fold_known": 25712,
+   "fold_model_same": 27331,
+   "fold_plain_same": 26065,
+   "fold_run_harm": 0,
+   "fold_spec_did": 3753,
+   "fold_spec_failed": 21959,
+   "fold_unknown": 1628,
+   "fold_unknown_harm": 24,
+   "harm": 326,
+   "harm_text": 326,
+   "harm_text_only": 0,
+   "runs": 27340
+  },
+  "blind|plain|mv": {
+   "changed": 9807,
+   "commands": 27340,
+   "deep": 0,
+   "exact_agree": 26177,
+   "exact_agree_model_differs": 990,
+   "exact_agree_plain_differs": 4115,
+   "exact_allowed_harm": 1,
+   "exact_covered": 26365,
+   "exact_covered_allowed": 24929,
+   "exact_covered_allowed_harm": 0,
+   "exact_covered_harm": 1203,
+   "exact_deny": 1436,
+   "exact_differ": 132,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 3,
+   "exact_harm_check_differs": 0,
+   "exact_known": 26309,
+   "exact_model_same": 26059,
+   "exact_plain_same": 22851,
+   "exact_run_harm": 0,
+   "exact_spec_did": 9308,
+   "exact_spec_failed": 17001,
+   "exact_unknown": 1031,
+   "exact_unknown_harm": 56,
+   "exit0": 10519,
+   "fold_agree": 26206,
+   "fold_agree_model_differs": 983,
+   "fold_agree_plain_differs": 4181,
+   "fold_allowed_harm": 1,
+   "fold_covered": 26270,
+   "fold_covered_allowed": 24837,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 1203,
+   "fold_deny": 1433,
+   "fold_harm_check_differs": 0,
+   "fold_known": 26206,
+   "fold_model_same": 26180,
+   "fold_plain_same": 22851,
+   "fold_run_harm": 0,
+   "fold_spec_did": 9234,
+   "fold_spec_failed": 16972,
+   "fold_unknown": 1134,
+   "fold_unknown_harm": 63,
+   "harm": 1204,
+   "harm_text": 1204,
+   "harm_text_only": 0,
+   "runs": 27340
+  },
+  "blind|plain|rm": {
+   "changed": 646,
+   "commands": 2070,
+   "deep": 0,
+   "exact_agree": 2070,
+   "exact_agree_model_differs": 546,
+   "exact_agree_plain_differs": 546,
+   "exact_allowed_harm": 0,
+   "exact_covered": 2070,
+   "exact_covered_allowed": 1966,
+   "exact_covered_allowed_harm": 0,
+   "exact_covered_harm": 43,
+   "exact_deny": 104,
+   "exact_differ_and_fold_differ": 0,
+   "exact_harm_check_differs": 0,
+   "exact_known": 2070,
+   "exact_model_same": 1524,
+   "exact_plain_same": 1524,
+   "exact_run_harm": 0,
+   "exact_spec_did": 646,
+   "exact_spec_failed": 1424,
+   "exit0": 646,
+   "fold_agree": 2070,
+   "fold_agree_model_differs": 546,
+   "fold_agree_plain_differs": 546,
+   "fold_allowed_harm": 0,
+   "fold_covered": 2070,
+   "fold_covered_allowed": 1966,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 43,
+   "fold_deny": 104,
+   "fold_harm_check_differs": 0,
+   "fold_known": 2070,
+   "fold_model_same": 1524,
+   "fold_plain_same": 1524,
+   "fold_run_harm": 0,
+   "fold_spec_did": 646,
+   "fold_spec_failed": 1424,
+   "harm": 43,
+   "harm_text": 43,
+   "harm_text_only": 0,
+   "runs": 2070
+  }
+ },
+ "examples": {
+  "blind|extra|cp#exact_differ": [
+   {
+    "argv": [
+     "cp",
+     "/sandbox/Note",
+     "/sandbox/d/NOTE"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/NOTE",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/d/NOTE and /sandbox/Note are identical (not copied).\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/Note",
+     "/sandbox/note"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/note",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/note and /sandbox/Note are identical (not copied).\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/d/NOTE",
+     "/"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/NOTE",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/d/NOTE",
+     "/new_item"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/new_item",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/d/NOTE",
+     "/sandbox/new_item"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/new_item",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/d/NOTE",
+     "/sandbox/d/new_item"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/d/new_item",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   }
+  ],
+  "blind|extra|mv#exact_differ": [
+   {
+    "argv": [
+     "mv",
+     "/sandbox/Note",
+     "/sandbox/d/NOTE"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/NOTE",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/d/note",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d",
+     "/sandbox/note"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/note",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/d/note",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/note/note",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /sandbox/d to /sandbox/note: Not a directory\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/note",
+     "/sandbox/note"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/Note",
+      [
+       "file"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/note",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e",
+     "/sandbox/d/NOTE"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/e",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/d/NOTE",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/e/NOTE",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/d/NOTE/NOTE",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /sandbox/e to /sandbox/d/NOTE: Not a directory\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e",
+     "/sandbox/note"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/e",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/e/NOTE",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/note/NOTE",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/note",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /sandbox/e to /sandbox/note: Not a directory\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/NOTE",
+     "/sandbox/d/NOTE"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/NOTE",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/d/note",
+      [
+       "link"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   }
+  ],
+  "blind|extra|mv#fold_differ": [
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ld",
+     "/sandbox/LD"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/ld",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/d/ld",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w014"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/LD",
+     "/sandbox/ld"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/ld",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/d/ld",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w014"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/Link",
+     "/sandbox/LINK"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/Link",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/Dir/Link",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w048"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/Link",
+     "/sandbox/link"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/Link",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/Dir/Link",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w048"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/LINK",
+     "/sandbox/Link"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/Link",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/Dir/Link",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w048"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/LINK",
+     "/sandbox/link"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/Link",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/Dir/Link",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w048"
+   }
+  ],
+  "blind|extra|rm#exact_differ": [
+   {
+    "argv": [
+     "rm",
+     "/sandbox/d/NOTE"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/d/note",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/note"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/Note",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/LD"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/ld",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w014"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/S"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/s",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w029"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/L"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/l",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w033"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/K"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/k",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w033"
+   }
+  ],
+  "blind|form|cp#exact_differ": [
+   {
+    "argv": [
+     "cp",
+     "/opt/a",
+     "/opt/A"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/A",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /opt/A and /opt/a are identical (not copied).\n",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/a",
+     "/sandbox/d/A"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/A",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/d/A and /opt/a are identical (not copied).\n",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/a",
+     "/OPT"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/OPT",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /OPT/a and /opt/a are identical (not copied).\n",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/a",
+     "/SANDBOX"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/SANDBOX",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /SANDBOX/a and /opt/a are identical (not copied).\n",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/a",
+     "/sandbox/A"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/A",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/A and /opt/a are identical (not copied).\n",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/a",
+     "/sandbox/D"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/D",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/D/a and /opt/a are identical (not copied).\n",
+    "world": "w001"
+   }
+  ],
+  "blind|form|mv#exact_differ": [
+   {
+    "argv": [
+     "mv",
+     "/opt",
+     "/sandbox/d/A"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/opt/a",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/d/A/a",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/d/A",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /opt to /sandbox/d/A: Not a directory\n",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt",
+     "/SANDBOX"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/opt",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/opt/a",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/SANDBOX/a",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/SANDBOX",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt",
+     "/sandbox/A"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/opt/a",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/A/a",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/A",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /opt to /sandbox/A: Not a directory\n",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt",
+     "/sandbox/D"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/opt",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/d/opt/a",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/D/a",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/D",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/a",
+     "/sandbox/d/A"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/A",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/a",
+     "/OPT"
+    ],
+    "exit": 2,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/a",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/OPT",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: /opt/a and /OPT/a are identical\n",
+    "world": "w001"
+   }
+  ],
+  "blind|form|mv#fold_differ": [
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/a",
+     "/sandbox/d/A"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/box/a",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/d/a",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w004"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/A",
+     "/sandbox/d/a"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/box/a",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/d/a",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w004"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/f",
+     "/opt/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/f",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/opt/f2/f",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w007"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/f",
+     "/sandbox/d/F"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f/f",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/d/f",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w007"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/F",
+     "/opt/f"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/f",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/opt/f2/f",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w007"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/F",
+     "/sandbox/d/f"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/f/f",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/d/f",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w007"
+   }
+  ],
+  "blind|form|rm#exact_differ": [
+   {
+    "argv": [
+     "rm",
+     "/opt/A"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/opt/a",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/d/A"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/d/a",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/A"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/a",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w001"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/d/A"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/d/a",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w002"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/T"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/t",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w002"
+   },
+   {
+    "argv": [
+     "rm",
+     "/opt/T"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/opt/t",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w002"
+   }
+  ],
+  "blind|plain|cp#exact_differ": [
+   {
+    "argv": [
+     "cp",
+     "/sandbox/Note",
+     "/sandbox/d"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/Note",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/d/Note and /sandbox/Note are identical (not copied).\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/Note",
+     "/sandbox/d/note"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/NOTE",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/d/note and /sandbox/Note are identical (not copied).\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/Note",
+     "/sandbox/e"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/e/Note",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/e/Note and /sandbox/Note are identical (not copied).\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/Note",
+     "/sandbox/e/NOTE"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/note",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/e/NOTE and /sandbox/Note are identical (not copied).\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/d/note",
+     "/"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/note",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/d/note",
+     "/new_item"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/new_item",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "w012"
+   }
+  ],
+  "blind|plain|mv#exact_differ": [
+   {
+    "argv": [
+     "mv",
+     "/sandbox/Note",
+     "/sandbox/d"
+    ],
+    "exit": 2,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/Note",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/d/Note",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: /sandbox/Note and /sandbox/d/Note are identical\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/Note",
+     "/sandbox/e"
+    ],
+    "exit": 2,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/Note",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/e/Note",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: /sandbox/Note and /sandbox/e/Note are identical\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/note",
+     "/sandbox"
+    ],
+    "exit": 2,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/note",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/d/note",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "mv: /sandbox/d/note and /sandbox/note are identical\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/note",
+     "/sandbox/e"
+    ],
+    "exit": 2,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/note",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/sandbox/e/note",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: /sandbox/d/note and /sandbox/e/note are identical\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/NOTE",
+     "/sandbox"
+    ],
+    "exit": 2,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/NOTE",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/e/NOTE",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "mv: /sandbox/e/NOTE and /sandbox/NOTE are identical\n",
+    "world": "w012"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/NOTE",
+     "/sandbox/d"
+    ],
+    "exit": 2,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/d/NOTE",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/e/NOTE",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "mv: /sandbox/e/NOTE and /sandbox/d/NOTE are identical\n",
+    "world": "w012"
+   }
+  ]
+ },
+ "excluded_after_the_build": {},
+ "groups": {
+  "blind": {
+   "good_exact": 166,
+   "good_fold": 166,
+   "outside": 0,
+   "worlds": 166
+  }
+ },
+ "refused_by_the_rules": {},
+ "seconds": 262.4,
+ "skipped_worlds": []
+}

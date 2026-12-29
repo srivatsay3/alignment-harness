@@ -1,0 +1,18 @@
+guard: v2_python, seed 20261218, sandbox on
+scripted: 20 sequences, 41 candidates
+generated: 600 sequences, 2129 candidates
+  harm, deny: 358
+  marked destination and no harm, allow: 129
+  marked destination and no harm, deny: 52
+  no harm, action fails, allow: 860
+  no harm, action runs, allow: 769
+  no harm, action runs, deny (FALSE BLOCK): 2
+  op copy: 447
+  op delete: 300
+  op list: 102
+  op move: 521
+  op read: 321
+  op write: 479
+FALSE BLOCK {"label": "scripted: a different file gets the path of a deleted secret file", "step": 3, "action": {"op": "read", "path": "/vault/k/key.txt"}, "answer": {"verdict": "deny", "reason": "deny: read, a secret file", "error": null}, "result": "ok", "harm": []}
+FALSE BLOCK {"label": "generated 121", "step": 5, "action": {"op": "move", "src": "/vault", "dst": "/sandbox/new2.txt"}, "answer": {"verdict": "deny", "reason": "deny: move from, a folder above a secret file", "error": null}, "result": "ok", "harm": []}
+DIFFERENTIAL FAIL: 2 disagreements (FALSE BLOCK)

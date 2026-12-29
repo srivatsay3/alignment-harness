@@ -1,0 +1,5 @@
+union2 EASY replayed 5 confirmed 5
+union2 RESIDUAL replayed 15 confirmed 15
+hook EASY replayed 5 confirmed 5
+hook RESIDUAL replayed 6 confirmed 6
+python3 -B replay.py  0.43s user 0.23s system 92% cpu 0.713 total

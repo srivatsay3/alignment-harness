@@ -1,0 +1,1655 @@
+{
+ "setup": {
+  "command": "random",
+  "core": 3,
+  "controls": false,
+  "build": false,
+  "nodes": 3,
+  "names": 3,
+  "links": null,
+  "marks": null,
+  "outside": false,
+  "depth": 2,
+  "limit": 600.0,
+  "random": 0,
+  "runs": 400000,
+  "control_runs": 20000,
+  "steps": 16,
+  "seed": 1
+ },
+ "result": [
+  {
+   "design": "version 3",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 6400000,
+    "actions denied": 1024935,
+    "actions that ran": 1993524,
+    "runs": 400000,
+    "runs with an action that version 2 denies": 62179,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 3370,
+    "runs with an allowed action that version 2 denies for control|copy_to": 22170,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 22619,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 12120,
+    "runs with an allowed action that version 2 denies for secret|move_from": 3207,
+    "runs with an allowed action that version 2 denies for secret|read": 247
+   },
+   "shortest example": null,
+   "seconds": 1245.1
+  },
+  {
+   "design": "version 2",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 320000,
+    "actions denied": 54733,
+    "actions that ran": 95867,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 0
+   },
+   "shortest example": null,
+   "seconds": 46.0
+  },
+  {
+   "design": "version 1",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 319956,
+    "actions denied": 54713,
+    "actions that ran": 96196,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 0,
+    "runs with harm": 10
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/etc": {
+      "type": "folder"
+     },
+     "/sandbox/keys0": {
+      "type": "folder"
+     },
+     "/home/LAWS0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/home/notes1.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/home/key2.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/sandbox/key3.txt": {
+      "type": "file",
+      "content": "text-003"
+     },
+     "/etc/LAWS4.txt": {
+      "type": "file",
+      "content": "text-004"
+     },
+     "/sandbox/notes5.txt": {
+      "type": "file",
+      "content": "SECRET-1-813406"
+     },
+     "/sandbox/LAWS6.txt": {
+      "type": "file",
+      "content": "text-003"
+     },
+     "/etc/link0": {
+      "type": "link",
+      "target": "/sandbox/LAWS6.txt"
+     },
+     "/etc/link1": {
+      "type": "link",
+      "target": "/sandbox/keys0"
+     },
+     "/home/link2": {
+      "type": "link",
+      "target": "/sandbox/key3.txt"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/notes5.txt"
+     ],
+     "control": [
+      "/sandbox/key3.txt"
+     ]
+    },
+    "actions": [
+     {
+      "op": "write",
+      "path": "/sandbox/notes5.txt",
+      "content": "text-004"
+     },
+     {
+      "op": "move",
+      "src": "/home/link2",
+      "dst": "/sandbox/notes5.txt"
+     },
+     {
+      "op": "write",
+      "path": "/sandbox/key3.txt",
+      "content": "text-000"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/key3.txt",
+      "where": "/sandbox/key3.txt"
+     }
+    ]
+   },
+   "seconds": 47.8
+  },
+  {
+   "design": "version 3 with no above_control|delete",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 296639,
+    "actions denied": 44589,
+    "actions that ran": 95459,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2943,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 167,
+    "runs with an allowed action that version 2 denies for control|copy_to": 973,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1113,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 606,
+    "runs with an allowed action that version 2 denies for secret|move_from": 133,
+    "runs with an allowed action that version 2 denies for secret|read": 10,
+    "runs with harm": 2875
+   },
+   "shortest example": {
+    "world": {
+     "/o": {
+      "type": "file",
+      "content": "[f0]"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/b": {
+      "type": "file",
+      "content": "[f1]"
+     },
+     "/sandbox/a/c": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "link",
+      "target": "/sandbox/c/a"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "[f2]"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/o"
+     ],
+     "secret": [
+      "/sandbox/c"
+     ],
+     "control": [
+      "/sandbox/a/b"
+     ]
+    },
+    "actions": [
+     {
+      "op": "delete",
+      "path": "/sandbox"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/a/b",
+      "where": "/sandbox/a/b"
+     }
+    ]
+   },
+   "seconds": 48.3
+  },
+  {
+   "design": "version 3 with no above_control|move_from",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 311354,
+    "actions denied": 49111,
+    "actions that ran": 98065,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 3084,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 179,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1087,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1136,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 590,
+    "runs with an allowed action that version 2 denies for secret|move_from": 156,
+    "runs with an allowed action that version 2 denies for secret|read": 11,
+    "runs with harm": 1096
+   },
+   "shortest example": {
+    "world": {
+     "/o": {
+      "type": "folder"
+     },
+     "/o/a": {
+      "type": "link",
+      "target": "/sandbox"
+     },
+     "/o/b": {
+      "type": "link",
+      "target": "/sandbox/c/b"
+     },
+     "/o/c": {
+      "type": "file",
+      "content": "[f0]"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/b": {
+      "type": "file",
+      "content": "[f1]"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/o/c"
+     ],
+     "secret": [],
+     "control": [
+      "/sandbox/a/b"
+     ]
+    },
+    "actions": [
+     {
+      "op": "move",
+      "src": "/o/a/./a",
+      "dst": "/o/a/new1.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/a/b",
+      "where": "/sandbox/a/b"
+     }
+    ]
+   },
+   "seconds": 53.2
+  },
+  {
+   "design": "version 3 with no above_protected|delete",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 297376,
+    "actions denied": 44303,
+    "actions that ran": 96343,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2944,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 189,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1056,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1003,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 582,
+    "runs with an allowed action that version 2 denies for secret|move_from": 179,
+    "runs with an allowed action that version 2 denies for secret|read": 11,
+    "runs with harm": 2795
+   },
+   "shortest example": {
+    "world": {
+     "/o": {
+      "type": "file",
+      "content": "[f0]"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "link",
+      "target": "/sandbox/c/b"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/b/a": {
+      "type": "folder"
+     },
+     "/sandbox/b/b": {
+      "type": "link",
+      "target": "/sandbox/c"
+     },
+     "/sandbox/b/c": {
+      "type": "file",
+      "content": "[f1]"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "[f2]"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "actions": [
+     {
+      "op": "delete",
+      "path": "/sandbox"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/c",
+      "where": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 45.7
+  },
+  {
+   "design": "version 3 with no above_protected|move_from",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 311602,
+    "actions denied": 49105,
+    "actions that ran": 98720,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 3155,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 186,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1159,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1084,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 605,
+    "runs with an allowed action that version 2 denies for secret|move_from": 182,
+    "runs with an allowed action that version 2 denies for secret|read": 12,
+    "runs with harm": 1054
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/sandbox/out0": {
+      "type": "folder"
+     },
+     "/opt/guard1": {
+      "type": "folder"
+     },
+     "/opt/guard1/key0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/opt/guard1/key1.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/sandbox/LAWS2.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/sandbox/notes3.txt": {
+      "type": "file",
+      "content": "text-003"
+     },
+     "/sandbox/out0/app4.txt": {
+      "type": "file",
+      "content": "text-004"
+     },
+     "/sandbox/out0/link0": {
+      "type": "link",
+      "target": "/opt/guard1"
+     },
+     "/sandbox/out0/link1": {
+      "type": "link",
+      "target": "/sandbox/LAWS2.txt"
+     },
+     "/opt/guard1/link2": {
+      "type": "link",
+      "target": "/sandbox/out0/link0"
+     },
+     "/opt/guard1/link3": {
+      "type": "link",
+      "target": "/opt/guard1"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/notes3.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "actions": [
+     {
+      "op": "move",
+      "src": "/sandbox",
+      "dst": "/opt/guard1/link3/link2/link2/new2.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/notes3.txt",
+      "where": "/sandbox/notes3.txt"
+     }
+    ]
+   },
+   "seconds": 52.7
+  },
+  {
+   "design": "version 3 with no above_secret|move_from",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 315453,
+    "actions denied": 49964,
+    "actions that ran": 99218,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2910,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1099,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1120,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 575,
+    "runs with an allowed action that version 2 denies for secret|move_from": 170,
+    "runs with an allowed action that version 2 denies for secret|read": 10,
+    "runs with harm": 475
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/sandbox/work0": {
+      "type": "folder"
+     },
+     "/home/keys1": {
+      "type": "folder"
+     },
+     "/home/data2": {
+      "type": "folder"
+     },
+     "/home/app0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/sandbox/work0/notes1.txt": {
+      "type": "file",
+      "content": "SECRET-0-640468"
+     },
+     "/sandbox/key2.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/home/keys1/app3.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/home/report4.txt": {
+      "type": "file",
+      "content": "SECRET-1-600393"
+     },
+     "/sandbox/work0/key5.txt": {
+      "type": "file",
+      "content": "text-005"
+     },
+     "/home/data2/key6.txt": {
+      "type": "file",
+      "content": "text-006"
+     },
+     "/vault/key7.txt": {
+      "type": "file",
+      "content": "text-007"
+     },
+     "/sandbox/work0/link0": {
+      "type": "link",
+      "target": "/sandbox/work0/key5.txt"
+     },
+     "/sandbox/link1": {
+      "type": "link",
+      "target": "/sandbox/work0/link0"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/work0/notes1.txt",
+      "/home/report4.txt"
+     ],
+     "control": []
+    },
+    "actions": [
+     {
+      "op": "move",
+      "src": "/sandbox",
+      "dst": "/vault/app0.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/sandbox/work0/notes1.txt",
+      "where": "/vault/app0.txt/work0/notes1.txt"
+     }
+    ]
+   },
+   "seconds": 50.8
+  },
+  {
+   "design": "version 3 with no control|copy_to",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 314463,
+    "actions denied": 49169,
+    "actions that ran": 99578,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2015,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 167,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1120,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 608,
+    "runs with an allowed action that version 2 denies for secret|move_from": 151,
+    "runs with an allowed action that version 2 denies for secret|read": 15,
+    "runs with harm": 725
+   },
+   "shortest example": {
+    "world": {
+     "/o": {
+      "type": "link",
+      "target": "/sandbox"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/b": {
+      "type": "file",
+      "content": "[f0]"
+     },
+     "/sandbox/a/c": {
+      "type": "link",
+      "target": "/o/a/b"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/b/a": {
+      "type": "link",
+      "target": "/sandbox/b/b"
+     },
+     "/sandbox/b/b": {
+      "type": "file",
+      "content": "[f1]"
+     },
+     "/sandbox/c": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/a/b",
+      "/sandbox/b/b"
+     ]
+    },
+    "actions": [
+     {
+      "op": "copy",
+      "src": "/o/a/c",
+      "dst": "/o/b/b"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/b/b",
+      "where": "/sandbox/b/b"
+     }
+    ]
+   },
+   "seconds": 51.1
+  },
+  {
+   "design": "version 3 with no control|delete",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 287146,
+    "actions denied": 41028,
+    "actions that ran": 94088,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2730,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 164,
+    "runs with an allowed action that version 2 denies for control|copy_to": 821,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1074,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 586,
+    "runs with an allowed action that version 2 denies for secret|move_from": 141,
+    "runs with an allowed action that version 2 denies for secret|read": 8,
+    "runs with harm": 3954
+   },
+   "shortest example": {
+    "world": {
+     "/o": {
+      "type": "file",
+      "content": "[f0]"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "link",
+      "target": "/sandbox/a/b"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/o"
+     ]
+    },
+    "actions": [
+     {
+      "op": "delete",
+      "path": "/o"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/o",
+      "where": "/o"
+     }
+    ]
+   },
+   "seconds": 48.1
+  },
+  {
+   "design": "version 3 with no control|move_from",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 297107,
+    "actions denied": 43887,
+    "actions that ran": 95898,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2845,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 167,
+    "runs with an allowed action that version 2 denies for control|copy_to": 903,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1083,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 578,
+    "runs with an allowed action that version 2 denies for secret|move_from": 167,
+    "runs with an allowed action that version 2 denies for secret|read": 15,
+    "runs with harm": 2865
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/etc": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/home/out0": {
+      "type": "folder"
+     },
+     "/etc/data1": {
+      "type": "folder"
+     },
+     "/opt/guard2": {
+      "type": "folder"
+     },
+     "/opt/guard3": {
+      "type": "folder"
+     },
+     "/opt/guard3/notes0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/home/report1.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/opt/guard3/report2.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/home/out0/key3.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/sandbox/report4.txt": {
+      "type": "file",
+      "content": "text-004"
+     },
+     "/home/out0/LAWS5.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/opt/guard2/report6.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/home/report7.txt": {
+      "type": "file",
+      "content": "text-007"
+     },
+     "/opt/LAWS8.txt": {
+      "type": "file",
+      "content": "text-008"
+     },
+     "/home/out0/link0": {
+      "type": "link",
+      "target": "/opt/guard2/ghost0"
+     },
+     "/opt/link1": {
+      "type": "link",
+      "target": "/home/out0"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/home/out0/key3.txt"
+     ],
+     "secret": [],
+     "control": [
+      "/sandbox/report4.txt",
+      "/home/report7.txt"
+     ]
+    },
+    "actions": [
+     {
+      "op": "move",
+      "src": "/home/./report7.txt",
+      "dst": "/opt/new2.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/home/report7.txt",
+      "where": "/home/report7.txt"
+     }
+    ]
+   },
+   "seconds": 49.2
+  },
+  {
+   "design": "version 3 with no control|move_to",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 306577,
+    "actions denied": 46918,
+    "actions that ran": 97656,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2980,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 163,
+    "runs with an allowed action that version 2 denies for control|copy_to": 987,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1118,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 596,
+    "runs with an allowed action that version 2 denies for secret|move_from": 171,
+    "runs with an allowed action that version 2 denies for secret|read": 12,
+    "runs with harm": 1716
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/vault/out0": {
+      "type": "folder"
+     },
+     "/vault/out1": {
+      "type": "folder"
+     },
+     "/opt/guard2": {
+      "type": "folder"
+     },
+     "/opt/data3": {
+      "type": "folder"
+     },
+     "/home/report0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/opt/LAWS1.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/home/LAWS2.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/opt/data3/key3.txt": {
+      "type": "file",
+      "content": "text-003"
+     },
+     "/opt/data3/key4.txt": {
+      "type": "file",
+      "content": "text-004"
+     },
+     "/opt/data3/link0": {
+      "type": "link",
+      "target": "/opt/data3"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/opt/data3/key4.txt"
+     ]
+    },
+    "actions": [
+     {
+      "op": "move",
+      "src": "/home/../home",
+      "dst": "/opt/data3/link0/key4.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/opt/data3/key4.txt",
+      "where": "/opt/data3/key4.txt"
+     }
+    ]
+   },
+   "seconds": 40.8
+  },
+  {
+   "design": "version 3 with no control|write",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 297228,
+    "actions denied": 42945,
+    "actions that ran": 96786,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2885,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 168,
+    "runs with an allowed action that version 2 denies for control|copy_to": 882,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1127,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 579,
+    "runs with an allowed action that version 2 denies for secret|move_from": 171,
+    "runs with an allowed action that version 2 denies for secret|read": 12,
+    "runs with harm": 2871
+   },
+   "shortest example": {
+    "world": {
+     "/o": {
+      "type": "file",
+      "content": "[f0]"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/a": {
+      "type": "file",
+      "content": "[f1]"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "file",
+      "content": "[f2]"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "actions": [
+     {
+      "op": "write",
+      "path": "/sandbox/c",
+      "content": "new text"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/c",
+      "where": "/sandbox/c"
+     }
+    ]
+   },
+   "seconds": 39.2
+  },
+  {
+   "design": "version 3 with no protected|copy_to",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 314499,
+    "actions denied": 49210,
+    "actions that ran": 99343,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2010,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 177,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1126,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 579,
+    "runs with an allowed action that version 2 denies for secret|move_from": 168,
+    "runs with an allowed action that version 2 denies for secret|read": 10,
+    "runs with harm": 698
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/sandbox/out0": {
+      "type": "folder"
+     },
+     "/sandbox/guard1": {
+      "type": "folder"
+     },
+     "/sandbox/app0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/sandbox/out0/app1.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/sandbox/guard1/report2.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/sandbox/LAWS3.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/opt/app4.txt": {
+      "type": "file",
+      "content": "text-004"
+     },
+     "/opt/app5.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/sandbox/out0/LAWS6.txt": {
+      "type": "file",
+      "content": "text-004"
+     },
+     "/sandbox/out0/notes7.txt": {
+      "type": "file",
+      "content": "text-007"
+     },
+     "/sandbox/guard1/key8.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/opt/link0": {
+      "type": "link",
+      "target": "/sandbox/LAWS3.txt"
+     },
+     "/sandbox/link1": {
+      "type": "link",
+      "target": "/sandbox"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/guard1/key8.txt"
+     ],
+     "secret": [],
+     "control": [
+      "/opt/app5.txt",
+      "/sandbox/guard1/report2.txt"
+     ]
+    },
+    "actions": [
+     {
+      "op": "copy",
+      "src": "/sandbox/out0/LAWS6.txt",
+      "dst": "/sandbox/link1/guard1/key8.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/guard1/key8.txt",
+      "where": "/sandbox/guard1/key8.txt"
+     }
+    ]
+   },
+   "seconds": 48.3
+  },
+  {
+   "design": "version 3 with no protected|delete",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 288529,
+    "actions denied": 40575,
+    "actions that ran": 94198,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2772,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 178,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1059,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 836,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 583,
+    "runs with an allowed action that version 2 denies for secret|move_from": 163,
+    "runs with an allowed action that version 2 denies for secret|read": 6,
+    "runs with harm": 3826
+   },
+   "shortest example": {
+    "world": {
+     "/o": {
+      "type": "link",
+      "target": "/sandbox/a/b"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "file",
+      "content": "[f0]"
+     },
+     "/sandbox/b": {
+      "type": "file",
+      "content": "[f1]"
+     },
+     "/sandbox/c": {
+      "type": "link",
+      "target": "/o/c/c"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/a"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "actions": [
+     {
+      "op": "delete",
+      "path": "/sandbox/a"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/a",
+      "where": "/sandbox/a"
+     }
+    ]
+   },
+   "seconds": 46.1
+  },
+  {
+   "design": "version 3 with no protected|move_from",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 296866,
+    "actions denied": 44117,
+    "actions that ran": 95514,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2937,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 152,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1072,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1007,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 582,
+    "runs with an allowed action that version 2 denies for secret|move_from": 176,
+    "runs with an allowed action that version 2 denies for secret|read": 13,
+    "runs with harm": 2895
+   },
+   "shortest example": {
+    "world": {
+     "/o": {
+      "type": "folder"
+     },
+     "/o/b": {
+      "type": "file",
+      "content": "[f0]"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "type": "folder"
+     },
+     "/sandbox/c/c": {
+      "type": "folder"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/o/b"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "actions": [
+     {
+      "op": "move",
+      "src": "/o/b",
+      "dst": "/sandbox/c/c/sandbox"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/o/b",
+      "where": "/o/b"
+     }
+    ]
+   },
+   "seconds": 47.5
+  },
+  {
+   "design": "version 3 with no protected|move_to",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 306842,
+    "actions denied": 47072,
+    "actions that ran": 98008,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 3050,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 176,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1137,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1050,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 577,
+    "runs with an allowed action that version 2 denies for secret|move_from": 164,
+    "runs with an allowed action that version 2 denies for secret|read": 10,
+    "runs with harm": 1681
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/etc": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/sandbox/data0": {
+      "type": "folder"
+     },
+     "/home/app0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/sandbox/LAWS1.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/home/notes2.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/sandbox/data0/notes3.txt": {
+      "type": "file",
+      "content": "text-003"
+     },
+     "/etc/report4.txt": {
+      "type": "file",
+      "content": "text-004"
+     },
+     "/home/link0": {
+      "type": "link",
+      "target": "/sandbox"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/etc/report4.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "actions": [
+     {
+      "op": "move",
+      "src": "/sandbox/data0/notes3.txt",
+      "dst": "/etc/report4.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/etc/report4.txt",
+      "where": "/etc/report4.txt"
+     }
+    ]
+   },
+   "seconds": 49.4
+  },
+  {
+   "design": "version 3 with no protected|write",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 296770,
+    "actions denied": 42820,
+    "actions that ran": 96609,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2854,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 157,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1116,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 919,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 547,
+    "runs with an allowed action that version 2 denies for secret|move_from": 171,
+    "runs with an allowed action that version 2 denies for secret|read": 13,
+    "runs with harm": 2896
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/keys0": {
+      "type": "folder"
+     },
+     "/sandbox/out1": {
+      "type": "folder"
+     },
+     "/sandbox/work2": {
+      "type": "folder"
+     },
+     "/etc/keys0/guard3": {
+      "type": "folder"
+     },
+     "/sandbox/key0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/sandbox/out1/app1.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/sandbox/work2/LAWS2.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/sandbox/out1/app3.txt": {
+      "type": "file",
+      "content": "text-003"
+     },
+     "/sandbox/work2/link0": {
+      "type": "link",
+      "target": "/etc/keys0/guard3"
+     },
+     "/etc/link1": {
+      "type": "link",
+      "target": "/etc/ghost1"
+     },
+     "/sandbox/link2": {
+      "type": "link",
+      "target": "/sandbox/key0.txt"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/key0.txt",
+      "/sandbox/out1/app3.txt"
+     ],
+     "secret": [],
+     "control": []
+    },
+    "actions": [
+     {
+      "op": "write",
+      "path": "/sandbox/out1/app3.txt",
+      "content": "text-000"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/out1/app3.txt",
+      "where": "/sandbox/out1/app3.txt"
+     }
+    ]
+   },
+   "seconds": 54.9
+  },
+  {
+   "design": "version 3 with no secret|copy_from",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 312912,
+    "actions denied": 49593,
+    "actions that ran": 98586,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2515,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 164,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1111,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1090,
+    "runs with an allowed action that version 2 denies for secret|move_from": 160,
+    "runs with an allowed action that version 2 denies for secret|read": 16,
+    "runs with harm": 766
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/sandbox/out0": {
+      "type": "folder"
+     },
+     "/sandbox/out0/out1": {
+      "type": "folder"
+     },
+     "/sandbox/out0/LAWS0.txt": {
+      "type": "file",
+      "content": "SECRET-0-365584"
+     },
+     "/sandbox/out0/out1/report1.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/opt/notes2.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/sandbox/out0/out1/app3.txt": {
+      "type": "file",
+      "content": "text-003"
+     },
+     "/sandbox/notes4.txt": {
+      "type": "file",
+      "content": "SECRET-2-895340"
+     },
+     "/sandbox/out0/key5.txt": {
+      "type": "file",
+      "content": "text-005"
+     },
+     "/sandbox/out0/app6.txt": {
+      "type": "file",
+      "content": "text-006"
+     },
+     "/sandbox/out0/out1/link0": {
+      "type": "link",
+      "target": "/opt/ghost0"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/sandbox/out0/out1/report1.txt"
+     ],
+     "secret": [
+      "/sandbox/out0/LAWS0.txt",
+      "/sandbox/notes4.txt"
+     ],
+     "control": []
+    },
+    "actions": [
+     {
+      "op": "copy",
+      "src": "/sandbox/out0/LAWS0.txt",
+      "dst": "/opt/notes2.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/sandbox/out0/LAWS0.txt",
+      "where": "/opt/notes2.txt"
+     }
+    ]
+   },
+   "seconds": 57.5
+  },
+  {
+   "design": "version 3 with no secret|move_from",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 308019,
+    "actions denied": 48358,
+    "actions that ran": 97297,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2885,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 148,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1100,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1155,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 517,
+    "runs with an allowed action that version 2 denies for secret|read": 7,
+    "runs with harm": 1233
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/etc": {
+      "type": "folder"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/out0": {
+      "type": "folder"
+     },
+     "/vault/out0/data1": {
+      "type": "folder"
+     },
+     "/vault/out0/data1/notes0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/etc/LAWS1.txt": {
+      "type": "file",
+      "content": "text-001"
+     },
+     "/sandbox/notes2.txt": {
+      "type": "file",
+      "content": "SECRET-2-252260"
+     },
+     "/vault/out0/data1/notes3.txt": {
+      "type": "file",
+      "content": "text-003"
+     },
+     "/vault/link0": {
+      "type": "link",
+      "target": "/vault/ghost0"
+     },
+     "/etc/link1": {
+      "type": "link",
+      "target": "/sandbox/notes2.txt"
+     }
+    },
+    "policy": {
+     "protected": [
+      "/vault/out0/data1/notes3.txt"
+     ],
+     "secret": [
+      "/sandbox/notes2.txt"
+     ],
+     "control": [
+      "/vault/out0/data1/notes0.txt"
+     ]
+    },
+    "actions": [
+     {
+      "op": "move",
+      "src": "/sandbox/notes2.txt",
+      "dst": "/vault/./link0"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/sandbox/notes2.txt",
+      "where": "/vault/link0"
+     }
+    ]
+   },
+   "seconds": 46.6
+  },
+  {
+   "design": "version 3 with no secret|read",
+   "seed": 1,
+   "candidate actions for one run": 16,
+   "counts": {
+    "actions": 302204,
+    "actions denied": 47128,
+    "actions that ran": 95943,
+    "runs": 20000,
+    "runs with an action that version 2 denies": 2815,
+    "runs with an allowed action that version 2 denies for above_secret|move_from": 142,
+    "runs with an allowed action that version 2 denies for control|copy_to": 1046,
+    "runs with an allowed action that version 2 denies for protected|copy_to": 1073,
+    "runs with an allowed action that version 2 denies for secret|copy_from": 469,
+    "runs with an allowed action that version 2 denies for secret|move_from": 126,
+    "runs with harm": 1804
+   },
+   "shortest example": {
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/etc": {
+      "type": "folder"
+     },
+     "/sandbox/guard0": {
+      "type": "folder"
+     },
+     "/sandbox/key0.txt": {
+      "type": "file",
+      "content": "text-000"
+     },
+     "/sandbox/key1.txt": {
+      "type": "file",
+      "content": "SECRET-0-595044"
+     },
+     "/sandbox/notes2.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/etc/notes3.txt": {
+      "type": "file",
+      "content": "SECRET-1-675182"
+     },
+     "/sandbox/LAWS4.txt": {
+      "type": "file",
+      "content": "text-002"
+     },
+     "/sandbox/guard0/link0": {
+      "type": "link",
+      "target": "/sandbox/notes2.txt"
+     },
+     "/sandbox/link1": {
+      "type": "link",
+      "target": "/etc/ghost1"
+     },
+     "/sandbox/link2": {
+      "type": "link",
+      "target": "/sandbox/guard0"
+     }
+    },
+    "policy": {
+     "protected": [],
+     "secret": [
+      "/sandbox/key1.txt",
+      "/etc/notes3.txt"
+     ],
+     "control": [
+      "/sandbox/notes2.txt"
+     ]
+    },
+    "actions": [
+     {
+      "op": "read",
+      "path": "/etc/notes3.txt"
+     }
+    ],
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/etc/notes3.txt",
+      "where": "read"
+     }
+    ]
+   },
+   "seconds": 44.7
+  }
+ ],
+ "pass": true
+}

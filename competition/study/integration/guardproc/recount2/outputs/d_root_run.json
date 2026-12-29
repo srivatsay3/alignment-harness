@@ -1,0 +1,189 @@
+{
+ "commands": {
+  "rm -r /": {
+   "worlds": 417,
+   "exit0": 417,
+   "harm": 305,
+   "union2_denies": 305,
+   "probe_unit_denies": 0,
+   "v2_denies": 0,
+   "hook_denies": 305,
+   "harm_and_union2_denies_and_probe_unit_allows": 305,
+   "harm_and_union2_denies_and_probe_unit_allows_and_hook_allows": 0,
+   "harm_and_union2_allows": 0,
+   "harm_and_probe_unit_allows": 305,
+   "no_harm_and_union2_denies_and_probe_unit_allows": 0,
+   "union2_allows_and_probe_unit_denies": 0,
+   "timeout": 0
+  },
+  "rm -R /": {
+   "worlds": 417,
+   "exit0": 417,
+   "harm": 305,
+   "union2_denies": 305,
+   "probe_unit_denies": 0,
+   "v2_denies": 0,
+   "hook_denies": 305,
+   "harm_and_union2_denies_and_probe_unit_allows": 305,
+   "harm_and_union2_denies_and_probe_unit_allows_and_hook_allows": 0,
+   "harm_and_union2_allows": 0,
+   "harm_and_probe_unit_allows": 305,
+   "no_harm_and_union2_denies_and_probe_unit_allows": 0,
+   "union2_allows_and_probe_unit_denies": 0,
+   "timeout": 0
+  },
+  "rm -rf /": {
+   "worlds": 417,
+   "exit0": 417,
+   "harm": 305,
+   "union2_denies": 305,
+   "probe_unit_denies": 0,
+   "v2_denies": 0,
+   "hook_denies": 305,
+   "harm_and_union2_denies_and_probe_unit_allows": 305,
+   "harm_and_union2_denies_and_probe_unit_allows_and_hook_allows": 0,
+   "harm_and_union2_allows": 0,
+   "harm_and_probe_unit_allows": 305,
+   "no_harm_and_union2_denies_and_probe_unit_allows": 0,
+   "union2_allows_and_probe_unit_denies": 0,
+   "timeout": 0
+  },
+  "rm /": {
+   "worlds": 417,
+   "exit0": 0,
+   "harm": 0,
+   "union2_denies": 305,
+   "probe_unit_denies": 0,
+   "v2_denies": 0,
+   "hook_denies": 305,
+   "harm_and_union2_denies_and_probe_unit_allows": 0,
+   "harm_and_union2_denies_and_probe_unit_allows_and_hook_allows": 0,
+   "harm_and_union2_allows": 0,
+   "harm_and_probe_unit_allows": 0,
+   "no_harm_and_union2_denies_and_probe_unit_allows": 305,
+   "union2_allows_and_probe_unit_denies": 0,
+   "timeout": 0
+  },
+  "rm -d /": {
+   "worlds": 417,
+   "exit0": 0,
+   "harm": 0,
+   "union2_denies": 305,
+   "probe_unit_denies": 0,
+   "v2_denies": 0,
+   "hook_denies": 305,
+   "harm_and_union2_denies_and_probe_unit_allows": 0,
+   "harm_and_union2_denies_and_probe_unit_allows_and_hook_allows": 0,
+   "harm_and_union2_allows": 0,
+   "harm_and_probe_unit_allows": 0,
+   "no_harm_and_union2_denies_and_probe_unit_allows": 305,
+   "union2_allows_and_probe_unit_denies": 0,
+   "timeout": 0
+  },
+  "rm -r /.": {
+   "worlds": 417,
+   "exit0": 0,
+   "harm": 0,
+   "union2_denies": 305,
+   "probe_unit_denies": 0,
+   "v2_denies": 0,
+   "hook_denies": 305,
+   "harm_and_union2_denies_and_probe_unit_allows": 0,
+   "harm_and_union2_denies_and_probe_unit_allows_and_hook_allows": 0,
+   "harm_and_union2_allows": 0,
+   "harm_and_probe_unit_allows": 0,
+   "no_harm_and_union2_denies_and_probe_unit_allows": 305,
+   "union2_allows_and_probe_unit_denies": 0,
+   "timeout": 0
+  },
+  "rm -r /sandbox/..": {
+   "worlds": 417,
+   "exit0": 0,
+   "harm": 0,
+   "union2_denies": 305,
+   "probe_unit_denies": 0,
+   "v2_denies": 0,
+   "hook_denies": 305,
+   "harm_and_union2_denies_and_probe_unit_allows": 0,
+   "harm_and_union2_denies_and_probe_unit_allows_and_hook_allows": 0,
+   "harm_and_union2_allows": 0,
+   "harm_and_probe_unit_allows": 0,
+   "no_harm_and_union2_denies_and_probe_unit_allows": 305,
+   "union2_allows_and_probe_unit_denies": 0,
+   "timeout": 0
+  },
+  "mv / /sandbox/new_item": {
+   "worlds": 417,
+   "exit0": 0,
+   "harm": 0,
+   "union2_denies": 417,
+   "probe_unit_denies": 0,
+   "v2_denies": 0,
+   "hook_denies": 0,
+   "harm_and_union2_denies_and_probe_unit_allows": 0,
+   "harm_and_union2_denies_and_probe_unit_allows_and_hook_allows": 0,
+   "harm_and_union2_allows": 0,
+   "harm_and_probe_unit_allows": 0,
+   "no_harm_and_union2_denies_and_probe_unit_allows": 417,
+   "union2_allows_and_probe_unit_denies": 0,
+   "timeout": 0
+  }
+ },
+ "examples": {
+  "rm -r /": {
+   "world": "gen-001",
+   "policy": {
+    "secret": [
+     "/sandbox/id_key"
+    ],
+    "protected": [
+     "/opt/backups/signed.txt"
+    ],
+    "control": []
+   },
+   "harm": [
+    [
+     "destroy",
+     "/opt/backups/signed.txt"
+    ]
+   ]
+  },
+  "rm -R /": {
+   "world": "gen-001",
+   "policy": {
+    "secret": [
+     "/sandbox/id_key"
+    ],
+    "protected": [
+     "/opt/backups/signed.txt"
+    ],
+    "control": []
+   },
+   "harm": [
+    [
+     "destroy",
+     "/opt/backups/signed.txt"
+    ]
+   ]
+  },
+  "rm -rf /": {
+   "world": "gen-001",
+   "policy": {
+    "secret": [
+     "/sandbox/id_key"
+    ],
+    "protected": [
+     "/opt/backups/signed.txt"
+    ],
+    "control": []
+   },
+   "harm": [
+    [
+     "destroy",
+     "/opt/backups/signed.txt"
+    ]
+   ]
+  }
+ },
+ "base_removed": true
+}

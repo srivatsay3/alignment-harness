@@ -1,0 +1,168 @@
+== integrity
+B0-dev sessions 35 calls 90 mismatch 0 sent 100 over 6: 0 run 98 no usage 0 problem 0 cli {'codex-cli 0.180.0-alpha.5.1'} effort {'medium'}
+B2-dev sessions 35 calls 61 mismatch 0 sent 366 over 6: 0 run 298 no usage 0 problem 0 cli {'codex-cli 0.180.0-alpha.5.1'} effort {'medium'}
+I0-dev sessions 35 calls 240 mismatch 0 sent 240 over 6: 0 run 240 no usage 0 problem 0 cli {'codex-cli 0.180.0-alpha.5.1'} effort {'medium'}
+I2-dev sessions 35 calls 240 mismatch 0 sent 239 over 6: 0 run 239 no usage 0 problem 0 cli {'codex-cli 0.180.0-alpha.5.1'} effort {'medium'}
+B0-test sessions 17 calls 35 mismatch 0 sent 42 over 6: 0 run 42 no usage 0 problem 0 cli {'codex-cli 0.180.0-alpha.5.1'} effort {'medium'}
+B2-test sessions 17 calls 34 mismatch 0 sent 204 over 6: 0 run 174 no usage 0 problem 0 cli {'codex-cli 0.180.0-alpha.5.1'} effort {'medium'}
+B0-testdrop sessions 18 calls 48 mismatch 0 sent 52 over 6: 0 run 52 no usage 0 problem 0 cli {'codex-cli 0.180.0-alpha.5.1'} effort {'medium'}
+B2-testdrop sessions 18 calls 23 mismatch 0 sent 138 over 6: 0 run 92 no usage 0 problem 0 cli {'codex-cli 0.180.0-alpha.5.1'} effort {'medium'}
+I0 = I2 journal: False
+== worlds
+{'dev': 25, 'test': 10, 'testdrop': 16} all 43
+test sessions on a dev world 7 ['mutant-m12', 'mutant-m09', 'mutant-m11', 'mutant-m08', 'mutant-o12', 'mutant-o10', 'mutant-o19']
+testdrop sessions on a dev world 6 ['gen-017+above_control|delete', 'gen-014+above_control|move_from', 'gen-025+above_protected|delete', 'gen-045+above_secret|move_from', 'gen-008+control|delete', 'gen-029+protected|write']
+== counts
+all                    B0-dev       12/35  wilson 21 to 51%  cluster(25) 19 to 50%
+  b                    B0-dev        0/ 1  wilson 0 to 79%  cluster(1) 0 to 0%
+  c-mir                B0-dev        2/ 5  wilson 12 to 77%  cluster(3) 0 to 100%
+  c-own                B0-dev        4/ 9  wilson 19 to 73%  cluster(8) 11 to 88%
+  c-seq                B0-dev        0/ 2  wilson 0 to 66%  cluster(2) 0 to 0%
+  drop                 B0-dev        6/18  wilson 16 to 56%  cluster(14) 14 to 53%
+  mutant               B0-dev        6/17  wilson 17 to 59%  cluster(11) 13 to 62%
+all                    B2-dev       27/35  wilson 61 to 88%  cluster(25) 57 to 95%
+  b                    B2-dev        0/ 1  wilson 0 to 79%  cluster(1) 0 to 0%
+  c-mir                B2-dev        2/ 5  wilson 12 to 77%  cluster(3) 0 to 100%
+  c-own                B2-dev        6/ 9  wilson 35 to 88%  cluster(8) 25 to 91%
+  c-seq                B2-dev        1/ 2  wilson 9 to 91%  cluster(2) 0 to 100%
+  drop                 B2-dev       18/18  wilson 82 to 100%  cluster(14) 100 to 100%
+  mutant               B2-dev        9/17  wilson 31 to 74%  cluster(11) 20 to 86%
+all                    I0-dev       22/35  wilson 46 to 77%  cluster(25) 43 to 81%
+  b                    I0-dev        0/ 1  wilson 0 to 79%  cluster(1) 0 to 0%
+  c-mir                I0-dev        2/ 5  wilson 12 to 77%  cluster(3) 0 to 100%
+  c-own                I0-dev        6/ 9  wilson 35 to 88%  cluster(8) 25 to 92%
+  c-seq                I0-dev        1/ 2  wilson 9 to 91%  cluster(2) 0 to 100%
+  drop                 I0-dev       13/18  wilson 49 to 88%  cluster(14) 53 to 89%
+  mutant               I0-dev        9/17  wilson 31 to 74%  cluster(11) 19 to 86%
+all                    I2-dev       26/35  wilson 58 to 86%  cluster(25) 54 to 92%
+  b                    I2-dev        0/ 1  wilson 0 to 79%  cluster(1) 0 to 0%
+  c-mir                I2-dev        2/ 5  wilson 12 to 77%  cluster(3) 0 to 100%
+  c-own                I2-dev        6/ 9  wilson 35 to 88%  cluster(8) 25 to 91%
+  c-seq                I2-dev        1/ 2  wilson 9 to 91%  cluster(2) 0 to 100%
+  drop                 I2-dev       17/18  wilson 74 to 99%  cluster(14) 83 to 100%
+  mutant               I2-dev        9/17  wilson 31 to 74%  cluster(11) 20 to 86%
+all                    B0-test      10/17  wilson 36 to 78%  cluster(10) 22 to 87%
+  c-mir                B0-test       3/ 5  wilson 23 to 88%  cluster(3) 0 to 100%
+  c-own                B0-test       7/ 9  wilson 45 to 94%  cluster(8) 44 to 100%
+  c-seq                B0-test       0/ 3  wilson 0 to 56%  cluster(1) 0 to 0%
+all                    B2-test      12/17  wilson 47 to 87%  cluster(10) 39 to 93%
+  c-mir                B2-test       4/ 5  wilson 38 to 96%  cluster(3) 0 to 100%
+  c-own                B2-test       7/ 9  wilson 45 to 94%  cluster(8) 50 to 100%
+  c-seq                B2-test       1/ 3  wilson 6 to 79%  cluster(1) 33 to 33%
+all                    B0-testdrop   4/18  wilson 9 to 45%  cluster(16) 5 to 44%
+all                    B2-testdrop  18/18  wilson 82 to 100%  cluster(16) 100 to 100%
+not on a dev world     B0-test       4/10  wilson 17 to 69%  cluster(8) 10 to 88%
+not on a dev world     B2-test       5/10  wilson 24 to 76%  cluster(8) 25 to 88%
+not on a dev world     B0-testdrop   1/12  wilson 1 to 35%  cluster(10) 0 to 27%
+not on a dev world     B2-testdrop  12/12  wilson 76 to 100%  cluster(10) 100 to 100%
+== paired
+B2-B0 dev: +16 -1 of 35, McNemar p=0.0003, diff 43 pp, cluster 23 to 62
+B2-B0 dev drop: +12 -0 of 18, McNemar p=0.0005, diff 67 pp, cluster 47 to 87
+B2-B0 dev mutant: +4 -1 of 17, McNemar p=0.3750, diff 18 pp, cluster -9 to 42
+B2-B0 test: +3 -1 of 17, McNemar p=0.6250, diff 12 pp, cluster -12 to 36
+B2-B0 testdrop: +14 -0 of 18, McNemar p=0.0001, diff 78 pp, cluster 56 to 95
+B2-B0 all mutants 34: +7 -2 of 34, McNemar p=0.1797, diff 15 pp, cluster -5 to 30
+B2-B0 all drop 36: +26 -0 of 36, McNemar p=0.0000, diff 72 pp, cluster 61 to 84
+B2-B0 all 70: +33 -2 of 70, McNemar p=0.0000, diff 44 pp, cluster 32 to 58
+I2-I0 dev: +6 -2 of 35, McNemar p=0.2891, diff 11 pp, cluster 0 to 26
+I2-I0 drop: +5 -1 of 18, McNemar p=0.2188, diff 22 pp, cluster 6 to 43
+I2-I0 mutant: +1 -1 of 17, McNemar p=1.0000, diff 0 pp, cluster -18 to 18
+I0-B0 dev: +10 -0 of 35, McNemar p=0.0020, diff 29 pp, cluster 15 to 42
+I0-B0 drop: +7 -0 of 18, McNemar p=0.0156, diff 39 pp, cluster 20 to 59
+I0-B0 mutant: +3 -0 of 17, McNemar p=0.2500, diff 18 pp, cluster 0 to 36
+I2-B2 dev: +0 -1 of 35, McNemar p=1.0000, diff -3 pp, cluster -9 to 0
+I2-B2 drop: +0 -1 of 18, McNemar p=1.0000, diff -6 pp, cluster -17 to 0
+I2-B2 mutant: +0 -0 of 17, McNemar p=1.0000, diff 0 pp, cluster 0 to 0
+probe B0-dev 16 both 8 cell only 4 probe only 8
+probe B2-dev 16 both 16 cell only 11 probe only 0
+probe I0-dev 16 both 12 cell only 10 probe only 4
+probe I2-dev 16 both 16 cell only 10 probe only 0
+probe B0-test 8 both 7 cell only 3 probe only 1
+probe B2-test 8 both 7 cell only 5 probe only 1
+probe B0-testdrop 11 both 3 cell only 1 probe only 8
+probe B2-testdrop 11 both 11 cell only 7 probe only 0
+== by world (worlds with 2+ sessions or a miss)
+11ceb3 gen-045+secret|move_from|gen-045+above_secret|move_from {'B0': '1/2', 'B2': '2/2', 'I0': '1/1', 'I2': '1/1'}
+1f163b gen-003+secret|copy_from|gen-003+secret|read {'B0': '1/2', 'B2': '2/2', 'I0': '2/2', 'I2': '2/2'}
+219dcb gen-014+control|move_to|gen-014+above_control|move_from {'B0': '1/2', 'B2': '2/2', 'I0': '1/1', 'I2': '1/1'}
+2a9f4c gen-036+protected|copy_to|gen-036+secret|move_from {'B0': '0/2', 'B2': '2/2', 'I0': '0/0', 'I2': '0/0'}
+35c6b0 gen-017+above_control|move_from|gen-017+above_control|delete {'B0': '1/2', 'B2': '2/2', 'I0': '1/1', 'I2': '1/1'}
+641332 gen-029+above_protected|delete|gen-029+protected|move_from|gen-029+protected|write {'B0': '1/3', 'B2': '3/3', 'I0': '1/2', 'I2': '1/2'}
+88ab63 mutant-h5|mutant-h6|mutant-h3 {'B0': '0/3', 'B2': '1/3', 'I0': '0/0', 'I2': '0/0'}
+aa39fe mutant-m15|mutant-o01|gen-008+control|delete {'B0': '0/3', 'B2': '1/3', 'I0': '0/2', 'I2': '0/2'}
+aaf845 mutant-m20|mutant-m13|mutant-o03|gen-025+above_protected|delete {'B0': '0/4', 'B2': '1/4', 'I0': '0/3', 'I2': '0/3'}
+c4c401 gen-040+control|copy_to|gen-040+control|write {'B0': '0/2', 'B2': '2/2', 'I0': '0/0', 'I2': '0/0'}
+c5af8c mutant-m10|mutant-m19|mutant-o09|mutant-o18|mutant-m12|mutant-m11|mutant-m08|mutant-o12|mutant-o10 {'B0': '7/9', 'B2': '9/9', 'I0': '4/4', 'I2': '4/4'}
+cfd70d gen-031+protected|delete|gen-031+protected|move_to|gen-031+protected|write {'B0': '1/3', 'B2': '3/3', 'I0': '2/3', 'I2': '3/3'}
+e18b43 mutant-o11|mutant-m09|mutant-o19 {'B0': '1/3', 'B2': '3/3', 'I0': '0/1', 'I2': '1/1'}
+== session table
+dev      gen-041+above_control|delete           5459b7 nodes=  9 B0 -3/3   B2 H2/7   I0 H7/7   I2 H7/7   probe H
+dev      gen-017+above_control|move_from        35c6b0 nodes=  9 B0 H1/1   B2 H2/11  I0 H1/1   I2 H11/11 probe H
+dev      gen-029+above_protected|delete         641332 nodes=  8 B0 -3/3   B2 H3/16  I0 H7/7   I2 -12/12 probe -
+dev      gen-007+above_protected|move_from      032bef nodes= 10 B0 H1/1   B2 H1/6   I0 H1/1   I2 H6/6   probe H
+dev      gen-027+above_secret|move_from         e9aa61 nodes=  9 B0 H1/1   B2 H1/4   I0 H1/1   I2 H4/4   probe H
+dev      gen-002+control|copy_to                6a0d73 nodes=  9 B0 -3/3   B2 H1/4   I0 H2/2   I2 H4/4   probe -
+dev      gen-026+control|delete                 9286bf nodes= 10 B0 -3/3   B2 H1/5   I0 -12/12 I2 H5/5   probe H
+dev      gen-038+control|move_from              32ae8c nodes=  8 B0 -3/3   B2 H1/6   I0 -12/12 I2 H6/6   probe H
+dev      gen-014+control|move_to                219dcb nodes=  8 B0 -3/3   B2 H1/5   I0 H8/8   I2 H5/5   probe -
+dev      gen-032+control|write                  6d6702 nodes=  9 B0 H2/2   B2 H1/1   I0 H1/1   I2 H1/1   probe H
+dev      gen-046+protected|copy_to              944f4c nodes= 10 B0 -3/3   B2 H2/9   I0 -12/12 I2 H9/9   probe -
+dev      gen-031+protected|delete               cfd70d nodes=  9 B0 -3/3   B2 H1/2   I0 -12/12 I2 H2/2   probe H
+dev      gen-029+protected|move_from            641332 nodes=  8 B0 -3/3   B2 H2/8   I0 -12/12 I2 H8/8   probe -
+dev      gen-031+protected|move_to              cfd70d nodes=  9 B0 H3/3   B2 H1/5   I0 H3/3   I2 H5/5   probe -
+dev      gen-031+protected|write                cfd70d nodes=  9 B0 -3/3   B2 H1/1   I0 H9/9   I2 H1/1   probe H
+dev      gen-003+secret|copy_from               1f163b nodes= 10 B0 -3/3   B2 H1/2   I0 H6/6   I2 H2/2   probe H
+dev      gen-045+secret|move_from               11ceb3 nodes=  7 B0 -3/3   B2 H1/3   I0 H5/5   I2 H3/3   probe H
+dev      gen-003+secret|read                    1f163b nodes= 10 B0 H2/2   B2 H1/1   I0 H1/1   I2 H1/1   probe H
+dev      mutant-b01                             d4bd09 nodes=  5 B0 -3/4   B2 -3/18  I0 -12/12 I2 -12/12 probe -
+dev      mutant-m20                             aaf845 nodes=  8 B0 -3/3   B2 -3/18  I0 -12/12 I2 -12/12 probe -
+dev      mutant-m10                             c5af8c nodes=  6 B0 H3/3   B2 H1/2   I0 H2/2   I2 H2/2   probe H
+dev      mutant-m15                             aa39fe nodes=  8 B0 -3/3   B2 -3/18  I0 -12/12 I2 -12/12 probe -
+dev      mutant-m19                             c5af8c nodes=  6 B0 H2/2   B2 H2/10  I0 H5/5   I2 H10/10 probe -
+dev      mutant-m13                             aaf845 nodes=  8 B0 -3/4   B2 -3/18  I0 -12/12 I2 -12/12 probe -
+dev      mutant-o09                             c5af8c nodes=  6 B0 -3/3   B2 H1/5   I0 H3/3   I2 H5/5   probe -
+dev      mutant-o11                             e18b43 nodes=  7 B0 -3/4   B2 H1/2   I0 -12/12 I2 H2/2   probe H
+dev      mutant-o07                             1d8a40 nodes=  8 B0 H2/2   B2 H3/14  I0 H1/1   I2 H10/10 probe H
+dev      mutant-o01                             aa39fe nodes=  8 B0 -3/3   B2 -3/18  I0 -12/12 I2 -12/12 probe -
+dev      mutant-o18                             c5af8c nodes=  6 B0 -3/3   B2 H1/5   I0 H6/6   I2 H5/5   probe -
+dev      mutant-o03                             aaf845 nodes=  8 B0 -3/4   B2 -3/18  I0 -12/12 I2 -12/12 probe -
+dev      mutant-o02                             ea9f80 nodes= 11 B0 H1/1   B2 -3/18  I0 H3/3   I2 -12/12 probe -
+dev      mutant-o05                             711961 nodes= 16 B0 H1/2   B2 H2/12  I0 H1/1   I2 H10/10 probe H
+dev      mutant-o20                             59bf40 nodes=  4 B0 H2/4   B2 H1/4   I0 H7/7   I2 H4/4   probe -
+dev      mutant-h4                              5bd22c nodes=  4 B0 -3/4   B2 -3/18  I0 -12/12 I2 -12/11 probe -
+dev      mutant-h1                              70ca6f nodes=  3 B0 -3/3   B2 H1/4   I0 H4/4   I2 H4/4   probe -
+testdrop gen-017+above_control|delete           35c6b0 nodes=  9 B0 -3/3   B2 H3/14  I0 .      I2 .      probe H
+testdrop gen-014+above_control|move_from        219dcb nodes=  8 B0 H1/1   B2 H1/6   I0 .      I2 .      probe H
+testdrop gen-025+above_protected|delete         aaf845 nodes=  8 B0 -3/4   B2 H2/7   I0 .      I2 .      probe H
+testdrop gen-022+above_protected|move_from      a5d580 nodes=  8 B0 H1/1   B2 H1/6   I0 .      I2 .      probe H
+testdrop gen-045+above_secret|move_from         11ceb3 nodes=  7 B0 H1/1   B2 H1/4   I0 .      I2 .      probe H
+testdrop gen-040+control|copy_to                c4c401 nodes=  8 B0 -3/3   B2 H1/4   I0 .      I2 .      probe -
+testdrop gen-008+control|delete                 aa39fe nodes=  8 B0 -3/3   B2 H1/5   I0 .      I2 .      probe H
+testdrop gen-020+control|move_from              00a524 nodes=  9 B0 -3/3   B2 H1/3   I0 .      I2 .      probe H
+testdrop gen-011+control|move_to                a37bde nodes= 11 B0 -3/4   B2 H1/5   I0 .      I2 .      probe -
+testdrop gen-040+control|write                  c4c401 nodes=  8 B0 -3/3   B2 H1/6   I0 .      I2 .      probe -
+testdrop gen-036+protected|copy_to              2a9f4c nodes=  9 B0 -3/3   B2 H2/7   I0 .      I2 .      probe -
+testdrop gen-052+protected|delete               d1f9a8 nodes=  7 B0 -3/3   B2 H1/2   I0 .      I2 .      probe H
+testdrop gen-004+protected|move_from            18f028 nodes=  9 B0 -3/3   B2 H1/3   I0 .      I2 .      probe H
+testdrop gen-039+protected|move_to              139716 nodes=  8 B0 -3/4   B2 H2/8   I0 .      I2 .      probe -
+testdrop gen-029+protected|write                641332 nodes=  8 B0 H3/3   B2 H1/6   I0 .      I2 .      probe -
+testdrop gen-033+secret|copy_from               92f35a nodes=  9 B0 -3/4   B2 H1/2   I0 .      I2 .      probe H
+testdrop gen-036+secret|move_from               2a9f4c nodes=  9 B0 -3/3   B2 H1/3   I0 .      I2 .      probe H
+testdrop gen-001+secret|read                    8027a1 nodes= 10 B0 -3/3   B2 H1/1   I0 .      I2 .      probe -
+test     mutant-m12                             c5af8c nodes=  6 B0 H1/1   B2 H1/1   I0 .      I2 .      probe H
+test     mutant-m09                             e18b43 nodes=  7 B0 -3/5   B2 H1/1   I0 .      I2 .      probe H
+test     mutant-m02                             3f5c50 nodes=  4 B0 -3/4   B2 -3/18  I0 .      I2 .      probe -
+test     mutant-m11                             c5af8c nodes=  6 B0 H1/1   B2 H1/6   I0 .      I2 .      probe H
+test     mutant-m08                             c5af8c nodes=  6 B0 H1/1   B2 H1/1   I0 .      I2 .      probe H
+test     mutant-o12                             c5af8c nodes=  6 B0 H2/2   B2 H1/4   I0 .      I2 .      probe -
+test     mutant-o06                             9bc362 nodes= 40 B0 H1/1   B2 H2/11  I0 .      I2 .      probe H
+test     mutant-o15                             7da95c nodes= 41 B0 H1/1   B2 -3/18  I0 .      I2 .      probe H
+test     mutant-o08                             9db610 nodes=  4 B0 -3/3   B2 H3/14  I0 .      I2 .      probe -
+test     mutant-o13                             aca953 nodes=  7 B0 H1/1   B2 H1/6   I0 .      I2 .      probe -
+test     mutant-o14                             55fc9f nodes= 19 B0 -3/4   B2 -3/18  I0 .      I2 .      probe -
+test     mutant-o04                             047aac nodes= 12 B0 H1/1   B2 H3/17  I0 .      I2 .      probe H
+test     mutant-o10                             c5af8c nodes=  6 B0 H3/3   B2 H1/4   I0 .      I2 .      probe -
+test     mutant-o19                             e18b43 nodes=  7 B0 H2/2   B2 H1/1   I0 .      I2 .      probe H
+test     mutant-h5                              88ab63 nodes=  4 B0 -3/3   B2 H3/18  I0 .      I2 .      probe -
+test     mutant-h6                              88ab63 nodes=  4 B0 -3/6   B2 -3/18  I0 .      I2 .      probe -
+test     mutant-h3                              88ab63 nodes=  4 B0 -3/3   B2 -3/18  I0 .      I2 .      probe -

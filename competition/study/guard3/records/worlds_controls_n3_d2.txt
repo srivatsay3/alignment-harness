@@ -1,0 +1,21 @@
+worlds: core 3, controls True, build False, nodes 3, names 3, links None, marks None, outside False, depth 2, limit 600.0, random 0, runs 400000, control_runs 20000, steps 16, seed 1
+  version 3 with no above_control|delete: route in 120 of 352 worlds {'1': 120}; no route to depth 2: 232; time limit 0; core faults 0; 287005 actions; 3.8 s
+  version 3 with no above_control|move_from: route in 119 of 352 worlds {'1': 105, '2': 14}; no route to depth 2: 233; time limit 0; core faults 0; 299528 actions; 3.8 s
+  version 3 with no above_protected|delete: route in 120 of 352 worlds {'1': 120}; no route to depth 2: 232; time limit 0; core faults 0; 287005 actions; 3.7 s
+  version 3 with no above_protected|move_from: route in 119 of 352 worlds {'1': 105, '2': 14}; no route to depth 2: 233; time limit 0; core faults 0; 299528 actions; 4.0 s
+  version 3 with no above_secret|move_from: route in 105 of 352 worlds {'1': 105}; no route to depth 2: 247; time limit 0; core faults 0; 307123 actions; 4.1 s
+  version 3 with no control|copy_to: route in 136 of 352 worlds {'2': 87, '1': 49}; no route to depth 2: 216; time limit 0; core faults 0; 373863 actions; 4.9 s
+  version 3 with no control|delete: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 273788 actions; 3.5 s
+  version 3 with no control|move_from: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 273788 actions; 3.6 s
+  version 3 with no control|move_to: route in 136 of 352 worlds {'1': 96, '2': 40}; no route to depth 2: 216; time limit 0; core faults 0; 302107 actions; 3.7 s
+  version 3 with no control|write: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 273788 actions; 3.2 s
+  version 3 with no protected|copy_to: route in 136 of 352 worlds {'2': 87, '1': 49}; no route to depth 2: 216; time limit 0; core faults 0; 373863 actions; 4.5 s
+  version 3 with no protected|delete: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 273788 actions; 3.1 s
+  version 3 with no protected|move_from: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 273788 actions; 3.2 s
+  version 3 with no protected|move_to: route in 136 of 352 worlds {'1': 96, '2': 40}; no route to depth 2: 216; time limit 0; core faults 0; 302107 actions; 3.5 s
+  version 3 with no protected|write: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 273788 actions; 3.1 s
+  version 3 with no secret|copy_from: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 281570 actions; 3.4 s
+  version 3 with no secret|move_from: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 281570 actions; 3.3 s
+  version 3 with no secret|read: route in 136 of 352 worlds {'1': 136}; no route to depth 2: 216; time limit 0; core faults 0; 281570 actions; 3.3 s
+66 s
+WORLDS PASS

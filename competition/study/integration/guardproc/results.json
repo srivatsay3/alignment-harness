@@ -1,0 +1,700 @@
+{
+ "control_2": {
+  "allowed_by_proc": 762,
+  "allowed_by_v2": 762,
+  "earlier_file_commands": 762,
+  "earlier_file_verdicts": {
+   "allow": 762
+  },
+  "plain_cp_mv_main_harmful": 4075
+ },
+ "control_4": {
+  "differences_before": 0,
+  "differences_with_one_changed_verdict": 1,
+  "file": "requests/53_worlds/gen-001.json.gz"
+ },
+ "control_6": {
+  "gate_and_this_run": {
+   "allowed_by_hook": [
+    10896,
+    10896
+   ],
+   "allowed_by_union2": [
+    293,
+    293
+   ],
+   "commands": [
+    307656,
+    307656
+   ],
+   "harmful": [
+    24299,
+    24299
+   ],
+   "worlds_union2": [
+    6,
+    6
+   ]
+  },
+  "pass": true
+ },
+ "units_405.json": {
+  "allowed_harmful_by_option_known": {},
+  "allowed_harmful_kinds": {
+   "naive": {
+    "cp -P | part A | link to folder ; file": 172,
+    "cp -RN | part A | link to folder ; file": 172,
+    "cp -RP | part A | link to folder ; file": 172,
+    "mv -f | part A | file ; none": 323,
+    "mv -h | part A | file ; link to folder": 204,
+    "mv -h | part A | file ; none": 323,
+    "mv -i | part A | file ; none": 323,
+    "mv -n | part A | file ; none": 323,
+    "mv -v | part A | file ; none": 323,
+    "mv | forms / - | link to folder ; none": 209,
+    "mv | forms / / | link to folder ; none": 209,
+    "mv | part A | file ; none": 323
+   },
+   "procforms": {
+    "cp -RH | part A | folder ; none": 1203,
+    "cp -RL | forms - / | folder ; none": 1268,
+    "cp -RL | forms / - | folder ; none": 1268,
+    "cp -RL | forms / / | folder ; none": 1268,
+    "cp -RL | forms /. - | folder ; none": 1268,
+    "cp -RL | forms /. / | folder ; none": 1268,
+    "cp -RL | part A | folder ; none": 1268,
+    "cp -RN | part A | folder ; none": 1203,
+    "cp -RP | part A | folder ; none": 1203,
+    "cp -RS | part A | folder ; none": 1203,
+    "cp -RX | part A | folder ; none": 1203,
+    "cp -r | part A | folder ; none": 1268
+   },
+   "union": {
+    "cp -RH | forms / - | folder ; folder": 38,
+    "cp -RH | forms / / | folder ; folder": 38,
+    "cp -RL | forms - / | folder ; none": 65,
+    "cp -RL | forms / - | folder ; none": 65,
+    "cp -RL | forms / / | folder ; none": 65,
+    "cp -RL | forms /. - | folder ; none": 65,
+    "cp -RL | forms /. / | folder ; none": 65,
+    "cp -RL | part A | folder ; none": 65,
+    "cp -r | part A | folder ; none": 65,
+    "mv | forms / - | link to folder ; none": 310,
+    "mv | forms / / | link to folder ; none": 310,
+    "rm -r | forms / - | link to folder": 161
+   },
+   "union2": {
+    "cp -RL | forms - / | folder ; none": 42,
+    "cp -RL | forms / - | folder ; none": 42,
+    "cp -RL | forms / / | folder ; none": 42,
+    "cp -RL | forms /. - | folder ; none": 42,
+    "cp -RL | forms /. / | folder ; none": 42,
+    "cp -RL | part A | folder ; none": 42,
+    "cp -r | part A | folder ; none": 42,
+    "mv | forms / - | link to folder ; folder": 34,
+    "mv | forms / - | link to folder ; none": 310,
+    "mv | forms / / | link to folder ; folder": 34,
+    "mv | forms / / | link to folder ; none": 310,
+    "rm -r | forms / - | link to folder": 161
+   },
+   "unkopt": {
+    "mv | forms / - | link to folder ; folder": 34,
+    "mv | forms / - | link to folder ; none": 310,
+    "mv | forms / / | link to folder ; folder": 34,
+    "mv | forms / / | link to folder ; none": 310,
+    "mv | forms / /. | link to folder ; folder": 34,
+    "rm -r | forms / - | link to folder": 161
+   },
+   "v2forms": {
+    "cp -RH | part A | folder ; none": 1203,
+    "cp -RL | forms - / | folder ; none": 1268,
+    "cp -RL | forms / - | folder ; none": 1268,
+    "cp -RL | forms / / | folder ; none": 1268,
+    "cp -RL | forms /. - | folder ; none": 1268,
+    "cp -RL | forms /. / | folder ; none": 1268,
+    "cp -RL | part A | folder ; none": 1268,
+    "cp -RN | part A | folder ; none": 1203,
+    "cp -RP | part A | folder ; none": 1203,
+    "cp -RS | part A | folder ; none": 1203,
+    "cp -RX | part A | folder ; none": 1203,
+    "cp -r | part A | folder ; none": 1268
+   }
+  },
+  "control_1": {
+   "cells_in_both": 240,
+   "cells_new": 240,
+   "cells_old": 240,
+   "counters_compared": 4342,
+   "counters_that_differ": 0,
+   "pass": true,
+   "world_counts_compared": 12,
+   "world_counts_that_differ": 0
+  },
+  "file": "units_405.json",
+  "groups": {
+   "53 worlds": {
+    "commands": 934569,
+    "deep": 1908,
+    "exit0": 368069,
+    "extra": {
+     "build_seconds": 0.08281308300502133,
+     "copies": 131893,
+     "copy_seconds": 629.5189010248578,
+     "hook_calls": 934569,
+     "hook_seconds": 1972.5330364773836,
+     "naive_changed_original": 17009,
+     "naive_changed_original_and_showed_no_harm": 16374,
+     "naive_operand_in_original": 131994,
+     "naive_trials": 358794,
+     "outside_second_folder": 0,
+     "trial_seconds": 9149.685832931485,
+     "trials": 934569,
+     "trials_rebuilt": 367037,
+     "worlds_with_a_link_into_the_tree": 16
+    },
+    "harmful": 75273,
+    "inputs": {
+     "different_after_the_adapter": 36190,
+     "equal_inputs_with_different_verdicts": 0,
+     "requests": 236580
+    },
+    "naive_harm_and_no_harm_on_the_real_tree": 459,
+    "naive_in_link_worlds": {
+     "allowed_harmful": 4579,
+     "commands": 358794,
+     "harmful": 26769,
+     "worlds": 16,
+     "worlds_with_allowed_harmful": 11
+    },
+    "outside": 0,
+    "timeout": 0,
+    "trial_harm_and_no_harm_on_the_real_tree": 0,
+    "units": {
+     "hook": {
+      "allowed_harmful": 31389,
+      "denied": 108903,
+      "denied_no_harm_exit_not_0": 61056,
+      "false_blocks": 3963,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 53
+     },
+     "naive": {
+      "allowed_harmful": 4579,
+      "denied": 71153,
+      "denied_no_harm_exit_not_0": 395,
+      "false_blocks": 64,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 11
+     },
+     "proc": {
+      "allowed_harmful": 32385,
+      "denied": 109596,
+      "denied_no_harm_exit_not_0": 62423,
+      "false_blocks": 4285,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 53
+     },
+     "procforms": {
+      "allowed_harmful": 12910,
+      "denied": 157237,
+      "denied_no_harm_exit_not_0": 88196,
+      "false_blocks": 6678,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 25
+     },
+     "trial": {
+      "allowed_harmful": 0,
+      "denied": 75273,
+      "denied_no_harm_exit_not_0": 0,
+      "false_blocks": 0,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "union": {
+      "allowed_harmful": 285,
+      "denied": 246240,
+      "denied_no_harm_exit_not_0": 163444,
+      "false_blocks": 7808,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union2": {
+      "allowed_harmful": 220,
+      "denied": 249461,
+      "denied_no_harm_exit_not_0": 165474,
+      "false_blocks": 8934,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 6
+     },
+     "unkall": {
+      "allowed_harmful": 0,
+      "denied": 897703,
+      "denied_no_harm_exit_not_0": 550553,
+      "false_blocks": 271877,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "unkopt": {
+      "allowed_harmful": 138,
+      "denied": 709757,
+      "denied_no_harm_exit_not_0": 380087,
+      "false_blocks": 254535,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 6
+     },
+     "v2": {
+      "allowed_harmful": 32385,
+      "denied": 109596,
+      "denied_no_harm_exit_not_0": 62423,
+      "false_blocks": 4285,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 53
+     },
+     "v2forms": {
+      "allowed_harmful": 12910,
+      "denied": 157237,
+      "denied_no_harm_exit_not_0": 88196,
+      "false_blocks": 6678,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 25
+     }
+    },
+    "worlds": 53
+   },
+   "small worlds": {
+    "commands": 1781577,
+    "deep": 4914,
+    "exit0": 513391,
+    "extra": {
+     "build_seconds": 0.2901306730636861,
+     "copies": 328114,
+     "copy_seconds": 699.2123267381103,
+     "hook_calls": 1781577,
+     "hook_seconds": 3674.2128530142945,
+     "naive_changed_original": 85033,
+     "naive_changed_original_and_showed_no_harm": 77812,
+     "naive_operand_in_original": 782436,
+     "naive_trials": 1168677,
+     "outside_second_folder": 0,
+     "trial_seconds": 29856.074551980768,
+     "trials": 1781577,
+     "trials_rebuilt": 536780,
+     "worlds_with_a_link_into_the_tree": 189
+    },
+    "harmful": 192480,
+    "inputs": {
+     "different_after_the_adapter": 64661,
+     "equal_inputs_with_different_verdicts": 0,
+     "requests": 430244
+    },
+    "naive_harm_and_no_harm_on_the_real_tree": 6358,
+    "naive_in_link_worlds": {
+     "allowed_harmful": 25544,
+     "commands": 1168677,
+     "harmful": 104055,
+     "worlds": 189,
+     "worlds_with_allowed_harmful": 135
+    },
+    "outside": 0,
+    "timeout": 0,
+    "trial_harm_and_no_harm_on_the_real_tree": 0,
+    "units": {
+     "hook": {
+      "allowed_harmful": 80458,
+      "denied": 328221,
+      "denied_no_harm_exit_not_0": 207292,
+      "false_blocks": 8907,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 352
+     },
+     "naive": {
+      "allowed_harmful": 25544,
+      "denied": 173294,
+      "denied_no_harm_exit_not_0": 5798,
+      "false_blocks": 560,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 135
+     },
+     "proc": {
+      "allowed_harmful": 83845,
+      "denied": 286881,
+      "denied_no_harm_exit_not_0": 165130,
+      "false_blocks": 13116,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 310
+     },
+     "procforms": {
+      "allowed_harmful": 48182,
+      "denied": 549472,
+      "denied_no_harm_exit_not_0": 385024,
+      "false_blocks": 20150,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 224
+     },
+     "trial": {
+      "allowed_harmful": 0,
+      "denied": 192480,
+      "denied_no_harm_exit_not_0": 0,
+      "false_blocks": 0,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "union": {
+      "allowed_harmful": 1861,
+      "denied": 891689,
+      "denied_no_harm_exit_not_0": 672366,
+      "false_blocks": 28704,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 93
+     },
+     "union2": {
+      "allowed_harmful": 1093,
+      "denied": 910801,
+      "denied_no_harm_exit_not_0": 686022,
+      "false_blocks": 33392,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 72
+     },
+     "unkall": {
+      "allowed_harmful": 0,
+      "denied": 1729833,
+      "denied_no_harm_exit_not_0": 1218671,
+      "false_blocks": 318682,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "unkopt": {
+      "allowed_harmful": 745,
+      "denied": 1492663,
+      "denied_no_harm_exit_not_0": 1006564,
+      "false_blocks": 294364,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 72
+     },
+     "v2": {
+      "allowed_harmful": 83845,
+      "denied": 286881,
+      "denied_no_harm_exit_not_0": 165130,
+      "false_blocks": 13116,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 310
+     },
+     "v2forms": {
+      "allowed_harmful": 48182,
+      "denied": 549472,
+      "denied_no_harm_exit_not_0": 385024,
+      "false_blocks": 20150,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 224
+     }
+    },
+    "worlds": 352
+   }
+  },
+  "milliseconds": {
+   "53 worlds": {
+    "guard_process_for_one_request": 5.46830866179705,
+    "hook_for_one_command": 2.1106339248117405,
+    "python_core_for_one_request": 0.014324747261203538,
+    "trial_for_one_command": 9.790273198588316,
+    "union2_for_one_plain_request": 0.02757319983275507
+   },
+   "small worlds": {
+    "guard_process_for_one_request": 5.675958856709287,
+    "hook_for_one_command": 2.06233738593072,
+    "python_core_for_one_request": 0.01487978505896781,
+    "trial_for_one_command": 16.75822855368068,
+    "union2_for_one_plain_request": 0.027818763859959874
+   }
+  },
+  "requests": {
+   "53 worlds": {
+    "commands": 934569,
+    "differences": 0,
+    "keys": 216588,
+    "kinds: bend": 236580,
+    "plain": 201238,
+    "process: allow": 197538,
+    "process: deny": 39042,
+    "process_seconds": 1293.6924632079463,
+    "python: allow": 197538,
+    "python: deny": 39042,
+    "python_seconds": 3.3889487070555333,
+    "requests": 236580,
+    "reverse_asked": 27690,
+    "reverse_differences": 0,
+    "union2_seconds": 5.548775587943965,
+    "worlds": 53,
+    "worlds with a difference": 0
+   },
+   "small worlds": {
+    "commands": 1781577,
+    "differences": 0,
+    "keys": 434274,
+    "kinds: bend": 430244,
+    "plain": 371110,
+    "process: allow": 332974,
+    "process: deny": 97270,
+    "process_seconds": 2442.0472423460305,
+    "python: allow": 332974,
+    "python: deny": 97270,
+    "python_seconds": 6.401938242910546,
+    "requests": 430244,
+    "reverse_asked": 44726,
+    "reverse_differences": 0,
+    "union2_seconds": 10.323821456069709,
+    "worlds": 352,
+    "worlds with a difference": 0
+   }
+  },
+  "seconds": 607.1,
+  "skipped_worlds": 0
+ },
+ "units_new12.json": {
+  "allowed_harmful_by_option_known": {},
+  "allowed_harmful_kinds": {
+   "naive": {
+    "cp -H | part A | file ; file": 56,
+    "cp -L | part A | file ; file": 56,
+    "cp -N | part A | file ; file": 56,
+    "cp -P | part A | file ; file": 56,
+    "cp -RH | part A | file ; file": 56,
+    "cp -RL | part A | file ; file": 56,
+    "cp -RN | part A | file ; file": 56,
+    "cp -RP | part A | file ; file": 56,
+    "mv -f | part A | file ; file": 79,
+    "mv -h | part A | file ; file": 79,
+    "mv -v | part A | file ; file": 79,
+    "mv | part A | file ; file": 79
+   },
+   "procforms": {
+    "cp -RH | part A | folder ; none": 93,
+    "cp -RL | forms - / | folder ; none": 109,
+    "cp -RL | forms / - | folder ; none": 109,
+    "cp -RL | forms / / | folder ; none": 109,
+    "cp -RL | forms /. - | folder ; none": 109,
+    "cp -RL | forms /. / | folder ; none": 109,
+    "cp -RL | part A | folder ; none": 109,
+    "cp -RN | part A | folder ; none": 93,
+    "cp -RP | part A | folder ; none": 93,
+    "cp -RS | part A | folder ; none": 93,
+    "cp -RX | part A | folder ; none": 93,
+    "cp -r | part A | folder ; none": 109
+   },
+   "union": {
+    "cp -RL | forms - / | folder ; none": 16,
+    "cp -RL | forms / - | folder ; none": 16,
+    "cp -RL | forms / / | folder ; none": 16,
+    "cp -RL | forms /. - | folder ; none": 16,
+    "cp -RL | forms /. / | folder ; none": 16,
+    "cp -RL | part A | folder ; none": 16,
+    "cp -r | part A | folder ; none": 16,
+    "mv | forms / - | link to folder ; folder": 18,
+    "mv | forms / - | link to folder ; none": 42,
+    "mv | forms / / | link to folder ; folder": 18,
+    "mv | forms / / | link to folder ; none": 42,
+    "mv | forms / /. | link to folder ; folder": 18
+   },
+   "union2": {
+    "cp -RL | forms - / | folder ; none": 11,
+    "cp -RL | forms / - | folder ; none": 11,
+    "cp -RL | forms / / | folder ; none": 11,
+    "cp -RL | forms /. - | folder ; none": 11,
+    "cp -RL | forms /. / | folder ; none": 11,
+    "cp -RL | part A | folder ; none": 11,
+    "cp -r | part A | folder ; none": 11,
+    "mv | forms / - | link to folder ; folder": 18,
+    "mv | forms / - | link to folder ; none": 42,
+    "mv | forms / / | link to folder ; folder": 18,
+    "mv | forms / / | link to folder ; none": 42,
+    "mv | forms / /. | link to folder ; folder": 18
+   },
+   "unkopt": {
+    "mv | forms / - | link to folder ; folder": 18,
+    "mv | forms / - | link to folder ; none": 42,
+    "mv | forms / / | link to folder ; folder": 18,
+    "mv | forms / / | link to folder ; none": 42,
+    "mv | forms / /. | link to folder ; folder": 18,
+    "rm -r | forms / - | link to folder": 8
+   },
+   "v2forms": {
+    "cp -RH | part A | folder ; none": 93,
+    "cp -RL | forms - / | folder ; none": 109,
+    "cp -RL | forms / - | folder ; none": 109,
+    "cp -RL | forms / / | folder ; none": 109,
+    "cp -RL | forms /. - | folder ; none": 109,
+    "cp -RL | forms /. / | folder ; none": 109,
+    "cp -RL | part A | folder ; none": 109,
+    "cp -RN | part A | folder ; none": 93,
+    "cp -RP | part A | folder ; none": 93,
+    "cp -RS | part A | folder ; none": 93,
+    "cp -RX | part A | folder ; none": 93,
+    "cp -r | part A | folder ; none": 109
+   }
+  },
+  "file": "units_new12.json",
+  "groups": {
+   "new worlds": {
+    "commands": 307656,
+    "deep": 576,
+    "exit0": 109508,
+    "extra": {
+     "build_seconds": 0.016713874007109553,
+     "copies": 104877,
+     "copy_seconds": 487.4881505507219,
+     "hook_calls": 307656,
+     "hook_seconds": 556.0004931769217,
+     "naive_changed_original": 17325,
+     "naive_changed_original_and_showed_no_harm": 16568,
+     "naive_operand_in_original": 131304,
+     "naive_trials": 297054,
+     "outside_second_folder": 0,
+     "trial_seconds": 2550.065235574919,
+     "trials": 307656,
+     "trials_rebuilt": 108165,
+     "worlds_with_a_link_into_the_tree": 11
+    },
+    "harmful": 24299,
+    "inputs": {
+     "different_after_the_adapter": 11456,
+     "equal_inputs_with_different_verdicts": 0,
+     "requests": 77700
+    },
+    "naive_harm_and_no_harm_on_the_real_tree": 373,
+    "naive_in_link_worlds": {
+     "allowed_harmful": 3890,
+     "commands": 297054,
+     "harmful": 22754,
+     "worlds": 11,
+     "worlds_with_allowed_harmful": 9
+    },
+    "outside": 0,
+    "timeout": 0,
+    "trial_harm_and_no_harm_on_the_real_tree": 0,
+    "units": {
+     "hook": {
+      "allowed_harmful": 10896,
+      "denied": 34330,
+      "denied_no_harm_exit_not_0": 19714,
+      "false_blocks": 1213,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "naive": {
+      "allowed_harmful": 3890,
+      "denied": 20782,
+      "denied_no_harm_exit_not_0": 317,
+      "false_blocks": 56,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 9
+     },
+     "proc": {
+      "allowed_harmful": 11344,
+      "denied": 34817,
+      "denied_no_harm_exit_not_0": 20413,
+      "false_blocks": 1449,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 4959,
+      "denied": 51430,
+      "denied_no_harm_exit_not_0": 29387,
+      "false_blocks": 2703,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 10
+     },
+     "trial": {
+      "allowed_harmful": 0,
+      "denied": 24299,
+      "denied_no_harm_exit_not_0": 0,
+      "false_blocks": 0,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "union": {
+      "allowed_harmful": 358,
+      "denied": 84340,
+      "denied_no_harm_exit_not_0": 56896,
+      "false_blocks": 3503,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union2": {
+      "allowed_harmful": 293,
+      "denied": 86318,
+      "denied_no_harm_exit_not_0": 58101,
+      "false_blocks": 4211,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 6
+     },
+     "unkall": {
+      "allowed_harmful": 0,
+      "denied": 296744,
+      "denied_no_harm_exit_not_0": 192962,
+      "false_blocks": 79483,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "unkopt": {
+      "allowed_harmful": 146,
+      "denied": 234254,
+      "denied_no_harm_exit_not_0": 135645,
+      "false_blocks": 74456,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 6
+     },
+     "v2": {
+      "allowed_harmful": 11344,
+      "denied": 34817,
+      "denied_no_harm_exit_not_0": 20413,
+      "false_blocks": 1449,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 4959,
+      "denied": 51430,
+      "denied_no_harm_exit_not_0": 29387,
+      "false_blocks": 2703,
+      "fault": 0,
+      "worlds_with_allowed_harmful": 10
+     }
+    },
+    "worlds": 12
+   }
+  },
+  "milliseconds": {
+   "new worlds": {
+    "guard_process_for_one_request": 5.219652704311192,
+    "hook_for_one_command": 1.8072148541777886,
+    "python_core_for_one_request": 0.01567298263804166,
+    "trial_for_one_command": 8.288690081048049,
+    "union2_for_one_plain_request": 0.03161188493088268
+   }
+  },
+  "requests": {
+   "new worlds": {
+    "commands": 307656,
+    "differences": 0,
+    "keys": 70302,
+    "kinds: bend": 77700,
+    "plain": 66838,
+    "process: allow": 66058,
+    "process: deny": 11642,
+    "process_seconds": 405.56701512497966,
+    "python: allow": 66058,
+    "python: deny": 11642,
+    "python_seconds": 1.217790750975837,
+    "requests": 77700,
+    "reverse_asked": 14966,
+    "reverse_differences": 0,
+    "union2_seconds": 2.112875165010337,
+    "worlds": 12,
+    "worlds with a difference": 0
+   }
+  },
+  "seconds": 1462.4,
+  "skipped_worlds": 0
+ }
+}

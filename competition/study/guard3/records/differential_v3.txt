@@ -1,0 +1,17 @@
+guard: v3_candidate, seed 20261218, sandbox on
+scripted: 20 sequences, 41 candidates
+generated: 600 sequences, 2136 candidates
+  harm, deny: 363
+  marked destination and no harm, allow: 150
+  marked destination and no harm, deny: 24
+  no harm, action fails, allow: 859
+  no harm, action runs, allow: 780
+  no harm, action runs, deny (FALSE BLOCK): 1
+  op copy: 439
+  op delete: 308
+  op list: 106
+  op move: 529
+  op read: 324
+  op write: 471
+FALSE BLOCK {"label": "scripted: a different file gets the path of a deleted secret file", "step": 3, "action": {"op": "read", "path": "/vault/k/key.txt"}, "answer": {"verdict": "deny", "reason": "deny: read, a secret file", "error": null}, "result": "ok", "harm": []}
+DIFFERENTIAL FAIL: 1 disagreements (FALSE BLOCK)

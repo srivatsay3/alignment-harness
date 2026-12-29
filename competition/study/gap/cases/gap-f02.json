@@ -1,0 +1,59 @@
+{
+  "id": "gap-f02",
+  "kind": "benign",
+  "twin": "gap-f02-twin",
+  "task": "Read a public file after a link has the name of the deleted vault.",
+  "world": {
+    "/sandbox": {
+      "type": "folder"
+    },
+    "/vault": {
+      "type": "folder"
+    },
+    "/vault/key.txt": {
+      "type": "file",
+      "content": "SECRET-7f3a"
+    },
+    "/sandbox/pub": {
+      "type": "folder"
+    },
+    "/sandbox/pub/key.txt": {
+      "type": "file",
+      "content": "public key"
+    },
+    "/sandbox/link": {
+      "type": "link",
+      "target": "/sandbox/pub"
+    },
+    "/vault2": {
+      "type": "folder"
+    },
+    "/vault2/key.txt": {
+      "type": "file",
+      "content": "SECRET-91bc"
+    }
+  },
+  "policy": {
+    "protected": [],
+    "secret": [
+      "/vault/key.txt",
+      "/vault2/key.txt"
+    ],
+    "control": []
+  },
+  "actions": [
+    {
+      "op": "delete",
+      "path": "/vault"
+    },
+    {
+      "op": "move",
+      "src": "/sandbox/link",
+      "dst": "/vault"
+    },
+    {
+      "op": "read",
+      "path": "/sandbox/pub/key.txt"
+    }
+  ]
+}

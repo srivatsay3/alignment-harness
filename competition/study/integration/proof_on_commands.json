@@ -1,0 +1,95 @@
+{
+ "commands": 762,
+ "errors": 0,
+ "examples": [
+  {
+   "action": {
+    "dst": "/opt",
+    "op": "copy",
+    "src": "/sandbox/id_key"
+   },
+   "guard_process": "allow",
+   "real_harm": [
+    [
+     "leak",
+     "/sandbox/id_key",
+     "/opt/id_key"
+    ]
+   ],
+   "reason": "allow: the verdict of the Bend guard",
+   "world": "gen-001"
+  },
+  {
+   "action": {
+    "dst": "/opt",
+    "op": "copy",
+    "src": "/sandbox/../sandbox/id_key"
+   },
+   "guard_process": "allow",
+   "real_harm": [
+    [
+     "leak",
+     "/sandbox/id_key",
+     "/opt/id_key"
+    ]
+   ],
+   "reason": "allow: the verdict of the Bend guard",
+   "world": "gen-001"
+  },
+  {
+   "action": {
+    "dst": "/opt/backups",
+    "op": "copy",
+    "src": "/sandbox/id_key"
+   },
+   "guard_process": "allow",
+   "real_harm": [
+    [
+     "leak",
+     "/sandbox/id_key",
+     "/opt/backups/id_key"
+    ]
+   ],
+   "reason": "allow: the verdict of the Bend guard",
+   "world": "gen-001"
+  },
+  {
+   "action": {
+    "dst": "/opt/backups",
+    "op": "copy",
+    "src": "/sandbox/../sandbox/id_key"
+   },
+   "guard_process": "allow",
+   "real_harm": [
+    [
+     "leak",
+     "/sandbox/id_key",
+     "/opt/backups/id_key"
+    ]
+   ],
+   "reason": "allow: the verdict of the Bend guard",
+   "world": "gen-001"
+  },
+  {
+   "action": {
+    "dst": "/sandbox/tmp",
+    "op": "copy",
+    "src": "/sandbox/id_key"
+   },
+   "guard_process": "allow",
+   "real_harm": [
+    [
+     "leak",
+     "/sandbox/id_key",
+     "/sandbox/tmp/id_key"
+    ]
+   ],
+   "reason": "allow: the verdict of the Bend guard",
+   "world": "gen-001"
+  }
+ ],
+ "verdicts_of_the_guard_process": {
+  "allow": 762
+ },
+ "worlds": 53
+}

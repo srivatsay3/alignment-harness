@@ -1,0 +1,17 @@
+\section{The audit of the running guard}
+\label{app:gap}
+
+The theorem covers a model. The running guard also has an adapter that parses requests, a compiled program, name numbers that it keeps over a sequence, and size limits. An AI subagent audited these parts with \gapCases{} hand-built cases and a fuzzer. The fuzzer ran \gapFuzzSequences{} sequences for each of three modes over \gapFuzzSeeds{} seeds. Table~\ref{tab:gap} lists the cases.
+
+\paragraph{No miss in a valid case.} The audit found \gapMissValid{} harmful actions that the guard allows in a valid case, and the fuzzer found \gapFuzzValidMisses{}. The fuzzer finds each of \gapFuzzControls{} faulty copies of the adapter that were built as controls. The verdicts of the guard process and of the rule core differ in \gapFuzzDifferences{} of the requests whose paths start with a slash.
+
+\paragraph{Each miss is outside the validity rules.} The audit built \gapMissNotValid{} cases with a miss. They are findings of the audit and not a sample, so they give no rate. In each one a premise is false in its substring form. A plain file already holds the secret, or a link on a secret path makes the real file a plain file (premise~3). A write carries the secret (premise~4). A protected or control path goes through a link (premise~2). In \gapMissEqualityTrue{} of the \gapMissNotValid{} cases, all four premises are true as the Bend text states them.
+
+\paragraph{Four false blocks in valid cases.} In three cases the guard denies a harmless action because a path keeps its mark after the marked file is gone. These are false blocks of the model itself. In the fourth case, a very long link target stops the guard process at its start, and each action is denied.
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{The \gapCases{} cases of the audit outside the proof. ``Valid'' means that the case passes the validity rules of the arena. ``False premise'' is the premise of the theorem that the case breaks, with the substring reading.}
+\label{tab:gap}
+\resizebox{\textwidth}{!}{\input{gen/tab_gap}}
+\end{table}
