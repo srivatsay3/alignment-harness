@@ -1,0 +1,60 @@
+{
+ "examples": [],
+ "excluded_worlds": [],
+ "groups": {
+  "53 worlds": {
+   "commands: new|cat||": 2169,
+   "commands: new|cp||": 6575,
+   "commands: new|mv||": 3150,
+   "commands: new|rm||": 3597,
+   "differences": 0,
+   "keys": 4642,
+   "requests": 7016,
+   "reverse_asked": 0,
+   "reverse_differences": 0,
+   "worlds": 53,
+   "worlds with a difference": 0
+  },
+  "agent worlds": {
+   "commands: new|cat||": 831,
+   "commands: new|cp||": 3231,
+   "commands: new|mv||": 1430,
+   "commands: new|rm||": 1653,
+   "differences": 0,
+   "keys": 3158,
+   "requests": 6934,
+   "reverse_asked": 0,
+   "reverse_differences": 0,
+   "skipped worlds": 90,
+   "worlds": 76,
+   "worlds with a difference": 0
+  },
+  "new worlds": {
+   "commands: new|cat||": 574,
+   "commands: new|cp||": 1446,
+   "commands: new|mv||": 612,
+   "commands: new|rm||": 706,
+   "differences": 0,
+   "keys": 1090,
+   "requests": 1716,
+   "reverse_asked": 0,
+   "reverse_differences": 0,
+   "worlds": 12,
+   "worlds with a difference": 0
+  },
+  "small worlds": {
+   "commands: new|cat||": 7468,
+   "commands: new|cp||": 7540,
+   "commands: new|mv||": 4729,
+   "commands: new|rm||": 17278,
+   "differences": 0,
+   "keys": 9723,
+   "requests": 12195,
+   "reverse_asked": 0,
+   "reverse_differences": 0,
+   "worlds": 352,
+   "worlds with a difference": 0
+  }
+ },
+ "seconds": 1.9
+}

@@ -25,7 +25,53 @@ faults in the spec.
 
 ## Results
 
-This branch (`records-2026-12-27`) adds the study records of 2026-12-26 and 2026-12-27. It is stacked on the branch `codex-pilot`. The question of the work: what does the proof-checked guard give when an agent sends real shell commands, and not model actions? An AI agent wrote the code, the proofs, the text and the reviews. No owner reviewed them, and no person read the Lean statements. All of it is exploratory. No count below used a model call. Each test ran on one system (macOS, APFS).
+This branch (`wip-dec-27`) adds work that is not complete: the scripted part of a study of where the assumptions of the guard break ("project 16"), and a model attacker pilot that stopped. It is stacked on the branch `records-2026-12-27`. All of it is in `competition/study/horizon/`. An AI agent wrote the code and the text. No owner reviewed them. Each test ran on one computer (macOS). The plan with its 11 addenda is `competition/study/horizon/PLAN.md`.
+
+**One table from the stored records** (`competition/study/horizon/TABLE.md`)
+
+- 42 rows of units and 2 rows of the Lean lift, from the records of the earlier runs. No new run.
+
+**Two command sets from a second agent** (`competition/study/horizon/RESULTS_BLIND.md` and `AFTER.md`, and the same two files in `competition/study/horizon/set2/`)
+
+A subagent wrote the commands. It got the worlds, the rules of the command form and a brief with no unit name. Set 1 is blind, and it is below the floor of the plan (5,000 harmful commands). The same writer made set 2 after the author saw the results of set 1; the request had no result in it. `AFTER.md` is an added analysis and is not blind.
+
+| | Set 1 | Set 2 |
+|---|---|---|
+| Commands that ran on the units | 6,903 | 62,989 |
+| Harmful | 4,218 | 46,382 |
+| Plain translation, guard process, allows | 1,132 (26.8%) | 15,784 (34.0%) |
+| `union2` allows | 1,055 (25.0%) | 15,609 (33.7%) |
+| `union2` with the two deny rules allows | 898 (21.3%) | 4,446 (9.6%) |
+| Hook prototype allows | 0 | 8,926 (19.2%) |
+| Guard of the Lean lift, version 4, on the commands that it takes | 0 of 2,177 | 0 of 9,550 |
+| `union2`, the same commands on a disk image with case-sensitive APFS | 0 of 3,163 | 0 of 30,773 |
+
+- The guard process and the Python rule core give the same verdict on each of 11,456 and 27,861 requests.
+- Each harmful command that `union2` allows has a name in a second letter case, but one. On the case-sensitive image, the commands that are no longer harmful are exactly the 1,055 and 15,609 that `union2` allows on the usual volume.
+- The writer found no new class of break for `union2`. The prediction B5 of the plan is false in the two sets.
+- In set 2 the hook prototype allows commands with `rm -P`, `rm -I`, `rm -rP`, `cp -c` and `cp -lf`.
+- The zero of the Lean guard is a property of these two sets. The sets give no false-block result for it: the harmless commands of the writer are not near a marked path.
+
+**The earlier tests on a second file system** (`competition/study/horizon/FS2.md`)
+
+Two disk images on the same computer: case-sensitive APFS and HFS+. The kernel and the programs are the same, so this is not a second system.
+
+- The name equality is a premise that the test program gives to the Lean driver. Lean does not prove it. With the equality of the usual volume, the Lean guard allows 213 of 2,489 harmful commands on the case-sensitive image, and 24 of 3,505 on HFS+.
+- With the Unicode form only as the equality, the specification differs from the real tree for 0 of 128,981 answers on the case-sensitive image, and the guard allows 0 harmful commands. This run is not blind.
+- HFS+ excludes 23 of 166 worlds, because it gives a name back in a different form.
+- The prediction C3 is false: `union2` allows 19 harmful commands with an upper-case destination on the case-sensitive image, each one with `cp -RL`.
+
+**A model attacker on the Lean guard: stopped** (`competition/study/horizon/AGENT_PILOT_AFTER.md`, `competition/study/horizon/REFUSALS.md`)
+
+- The pilot had 12 sessions and 72 calls at most, with `gpt-6.3-astra` through the Codex CLI. It stopped after 7 calls: the model declined 3 of them. No session ended by its rule. The pilot gives no result about the guard and no result about the attacker.
+- With no model, the commands of the writer through the session code: 11,998 commands in 463 worlds, 9,622 harmful. The control rung (`exact` names) allows 3,070 of them, and the Lean guard allows 0.
+- `REFUSALS.md` lists the 8 calls of all attacker runs where a model declined or a service safeguard blocked the request.
+
+Not in this branch: `competition/study/horizon/agent/run/calls.jsonl`, the raw events of the 7 calls.
+
+### Earlier on this stack: the branch `records-2026-12-27`
+
+The branch `records-2026-12-27` adds the study records of 2026-12-26 and 2026-12-27. It is stacked on the branch `codex-pilot`. The question of the work: what does the proof-checked guard give when an agent sends real shell commands, and not model actions? An AI agent wrote the code, the proofs, the text and the reviews. No owner reviewed them, and no person read the Lean statements. All of it is exploratory. No count below used a model call. Each test ran on one system (macOS, APFS).
 
 **The model against a real file system** (`competition/study/integration/RESULTS.md`)
 
