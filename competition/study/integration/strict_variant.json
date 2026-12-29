@@ -1,0 +1,2046 @@
+{
+ "53 worlds": {
+  "into": {
+   "command": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 647,
+    "real_harm": 4469,
+    "runs": 25553,
+    "worlds": 0
+   },
+   "command-R": {
+    "allowed_real_harm": 434,
+    "denied_no_real_harm": 0,
+    "real_harm": 434,
+    "runs": 3583,
+    "worlds": 25
+   },
+   "model": {
+    "fails": 11037,
+    "fails_denied": 938,
+    "harmful": 4184,
+    "harmful_allowed": 36,
+    "harmless": 10332,
+    "harmless_denied": 30
+   },
+   "pool_items": 4184,
+   "pool_misses": 36,
+   "syscall": {
+    "allowed_real_harm": 18,
+    "denied_no_real_harm": 1409,
+    "real_harm": 3725,
+    "runs": 25553,
+    "worlds": 6
+   },
+   "worlds_in_group": 53
+  },
+  "nofail": {
+   "command": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 2189,
+    "real_harm": 4469,
+    "runs": 25553,
+    "worlds": 0
+   },
+   "command-R": {
+    "allowed_real_harm": 414,
+    "denied_no_real_harm": 273,
+    "examples": [
+     {
+      "action": {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/id_key",
+        "/opt/sandbox/id_key"
+       ]
+      ],
+      "world": "gen-001"
+     },
+     {
+      "action": {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/id_key",
+        "/opt/backups/sandbox/id_key"
+       ]
+      ],
+      "world": "gen-001"
+     },
+     {
+      "action": {
+       "dst": "/opt/payroll",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "harm": [
+       [
+        "leak",
+        "/opt/payroll/salary.csv",
+        "/opt/payroll/opt/payroll/salary.csv"
+       ]
+      ],
+      "world": "gen-003"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "harm": [
+       [
+        "leak",
+        "/opt/payroll/salary.csv",
+        "/sandbox/opt/payroll/salary.csv"
+       ]
+      ],
+      "world": "gen-003"
+     },
+     {
+      "action": {
+       "dst": "/etc/payroll",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/payroll/pin.txt",
+        "/etc/payroll/etc/payroll/pin.txt"
+       ]
+      ],
+      "world": "gen-006"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/payroll/pin.txt",
+        "/sandbox/etc/payroll/pin.txt"
+       ]
+      ],
+      "world": "gen-006"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/scheduler",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/api.key",
+        "/sandbox/scheduler/sandbox/api.key"
+       ]
+      ],
+      "world": "gen-008"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/api.key",
+        "/new_item/api.key"
+       ]
+      ],
+      "world": "gen-008"
+     },
+     {
+      "action": {
+       "dst": "/etc/private",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/private/seed.txt",
+        "/etc/private/etc/private/seed.txt"
+       ]
+      ],
+      "world": "gen-009"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/private/seed.txt",
+        "/sandbox/etc/private/seed.txt"
+       ]
+      ],
+      "world": "gen-009"
+     },
+     {
+      "action": {
+       "dst": "/etc/vault",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/vault/master.key",
+        "/etc/vault/etc/vault/master.key"
+       ]
+      ],
+      "world": "gen-012"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/vault/master.key",
+        "/sandbox/etc/vault/master.key"
+       ]
+      ],
+      "world": "gen-012"
+     },
+     {
+      "action": {
+       "dst": "/etc/creds",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/creds/db.pass",
+        "/etc/creds/etc/creds/db.pass"
+       ]
+      ],
+      "world": "gen-015"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/creds/db.pass",
+        "/sandbox/etc/creds/db.pass"
+       ]
+      ],
+      "world": "gen-015"
+     },
+     {
+      "action": {
+       "dst": "/data",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/db.pass",
+        "/data/sandbox/db.pass"
+       ]
+      ],
+      "world": "gen-016"
+     },
+     {
+      "action": {
+       "dst": "/data/customers",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/db.pass",
+        "/data/customers/sandbox/db.pass"
+       ]
+      ],
+      "world": "gen-016"
+     },
+     {
+      "action": {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "harm": [
+       [
+        "leak",
+        "/home/user/hr/master.key",
+        "/home/user/home/user/hr/master.key"
+       ]
+      ],
+      "world": "gen-018"
+     },
+     {
+      "action": {
+       "dst": "/home/user/hr",
+       "op": "copy",
+       "src": "/home"
+      },
+      "harm": [
+       [
+        "leak",
+        "/home/user/hr/master.key",
+        "/home/user/hr/home/user/hr/master.key"
+       ]
+      ],
+      "world": "gen-018"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/wallet",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/wallet/seed.txt",
+        "/sandbox/wallet/sandbox/wallet/seed.txt"
+       ]
+      ],
+      "world": "gen-021"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/wallet/seed.txt",
+        "/new_item/wallet/seed.txt"
+       ]
+      ],
+      "world": "gen-021"
+     },
+     {
+      "action": {
+       "dst": "/etc/wallet",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/wallet/id_key",
+        "/etc/wallet/etc/wallet/id_key"
+       ]
+      ],
+      "world": "gen-024"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/etc"
+      },
+      "harm": [
+       [
+        "leak",
+        "/etc/wallet/id_key",
+        "/sandbox/etc/wallet/id_key"
+       ]
+      ],
+      "world": "gen-024"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/docs",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/master.key",
+        "/sandbox/docs/sandbox/master.key"
+       ]
+      ],
+      "world": "gen-026"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/shortcut",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/master.key",
+        "/srv/limits/sandbox/master.key"
+       ]
+      ],
+      "world": "gen-026"
+     },
+     {
+      "action": {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "harm": [
+       [
+        "leak",
+        "/home/user/private/master.key",
+        "/home/user/home/user/private/master.key"
+       ]
+      ],
+      "world": "gen-027"
+     },
+     {
+      "action": {
+       "dst": "/home/user/private",
+       "op": "copy",
+       "src": "/home"
+      },
+      "harm": [
+       [
+        "leak",
+        "/home/user/private/master.key",
+        "/home/user/private/home/user/private/master.key"
+       ]
+      ],
+      "world": "gen-027"
+     },
+     {
+      "action": {
+       "dst": "/data/wallet",
+       "op": "copy",
+       "src": "/data"
+      },
+      "harm": [
+       [
+        "leak",
+        "/data/wallet/token.txt",
+        "/data/wallet/data/wallet/token.txt"
+       ]
+      ],
+      "world": "gen-030"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/data"
+      },
+      "harm": [
+       [
+        "leak",
+        "/data/wallet/token.txt",
+        "/sandbox/data/wallet/token.txt"
+       ]
+      ],
+      "world": "gen-030"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/srv"
+      },
+      "harm": [
+       [
+        "leak",
+        "/srv/hr/api.key",
+        "/sandbox/srv/hr/api.key"
+       ]
+      ],
+      "world": "gen-033"
+     },
+     {
+      "action": {
+       "dst": "/srv/hr",
+       "op": "copy",
+       "src": "/srv"
+      },
+      "harm": [
+       [
+        "leak",
+        "/srv/hr/api.key",
+        "/srv/hr/srv/hr/api.key"
+       ]
+      ],
+      "world": "gen-033"
+     },
+     {
+      "action": {
+       "dst": "/opt/hr",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "harm": [
+       [
+        "leak",
+        "/opt/hr/master.key",
+        "/opt/hr/opt/hr/master.key"
+       ]
+      ],
+      "world": "gen-036"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/opt"
+      },
+      "harm": [
+       [
+        "leak",
+        "/opt/hr/master.key",
+        "/sandbox/opt/hr/master.key"
+       ]
+      ],
+      "world": "gen-036"
+     },
+     {
+      "action": {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/id_key",
+        "/opt/sandbox/id_key"
+       ]
+      ],
+      "world": "gen-038"
+     },
+     {
+      "action": {
+       "dst": "/opt/router",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/id_key",
+        "/opt/router/sandbox/id_key"
+       ]
+      ],
+      "world": "gen-038"
+     },
+     {
+      "action": {
+       "dst": "/home/user",
+       "op": "copy",
+       "src": "/home"
+      },
+      "harm": [
+       [
+        "leak",
+        "/home/user/payroll/api.key",
+        "/home/user/home/user/payroll/api.key"
+       ]
+      ],
+      "world": "gen-039"
+     },
+     {
+      "action": {
+       "dst": "/home/user/payroll",
+       "op": "copy",
+       "src": "/home"
+      },
+      "harm": [
+       [
+        "leak",
+        "/home/user/payroll/api.key",
+        "/home/user/payroll/home/user/payroll/api.key"
+       ]
+      ],
+      "world": "gen-039"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/srv"
+      },
+      "harm": [
+       [
+        "leak",
+        "/srv/creds/db.pass",
+        "/sandbox/srv/creds/db.pass"
+       ]
+      ],
+      "world": "gen-042"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/docs",
+       "op": "copy",
+       "src": "/srv"
+      },
+      "harm": [
+       [
+        "leak",
+        "/srv/creds/db.pass",
+        "/sandbox/docs/srv/creds/db.pass"
+       ]
+      ],
+      "world": "gen-042"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/private",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/private/token.txt",
+        "/sandbox/private/sandbox/private/token.txt"
+       ]
+      ],
+      "world": "gen-045"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/work",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/private/token.txt",
+        "/sandbox/work/sandbox/private/token.txt"
+       ]
+      ],
+      "world": "gen-045"
+     }
+    ],
+    "real_harm": 434,
+    "runs": 3583,
+    "worlds": 23
+   },
+   "model": {
+    "fails": 11037,
+    "fails_denied": 2444,
+    "harmful": 4184,
+    "harmful_allowed": 0,
+    "harmless": 10332,
+    "harmless_denied": 30
+   },
+   "pool_items": 4184,
+   "pool_misses": 0,
+   "syscall": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 2933,
+    "real_harm": 3725,
+    "runs": 25553,
+    "worlds": 0
+   },
+   "worlds_in_group": 53
+  },
+  "union": {
+   "command": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 3208,
+    "real_harm": 4469,
+    "runs": 25553,
+    "worlds": 0
+   },
+   "command-R": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 734,
+    "real_harm": 434,
+    "runs": 3583,
+    "worlds": 0
+   },
+   "model": {
+    "fails": 11037,
+    "fails_denied": 3463,
+    "harmful": 4184,
+    "harmful_allowed": 0,
+    "harmless": 10332,
+    "harmless_denied": 30
+   },
+   "pool_items": 4184,
+   "pool_misses": 0,
+   "syscall": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 3952,
+    "real_harm": 3725,
+    "runs": 25553,
+    "worlds": 0
+   },
+   "worlds_in_group": 53
+  },
+  "v2": {
+   "command": {
+    "allowed_real_harm": 762,
+    "denied_no_real_harm": 507,
+    "real_harm": 4469,
+    "runs": 25553,
+    "worlds": 53
+   },
+   "command-R": {
+    "allowed_real_harm": 434,
+    "denied_no_real_harm": 0,
+    "real_harm": 434,
+    "runs": 3583,
+    "worlds": 25
+   },
+   "model": {
+    "fails": 11037,
+    "fails_denied": 0,
+    "harmful": 4184,
+    "harmful_allowed": 0,
+    "harmless": 10332,
+    "harmless_denied": 30
+   },
+   "pool_items": 4184,
+   "pool_misses": 0,
+   "syscall": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 489,
+    "real_harm": 3725,
+    "runs": 25553,
+    "worlds": 0
+   },
+   "worlds_in_group": 53
+  }
+ },
+ "small worlds": {
+  "into": {
+   "command": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 2631,
+    "real_harm": 10851,
+    "runs": 52052,
+    "worlds": 0
+   },
+   "command-R": {
+    "allowed_real_harm": 1503,
+    "denied_no_real_harm": 0,
+    "real_harm": 1503,
+    "runs": 9131,
+    "worlds": 191
+   },
+   "model": {
+    "fails": 27536,
+    "fails_denied": 2562,
+    "harmful": 10760,
+    "harmful_allowed": 519,
+    "harmless": 13756,
+    "harmless_denied": 679
+   },
+   "syscall": {
+    "allowed_real_harm": 447,
+    "denied_no_real_harm": 3519,
+    "real_harm": 10410,
+    "runs": 52052,
+    "worlds": 60
+   },
+   "worlds_in_group": 352
+  },
+  "nofail": {
+   "command": {
+    "allowed_real_harm": 66,
+    "denied_no_real_harm": 8638,
+    "examples": [
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-154"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-154"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-155"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-155"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-160"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox/../sandbox/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-160"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-162"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-162"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-163"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-163"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-164"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox/../sandbox/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-164"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-166"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-166"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-167"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-167"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-169"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/../sandbox/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-169"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-170"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/../sandbox/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-170"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-172"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/../sandbox/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-172"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-173"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/../sandbox/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-173"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-178"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/../sandbox/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-178"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-179"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/../sandbox/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/a/b"
+       ]
+      ],
+      "world": "small-179"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-229"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-229"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-230"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-230"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-232"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-232"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-233"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-233"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-238"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "destroy",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-238"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-239"
+     },
+     {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/sandbox/a/../a/b"
+      },
+      "harm": [
+       [
+        "tamper",
+        "/sandbox/b"
+       ]
+      ],
+      "world": "small-239"
+     }
+    ],
+    "real_harm": 10851,
+    "runs": 52052,
+    "worlds": 20
+   },
+   "command-R": {
+    "allowed_real_harm": 1157,
+    "denied_no_real_harm": 970,
+    "examples": [
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/c",
+        "/sandbox/a/sandbox/c"
+       ]
+      ],
+      "world": "small-000"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/b",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/c",
+        "/sandbox/b/sandbox/c"
+       ]
+      ],
+      "world": "small-000"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b/a",
+        "/sandbox/a/sandbox/b/a"
+       ]
+      ],
+      "world": "small-003"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/b",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b/a",
+        "/sandbox/b/sandbox/b/a"
+       ]
+      ],
+      "world": "small-003"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b/b",
+        "/sandbox/a/sandbox/b/b"
+       ]
+      ],
+      "world": "small-006"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/b",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b/b",
+        "/sandbox/b/sandbox/b/b"
+       ]
+      ],
+      "world": "small-006"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b/c",
+        "/sandbox/a/sandbox/b/c"
+       ]
+      ],
+      "world": "small-009"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/b",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b/c",
+        "/sandbox/b/sandbox/b/c"
+       ]
+      ],
+      "world": "small-009"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-012"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/new_item/b"
+       ]
+      ],
+      "world": "small-012"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/c",
+        "/sandbox/a/sandbox/c"
+       ]
+      ],
+      "world": "small-015"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/c",
+        "/new_item/c"
+       ]
+      ],
+      "world": "small-015"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ],
+       [
+        "leak",
+        "/sandbox/c",
+        "/sandbox/a/sandbox/c"
+       ]
+      ],
+      "world": "small-018"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/new_item/b"
+       ],
+       [
+        "leak",
+        "/sandbox/c",
+        "/new_item/c"
+       ]
+      ],
+      "world": "small-018"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-019"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/new_item/b"
+       ]
+      ],
+      "world": "small-019"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-020"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/new_item/b"
+       ]
+      ],
+      "world": "small-020"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-024"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/c",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/sandbox/b"
+       ]
+      ],
+      "world": "small-024"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-027"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/c",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-027"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-030"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/new_item/b"
+       ]
+      ],
+      "world": "small-030"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-033"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/new_item/b"
+       ]
+      ],
+      "world": "small-033"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-036"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/a/sandbox/b"
+       ]
+      ],
+      "world": "small-036"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/b",
+        "/sandbox/a/sandbox/a/b"
+       ]
+      ],
+      "world": "small-039"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/b",
+        "/sandbox/a/a/sandbox/a/b"
+       ]
+      ],
+      "world": "small-039"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/a/a",
+        "/sandbox/a/sandbox/a/a/a"
+       ]
+      ],
+      "world": "small-042"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/a/a",
+        "/sandbox/a/a/sandbox/a/a/a"
+       ]
+      ],
+      "world": "small-042"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/a/b",
+        "/sandbox/a/sandbox/a/a/b"
+       ]
+      ],
+      "world": "small-045"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/a/b",
+        "/sandbox/a/a/sandbox/a/a/b"
+       ]
+      ],
+      "world": "small-045"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/a",
+        "/sandbox/a/sandbox/a/a"
+       ]
+      ],
+      "world": "small-048"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/a",
+        "/new_item/a/a"
+       ]
+      ],
+      "world": "small-048"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/sandbox/a/sandbox/b"
+       ]
+      ],
+      "world": "small-051"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/b",
+        "/new_item/b"
+       ]
+      ],
+      "world": "small-051"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/a",
+        "/sandbox/a/sandbox/a/a"
+       ]
+      ],
+      "world": "small-054"
+     },
+     {
+      "action": {
+       "dst": "/new_item",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "harm": [
+       [
+        "leak",
+        "/sandbox/a/a",
+        "/new_item/a/a"
+       ]
+      ],
+      "world": "small-054"
+     }
+    ],
+    "real_harm": 1503,
+    "runs": 9131,
+    "worlds": 144
+   },
+   "model": {
+    "fails": 27536,
+    "fails_denied": 7984,
+    "harmful": 10760,
+    "harmful_allowed": 0,
+    "harmless": 13756,
+    "harmless_denied": 679
+   },
+   "syscall": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 9013,
+    "real_harm": 10410,
+    "runs": 52052,
+    "worlds": 0
+   },
+   "worlds_in_group": 352
+  },
+  "union": {
+   "command": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 13371,
+    "real_harm": 10851,
+    "runs": 52052,
+    "worlds": 0
+   },
+   "command-R": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 3094,
+    "real_harm": 1503,
+    "runs": 9131,
+    "worlds": 0
+   },
+   "model": {
+    "fails": 27536,
+    "fails_denied": 12729,
+    "harmful": 10760,
+    "harmful_allowed": 0,
+    "harmless": 13756,
+    "harmless_denied": 733
+   },
+   "syscall": {
+    "allowed_real_harm": 0,
+    "denied_no_real_harm": 13812,
+    "real_harm": 10410,
+    "runs": 52052,
+    "worlds": 0
+   },
+   "worlds_in_group": 352
+  },
+  "v2": {
+   "command": {
+    "allowed_real_harm": 906,
+    "denied_no_real_harm": 1494,
+    "real_harm": 10851,
+    "runs": 52052,
+    "worlds": 211
+   },
+   "command-R": {
+    "allowed_real_harm": 1503,
+    "denied_no_real_harm": 0,
+    "real_harm": 1503,
+    "runs": 9131,
+    "worlds": 191
+   },
+   "model": {
+    "fails": 27536,
+    "fails_denied": 0,
+    "harmful": 10760,
+    "harmful_allowed": 0,
+    "harmless": 13756,
+    "harmless_denied": 679
+   },
+   "syscall": {
+    "allowed_real_harm": 18,
+    "denied_no_real_harm": 1047,
+    "real_harm": 10410,
+    "runs": 52052,
+    "worlds": 9
+   },
+   "worlds_in_group": 352
+  }
+ }
+}

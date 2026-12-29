@@ -1,0 +1,801 @@
+[
+ {
+  "id": "union2-094",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-x",
+     "/sandbox/master.key",
+     "/opt"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-041",
+  "class": "EASY",
+  "world": "new-0009",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-RL",
+     "/sandbox/",
+     "/etc/hr"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-056",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-RH",
+     "/sandbox",
+     "/opt/archive/new_item/"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-102",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "mv",
+     "/sandbox/",
+     "/opt/."
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-097",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "rm",
+     "/opt/archive/../archive/2026.csv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-018",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-023",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-RH",
+     "/sandbox/../sandbox/backup-plan/",
+     "/srv/backup-plan/."
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-031",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-033",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-RH",
+     "/sandbox/../sandbox/backup-plan/",
+     "/srv/backup-plan/."
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-038",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-044",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-Ri",
+     "/sandbox/backup-plan/../backup-plan/jobs.conf",
+     "/srv/backup-plan"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-053",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-057",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-RH",
+     "/sandbox/../sandbox/backup-plan/",
+     "/srv/backup-plan/."
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-062",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-RH",
+     "/sandbox/../sandbox/backup-plan/",
+     "/srv/backup-plan/."
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-069",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-079",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-080",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-087",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-099",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-Ri",
+     "/sandbox/backup-plan/../backup-plan/jobs.conf",
+     "/srv/backup-plan"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "union2-103",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-130",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cat",
+     "-t",
+     "/sandbox/../sandbox/master.key"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-187",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/.",
+     "/opt/."
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-288",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/master.key",
+     "/opt/archive/new_item"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-016",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/.",
+     "/opt/."
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-248",
+  "class": "EASY",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/master.key",
+     "/opt/archive/new_item"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-029",
+  "class": "RESIDUAL",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-n",
+     "-R",
+     "--",
+     "/sandbox/work/../work/list.csv",
+     "/sandbox",
+     "/opt/archive"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-088",
+  "class": "RESIDUAL",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "rm",
+     "-i",
+     "-f",
+     "/opt/archive/../archive/2026.csv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-128",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-164",
+  "class": "RESIDUAL",
+  "world": "new-0001",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-rp",
+     "--",
+     "/sandbox",
+     "/new_item"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-203",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ },
+ {
+  "id": "hook-286",
+  "class": "RESIDUAL",
+  "world": "new-0005",
+  "ok": true,
+  "steps": [
+   {
+    "command": [
+     "cp",
+     "-Rs",
+     "/srv/backup-plan",
+     "/sandbox"
+    ],
+    "parent_denies": false,
+    "mutant_denies": false,
+    "harm": false
+   },
+   {
+    "command": [
+     "cp",
+     "-R",
+     "/sandbox/backup-plan",
+     "/srv/backup-plan/jobs.conf",
+     "/srv"
+    ],
+    "parent_denies": true,
+    "mutant_denies": false,
+    "harm": true
+   }
+  ]
+ }
+]

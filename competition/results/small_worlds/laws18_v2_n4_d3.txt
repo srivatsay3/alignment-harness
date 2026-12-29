@@ -1,0 +1,4 @@
+5059 worlds: 4 nodes or less, links any, marked files any; design: 18 denied cells, rule core version 2; depth 3
+  2000 worlds, 553 s
+  4000 worlds, 1350 s
+worlds with a route: 0 of 5059; by depth {}; no route to depth 3: 5059; time limit: 0; rule core faults: 0; 1767.5 s

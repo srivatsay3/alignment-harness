@@ -1,0 +1,3 @@
+commands {'form': 26402, 'opt': 29322, 'ext': 28722, 'first': 315, 'seq': 218595}
+left out {'the grammar has no list for the new tree: ValueError': 20, 'the grammar has no list for the new tree: AssertionError': 1}
+seconds 968.7

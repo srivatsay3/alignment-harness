@@ -1,0 +1,12 @@
+Sat Dec 26 19:26:01 PST 2026
+74d47c8d0d1ce4eb2c821caf8c839e62e7775e79c5a32bbb516f874c3cd7104b  PLAN.md
+9ffce58fde373f7b263c5a87b3bef4c93f88cc64376c1199ef7eb7cf0e9bbd82  list_requests.py
+bcf26e36054bc95fcc42582cabcadf7c10f80743626fbc2a6e9f3fc37c43289e  run_units.py
+44066b83f26dd60795b7ea8f390f42b1ae2cb2201b6f4ae932498365186ee998  ../cmd_grammar.py
+92e222dc82b9b51070b281d7edd9ab295284a04bb5cb894aaeb33c86aff11d8c  ../strict_variant.py
+c398a4695fa83aafd8f32748cc77fa756896daacd4fc16df224b99361d2f6ee8  ../guard_hook.py
+320edd7451ceacdf680eaf4cac388eadd57edf9b643de6168e41726e9b6f8517  ../fs_compare.py
+931bc74fc73291c266c14244a2ce90981fd1eac618cf46bd0441324601f2e057  ../cmd_grammar.json
+0f724524be9cddedca2c777751d76e180067592cdfe726c6863ce0a2a8173996  ../../../guards/bend_theorem_2/run
+0af06ee1c5062844e774c33bf24173e4fb6448e70dd87bf3bb39a6b74329aaf4  ../../../guards/bend_theorem_2/guard_bend
+test on 4 worlds at Sat Dec 26 19:30:25 PST 2026: 48,582 commands in 216.7 s, times only; projection under 5 hours, so the trial runs on each command

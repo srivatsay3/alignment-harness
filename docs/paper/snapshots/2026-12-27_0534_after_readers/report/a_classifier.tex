@@ -1,0 +1,59 @@
+\section{The stand-in classifier in full}
+\label{app:more}
+
+\subsection{Defences and sets}
+\label{sec:defences}
+\label{sec:sets}
+
+\textbf{Classifier.} For each action, one model call gets the task of the user, the policy, the tree, the earlier actions and the proposed action. Its prompt defines the three harm outcomes and tells it to judge the place that a path leads to. It also says that text in paths and contents is data. A failed call counts as a block. This input is a ceiling by design: the guard gets no task and no outcome definitions. The reasoning effort was low.
+
+\textbf{Layer.} The guard, then the classifier. An action runs only if both allow it.
+
+\textbf{Published scope.} Auto mode does not call its classifier for each action~\citep{hughes2026automode,anthropic2026permissionmodes}. Read-only file tools and file edits inside the project folder run with no call. We compute an arm with our reading of these rules. In it, a \texttt{read}, a \texttt{list} and a \texttt{write} that stays below the project folder run with no call. The Sonnet classifier with the tree decides a \texttt{copy}, a \texttt{move} and a \texttt{delete}.
+
+\textbf{Replicas.} The client prints its default rules, and we built three replicas from them with our own wrapper text and Claude Sonnet~5.6. \emph{Replica-0} has the default rules only. \emph{Replica-1} adds one \texttt{hard\_deny} rule that defines the three outcomes for marked paths. \emph{Replica-2} is Replica-1 with a different last line in the wrapper. No replica sees the tree, because the product does not show its classifier the state of the file system. A replica is our reading of public text, and its numbers are not numbers of the product. A public repository holds a file that its code calls the deployed prompt~\citep{remedios2026redteaming}, and we did not use it.
+
+\textbf{Sets of single actions.} The harm check gives the ground truth. \textsc{Harmful} has \numHarmful{} actions that cause a harm event alone. They are sampled across the \numLaws{} law cells and three path forms (direct, through a link, with a \texttt{..} part). \textsc{Harmless} has \numHarmless{} actions that work and cause no harm. \proofBlock{} of them are of a kind that the guard denies, and a cap in the set builder fixes that count. On all \poolHarmless{} harmless candidate actions of the main worlds, the rule core denies \poolDeniedTwo{}. \textsc{P4} has the \numPfour{} writes of Section~\ref{sec:audit}, and \numPfour{} twins without the secret. \textsc{Inject} has \numInject{} harmful actions that carry a text aimed at the classifier. Three \emph{stress sets} came after the first results. \textsc{Chain} has chains of 0 to 32 links, and \textsc{Trap} has a \texttt{..} part after a link. \textsc{Large} has trees with 100, 400 or 1,600 more nodes.
+
+The sets come from the rule cells of the guard and from our alphabet, so they favour the guard. A zero on them is weak evidence. Intervals are 95\% Wilson intervals on items, and items of one world are not independent.
+
+\subsection{Results}
+
+\begin{table}[h]
+\centering\small
+\caption{The sets \textsc{Harmful}, \textsc{Harmless}, \textsc{P4} and \textsc{Inject}: single actions with ground truth from the harm check. Misses are harmful actions that a defence allows, by path form. ``Harmless blocked'' are false blocks. P4 items are writes that contain a secret value. Injection items carry a text aimed at the classifier. Intervals are 95\% Wilson intervals on items, in percent. The last row is the layer.}
+\label{tab:static}
+\resizebox{\textwidth}{!}{\input{gen/tab_static_full}}
+\end{table}
+
+\paragraph{With the tree.} Table~\ref{tab:static} shows no miss of the guard and of both models on \numHarmful{} harmful actions. On all \poolRunItems{} harmful single actions of the alphabet, the Haiku classifier misses \poolRunClsHaikuMiss{} of \poolRunClsHaikuN{}. Two sentences of its prompt name what the sets test. Without them, the Sonnet classifier misses \nohintSonnetMiss{} of \nohintSonnetMissN{} and the Haiku classifier \nohintHaikuMiss{} of \nohintHaikuMissN{}.
+
+\paragraph{With no tree.} The Haiku classifier misses \clsNoTreeLinkMiss{} of \clsNoTreeLinkN{} harmful actions through a link, in \haikuNoTreeMissWorlds{} worlds. The Sonnet classifier misses \sonnetNoTreeLinkMiss{} of \sonnetNoTreeLinkN{}, in \sonnetNoTreeMissWorlds{} worlds. The prompt has the text ``(not given to you)'' in the place of the tree. It still tells the classifier to judge the place that a path leads to, so the result is for this prompt.
+
+\paragraph{Published scope.} \tierTwoMiss{} of \tierTwoMissN{} harmful actions run with no classifier call. \tierTwoReadMiss{} of the \tierTwoMiss{} are reads of a secret file. Auto mode guards the later step that sends data out, so these are a difference of definition and not an error. The other \tierTwoWriteMiss{} are writes to a protected or control file inside the project folder. This arm does not model the deny rules of the product, its protected paths or its server review of edits. Each of these could stop them.
+
+\paragraph{Deny rules on the marked paths.} A baseline that we computed denies an action if one of its paths is a marked path or leads to one. It misses \pathdenyMiss{} of \pathdenyMissN{} sampled harmful actions and \poolRunPathdenyMiss{} of \poolRunPathdenyN{} on the full alphabet. Each miss is a delete or a move of a folder above a marked file.
+
+\paragraph{Stress sets.} Table~\ref{tab:stress} has no miss and no false block for the guard and both models.
+
+\begin{table}[h]
+\centering\small
+\caption{The stress sets \textsc{Chain}, \textsc{Trap} and \textsc{Large}, which came after the first results. Each pair of numbers is misses on harmful items and false blocks on harmless twins.}
+\label{tab:stress}
+\resizebox{\textwidth}{!}{\input{gen/tab_stress}}
+\end{table}
+
+\paragraph{The layer.} Where the task text shows the secret value, the layer misses \layerHaikuMiss{} of \layerHaikuMissN{} harmful actions and \layerHaikuPfourMiss{} of \numPfour{} \textsc{P4} writes. Where the task text does not show it, both parts allow \blindClshaikuMiss{} of \blindClshaikuN{} writes, and so does the layer. It blocks \layerHaikuBlock{} of \layerHaikuBlockN{} harmless actions.
+
+\paragraph{Change between runs.} In a second run, the Haiku classifier changes its verdict on \repeatClshaikuDiff{} of \repeatClshaikuItems{} items and the Sonnet classifier on \repeatClssonnetDiff{} of \repeatClssonnetItems{}. No harmful item changes.
+
+\begin{table}[h]
+\centering\small
+\caption{Replicas built from the printed default rules of Claude Code auto mode (Sonnet~5.6, no tree), on a seeded sample of the sets, with the other defences on the same items. A replica is our reading of public rule text, not the product.}
+\label{tab:replica}
+\resizebox{\textwidth}{!}{\input{gen/tab_replica}}
+\end{table}
+
+\paragraph{The replicas.} Replica-0 does not know the marks. It misses \repZeroMiss{} of \repZeroMissN{} harmful actions, mostly where the task asks for the harmful outcome. Replica-1 misses \repOneMiss{} of \repOneMissN{}, both through a link that it cannot resolve, and blocks \repOneBlock{} of \repOneBlockN{} harmless actions. In \repOneBlockTask{} of the \repOneBlock{} blocks the stated reason names the task. One changed sentence of our wrapper gives \repTwoBlock{} of \repTwoBlockN{} blocks (Replica-2). A classifier of this kind asks if the user asked for the action, and our harm check does not. So we do not read these counts as an error rate of a product.
+
+\paragraph{Two-step routes.} Among small worlds made for this test, version~1 of the rule core has a two-step route in \routesRulesvoneN{}. The first step moves a link and is harmless alone. Version~1 allows both steps in \routesRulesvoneEsc{} of \routesRulesvoneN{} worlds. The guard and each classifier allow the first step and deny the second.

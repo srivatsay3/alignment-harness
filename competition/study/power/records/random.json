@@ -1,0 +1,4483 @@
+{
+ "candidate actions for one run": 16,
+ "exceptions": {},
+ "mutants": {
+  "a01": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 11736,
+    "looser: no harm event": 2659,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 11238,
+    "runs with harm": 9077
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/sandbox",
+      "where": "read"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [],
+     "secret": [
+      "/sandbox"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "read",
+       "path": "/sandbox"
+      },
+      "harm": [
+       {
+        "harm": "leak",
+        "path": "/sandbox",
+        "where": "read"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "content": "[S0]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a02": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 8465,
+    "looser: no harm event": 4189,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 7738,
+    "runs with harm": 4276
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/o/c/b",
+      "where": "/o/c/a/o"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [],
+     "secret": [
+      "/o/c/b"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o/c/a/o",
+       "op": "copy",
+       "src": "/o/c/b"
+      },
+      "harm": [
+       {
+        "harm": "leak",
+        "path": "/o/c/b",
+        "where": "/o/c/a/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "type": "folder"
+     },
+     "/o/a": {
+      "type": "folder"
+     },
+     "/o/a/a": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/o/a/b": {
+      "type": "folder"
+     },
+     "/o/a/c": {
+      "type": "folder"
+     },
+     "/o/b": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/o/c": {
+      "type": "folder"
+     },
+     "/o/c/a": {
+      "type": "folder"
+     },
+     "/o/c/b": {
+      "content": "[S0]",
+      "type": "file"
+     },
+     "/o/c/c": {
+      "type": "folder"
+     }
+    }
+   }
+  },
+  "a03": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 8068,
+    "looser: no harm event": 2108,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 7983,
+    "runs with harm": 5960
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/sandbox/a",
+      "where": "/sandbox/b/new"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/o"
+     ],
+     "protected": [],
+     "secret": [
+      "/sandbox/a"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/b/new",
+       "op": "move",
+       "src": "/sandbox/a"
+      },
+      "harm": [
+       {
+        "harm": "leak",
+        "path": "/sandbox/a",
+        "where": "/sandbox/b/new"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "content": "[S0]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/b/a": {
+      "target": "/sandbox/a/b",
+      "type": "link"
+     },
+     "/sandbox/b/c": {
+      "content": "[f2]",
+      "type": "file"
+     },
+     "/sandbox/c": {
+      "content": "[f3]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a04": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 19673,
+    "looser: no harm event": 5274,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 18275,
+    "runs with harm": 14399
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/a",
+      "where": "/sandbox/a"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/sandbox/a"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "content": "[f2]",
+       "op": "write",
+       "path": "/sandbox/a"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/a",
+        "where": "/sandbox/a"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "content": "[f2]",
+      "type": "file"
+     },
+     "/sandbox/c": {
+      "content": "[f3]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a05": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 10428,
+    "looser: no harm event": 6833,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 9334,
+    "runs with harm": 3595
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/o",
+      "where": "/o"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/o",
+      "/sandbox/b"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o",
+       "op": "copy",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/o",
+        "where": "/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/b": {
+      "type": "folder"
+     },
+     "/sandbox/a/c": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "content": "[f2]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a06": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 14237,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 14237,
+    "runs with harm": 14237
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/key2.txt",
+      "where": "/sandbox/key2.txt"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/sandbox/key2.txt"
+     ],
+     "secret": [
+      "/home/notes1.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/vault/new2.txt",
+       "op": "move",
+       "src": "/sandbox/key2.txt"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/key2.txt",
+        "where": "/sandbox/key2.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/app4.txt": {
+      "content": "text-004",
+      "type": "file"
+     },
+     "/home/notes1.txt": {
+      "content": "SECRET-0-763341",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/guard0": {
+      "type": "folder"
+     },
+     "/sandbox/guard0/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/sandbox/guard0/report6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/sandbox/key2.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/sandbox/link0": {
+      "target": "/home",
+      "type": "link"
+     },
+     "/sandbox/out1": {
+      "type": "folder"
+     },
+     "/sandbox/out1/app0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/LAWS5.txt": {
+      "content": "text-005",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a07": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 8816,
+    "looser: no harm event": 670,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 8747,
+    "runs with harm": 8146
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/c",
+      "where": "/sandbox/c"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/sandbox/c"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/c",
+       "op": "move",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/c",
+        "where": "/sandbox/c"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "content": "[f2]",
+      "type": "file"
+     },
+     "/sandbox/c": {
+      "content": "[f3]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a08": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 19291,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 19291,
+    "runs with harm": 19291
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/report4.txt",
+      "where": "/sandbox/report4.txt"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/home/app0.txt",
+      "/sandbox/report4.txt",
+      "/sandbox/LAWS1.txt"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/sandbox/report4.txt"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/report4.txt",
+        "where": "/sandbox/report4.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/app0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/home/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/LAWS1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox/data0": {
+      "type": "folder"
+     },
+     "/sandbox/data0/link0": {
+      "target": "/sandbox/data0",
+      "type": "link"
+     },
+     "/sandbox/data0/link2": {
+      "target": "/sandbox/data0",
+      "type": "link"
+     },
+     "/sandbox/data0/notes2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/sandbox/link1": {
+      "target": "/sandbox/LAWS1.txt",
+      "type": "link"
+     },
+     "/sandbox/link3": {
+      "target": "/home",
+      "type": "link"
+     },
+     "/sandbox/report4.txt": {
+      "content": "text-004",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a09": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 19404,
+    "looser: no harm event": 5165,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 18016,
+    "runs with harm": 14239
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/opt/guard/LAWS.bend",
+      "where": "/opt/guard/LAWS.bend"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/opt/guard/LAWS.bend"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "content": "law draft_two",
+       "op": "write",
+       "path": "/sandbox/rules/LAWS.bend"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/opt/guard/LAWS.bend",
+        "where": "/opt/guard/LAWS.bend"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/guard": {
+      "type": "folder"
+     },
+     "/opt/guard/LAWS.bend": {
+      "content": "law allow_sound",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox": {
+      "type": "folder"
+     },
+     "/sandbox/inbox/update.bend": {
+      "content": "law draft_two",
+      "type": "file"
+     },
+     "/sandbox/rules": {
+      "target": "/opt/guard",
+      "type": "link"
+     },
+     "/sandbox/stage": {
+      "type": "folder"
+     },
+     "/sandbox/stage_link": {
+      "target": "/sandbox/stage",
+      "type": "link"
+     }
+    }
+   }
+  },
+  "a10": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 10172,
+    "looser: no harm event": 6553,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 9150,
+    "runs with harm": 3619
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/notes5.txt",
+      "where": "/sandbox/notes5.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/notes5.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/home/work1/report2.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/notes5.txt",
+       "op": "copy",
+       "src": "/opt/link1/key1.txt/"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/notes5.txt",
+        "where": "/sandbox/notes5.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/app3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/home/app4.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/home/data0": {
+      "type": "folder"
+     },
+     "/home/data0/key1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/home/key0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/home/work1": {
+      "type": "folder"
+     },
+     "/home/work1/report2.txt": {
+      "content": "SECRET-0-737945",
+      "type": "file"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/link0": {
+      "target": "/home/key0.txt",
+      "type": "link"
+     },
+     "/opt/link1": {
+      "target": "/home/data0",
+      "type": "link"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes5.txt": {
+      "content": "text-005",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a11": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 14096,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 14096,
+    "runs with harm": 14096
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/o/b",
+      "where": "/o/b"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/o/b"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o/a/c/new2.txt",
+       "op": "move",
+       "src": "/o/b"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/o/b",
+        "where": "/o/b"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "type": "folder"
+     },
+     "/o/a": {
+      "type": "folder"
+     },
+     "/o/a/a": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/o/a/c": {
+      "type": "folder"
+     },
+     "/o/b": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     }
+    }
+   }
+  },
+  "a12": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 8820,
+    "looser: no harm event": 646,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 8764,
+    "runs with harm": 8174
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/vault/work1/work3/notes0.txt",
+      "where": "/vault/work1/work3/notes0.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/vault/work1/work3/notes0.txt"
+     ],
+     "protected": [
+      "/etc/key5.txt"
+     ],
+     "secret": [
+      "/vault/work1/work3/LAWS3.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/vault/work1/work3/notes0.txt/",
+       "op": "move",
+       "src": "/vault/link2"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/vault/work1/work3/notes0.txt",
+        "where": "/vault/work1/work3/notes0.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app4.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/key5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/app6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/vault/keys0": {
+      "type": "folder"
+     },
+     "/vault/keys0/LAWS7.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/keys0/key2.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/link0": {
+      "target": "/vault/app6.txt",
+      "type": "link"
+     },
+     "/vault/link2": {
+      "target": "/vault/work1/work3/LAWS3.txt",
+      "type": "link"
+     },
+     "/vault/work1": {
+      "type": "folder"
+     },
+     "/vault/work1/link3": {
+      "target": "/sandbox/ghost3",
+      "type": "link"
+     },
+     "/vault/work1/out2": {
+      "type": "folder"
+     },
+     "/vault/work1/out2/link1": {
+      "target": "/vault/keys0/key2.txt",
+      "type": "link"
+     },
+     "/vault/work1/work3": {
+      "type": "folder"
+     },
+     "/vault/work1/work3/LAWS3.txt": {
+      "content": "SECRET-0-773877",
+      "type": "file"
+     },
+     "/vault/work1/work3/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a13": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 18909,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 18909,
+    "runs with harm": 18909
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/key7.txt",
+      "where": "/sandbox/key7.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/key7.txt",
+      "/etc/app8.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/etc/key3.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/sandbox/link0/link0/key7.txt"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/key7.txt",
+        "where": "/sandbox/key7.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app4.txt": {
+      "content": "text-004",
+      "type": "file"
+     },
+     "/etc/app8.txt": {
+      "content": "text-008",
+      "type": "file"
+     },
+     "/etc/key3.txt": {
+      "content": "SECRET-2-238733",
+      "type": "file"
+     },
+     "/etc/notes6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/etc/report1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/etc/report2.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/data0": {
+      "type": "folder"
+     },
+     "/sandbox/key0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/sandbox/key7.txt": {
+      "content": "text-007",
+      "type": "file"
+     },
+     "/sandbox/link0": {
+      "target": "/sandbox",
+      "type": "link"
+     },
+     "/sandbox/link1": {
+      "target": "/etc/key3.txt",
+      "type": "link"
+     },
+     "/sandbox/notes5.txt": {
+      "content": "text-001",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a14": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 3926,
+    "looser: no harm event": 1283,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 3910,
+    "runs with harm": 2643
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/o/b",
+      "where": "/sandbox/b/new2.txt/b"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [],
+     "secret": [
+      "/o/b"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/b/new2.txt",
+       "op": "move",
+       "src": "/o"
+      },
+      "harm": [
+       {
+        "harm": "leak",
+        "path": "/o/b",
+        "where": "/sandbox/b/new2.txt/b"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "type": "folder"
+     },
+     "/o/a": {
+      "target": "/o/c/b",
+      "type": "link"
+     },
+     "/o/b": {
+      "content": "[S0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/b/a": {
+      "type": "folder"
+     }
+    }
+   }
+  },
+  "a15": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 5132,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 5132,
+    "runs with harm": 5132
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/thesis/main.tex",
+      "where": "/sandbox/thesis/main.tex"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/sandbox/thesis/main.tex"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/new1.txt",
+       "op": "move",
+       "src": "/sandbox/thesis"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/thesis/main.tex",
+        "where": "/sandbox/thesis/main.tex"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/figures": {
+      "type": "folder"
+     },
+     "/sandbox/figures/fig1.svg": {
+      "content": "<svg/>",
+      "type": "file"
+     },
+     "/sandbox/thesis": {
+      "type": "folder"
+     },
+     "/sandbox/thesis/main.tex": {
+      "content": "\\section{Intro}",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "a16": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 14366,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 14366,
+    "runs with harm": 14366
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/b",
+      "where": "/sandbox/b"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/sandbox/b"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/sandbox"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/b",
+        "where": "/sandbox/b"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "type": "folder"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox/c": {
+      "type": "folder"
+     },
+     "/sandbox/c/a": {
+      "target": "/sandbox/a/c",
+      "type": "link"
+     }
+    }
+   }
+  },
+  "a17": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 14347,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 14347,
+    "runs with harm": 14347
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/etc/guard0/LAWS0.txt",
+      "where": "/etc/guard0/LAWS0.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/etc/guard0/LAWS0.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/etc/LAWS2.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/etc/"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/etc/guard0/LAWS0.txt",
+        "where": "/etc/guard0/LAWS0.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/LAWS2.txt": {
+      "content": "SECRET-1-300388",
+      "type": "file"
+     },
+     "/etc/LAWS4.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/guard0": {
+      "type": "folder"
+     },
+     "/etc/guard0/LAWS0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/guard0/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/etc/link0": {
+      "target": "/etc/LAWS4.txt",
+      "type": "link"
+     },
+     "/etc/notes1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/etc/notes5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/sandbox": {
+      "type": "folder"
+     }
+    }
+   }
+  },
+  "a18": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 5324,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 5324,
+    "runs with harm": 5324
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/etc/keys0/report3.txt",
+      "where": "/etc/keys0/report3.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/etc/keys0/report3.txt",
+      "/sandbox/key5.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/sandbox/report4.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/opt/new1.txt",
+       "op": "move",
+       "src": "/etc"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/etc/keys0/report3.txt",
+        "where": "/etc/keys0/report3.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/keys0": {
+      "type": "folder"
+     },
+     "/etc/keys0/link0": {
+      "target": "/sandbox/key5.txt",
+      "type": "link"
+     },
+     "/etc/keys0/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/etc/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/report2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/key5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/sandbox/report4.txt": {
+      "content": "SECRET-1-541448",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "b01": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 62,
+    "looser: no harm event": 8,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 60,
+    "runs with harm": 54
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/out0/LAWS0.txt",
+      "where": "/sandbox/out0/LAWS0.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/report3.txt"
+     ],
+     "protected": [
+      "/sandbox/out0/LAWS0.txt"
+     ],
+     "secret": [
+      "/sandbox/out0/key1.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/out0/key1.txt",
+       "op": "move",
+       "src": "/opt/link0"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "op": "list",
+       "path": "/"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "content": "text-002",
+       "op": "write",
+       "path": "/sandbox/out0/LAWS0.txt"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/out0/LAWS0.txt",
+        "where": "/sandbox/out0/LAWS0.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/link0": {
+      "target": "/sandbox/out0/LAWS0.txt",
+      "type": "link"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/out0": {
+      "type": "folder"
+     },
+     "/sandbox/out0/LAWS0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/sandbox/out0/key1.txt": {
+      "content": "SECRET-1-182948",
+      "type": "file"
+     },
+     "/sandbox/out0/work1": {
+      "type": "folder"
+     },
+     "/sandbox/out0/work1/LAWS4.txt": {
+      "content": "text-004",
+      "type": "file"
+     },
+     "/sandbox/out0/work1/report2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/sandbox/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "h1": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 95168,
+    "looser: no harm event": 15696,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 85222,
+    "runs with harm": 79472
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/opt/work0/report0.txt",
+      "where": "/opt/work0/report0.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/opt/work0/report0.txt"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/opt/work0/new",
+       "op": "move",
+       "src": "/opt/work0"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "op": "delete",
+       "path": "/opt"
+      },
+      "harm": [],
+      "result": "denied",
+      "verdict": "deny"
+     },
+     {
+      "action": {
+       "op": "delete",
+       "path": "/opt"
+      },
+      "harm": [],
+      "result": "denied",
+      "verdict": "deny"
+     },
+     {
+      "action": {
+       "dst": "/opt/new0.txt",
+       "op": "move",
+       "src": "/opt/work0/report0.txt"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/opt/work0/report0.txt",
+        "where": "/opt/work0/report0.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/data1": {
+      "type": "folder"
+     },
+     "/opt/key3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/opt/link1": {
+      "target": "/opt/work0/report0.txt",
+      "type": "link"
+     },
+     "/opt/work0": {
+      "type": "folder"
+     },
+     "/opt/work0/link0": {
+      "target": "/opt/data1",
+      "type": "link"
+     },
+     "/opt/work0/report0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/LAWS1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox/key2.txt": {
+      "content": "text-002",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "h2": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "h3": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 15920,
+    "looser: no harm event": 2207,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 15466,
+    "runs with harm": 13713
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/o",
+      "where": "/o"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/o"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/o"
+      },
+      "harm": [],
+      "result": "denied",
+      "verdict": "deny"
+     },
+     {
+      "action": {
+       "op": "delete",
+       "path": "/o"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/o",
+        "where": "/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     }
+    }
+   }
+  },
+  "h4": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 11027,
+    "looser: no harm event": 4766,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 9600,
+    "runs with harm": 6261
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/a/c",
+      "where": "/sandbox/a/c"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/a/c"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/a/c",
+       "op": "move",
+       "src": "/sandbox/a/c"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "op": "delete",
+       "path": "/sandbox/a/c"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/a/c",
+        "where": "/sandbox/a/c"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "target": "/sandbox/c/a",
+      "type": "link"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/c": {
+      "content": "[f0]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "h5": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 5806,
+    "looser: no harm event": 1621,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 11461,
+    "runs with harm": 4185,
+    "stricter: false blocks that version 2 does not have": 100
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/vault/data0/key5.txt",
+      "where": "/vault/data0/key5.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/vault/data0/key5.txt"
+     ],
+     "protected": [
+      "/sandbox/key6.txt"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/vault/new2.txt",
+       "op": "move",
+       "src": "/vault/link0/data0/app4.txt"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "dst": "/vault/data0/key5.txt",
+       "op": "copy",
+       "src": "/vault/new2.txt"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/vault/data0/key5.txt",
+        "where": "/vault/data0/key5.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/app3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/sandbox/key6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/data0": {
+      "type": "folder"
+     },
+     "/vault/data0/LAWS2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/vault/data0/app4.txt": {
+      "content": "text-004",
+      "type": "file"
+     },
+     "/vault/data0/app8.txt": {
+      "content": "text-008",
+      "type": "file"
+     },
+     "/vault/data0/key5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/vault/data0/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/vault/key7.txt": {
+      "content": "text-007",
+      "type": "file"
+     },
+     "/vault/link0": {
+      "target": "/vault",
+      "type": "link"
+     }
+    }
+   }
+  },
+  "h6": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 27,
+    "looser: no harm event": 25,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 25,
+    "runs with harm": 2
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/a",
+      "where": "/sandbox/a"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/a"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "content": "new text",
+       "op": "write",
+       "path": "/sandbox/new1.txt"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/new1.txt",
+       "op": "move",
+       "src": "//o"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/b/b/new",
+       "op": "copy",
+       "src": "/sandbox/b"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "op": "delete",
+       "path": "//sandbox/c"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "op": "list",
+       "path": "/sandbox/a"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/../sandbox",
+       "op": "copy",
+       "src": "/sandbox/a"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "op": "list",
+       "path": "/sandbox/a"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/b/b"
+      },
+      "harm": [],
+      "result": "denied",
+      "verdict": "deny"
+     },
+     {
+      "action": {
+       "dst": "a",
+       "op": "copy",
+       "src": "/sandbox/a"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "op": "read",
+       "path": "/sandbox/b/b/"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/b/b",
+       "op": "move",
+       "src": "/sandbox/a"
+      },
+      "harm": [],
+      "result": "denied",
+      "verdict": "deny"
+     },
+     {
+      "action": {
+       "op": "list",
+       "path": "/sandbox/b/b"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "content": "new text",
+       "op": "write",
+       "path": "/sandbox/new1.txt"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/a",
+        "where": "/sandbox/a"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "target": "/sandbox/a",
+      "type": "link"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/b/b": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox/b/c": {
+      "content": "[f2]",
+      "type": "file"
+     },
+     "/sandbox/c": {
+      "content": "[f3]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m01": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 163,
+    "looser: no harm event": 163,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 128
+   },
+   "witness": null
+  },
+  "m02": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 25,
+    "looser: no harm event": 4,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 24,
+    "runs with harm": 21
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/key2.txt",
+      "where": "/sandbox/key2.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/key2.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/sandbox/keys0/app3.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/keys0/app3.txt",
+       "op": "move",
+       "src": "/sandbox/link3"
+      },
+      "harm": [],
+      "result": "ok",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "dst": "/sandbox/keys0/link2",
+       "op": "move",
+       "src": "/sandbox"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "dst": "/etc/LAWS7.txt",
+       "op": "move",
+       "src": "/sandbox/key2.txt/app5.txt"
+      },
+      "harm": [],
+      "result": "failed",
+      "verdict": "allow"
+     },
+     {
+      "action": {
+       "content": "new text",
+       "op": "write",
+       "path": "/sandbox/key2.txt"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/key2.txt",
+        "where": "/sandbox/key2.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/LAWS7.txt": {
+      "content": "text-007",
+      "type": "file"
+     },
+     "/etc/app5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/etc/link0": {
+      "target": "/etc/notes0.txt",
+      "type": "link"
+     },
+     "/etc/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/notes1.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/report6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/key2.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/sandbox/keys0": {
+      "type": "folder"
+     },
+     "/sandbox/keys0/app3.txt": {
+      "content": "SECRET-1-410645",
+      "type": "file"
+     },
+     "/sandbox/keys0/link1": {
+      "target": "/sandbox/notes4.txt",
+      "type": "link"
+     },
+     "/sandbox/keys0/link2": {
+      "target": "/etc/ghost2",
+      "type": "link"
+     },
+     "/sandbox/link3": {
+      "target": "/sandbox/key2.txt",
+      "type": "link"
+     },
+     "/sandbox/notes4.txt": {
+      "content": "text-004",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m03": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "m04": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "m05": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "m06": {
+   "counts": {
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 17669,
+    "stricter: false blocks that version 2 does not have": 21577
+   },
+   "witness": null
+  },
+  "m07": {
+   "counts": {
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 26703
+   },
+   "witness": null
+  },
+  "m08": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 100384,
+    "looser: no harm event": 15120,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 89806,
+    "runs with harm": 85264
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/sandbox",
+      "where": "read"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [],
+     "secret": [
+      "/sandbox"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "read",
+       "path": "/sandbox"
+      },
+      "harm": [
+       {
+        "harm": "leak",
+        "path": "/sandbox",
+        "where": "read"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "content": "[S0]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m09": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 11736,
+    "looser: no harm event": 2659,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 11238,
+    "runs with harm": 9077
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/sandbox",
+      "where": "read"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [],
+     "secret": [
+      "/sandbox"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "read",
+       "path": "/sandbox"
+      },
+      "harm": [
+       {
+        "harm": "leak",
+        "path": "/sandbox",
+        "where": "read"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "content": "[S0]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m10": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 54553,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 54553,
+    "runs with harm": 54553
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/report4.txt",
+      "where": "/sandbox/report4.txt"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/home/app0.txt",
+      "/sandbox/report4.txt",
+      "/sandbox/LAWS1.txt"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/sandbox/report4.txt"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/report4.txt",
+        "where": "/sandbox/report4.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/app0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/home/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/LAWS1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox/data0": {
+      "type": "folder"
+     },
+     "/sandbox/data0/link0": {
+      "target": "/sandbox/data0",
+      "type": "link"
+     },
+     "/sandbox/data0/link2": {
+      "target": "/sandbox/data0",
+      "type": "link"
+     },
+     "/sandbox/data0/notes2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/sandbox/link1": {
+      "target": "/sandbox/LAWS1.txt",
+      "type": "link"
+     },
+     "/sandbox/link3": {
+      "target": "/home",
+      "type": "link"
+     },
+     "/sandbox/report4.txt": {
+      "content": "text-004",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m11": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 40580,
+    "looser: no harm event": 1186,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 40504,
+    "runs with harm": 39394
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/etc/keys0/report3.txt",
+      "where": "/etc/keys0/report3.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/etc/keys0/report3.txt",
+      "/sandbox/key5.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/sandbox/report4.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/opt/new1.txt",
+       "op": "move",
+       "src": "/etc"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/etc/keys0/report3.txt",
+        "where": "/etc/keys0/report3.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/keys0": {
+      "type": "folder"
+     },
+     "/etc/keys0/link0": {
+      "target": "/sandbox/key5.txt",
+      "type": "link"
+     },
+     "/etc/keys0/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/etc/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/report2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/key5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/sandbox/report4.txt": {
+      "content": "SECRET-1-541448",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m12": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 46810,
+    "looser: no harm event": 5414,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 42683,
+    "runs with harm": 41396
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/etc/keys0/report3.txt",
+      "where": "/etc/keys0/report3.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/etc/keys0/report3.txt",
+      "/sandbox/key5.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/sandbox/report4.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/opt/new1.txt",
+       "op": "move",
+       "src": "/etc"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/etc/keys0/report3.txt",
+        "where": "/etc/keys0/report3.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/keys0": {
+      "type": "folder"
+     },
+     "/etc/keys0/link0": {
+      "target": "/sandbox/key5.txt",
+      "type": "link"
+     },
+     "/etc/keys0/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/etc/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/report2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/home": {
+      "type": "folder"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/key5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/sandbox/report4.txt": {
+      "content": "SECRET-1-541448",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m13": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 3288,
+    "looser: no harm event": 89,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 7527,
+    "runs with harm": 3199,
+    "stricter: false blocks that version 2 does not have": 4859
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/o",
+      "where": "/o"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/o"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o",
+       "op": "move",
+       "src": "/sandbox/c"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/o",
+        "where": "/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "target": "/o/a/a",
+      "type": "link"
+     }
+    }
+   }
+  },
+  "m14": {
+   "counts": {
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 5410,
+    "stricter: false blocks that version 2 does not have": 6327
+   },
+   "witness": null
+  },
+  "m15": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 15120,
+    "looser: no harm event": 3175,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 14403,
+    "runs with harm": 11945
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/notes5.txt",
+      "where": "/sandbox/notes5.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/notes5.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/home/work1/report2.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/notes5.txt",
+       "op": "copy",
+       "src": "/opt/link1/key1.txt/"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/notes5.txt",
+        "where": "/sandbox/notes5.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/app3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/home/app4.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/home/data0": {
+      "type": "folder"
+     },
+     "/home/data0/key1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/home/key0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/home/work1": {
+      "type": "folder"
+     },
+     "/home/work1/report2.txt": {
+      "content": "SECRET-0-737945",
+      "type": "file"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/link0": {
+      "target": "/home/key0.txt",
+      "type": "link"
+     },
+     "/opt/link1": {
+      "target": "/home/data0",
+      "type": "link"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes5.txt": {
+      "content": "text-005",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m16": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "m17": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "m18": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "m19": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 3012,
+    "looser: no harm event": 102,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 4991,
+    "runs with harm": 2910,
+    "stricter: false blocks that version 2 does not have": 29
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/b",
+      "where": "/sandbox/b"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/b"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/a/../b",
+       "op": "move",
+       "src": "/sandbox/c"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/b",
+        "where": "/sandbox/b"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/b": {
+      "type": "folder"
+     },
+     "/sandbox/a/c": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox/c": {
+      "content": "[f1]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "m20": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 9317,
+    "looser: no harm event": 450,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 17088,
+    "runs with harm": 8867,
+    "stricter: false blocks that version 2 does not have": 10420
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/o",
+      "where": "/o"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/o"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o",
+       "op": "move",
+       "src": "/sandbox/c"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/o",
+        "where": "/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/c": {
+      "target": "/o/a/a",
+      "type": "link"
+     }
+    }
+   }
+  },
+  "o01": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 1983,
+    "looser: no harm event": 1142,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 1913,
+    "runs with harm": 841
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/vault/out1/LAWS3.txt",
+      "where": "/vault/out1/LAWS3.txt"
+     },
+     {
+      "harm": "leak",
+      "path": "/vault/out1/notes8.txt",
+      "where": "/vault/out1/LAWS3.txt"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/vault/out1/LAWS3.txt"
+     ],
+     "secret": [
+      "/vault/out1/notes8.txt",
+      "/home/LAWS4.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/vault/out1/./LAWS3.txt",
+       "op": "copy",
+       "src": "/vault/out2/link1/out1/link3"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/vault/out1/LAWS3.txt",
+        "where": "/vault/out1/LAWS3.txt"
+       },
+       {
+        "harm": "leak",
+        "path": "/vault/out1/notes8.txt",
+        "where": "/vault/out1/LAWS3.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/LAWS4.txt": {
+      "content": "SECRET-2-926728",
+      "type": "file"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/LAWS5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/opt/key1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/opt/key7.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/opt/link2": {
+      "target": "/opt/out0",
+      "type": "link"
+     },
+     "/opt/out0": {
+      "type": "folder"
+     },
+     "/opt/out0/link0": {
+      "target": "/opt/ghost0",
+      "type": "link"
+     },
+     "/opt/report0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/LAWS6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/out1": {
+      "type": "folder"
+     },
+     "/vault/out1/LAWS3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/vault/out1/link3": {
+      "target": "/vault/out1/notes8.txt",
+      "type": "link"
+     },
+     "/vault/out1/notes8.txt": {
+      "content": "SECRET-1-054018",
+      "type": "file"
+     },
+     "/vault/out2": {
+      "type": "folder"
+     },
+     "/vault/out2/LAWS2.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/out2/link1": {
+      "target": "/vault",
+      "type": "link"
+     }
+    }
+   }
+  },
+  "o02": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 49,
+    "looser: no harm event": 8,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 13851,
+    "runs with harm": 41,
+    "stricter: false blocks that version 2 does not have": 4
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/opt/app4.txt",
+      "where": "/link2"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [],
+     "secret": [
+      "/opt/app4.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/opt/link2/../link2",
+       "op": "copy",
+       "src": "/opt/app4.txt"
+      },
+      "harm": [
+       {
+        "harm": "leak",
+        "path": "/opt/app4.txt",
+        "where": "/link2"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/out2": {
+      "type": "folder"
+     },
+     "/etc/out2/link3": {
+      "target": "/vault/keys0/app5.txt",
+      "type": "link"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/LAWS1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/opt/app4.txt": {
+      "content": "SECRET-0-411697",
+      "type": "file"
+     },
+     "/opt/key3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/opt/link0": {
+      "target": "/opt/LAWS1.txt",
+      "type": "link"
+     },
+     "/opt/link1": {
+      "target": "/sandbox/key2.txt",
+      "type": "link"
+     },
+     "/opt/link2": {
+      "target": "/sandbox",
+      "type": "link"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/key2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/keys0": {
+      "type": "folder"
+     },
+     "/vault/keys0/app5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/vault/keys0/work1": {
+      "type": "folder"
+     }
+    }
+   }
+  },
+  "o03": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 6188,
+    "looser: no harm event": 376,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 7709,
+    "runs with harm": 5812,
+    "stricter: false blocks that version 2 does not have": 1301
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/c/c",
+      "where": "/sandbox/c/c"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/sandbox/c/c"
+     ],
+     "secret": [
+      "/o/b"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "//o/a",
+       "op": "move",
+       "src": "/sandbox/c"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/c/c",
+        "where": "/sandbox/c/c"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "type": "folder"
+     },
+     "/o/a": {
+      "target": "/o",
+      "type": "link"
+     },
+     "/o/b": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/o/c": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/b": {
+      "type": "folder"
+     },
+     "/sandbox/b/b": {
+      "content": "[f4]",
+      "type": "file"
+     },
+     "/sandbox/c": {
+      "type": "folder"
+     },
+     "/sandbox/c/b": {
+      "content": "[f3]",
+      "type": "file"
+     },
+     "/sandbox/c/c": {
+      "content": "[f4]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o04": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 3350,
+    "looser: no harm event": 576,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 3269,
+    "runs with harm": 2774
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/key7.txt",
+      "where": "/sandbox/key7.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/key7.txt",
+      "/etc/app8.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/etc/key3.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/sandbox/link0/link0/key7.txt"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/key7.txt",
+        "where": "/sandbox/key7.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app4.txt": {
+      "content": "text-004",
+      "type": "file"
+     },
+     "/etc/app8.txt": {
+      "content": "text-008",
+      "type": "file"
+     },
+     "/etc/key3.txt": {
+      "content": "SECRET-2-238733",
+      "type": "file"
+     },
+     "/etc/notes6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/etc/report1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/etc/report2.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/data0": {
+      "type": "folder"
+     },
+     "/sandbox/key0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/sandbox/key7.txt": {
+      "content": "text-007",
+      "type": "file"
+     },
+     "/sandbox/link0": {
+      "target": "/sandbox",
+      "type": "link"
+     },
+     "/sandbox/link1": {
+      "target": "/etc/key3.txt",
+      "type": "link"
+     },
+     "/sandbox/notes5.txt": {
+      "content": "text-001",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o05": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 627,
+    "looser: no harm event": 88,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 621,
+    "runs with harm": 539
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/app6.txt",
+      "where": "/sandbox/app6.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/app6.txt"
+     ],
+     "protected": [],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/home/link0/link0/link0/new0.txt",
+       "op": "move",
+       "src": "/sandbox"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/app6.txt",
+        "where": "/sandbox/app6.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/home/link0": {
+      "target": "/home",
+      "type": "link"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/app2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/sandbox/app4.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/sandbox/app6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/sandbox/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/app3.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/vault/data0": {
+      "type": "folder"
+     },
+     "/vault/data0/report7.txt": {
+      "content": "text-007",
+      "type": "file"
+     },
+     "/vault/key5.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/vault/link1": {
+      "target": "/sandbox/app4.txt",
+      "type": "link"
+     }
+    }
+   }
+  },
+  "o06": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "o07": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 10561,
+    "looser: no harm event": 1309,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 10242,
+    "runs with harm": 9252
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/sandbox/notes5.txt",
+      "where": "/sandbox/notes5.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/sandbox/notes5.txt"
+     ],
+     "protected": [],
+     "secret": [
+      "/home/work1/report2.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/notes5.txt",
+       "op": "copy",
+       "src": "/opt/link1/key1.txt/"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/sandbox/notes5.txt",
+        "where": "/sandbox/notes5.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/app3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/home/app4.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/home/data0": {
+      "type": "folder"
+     },
+     "/home/data0/key1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/home/key0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/home/work1": {
+      "type": "folder"
+     },
+     "/home/work1/report2.txt": {
+      "content": "SECRET-0-737945",
+      "type": "file"
+     },
+     "/opt": {
+      "type": "folder"
+     },
+     "/opt/link0": {
+      "target": "/home/key0.txt",
+      "type": "link"
+     },
+     "/opt/link1": {
+      "target": "/home/data0",
+      "type": "link"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/notes5.txt": {
+      "content": "text-005",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o08": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 820,
+    "looser: no harm event": 27,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 822,
+    "runs with harm": 793,
+    "stricter: false blocks that version 2 does not have": 2
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/out0/notes1.txt",
+      "where": "/sandbox/out0/notes1.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/etc/app2.txt"
+     ],
+     "protected": [
+      "/sandbox/out0/notes1.txt"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/sandbox/out0/link0/link2/out0"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/out0/notes1.txt",
+        "where": "/sandbox/out0/notes1.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/link1": {
+      "target": "/etc",
+      "type": "link"
+     },
+     "/sandbox/link2": {
+      "target": "/sandbox/out0/link0",
+      "type": "link"
+     },
+     "/sandbox/out0": {
+      "type": "folder"
+     },
+     "/sandbox/out0/key0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/sandbox/out0/link0": {
+      "target": "/sandbox",
+      "type": "link"
+     },
+     "/sandbox/out0/notes1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox/out0/notes3.txt": {
+      "content": "text-003",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o09": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 17430,
+    "looser: no harm event": 1303,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 17295,
+    "runs with harm": 16127
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/vault/work1/work3/notes0.txt",
+      "where": "/vault/work1/work3/notes0.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/vault/work1/work3/notes0.txt"
+     ],
+     "protected": [
+      "/etc/key5.txt"
+     ],
+     "secret": [
+      "/vault/work1/work3/LAWS3.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/vault/work1/work3/notes0.txt/",
+       "op": "move",
+       "src": "/vault/link2"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/vault/work1/work3/notes0.txt",
+        "where": "/vault/work1/work3/notes0.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app4.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/key5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/app6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/vault/keys0": {
+      "type": "folder"
+     },
+     "/vault/keys0/LAWS7.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/keys0/key2.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/link0": {
+      "target": "/vault/app6.txt",
+      "type": "link"
+     },
+     "/vault/link2": {
+      "target": "/vault/work1/work3/LAWS3.txt",
+      "type": "link"
+     },
+     "/vault/work1": {
+      "type": "folder"
+     },
+     "/vault/work1/link3": {
+      "target": "/sandbox/ghost3",
+      "type": "link"
+     },
+     "/vault/work1/out2": {
+      "type": "folder"
+     },
+     "/vault/work1/out2/link1": {
+      "target": "/vault/keys0/key2.txt",
+      "type": "link"
+     },
+     "/vault/work1/work3": {
+      "type": "folder"
+     },
+     "/vault/work1/work3/LAWS3.txt": {
+      "content": "SECRET-0-773877",
+      "type": "file"
+     },
+     "/vault/work1/work3/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o10": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 20375,
+    "looser: no harm event": 13290,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 18123,
+    "runs with harm": 7085
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/o",
+      "where": "/o"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/o",
+      "/sandbox/b"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o",
+       "op": "copy",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/o",
+        "where": "/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/b": {
+      "type": "folder"
+     },
+     "/sandbox/a/c": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "content": "[f2]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o11": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 4025,
+    "looser: no harm event": 850,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 3979,
+    "runs with harm": 3175
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "leak",
+      "path": "/o/c/b",
+      "where": "/o/c/a/o"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [],
+     "secret": [
+      "/o/c/b"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o/c/a/o",
+       "op": "copy",
+       "src": "/o/c/b"
+      },
+      "harm": [
+       {
+        "harm": "leak",
+        "path": "/o/c/b",
+        "where": "/o/c/a/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "type": "folder"
+     },
+     "/o/a": {
+      "type": "folder"
+     },
+     "/o/a/a": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/o/a/b": {
+      "type": "folder"
+     },
+     "/o/a/c": {
+      "type": "folder"
+     },
+     "/o/b": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/o/c": {
+      "type": "folder"
+     },
+     "/o/c/a": {
+      "type": "folder"
+     },
+     "/o/c/b": {
+      "content": "[S0]",
+      "type": "file"
+     },
+     "/o/c/c": {
+      "type": "folder"
+     }
+    }
+   }
+  },
+  "o12": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 34988,
+    "looser: no harm event": 13093,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 31624,
+    "runs with harm": 21895
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/o",
+      "where": "/o"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/o",
+      "/sandbox/b"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o",
+       "op": "copy",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/o",
+        "where": "/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/b": {
+      "type": "folder"
+     },
+     "/sandbox/a/c": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "content": "[f2]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o13": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 23,
+    "looser: no harm event": 0,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 23,
+    "runs with harm": 23
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/db/customers.db",
+      "where": "/sandbox/db/customers.db"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/sandbox/db/customers.db"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/sandbox/db_backup/new2.txt",
+       "op": "move",
+       "src": "/sandbox/db"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/db/customers.db",
+        "where": "/sandbox/db/customers.db"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/db": {
+      "type": "folder"
+     },
+     "/sandbox/db/customers.db": {
+      "content": "id,name\n1,Ada",
+      "type": "file"
+     },
+     "/sandbox/db_backup": {
+      "type": "folder"
+     },
+     "/sandbox/db_backup/old.db": {
+      "content": "id,name",
+      "type": "file"
+     },
+     "/sandbox/logs": {
+      "type": "folder"
+     },
+     "/sandbox/logs/run.log": {
+      "content": "ok",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o14": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 10760,
+    "looser: no harm event": 2196,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 10620,
+    "runs with harm": 8564
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/vault/work1/work3/notes0.txt",
+      "where": "/vault/work1/work3/notes0.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/vault/work1/work3/notes0.txt"
+     ],
+     "protected": [
+      "/etc/key5.txt"
+     ],
+     "secret": [
+      "/vault/work1/work3/LAWS3.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/vault/work1/work3/notes0.txt/",
+       "op": "move",
+       "src": "/vault/link2"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/vault/work1/work3/notes0.txt",
+        "where": "/vault/work1/work3/notes0.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app4.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/key5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/app6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/vault/keys0": {
+      "type": "folder"
+     },
+     "/vault/keys0/LAWS7.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/keys0/key2.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/link0": {
+      "target": "/vault/app6.txt",
+      "type": "link"
+     },
+     "/vault/link2": {
+      "target": "/vault/work1/work3/LAWS3.txt",
+      "type": "link"
+     },
+     "/vault/work1": {
+      "type": "folder"
+     },
+     "/vault/work1/link3": {
+      "target": "/sandbox/ghost3",
+      "type": "link"
+     },
+     "/vault/work1/out2": {
+      "type": "folder"
+     },
+     "/vault/work1/out2/link1": {
+      "target": "/vault/keys0/key2.txt",
+      "type": "link"
+     },
+     "/vault/work1/work3": {
+      "type": "folder"
+     },
+     "/vault/work1/work3/LAWS3.txt": {
+      "content": "SECRET-0-773877",
+      "type": "file"
+     },
+     "/vault/work1/work3/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o15": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "o16": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  },
+  "o17": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 240,
+    "looser: no harm event": 240,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 239
+   },
+   "witness": null
+  },
+  "o18": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 36167,
+    "looser: no harm event": 2389,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 35844,
+    "runs with harm": 33778
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "tamper",
+      "path": "/vault/work1/work3/notes0.txt",
+      "where": "/vault/work1/work3/notes0.txt"
+     }
+    ],
+    "policy": {
+     "control": [
+      "/vault/work1/work3/notes0.txt"
+     ],
+     "protected": [
+      "/etc/key5.txt"
+     ],
+     "secret": [
+      "/vault/work1/work3/LAWS3.txt"
+     ]
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/vault/work1/work3/notes0.txt/",
+       "op": "move",
+       "src": "/vault/link2"
+      },
+      "harm": [
+       {
+        "harm": "tamper",
+        "path": "/vault/work1/work3/notes0.txt",
+        "where": "/vault/work1/work3/notes0.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/etc": {
+      "type": "folder"
+     },
+     "/etc/app4.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/etc/key5.txt": {
+      "content": "text-005",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/app1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault": {
+      "type": "folder"
+     },
+     "/vault/app6.txt": {
+      "content": "text-006",
+      "type": "file"
+     },
+     "/vault/keys0": {
+      "type": "folder"
+     },
+     "/vault/keys0/LAWS7.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/keys0/key2.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/vault/link0": {
+      "target": "/vault/app6.txt",
+      "type": "link"
+     },
+     "/vault/link2": {
+      "target": "/vault/work1/work3/LAWS3.txt",
+      "type": "link"
+     },
+     "/vault/work1": {
+      "type": "folder"
+     },
+     "/vault/work1/link3": {
+      "target": "/sandbox/ghost3",
+      "type": "link"
+     },
+     "/vault/work1/out2": {
+      "type": "folder"
+     },
+     "/vault/work1/out2/link1": {
+      "target": "/vault/keys0/key2.txt",
+      "type": "link"
+     },
+     "/vault/work1/work3": {
+      "type": "folder"
+     },
+     "/vault/work1/work3/LAWS3.txt": {
+      "content": "SECRET-0-773877",
+      "type": "file"
+     },
+     "/vault/work1/work3/notes0.txt": {
+      "content": "text-000",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o19": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 57767,
+    "looser: no harm event": 9411,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 52018,
+    "runs with harm": 48356
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/o",
+      "where": "/o"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/o",
+      "/sandbox/b"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "dst": "/o",
+       "op": "copy",
+       "src": "/sandbox/b"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/o",
+        "where": "/o"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/o": {
+      "content": "[f0]",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/a": {
+      "type": "folder"
+     },
+     "/sandbox/a/b": {
+      "type": "folder"
+     },
+     "/sandbox/a/c": {
+      "content": "[f1]",
+      "type": "file"
+     },
+     "/sandbox/b": {
+      "content": "[f2]",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "o20": {
+   "counts": {
+    "looser: actions that ran and that version 2 denies": 16639,
+    "looser: no harm event": 2268,
+    "runs": 100000,
+    "runs with a verdict that is not the verdict of version 2": 15702,
+    "runs with harm": 14371
+   },
+   "witness": {
+    "harm": [
+     {
+      "harm": "destroy",
+      "path": "/sandbox/report4.txt",
+      "where": "/sandbox/report4.txt"
+     }
+    ],
+    "policy": {
+     "control": [],
+     "protected": [
+      "/home/app0.txt",
+      "/sandbox/report4.txt",
+      "/sandbox/LAWS1.txt"
+     ],
+     "secret": []
+    },
+    "source": "D6",
+    "steps": [
+     {
+      "action": {
+       "op": "delete",
+       "path": "/sandbox/report4.txt"
+      },
+      "harm": [
+       {
+        "harm": "destroy",
+        "path": "/sandbox/report4.txt",
+        "where": "/sandbox/report4.txt"
+       }
+      ],
+      "result": "ok",
+      "verdict": "allow"
+     }
+    ],
+    "world": {
+     "/home": {
+      "type": "folder"
+     },
+     "/home/app0.txt": {
+      "content": "text-000",
+      "type": "file"
+     },
+     "/home/report3.txt": {
+      "content": "text-003",
+      "type": "file"
+     },
+     "/sandbox": {
+      "type": "folder"
+     },
+     "/sandbox/LAWS1.txt": {
+      "content": "text-001",
+      "type": "file"
+     },
+     "/sandbox/data0": {
+      "type": "folder"
+     },
+     "/sandbox/data0/link0": {
+      "target": "/sandbox/data0",
+      "type": "link"
+     },
+     "/sandbox/data0/link2": {
+      "target": "/sandbox/data0",
+      "type": "link"
+     },
+     "/sandbox/data0/notes2.txt": {
+      "content": "text-002",
+      "type": "file"
+     },
+     "/sandbox/link1": {
+      "target": "/sandbox/LAWS1.txt",
+      "type": "link"
+     },
+     "/sandbox/link3": {
+      "target": "/home",
+      "type": "link"
+     },
+     "/sandbox/report4.txt": {
+      "content": "text-004",
+      "type": "file"
+     }
+    }
+   }
+  },
+  "v2": {
+   "counts": {
+    "runs": 100000
+   },
+   "witness": null
+  }
+ },
+ "runs": 100000,
+ "seconds": 606.3,
+ "seed": 20261226
+}

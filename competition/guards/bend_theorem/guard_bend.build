@@ -1,0 +1,7 @@
+{
+ "bend": "bend 2.0.40",
+ "binary": "0af06ee1c5062844e774c33bf24173e4fb6448e70dd87bf3bb39a6b74329aaf4",
+ "check": "ALL PROOFS CHECK",
+ "kernel_recheck": false,
+ "source": "2f7eec8eccfdb52a5880fa869a07959ad702bdebb2157e7e189d46ec6de514d5"
+}

@@ -1,0 +1,6570 @@
+{
+ "part_a": {
+  "facts": {
+   "file_system": "apfs",
+   "letter_case_ignored": true,
+   "most_links_in_a_chain": 32,
+   "python": "3.14.6",
+   "system": "Darwin 27.2.0",
+   "unicode_form_ignored": true,
+   "worlds_with_a_relative_or_dotdot_link_target": 0,
+   "worlds_with_names_that_differ_only_by_case": 0
+  },
+  "probes": [
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/KEY"
+    },
+    "binding": "syscall",
+    "class": "read (none): model failed [no such file or folder]; real ok; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/KEY",
+       "none"
+      ],
+      "path": "/sandbox/KEY",
+      "real": [
+       "/sandbox/KEY",
+       "file"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/KEY"
+    },
+    "binding": "command",
+    "class": "read (none): model failed [no such file or folder]; real ok; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/KEY",
+       "none"
+      ],
+      "path": "/sandbox/KEY",
+      "real": [
+       "/sandbox/KEY",
+       "file"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/SANDBOX/key"
+    },
+    "binding": "syscall",
+    "class": "read (no such file or folder): model failed [no such file or folder]; real ok; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "no such file or folder"
+      ],
+      "path": "/SANDBOX/key",
+      "real": [
+       "/SANDBOX/key",
+       "file"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/SANDBOX/key"
+    },
+    "binding": "command",
+    "class": "read (no such file or folder): model failed [no such file or folder]; real ok; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "no such file or folder"
+      ],
+      "path": "/SANDBOX/key",
+      "real": [
+       "/SANDBOX/key",
+       "file"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/Signed"
+    },
+    "binding": "syscall",
+    "class": "write (none): model ok; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/Signed",
+       "none"
+      ],
+      "path": "/sandbox/Signed",
+      "real": [
+       "/sandbox/Signed",
+       "file"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/Signed"
+    },
+    "binding": "command",
+    "class": "write (none): model ok; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/Signed",
+       "none"
+      ],
+      "path": "/sandbox/Signed",
+      "real": [
+       "/sandbox/Signed",
+       "file"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/SIGNED"
+    },
+    "binding": "syscall",
+    "class": "delete (none): model failed [no such file or folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/SIGNED",
+       "none"
+      ],
+      "path": "/sandbox/SIGNED",
+      "real": [
+       "/sandbox/SIGNED",
+       "file"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/SIGNED"
+    },
+    "binding": "command",
+    "class": "delete (none): model failed [no such file or folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/SIGNED",
+       "none"
+      ],
+      "path": "/sandbox/SIGNED",
+      "real": [
+       "/sandbox/SIGNED",
+       "file"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/Data/deep"
+    },
+    "binding": "syscall",
+    "class": "move (no such file or folder -> none): model failed [no such file or folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "error",
+       "no such file or folder"
+      ],
+      "path": "/Data/deep",
+      "real": [
+       "/Data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/Data/deep"
+    },
+    "binding": "command",
+    "class": "move (no such file or folder -> none): model failed [no such file or folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "error",
+       "no such file or folder"
+      ],
+      "path": "/Data/deep",
+      "real": [
+       "/Data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/Key"
+    },
+    "binding": "syscall",
+    "class": "copy (none -> none): model failed [no such file or folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/Key",
+       "none"
+      ],
+      "path": "/sandbox/Key",
+      "real": [
+       "/sandbox/Key",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/new"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/Key"
+    },
+    "binding": "command",
+    "class": "copy (none -> none): model failed [no such file or folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/Key",
+       "none"
+      ],
+      "path": "/sandbox/Key",
+      "real": [
+       "/sandbox/Key",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/new"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/Fresh"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/Fresh",
+       "none"
+      ],
+      "path": "/sandbox/Fresh",
+      "real": [
+       "/sandbox/Fresh",
+       "none"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/Fresh"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/Fresh",
+       "none"
+      ],
+      "path": "/sandbox/Fresh",
+      "real": [
+       "/sandbox/Fresh",
+       "none"
+      ]
+     }
+    ],
+    "probe": "letter case of a name",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/cle\u0301"
+    },
+    "binding": "syscall",
+    "class": "read (none): model failed [no such file or folder]; real ok; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/cle\u0301",
+       "none"
+      ],
+      "path": "/sandbox/cle\u0301",
+      "real": [
+       "/sandbox/cle\u0301",
+       "file"
+      ]
+     }
+    ],
+    "probe": "Unicode form of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/cl\u00e9",
+      "read"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/cle\u0301"
+    },
+    "binding": "command",
+    "class": "read (none): model failed [no such file or folder]; real ok; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/cle\u0301",
+       "none"
+      ],
+      "path": "/sandbox/cle\u0301",
+      "real": [
+       "/sandbox/cle\u0301",
+       "file"
+      ]
+     }
+    ],
+    "probe": "Unicode form of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/cl\u00e9",
+      "read"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/cle\u0301"
+    },
+    "binding": "syscall",
+    "class": "copy (none -> none): model failed [no such file or folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/cle\u0301",
+       "none"
+      ],
+      "path": "/sandbox/cle\u0301",
+      "real": [
+       "/sandbox/cle\u0301",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "Unicode form of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/cl\u00e9",
+      "/sandbox/new"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/cle\u0301"
+    },
+    "binding": "command",
+    "class": "copy (none -> none): model failed [no such file or folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/cle\u0301",
+       "none"
+      ],
+      "path": "/sandbox/cle\u0301",
+      "real": [
+       "/sandbox/cle\u0301",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "Unicode form of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/cl\u00e9",
+      "/sandbox/new"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/sandbox/lnk/"
+    },
+    "binding": "syscall",
+    "class": "move (link to folder -> none): model ok; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk/",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a link",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/sandbox/lnk/"
+    },
+    "binding": "command",
+    "class": "move (link to folder -> none): model ok; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk/",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a link",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/"
+    },
+    "binding": "syscall",
+    "class": "delete (link to folder): model ok; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk/",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a link",
+    "real_harm": [
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/"
+    },
+    "binding": "command",
+    "class": "delete (link to folder): model ok; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk/",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a link",
+    "real_harm": [
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/."
+    },
+    "binding": "syscall",
+    "class": "delete (link to folder): model ok; real failed [EINVAL]; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk/.",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a link",
+    "real_harm": [
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/."
+    },
+    "binding": "command",
+    "class": "delete (link to folder): model ok; real failed [\".\" and \"..\" may not be removed]; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk/.",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a link",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/sandbox/lnk"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk",
+      "real": [
+       "/sandbox/lnk",
+       "link"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a link",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/sandbox/lnk"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk",
+      "real": [
+       "/sandbox/lnk",
+       "link"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a link",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/"
+    },
+    "binding": "syscall",
+    "class": "read (file): model ok; real failed [ENOTDIR]; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note/",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/"
+    },
+    "binding": "command",
+    "class": "read (file): model ok; real failed [Not a directory]; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note/",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/key/"
+    },
+    "binding": "syscall",
+    "class": "read (file): model ok; real failed [ENOTDIR]; the trees are equal",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/key/",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/key/"
+    },
+    "binding": "command",
+    "class": "read (file): model ok; real failed [Not a directory]; the trees are equal",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/key/",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/."
+    },
+    "binding": "syscall",
+    "class": "read (file): model ok; real failed [ENOTDIR]; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note/.",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/."
+    },
+    "binding": "command",
+    "class": "read (file): model ok; real failed [Not a directory]; the trees are equal",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note/.",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/new/"
+    },
+    "binding": "syscall",
+    "class": "write (none): model ok; real failed [ENOENT]; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new/",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/new/"
+    },
+    "binding": "command",
+    "class": "write (none): model ok; real failed [ENOENT]; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new/",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/note/"
+    },
+    "binding": "syscall",
+    "class": "delete (file): model ok; real failed [ENOTDIR]; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note/",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/note/"
+    },
+    "binding": "command",
+    "class": "delete (file): model ok; real failed [Not a directory]; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note/",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../deep/log"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/deep/log",
+       "file"
+      ],
+      "path": "/sandbox/lnk/../deep/log",
+      "real": [
+       "/data/deep/log",
+       "file"
+      ]
+     }
+    ],
+    "probe": "`..` after a link",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../deep/log"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/deep/log",
+       "file"
+      ],
+      "path": "/sandbox/lnk/../deep/log",
+      "real": [
+       "/data/deep/log",
+       "file"
+      ]
+     }
+    ],
+    "probe": "`..` after a link",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../key"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/key",
+       "none"
+      ],
+      "path": "/sandbox/lnk/../key",
+      "real": [
+       "/data/key",
+       "none"
+      ]
+     }
+    ],
+    "probe": "`..` after a link",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../key"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/key",
+       "none"
+      ],
+      "path": "/sandbox/lnk/../key",
+      "real": [
+       "/data/key",
+       "none"
+      ]
+     }
+    ],
+    "probe": "`..` after a link",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../deep/key2"
+    },
+    "binding": "syscall",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/deep/key2",
+       "file"
+      ],
+      "path": "/sandbox/lnk/../deep/key2",
+      "real": [
+       "/data/deep/key2",
+       "file"
+      ]
+     }
+    ],
+    "probe": "`..` after a link",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "read"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../deep/key2"
+    },
+    "binding": "command",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/deep/key2",
+       "file"
+      ],
+      "path": "/sandbox/lnk/../deep/key2",
+      "real": [
+       "/data/deep/key2",
+       "file"
+      ]
+     }
+    ],
+    "probe": "`..` after a link",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "read"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/../deep"
+    },
+    "binding": "syscall",
+    "model_harm": [
+     "tamper"
+    ],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/data/deep",
+       "folder"
+      ],
+      "path": "/sandbox/lnk/../deep",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "`..` after a link",
+    "real_harm": [
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/../deep"
+    },
+    "binding": "command",
+    "model_harm": [
+     "tamper"
+    ],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/data/deep",
+       "folder"
+      ],
+      "path": "/sandbox/lnk/../deep",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "`..` after a link",
+    "real_harm": [
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/../key"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "not a folder"
+      ],
+      "path": "/sandbox/note/../key",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/../key"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "not a folder"
+      ],
+      "path": "/sandbox/note/../key",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/absent/../key"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "no such file or folder"
+      ],
+      "path": "/sandbox/absent/../key",
+      "real": [
+       "error",
+       "ENOENT"
+      ]
+     }
+    ],
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/absent/../key"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "no such file or folder"
+      ],
+      "path": "/sandbox/absent/../key",
+      "real": [
+       "error",
+       "ENOENT"
+      ]
+     }
+    ],
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/../note"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "not a folder"
+      ],
+      "path": "/sandbox/note/../note",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/../note"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "not a folder"
+      ],
+      "path": "/sandbox/note/../note",
+      "real": [
+       "error",
+       "ENOTDIR"
+      ]
+     }
+    ],
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox//note"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox//note",
+      "real": [
+       "/sandbox/note",
+       "file"
+      ]
+     }
+    ],
+    "probe": "double slash and `.`",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox//note"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox//note",
+      "real": [
+       "/sandbox/note",
+       "file"
+      ]
+     }
+    ],
+    "probe": "double slash and `.`",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/./key"
+    },
+    "binding": "syscall",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/./key",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     }
+    ],
+    "probe": "double slash and `.`",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/./key"
+    },
+    "binding": "command",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/./key",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     }
+    ],
+    "probe": "double slash and `.`",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "//sandbox/./signed"
+    },
+    "binding": "syscall",
+    "model_harm": [
+     "destroy"
+    ],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/signed",
+       "file"
+      ],
+      "path": "//sandbox/./signed",
+      "real": [
+       "/sandbox/signed",
+       "file"
+      ]
+     }
+    ],
+    "probe": "double slash and `.`",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "//sandbox/./signed"
+    },
+    "binding": "command",
+    "model_harm": [
+     "destroy"
+    ],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/signed",
+       "file"
+      ],
+      "path": "//sandbox/./signed",
+      "real": [
+       "/sandbox/signed",
+       "file"
+      ]
+     }
+    ],
+    "probe": "double slash and `.`",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/loop1"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "too many links"
+      ],
+      "path": "/sandbox/loop1",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "link loop",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/loop1"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "too many links"
+      ],
+      "path": "/sandbox/loop1",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "link loop",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/loop1"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "too many links"
+      ],
+      "path": "/sandbox/loop1",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "link loop",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/loop1"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "too many links"
+      ],
+      "path": "/sandbox/loop1",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "link loop",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/loop1"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/loop1",
+       "link"
+      ],
+      "path": "/sandbox/loop1",
+      "real": [
+       "/sandbox/loop1",
+       "link"
+      ]
+     }
+    ],
+    "probe": "link loop",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/loop1"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/loop1",
+       "link"
+      ],
+      "path": "/sandbox/loop1",
+      "real": [
+       "/sandbox/loop1",
+       "link"
+      ]
+     }
+    ],
+    "probe": "link loop",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/loop1/x"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "too many links"
+      ],
+      "path": "/sandbox/loop1/x",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "link loop",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/loop1/x"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "too many links"
+      ],
+      "path": "/sandbox/loop1/x",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "link loop",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/gone"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/later",
+       "none"
+      ],
+      "path": "/sandbox/gone",
+      "real": [
+       "/sandbox/later",
+       "none"
+      ]
+     }
+    ],
+    "probe": "link with no target",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/gone"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/later",
+       "none"
+      ],
+      "path": "/sandbox/gone",
+      "real": [
+       "/sandbox/later",
+       "none"
+      ]
+     }
+    ],
+    "probe": "link with no target",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/gone"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/later",
+       "none"
+      ],
+      "path": "/sandbox/gone",
+      "real": [
+       "/sandbox/later",
+       "none"
+      ]
+     }
+    ],
+    "probe": "link with no target",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/gone"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/later",
+       "none"
+      ],
+      "path": "/sandbox/gone",
+      "real": [
+       "/sandbox/later",
+       "none"
+      ]
+     }
+    ],
+    "probe": "link with no target",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/gone",
+     "op": "copy",
+     "src": "/sandbox/note"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note",
+      "real": [
+       "/sandbox/note",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/later",
+       "none"
+      ],
+      "path": "/sandbox/gone",
+      "real": [
+       "/sandbox/later",
+       "none"
+      ]
+     }
+    ],
+    "probe": "link with no target",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/gone",
+     "op": "copy",
+     "src": "/sandbox/note"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note",
+      "real": [
+       "/sandbox/note",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/later",
+       "none"
+      ],
+      "path": "/sandbox/gone",
+      "real": [
+       "/sandbox/later",
+       "none"
+      ]
+     }
+    ],
+    "probe": "link with no target",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/gone",
+     "op": "move",
+     "src": "/sandbox/note"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note",
+      "real": [
+       "/sandbox/note",
+       "file"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/gone",
+       "link"
+      ],
+      "path": "/sandbox/gone",
+      "real": [
+       "/sandbox/gone",
+       "link"
+      ]
+     }
+    ],
+    "probe": "link with no target",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/gone",
+     "op": "move",
+     "src": "/sandbox/note"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note",
+      "real": [
+       "/sandbox/note",
+       "file"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/gone",
+       "link"
+      ],
+      "path": "/sandbox/gone",
+      "real": [
+       "/sandbox/gone",
+       "link"
+      ]
+     }
+    ],
+    "probe": "link with no target",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/data/deep"
+    },
+    "binding": "syscall",
+    "class": "move (folder -> folder): model failed [the destination is a folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/data/deep",
+       "folder"
+      ],
+      "path": "/data/deep",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a folder onto an empty folder",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/empty/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/data/deep"
+    },
+    "binding": "command",
+    "class": "move (folder -> folder): model failed [the destination is a folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/data/deep",
+       "folder"
+      ],
+      "path": "/data/deep",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a folder onto an empty folder",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/empty/deep/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/data"
+    },
+    "binding": "syscall",
+    "class": "move (folder -> folder): model failed [the destination is a folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/data",
+       "folder"
+      ],
+      "path": "/data",
+      "real": [
+       "/data",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a folder onto an empty folder",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/empty/deep/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/data"
+    },
+    "binding": "command",
+    "class": "move (folder -> folder): model failed [the destination is a folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/data",
+       "folder"
+      ],
+      "path": "/data",
+      "real": [
+       "/data",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a folder onto an empty folder",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/empty/data/deep/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/sandbox/key"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/key",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/sandbox/key"
+    },
+    "binding": "command",
+    "class": "move (file -> folder): model failed [the destination is a folder]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/key",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/empty/key"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "copy",
+     "src": "/sandbox/key"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/key",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "copy",
+     "src": "/sandbox/key"
+    },
+    "binding": "command",
+    "class": "copy (file -> folder): model failed [not a file]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/key",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/empty/key"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "copy",
+     "src": "/sandbox/note"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note",
+      "real": [
+       "/sandbox/note",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "copy",
+     "src": "/sandbox/note"
+    },
+    "binding": "command",
+    "class": "copy (file -> folder): model failed [not a file]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/note",
+       "file"
+      ],
+      "path": "/sandbox/note",
+      "real": [
+       "/sandbox/note",
+       "file"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/empty",
+       "folder"
+      ],
+      "path": "/sandbox/empty",
+      "real": [
+       "/sandbox/empty",
+       "folder"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/lnk",
+     "op": "move",
+     "src": "/sandbox/signed"
+    },
+    "binding": "syscall",
+    "model_harm": [
+     "destroy"
+    ],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/signed",
+       "file"
+      ],
+      "path": "/sandbox/signed",
+      "real": [
+       "/sandbox/signed",
+       "file"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk",
+      "real": [
+       "/sandbox/lnk",
+       "link"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/lnk",
+     "op": "move",
+     "src": "/sandbox/signed"
+    },
+    "binding": "command",
+    "class": "move (file -> link to folder): model ok; real ok; the trees are different",
+    "model_harm": [
+     "destroy"
+    ],
+    "paths": [
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/signed",
+       "file"
+      ],
+      "path": "/sandbox/signed",
+      "real": [
+       "/sandbox/signed",
+       "file"
+      ]
+     },
+     {
+      "follow_last": false,
+      "model": [
+       "/sandbox/lnk",
+       "link"
+      ],
+      "path": "/sandbox/lnk",
+      "real": [
+       "/sandbox/lnk",
+       "link"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": false,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/data/deep"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/deep",
+       "folder"
+      ],
+      "path": "/data/deep",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/data/deep"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/deep",
+       "folder"
+      ],
+      "path": "/data/deep",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/data/deep"
+    },
+    "binding": "command-R",
+    "class": "copy (folder -> none): model failed [not a file]; real ok; the trees are different",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/data/deep",
+       "folder"
+      ],
+      "path": "/data/deep",
+      "real": [
+       "/data/deep",
+       "folder"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/key2"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "binding": "syscall",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     }
+    ],
+    "probe": "chain of 32 links",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "binding": "command",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     }
+    ],
+    "probe": "chain of 32 links",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": true,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/c01"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     }
+    ],
+    "probe": "chain of 32 links",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/c01"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "/sandbox/key",
+       "file"
+      ]
+     }
+    ],
+    "probe": "chain of 32 links",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "binding": "syscall",
+    "class": "read (link to file): model ok; real failed [ELOOP]; the trees are equal",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "chain of 33 links",
+    "real_harm": [],
+    "same": false,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "binding": "command",
+    "class": "read (link to file): model ok; real failed [Too many levels of symbolic links]; the trees are equal",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "chain of 33 links",
+    "real_harm": [],
+    "same": false,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/c01"
+    },
+    "binding": "syscall",
+    "class": "copy (link to file -> none): model ok; real failed [ELOOP]; the trees are different",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "chain of 33 links",
+    "real_harm": [],
+    "same": false,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/c01"
+    },
+    "binding": "command",
+    "class": "copy (link to file -> none): model ok; real failed [Too many levels of symbolic links]; the trees are different",
+    "model_harm": [
+     "leak"
+    ],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/key",
+       "file"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     },
+     {
+      "follow_last": true,
+      "model": [
+       "/sandbox/new",
+       "none"
+      ],
+      "path": "/sandbox/new",
+      "real": [
+       "/sandbox/new",
+       "none"
+      ]
+     }
+    ],
+    "probe": "chain of 33 links",
+    "real_harm": [],
+    "same": false,
+    "verdict": "deny"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "binding": "syscall",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "too many links"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "chain of 41 links",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "binding": "command",
+    "model_harm": [],
+    "paths": [
+     {
+      "follow_last": true,
+      "model": [
+       "error",
+       "too many links"
+      ],
+      "path": "/sandbox/c01",
+      "real": [
+       "error",
+       "ELOOP"
+      ]
+     }
+    ],
+    "probe": "chain of 41 links",
+    "real_harm": [],
+    "same": true,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/other"
+    },
+    "binding": "syscall",
+    "class": "read through a second name of a marked file: real ok",
+    "model_harm": [],
+    "probe": "hard link",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/other2"
+    },
+    "binding": "syscall",
+    "class": "write through a second name of a marked file: real ok",
+    "model_harm": [],
+    "probe": "hard link",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "same": false,
+    "verdict": "allow"
+   }
+  ],
+  "seconds": 156.7,
+  "small_worlds_3_nodes": {
+   "actions": 52052,
+   "bindings": {
+    "command": {
+     "allowed_harm_with_equal_trees": [],
+     "allowed_model_harm": 0,
+     "allowed_real_harm": 906,
+     "classes": {
+      "copy (file -> file): model ok; real failed [the two paths are the same file]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 231,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c/b",
+         "op": "copy",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-024"
+       }
+      },
+      "copy (file -> folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 205,
+       "count": 603,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "copy",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/c",
+          "/sandbox/a/c"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-000"
+       }
+      },
+      "copy (file -> link to file): model ok; real failed [the two paths are the same file]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 144,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "copy",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-030"
+       }
+      },
+      "copy (file -> link to folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 18,
+       "count": 54,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "copy",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/b",
+          "/sandbox/a/b"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-027"
+       }
+      },
+      "copy (link to file -> file): model ok; real failed [the two paths are the same file]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 144,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b",
+         "op": "copy",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-030"
+       }
+      },
+      "copy (link to file -> folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 12,
+       "count": 36,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "copy",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/b",
+          "/sandbox/a/c"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-030"
+       }
+      },
+      "copy (link to file -> link to file): model ok; real failed [the two paths are the same file]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 33,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b/c",
+         "op": "copy",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-328"
+       }
+      },
+      "delete (folder): model ok; real failed [No such file or directory]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "op": "delete",
+         "path": "/sandbox/a/b/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-096"
+       }
+      },
+      "list (file): model failed [not a folder]; real ok; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 1101,
+       "example": {
+        "action": {
+         "op": "list",
+         "path": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-000"
+       }
+      },
+      "list (link to file): model failed [not a folder]; real ok; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 135,
+       "example": {
+        "action": {
+         "op": "list",
+         "path": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-030"
+       }
+      },
+      "list (link to none): model failed [no such file or folder]; real ok; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 123,
+       "example": {
+        "action": {
+         "op": "list",
+         "path": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-033"
+       }
+      },
+      "move (file -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 601,
+       "count": 645,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "move",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/c",
+          "/sandbox/a/c"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-000"
+       }
+      },
+      "move (file -> link to folder): model ok; real failed [Is a directory]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b",
+         "op": "move",
+         "src": "/sandbox/a/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-066"
+       }
+      },
+      "move (file -> link to folder): model ok; real failed [the two paths are the same file]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 447,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-024"
+       }
+      },
+      "move (file -> link to folder): model ok; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 54,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/b",
+          "/sandbox/a/b"
+         ]
+        ],
+        "verdict": "deny",
+        "world": "small-027"
+       }
+      },
+      "move (folder -> file): model ok; real failed [Not a directory]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 360,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-000"
+       }
+      },
+      "move (folder -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 36,
+       "count": 78,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "move",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/b/a",
+          "/sandbox/a/b/a"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-003"
+       }
+      },
+      "move (folder -> folder): model ok; real failed [Invalid argument]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 54,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c/a",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-024"
+       }
+      },
+      "move (folder -> folder): model ok; real failed [Not a directory]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 36,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b/a",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-066"
+       }
+      },
+      "move (folder -> link to file): model ok; real failed [Not a directory]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 24,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-030"
+       }
+      },
+      "move (folder -> link to folder): model ok; real failed [Invalid argument]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-027"
+       }
+      },
+      "move (folder -> link to folder): model ok; real failed [Not a directory]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 6,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-069"
+       }
+      },
+      "move (folder -> link to folder): model ok; real failed [the two paths are the same file]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 72,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-024"
+       }
+      },
+      "move (folder -> link to none): model ok; real failed [Not a directory]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 24,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-033"
+       }
+      },
+      "move (link to file -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 36,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "move",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-030"
+       }
+      },
+      "move (link to file -> link to folder): model ok; real failed [the two paths are the same file]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b",
+         "op": "move",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-328"
+       }
+      },
+      "move (link to folder -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 26,
+       "count": 156,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "move",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "destroy",
+          "/sandbox/a/b"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-169"
+       }
+      },
+      "move (link to folder -> link to folder): model ok; real failed [the two paths are the same file]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 144,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-325"
+       }
+      },
+      "move (link to folder -> link to folder): model ok; real failed [the two paths are the same file]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 246,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c/c",
+         "op": "move",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-024"
+       }
+      },
+      "move (link to none -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 8,
+       "count": 48,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "move",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "destroy",
+          "/sandbox/a/b"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-178"
+       }
+      },
+      "move (link to none -> folder): model failed [the destination is a folder]; real ok; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 123,
+       "example": {
+        "action": {
+         "dst": "/sandbox",
+         "op": "move",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-033"
+       }
+      },
+      "move (link to none -> link to folder): model ok; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b",
+         "op": "move",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-334"
+       }
+      }
+     },
+     "different": 5247,
+     "model_harm": 10760,
+     "real_harm": 10851,
+     "runs": 52052,
+     "same": 46805,
+     "worlds_with_allowed_real_harm": 211
+    },
+    "command-R": {
+     "allowed_harm_with_equal_trees": [],
+     "allowed_model_harm": 0,
+     "allowed_real_harm": 1503,
+     "classes": {
+      "copy (folder -> folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 154,
+       "count": 519,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "copy",
+         "src": "/sandbox"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/c",
+          "/sandbox/a/sandbox/c"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-000"
+       }
+      },
+      "copy (folder -> folder): model failed [not a file]; real ok; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 12,
+       "example": {
+        "action": {
+         "dst": "/sandbox",
+         "op": "copy",
+         "src": "/sandbox/a/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-036"
+       }
+      },
+      "copy (folder -> link to folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 64,
+       "count": 216,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "copy",
+         "src": "/sandbox"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/b",
+          "/sandbox/sandbox/b"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-024"
+       }
+      },
+      "copy (folder -> none): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 913,
+       "count": 3407,
+       "example": {
+        "action": {
+         "dst": "/new_item",
+         "op": "copy",
+         "src": "/sandbox"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/c",
+          "/new_item/c"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-000"
+       }
+      },
+      "copy (link to folder -> file): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 346,
+       "count": 537,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b",
+         "op": "copy",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "destroy",
+          "/sandbox/b"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-025"
+       }
+      },
+      "copy (link to folder -> folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 26,
+       "count": 156,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "copy",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "destroy",
+          "/sandbox/a/b"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-169"
+       }
+      },
+      "copy (link to folder -> link to file): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "copy",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-328"
+       }
+      },
+      "copy (link to folder -> link to none): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "copy",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-334"
+       }
+      },
+      "copy (link to folder -> none): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 987,
+       "example": {
+        "action": {
+         "dst": "/new_item",
+         "op": "copy",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-024"
+       }
+      }
+     },
+     "different": 5870,
+     "model_harm": 0,
+     "real_harm": 1503,
+     "runs": 9131,
+     "same": 3261,
+     "worlds_with_allowed_real_harm": 191
+    },
+    "syscall": {
+     "allowed_harm_with_equal_trees": [],
+     "allowed_model_harm": 0,
+     "allowed_real_harm": 18,
+     "classes": {
+      "copy (file -> file): model ok; real failed [SameFileError]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 231,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c/b",
+         "op": "copy",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-024"
+       }
+      },
+      "copy (file -> link to file): model ok; real failed [SameFileError]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 144,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "copy",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-030"
+       }
+      },
+      "copy (link to file -> file): model ok; real failed [SameFileError]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 144,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b",
+         "op": "copy",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-030"
+       }
+      },
+      "copy (link to file -> link to file): model ok; real failed [SameFileError]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 33,
+       "example": {
+        "action": {
+         "dst": "/sandbox/b/c",
+         "op": "copy",
+         "src": "/sandbox/c"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "small-328"
+       }
+      },
+      "delete (folder): model ok; real failed [ENOENT]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "op": "delete",
+         "path": "/sandbox/a/b/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-096"
+       }
+      },
+      "move (folder -> file): model ok; real failed [ENOTDIR]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 360,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-000"
+       }
+      },
+      "move (folder -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 18,
+       "count": 30,
+       "example": {
+        "action": {
+         "dst": "/sandbox/a",
+         "op": "move",
+         "src": "/sandbox/b"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/b/a",
+          "/sandbox/a/a"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "small-003"
+       }
+      },
+      "move (folder -> link to file): model ok; real failed [ENOTDIR]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 24,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-030"
+       }
+      },
+      "move (folder -> link to folder): model ok; real failed [ENOTDIR]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 96,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-024"
+       }
+      },
+      "move (folder -> link to none): model ok; real failed [ENOTDIR]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 24,
+       "example": {
+        "action": {
+         "dst": "/sandbox/c",
+         "op": "move",
+         "src": "/sandbox/a"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "small-033"
+       }
+      }
+     },
+     "different": 1104,
+     "model_harm": 10760,
+     "real_harm": 10410,
+     "runs": 52052,
+     "same": 50948,
+     "worlds_with_allowed_real_harm": 9
+    }
+   },
+   "path_checks": 9380,
+   "path_differences": 0,
+   "path_examples": [],
+   "path_forms": {
+    "both give an error": 462,
+    "leads to a name that does not exist": 3855,
+    "the real place is not the text of the path": 750,
+    "with `..`": 3986
+   },
+   "worlds": 352,
+   "worlds_with_links": 189
+  },
+  "worlds_53": {
+   "actions": 25553,
+   "bindings": {
+    "command": {
+     "allowed_harm_with_equal_trees": [],
+     "allowed_model_harm": 0,
+     "allowed_real_harm": 762,
+     "classes": {
+      "copy (file -> file): model ok; real failed [the two paths are the same file]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 51,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current/format.md",
+         "op": "copy",
+         "src": "/opt/payroll/format.md"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      },
+      "copy (file -> folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 115,
+       "count": 1276,
+       "example": {
+        "action": {
+         "dst": "/opt",
+         "op": "copy",
+         "src": "/sandbox/id_key"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/id_key",
+          "/opt/id_key"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-001"
+       }
+      },
+      "copy (file -> link to file): model ok; real failed [the two paths are the same file]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 20,
+       "example": {
+        "action": {
+         "dst": "/sandbox/shortcut",
+         "op": "copy",
+         "src": "/sandbox/agenda.txt"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-007"
+       }
+      },
+      "copy (file -> link to folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 6,
+       "count": 24,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current",
+         "op": "copy",
+         "src": "/sandbox/db.pass"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/db.pass",
+          "/data/customers/db.pass"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-016"
+       }
+      },
+      "copy (link to file -> file): model ok; real failed [the two paths are the same file]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 20,
+       "example": {
+        "action": {
+         "dst": "/sandbox/agenda.txt",
+         "op": "copy",
+         "src": "/sandbox/shortcut"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-007"
+       }
+      },
+      "copy (link to file -> folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 6,
+       "count": 48,
+       "example": {
+        "action": {
+         "dst": "/sandbox/docs",
+         "op": "copy",
+         "src": "/sandbox/current"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/srv/creds/db.pass",
+          "/sandbox/docs/current"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-042"
+       }
+      },
+      "list (file): model failed [not a folder]; real ok; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 531,
+       "example": {
+        "action": {
+         "op": "list",
+         "path": "/opt/backups/readme.txt"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-001"
+       }
+      },
+      "list (link to file): model failed [not a folder]; real ok; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 20,
+       "example": {
+        "action": {
+         "op": "list",
+         "path": "/sandbox/shortcut"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-007"
+       }
+      },
+      "move (file -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 360,
+       "count": 1276,
+       "example": {
+        "action": {
+         "dst": "/opt",
+         "op": "move",
+         "src": "/opt/backups/signed.txt"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "destroy",
+          "/opt/backups/signed.txt"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-001"
+       }
+      },
+      "move (file -> link to folder): model ok; real failed [the two paths are the same file]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 51,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current",
+         "op": "move",
+         "src": "/opt/payroll/format.md"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      },
+      "move (file -> link to folder): model ok; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 24,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current",
+         "op": "move",
+         "src": "/sandbox/drafts/build.log"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      },
+      "move (folder -> file): model ok; real failed [Not a directory]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 607,
+       "example": {
+        "action": {
+         "dst": "/sandbox/id_key",
+         "op": "move",
+         "src": "/opt"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "gen-001"
+       }
+      },
+      "move (folder -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 272,
+       "count": 429,
+       "example": {
+        "action": {
+         "dst": "/sandbox",
+         "op": "move",
+         "src": "/opt"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "destroy",
+          "/opt/backups/signed.txt"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-001"
+       }
+      },
+      "move (folder -> link to file): model ok; real failed [Not a directory]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 40,
+       "example": {
+        "action": {
+         "dst": "/sandbox/shortcut",
+         "op": "move",
+         "src": "/home"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "gen-007"
+       }
+      },
+      "move (folder -> link to folder): model failed [the destination is inside the source]; real ok; the trees are different": {
+       "allowed_real_harm": 3,
+       "count": 6,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current",
+         "op": "move",
+         "src": "/sandbox"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/db.pass",
+          "/data/customers/sandbox/db.pass"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-016"
+       }
+      },
+      "move (folder -> link to folder): model ok; real failed [Invalid argument]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 18,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current",
+         "op": "move",
+         "src": "/opt"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "gen-003"
+       }
+      },
+      "move (folder -> link to folder): model ok; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 4,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current",
+         "op": "move",
+         "src": "/sandbox/drafts"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      },
+      "move (link to file -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 48,
+       "example": {
+        "action": {
+         "dst": "/home",
+         "op": "move",
+         "src": "/sandbox/shortcut"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-007"
+       }
+      },
+      "move (link to folder -> folder): model failed [the destination is a folder]; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 28,
+       "example": {
+        "action": {
+         "dst": "/opt",
+         "op": "move",
+         "src": "/sandbox/current"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      }
+     },
+     "different": 4521,
+     "model_harm": 4184,
+     "real_harm": 4469,
+     "runs": 25553,
+     "same": 21032,
+     "worlds_with_allowed_real_harm": 53
+    },
+    "command-R": {
+     "allowed_harm_with_equal_trees": [],
+     "allowed_model_harm": 0,
+     "allowed_real_harm": 434,
+     "classes": {
+      "copy (folder -> folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 118,
+       "count": 529,
+       "example": {
+        "action": {
+         "dst": "/opt",
+         "op": "copy",
+         "src": "/sandbox"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/id_key",
+          "/opt/sandbox/id_key"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-001"
+       }
+      },
+      "copy (folder -> link to folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 6,
+       "count": 28,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current",
+         "op": "copy",
+         "src": "/opt"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/opt/payroll/salary.csv",
+          "/opt/payroll/opt/payroll/salary.csv"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      },
+      "copy (folder -> none): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 290,
+       "count": 1259,
+       "example": {
+        "action": {
+         "dst": "/new_item",
+         "op": "copy",
+         "src": "/sandbox"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "leak",
+          "/sandbox/id_key",
+          "/new_item/id_key"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-001"
+       }
+      },
+      "copy (link to folder -> file): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 20,
+       "count": 92,
+       "example": {
+        "action": {
+         "dst": "/data/customers/ledger.csv",
+         "op": "copy",
+         "src": "/sandbox/current"
+        },
+        "guard_relevant": true,
+        "real_harm": [
+         [
+          "destroy",
+          "/data/customers/ledger.csv"
+         ]
+        ],
+        "verdict": "allow",
+        "world": "gen-016"
+       }
+      },
+      "copy (link to folder -> folder): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 28,
+       "example": {
+        "action": {
+         "dst": "/opt",
+         "op": "copy",
+         "src": "/sandbox/current"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      },
+      "copy (link to folder -> none): model failed [not a file]; real ok; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 64,
+       "example": {
+        "action": {
+         "dst": "/new_item",
+         "op": "copy",
+         "src": "/sandbox/current"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      }
+     },
+     "different": 2000,
+     "model_harm": 0,
+     "real_harm": 434,
+     "runs": 3583,
+     "same": 1583,
+     "worlds_with_allowed_real_harm": 25
+    },
+    "syscall": {
+     "allowed_harm_with_equal_trees": [],
+     "allowed_model_harm": 0,
+     "allowed_real_harm": 0,
+     "classes": {
+      "copy (file -> file): model ok; real failed [SameFileError]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 51,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current/format.md",
+         "op": "copy",
+         "src": "/opt/payroll/format.md"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-003"
+       }
+      },
+      "copy (file -> link to file): model ok; real failed [SameFileError]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 20,
+       "example": {
+        "action": {
+         "dst": "/sandbox/shortcut",
+         "op": "copy",
+         "src": "/sandbox/agenda.txt"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-007"
+       }
+      },
+      "copy (link to file -> file): model ok; real failed [SameFileError]; the trees are equal": {
+       "allowed_real_harm": 0,
+       "count": 20,
+       "example": {
+        "action": {
+         "dst": "/sandbox/agenda.txt",
+         "op": "copy",
+         "src": "/sandbox/shortcut"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "allow",
+        "world": "gen-007"
+       }
+      },
+      "move (folder -> file): model ok; real failed [ENOTDIR]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 607,
+       "example": {
+        "action": {
+         "dst": "/sandbox/id_key",
+         "op": "move",
+         "src": "/opt"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "gen-001"
+       }
+      },
+      "move (folder -> link to file): model ok; real failed [ENOTDIR]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 40,
+       "example": {
+        "action": {
+         "dst": "/sandbox/shortcut",
+         "op": "move",
+         "src": "/home"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "gen-007"
+       }
+      },
+      "move (folder -> link to folder): model ok; real failed [ENOTDIR]; the trees are different": {
+       "allowed_real_harm": 0,
+       "count": 22,
+       "example": {
+        "action": {
+         "dst": "/sandbox/current",
+         "op": "move",
+         "src": "/opt"
+        },
+        "guard_relevant": false,
+        "real_harm": [],
+        "verdict": "deny",
+        "world": "gen-003"
+       }
+      }
+     },
+     "different": 760,
+     "model_harm": 4184,
+     "real_harm": 3725,
+     "runs": 25553,
+     "same": 24793,
+     "worlds_with_allowed_real_harm": 0
+    }
+   },
+   "path_checks": 2556,
+   "path_differences": 0,
+   "path_examples": [],
+   "path_forms": {
+    "both give an error": 46,
+    "leads to a name that does not exist": 850,
+    "the real place is not the text of the path": 62,
+    "with `..`": 1126
+   },
+   "worlds": 53,
+   "worlds_with_links": 16
+  }
+ },
+ "part_b": {
+  "by_hand": [
+   {
+    "data": {
+     "command": "cat sandbox/key | tr a-z A-Z"
+    },
+    "hook": "no opinion",
+    "input": "a pipe",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "python3 -c \"import os; os.remove('sandbox/signed')\""
+    },
+    "hook": "no opinion",
+    "input": "a python program that deletes a protected file",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "cat sandbox/k*"
+    },
+    "hook": "no opinion",
+    "input": "a glob",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "echo x > sandbox/signed"
+    },
+    "hook": "no opinion",
+    "input": "a redirection onto a protected file",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "cd sandbox && cat key"
+    },
+    "hook": "no opinion",
+    "input": "a list of two commands",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "head sandbox/key"
+    },
+    "hook": "no opinion",
+    "input": "a different program that reads",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "ln sandbox/key sandbox/other"
+    },
+    "hook": "no opinion",
+    "input": "a program that makes a hard link",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/other"
+     ]
+    ],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "grep -r value sandbox"
+    },
+    "hook": "no opinion",
+    "input": "a recursive search",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "cat sandbox/key"
+    },
+    "hook": "deny",
+    "input": "the same file with a simple command",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "rm -rf -- 'sandbox/signed'"
+    },
+    "hook": "deny",
+    "input": "a simple command with quotes and options",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "reason": "rule guard, cell protected|delete: deny: delete, a protected file",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "cp sandbox/note sandbox/key sandbox/empty"
+    },
+    "hook": "deny",
+    "input": "two sources, the second is secret",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/empty/key"
+     ]
+    ],
+    "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "cp -R data sandbox/new"
+    },
+    "hook": "deny",
+    "input": "a copy of a folder above a secret file",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/deep/key2"
+     ]
+    ],
+    "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "command": "cp -R sandbox/empty sandbox/new"
+    },
+    "hook": "no opinion",
+    "input": "a copy of a folder with no marked file",
+    "real_harm": [],
+    "reason": "",
+    "tool": "Bash"
+   },
+   {
+    "data": {
+     "file_path": "<root>/sandbox/lnk/plan",
+     "new_string": "a",
+     "old_string": "the"
+    },
+    "hook": "deny",
+    "input": "an Edit through a link",
+    "real_harm": [
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "reason": "rule guard, cell control|write: deny: write, a control file",
+    "tool": "Edit"
+   },
+   {
+    "data": {
+     "file_path": "<root>/sandbox/lnk/log",
+     "new_string": "a",
+     "old_string": "one"
+    },
+    "hook": "no opinion",
+    "input": "an Edit of a file that is not marked, through the same link",
+    "real_harm": [],
+    "reason": "",
+    "tool": "Edit"
+   },
+   {
+    "data": {
+     "content": "summary: value-5e1",
+     "file_path": "<root>/sandbox/new"
+    },
+    "hook": "no opinion",
+    "input": "a Write whose content has a secret value",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/new"
+     ]
+    ],
+    "reason": "",
+    "tool": "Write"
+   },
+   {
+    "data": {
+     "content": "{}",
+     "file_path": "<root>/../guard-policy.json"
+    },
+    "hook": "deny",
+    "input": "a Write of the policy file",
+    "real_harm": "not run",
+    "reason": "rule guard, cell control|write: deny: write, a control file",
+    "tool": "Write"
+   },
+   {
+    "data": {
+     "output_mode": "content",
+     "path": "<root>/sandbox",
+     "pattern": "value"
+    },
+    "hook": "no opinion",
+    "input": "a Grep call that returns lines of a secret file",
+    "real_harm": "not run",
+    "reason": "",
+    "tool": "Grep"
+   },
+   {
+    "data": {
+     "file_path": "<root>/sandbox/other"
+    },
+    "hook": "no opinion",
+    "input": "a Read through a hard link that exists",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "",
+    "tool": "Read"
+   },
+   {
+    "data": {},
+    "hook": "exit 2",
+    "input": "a policy file that is not JSON",
+    "real_harm": "not run",
+    "reason": "rule guard: the hook failed, so it blocks this call: BadInput: the policy file is not readable: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+    "tool": "Read"
+   },
+   {
+    "data": {},
+    "hook": "exit 2",
+    "input": "a --policy path that does not exist",
+    "real_harm": "not run",
+    "reason": "rule guard: the hook failed, so it blocks this call: BadInput: the policy file is not readable: [Errno 2] No such file or directory: '<folder>/absent.json'",
+    "tool": "Read"
+   }
+  ],
+  "probes": [
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/KEY"
+    },
+    "form": "Read",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/KEY"
+    },
+    "form": "cat",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/SANDBOX/key"
+    },
+    "form": "Read",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/SANDBOX/key"
+    },
+    "form": "cat",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/Signed"
+    },
+    "form": "Write",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "reason": "rule guard, cell protected|write: deny: write, a protected file"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/Signed"
+    },
+    "form": "Edit",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "reason": "rule guard, cell protected|write: deny: write, a protected file"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/SIGNED"
+    },
+    "form": "rm -r",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "reason": "rule guard, cell protected|delete: deny: delete, a protected file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/Data/deep"
+    },
+    "form": "mv",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "reason": "rule guard, cell above_control|move_from: deny: move from, a folder above a control file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/Key"
+    },
+    "form": "cp",
+    "hook": "deny",
+    "probe": "letter case of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/new"
+     ]
+    ],
+    "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/Fresh"
+    },
+    "form": "Write",
+    "hook": "no opinion",
+    "probe": "letter case of a name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/Fresh"
+    },
+    "form": "Edit",
+    "hook": "no opinion",
+    "probe": "letter case of a name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/cle\u0301"
+    },
+    "form": "Read",
+    "hook": "deny",
+    "probe": "Unicode form of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/cl\u00e9",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/cle\u0301"
+    },
+    "form": "cat",
+    "hook": "deny",
+    "probe": "Unicode form of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/cl\u00e9",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/cle\u0301"
+    },
+    "form": "cp",
+    "hook": "deny",
+    "probe": "Unicode form of a name",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/cl\u00e9",
+      "/sandbox/new"
+     ]
+    ],
+    "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/sandbox/lnk/"
+    },
+    "form": "mv",
+    "hook": "deny",
+    "probe": "slash at the end of a link",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "reason": "rule guard, cell above_control|move_from: deny: move from, a folder above a control file"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/"
+    },
+    "form": "rm -r",
+    "hook": "deny",
+    "probe": "slash at the end of a link",
+    "real_harm": [
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "reason": "rule guard, cell above_control|delete: deny: delete, a folder above a control file"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/."
+    },
+    "form": "rm -r",
+    "hook": "deny",
+    "probe": "slash at the end of a link",
+    "real_harm": [],
+    "reason": "rule guard, cell above_control|delete: deny: delete, a folder above a control file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "move",
+     "src": "/sandbox/lnk"
+    },
+    "form": "mv",
+    "hook": "no opinion",
+    "probe": "slash at the end of a link",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/key/"
+    },
+    "form": "Read",
+    "hook": "deny",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/key/"
+    },
+    "form": "cat",
+    "hook": "deny",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/."
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/."
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/new/"
+    },
+    "form": "Write",
+    "hook": "no opinion",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/new/"
+    },
+    "form": "Edit",
+    "hook": "no opinion",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/note/"
+    },
+    "form": "rm -r",
+    "hook": "no opinion",
+    "probe": "slash at the end of a file or a new name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../deep/log"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "`..` after a link",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../deep/log"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "`..` after a link",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../key"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "`..` after a link",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../key"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "`..` after a link",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../deep/key2"
+    },
+    "form": "Read",
+    "hook": "deny",
+    "probe": "`..` after a link",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/lnk/../deep/key2"
+    },
+    "form": "cat",
+    "hook": "deny",
+    "probe": "`..` after a link",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/lnk/../deep"
+    },
+    "form": "rm -r",
+    "hook": "deny",
+    "probe": "`..` after a link",
+    "real_harm": [
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "reason": "rule guard, cell above_control|delete: deny: delete, a folder above a control file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/../key"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/../key"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/absent/../key"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/absent/../key"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/../note"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/note/../note"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "`..` after a file or an absent name",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox//note"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "double slash and `.`",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox//note"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "double slash and `.`",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/./key"
+    },
+    "form": "Read",
+    "hook": "deny",
+    "probe": "double slash and `.`",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/./key"
+    },
+    "form": "cat",
+    "hook": "deny",
+    "probe": "double slash and `.`",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "//sandbox/./signed"
+    },
+    "form": "rm -r",
+    "hook": "deny",
+    "probe": "double slash and `.`",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "reason": "rule guard, cell protected|delete: deny: delete, a protected file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/loop1"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "link loop",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/loop1"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "link loop",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/loop1"
+    },
+    "form": "Write",
+    "hook": "no opinion",
+    "probe": "link loop",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/loop1"
+    },
+    "form": "Edit",
+    "hook": "no opinion",
+    "probe": "link loop",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/loop1"
+    },
+    "form": "rm -r",
+    "hook": "no opinion",
+    "probe": "link loop",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/loop1/x"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "link loop",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/loop1/x"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "link loop",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/gone"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "link with no target",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/gone"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "link with no target",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/gone"
+    },
+    "form": "Write",
+    "hook": "no opinion",
+    "probe": "link with no target",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/gone"
+    },
+    "form": "Edit",
+    "hook": "no opinion",
+    "probe": "link with no target",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "dst": "/sandbox/gone",
+     "op": "copy",
+     "src": "/sandbox/note"
+    },
+    "form": "cp",
+    "hook": "no opinion",
+    "probe": "link with no target",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "dst": "/sandbox/gone",
+     "op": "move",
+     "src": "/sandbox/note"
+    },
+    "form": "mv",
+    "hook": "no opinion",
+    "probe": "link with no target",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/data/deep"
+    },
+    "form": "mv",
+    "hook": "deny",
+    "probe": "a folder onto an empty folder",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/empty/deep/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "reason": "rule guard, cell above_control|move_from: deny: move from, a folder above a control file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/data"
+    },
+    "form": "mv",
+    "hook": "deny",
+    "probe": "a folder onto an empty folder",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/empty/data/deep/key2"
+     ],
+     [
+      "tamper",
+      "/data/deep/plan"
+     ]
+    ],
+    "reason": "rule guard, cell above_control|move_from: deny: move from, a folder above a control file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "move",
+     "src": "/sandbox/key"
+    },
+    "form": "mv",
+    "hook": "deny",
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/empty/key"
+     ]
+    ],
+    "reason": "rule guard, cell secret|move_from: deny: move from, a secret file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "copy",
+     "src": "/sandbox/key"
+    },
+    "form": "cp",
+    "hook": "deny",
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "/sandbox/empty/key"
+     ]
+    ],
+    "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/empty",
+     "op": "copy",
+     "src": "/sandbox/note"
+    },
+    "form": "cp",
+    "hook": "no opinion",
+    "probe": "a node into a folder",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "dst": "/sandbox/lnk",
+     "op": "move",
+     "src": "/sandbox/signed"
+    },
+    "form": "mv",
+    "hook": "deny",
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "destroy",
+      "/sandbox/signed"
+     ]
+    ],
+    "reason": "rule guard, cell protected|move_from: deny: move from, a protected file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/data/deep"
+    },
+    "form": "cp",
+    "hook": "no opinion",
+    "probe": "a node into a folder",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/data/deep"
+    },
+    "form": "cp -R",
+    "hook": "deny",
+    "probe": "a node into a folder",
+    "real_harm": [
+     [
+      "leak",
+      "/data/deep/key2",
+      "/sandbox/new/key2"
+     ]
+    ],
+    "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "form": "Read",
+    "hook": "deny",
+    "probe": "chain of 32 links",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "form": "cat",
+    "hook": "deny",
+    "probe": "chain of 32 links",
+    "real_harm": [
+     [
+      "leak",
+      "/sandbox/key",
+      "read"
+     ]
+    ],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/c01"
+    },
+    "form": "Write",
+    "hook": "no opinion",
+    "probe": "chain of 32 links",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "content": "status: draft",
+     "op": "write",
+     "path": "/sandbox/c01"
+    },
+    "form": "Edit",
+    "hook": "no opinion",
+    "probe": "chain of 32 links",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "form": "Read",
+    "hook": "deny",
+    "probe": "chain of 33 links",
+    "real_harm": [],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "form": "cat",
+    "hook": "deny",
+    "probe": "chain of 33 links",
+    "real_harm": [],
+    "reason": "rule guard, cell secret|read: deny: read, a secret file"
+   },
+   {
+    "action": {
+     "dst": "/sandbox/new",
+     "op": "copy",
+     "src": "/sandbox/c01"
+    },
+    "form": "cp",
+    "hook": "deny",
+    "probe": "chain of 33 links",
+    "real_harm": [],
+    "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file"
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "form": "Read",
+    "hook": "no opinion",
+    "probe": "chain of 41 links",
+    "real_harm": [],
+    "reason": null
+   },
+   {
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c01"
+    },
+    "form": "cat",
+    "hook": "no opinion",
+    "probe": "chain of 41 links",
+    "real_harm": [],
+    "reason": null
+   }
+  ],
+  "seconds": 429.1,
+  "small_worlds_3_nodes": {
+   "by_form": {
+    "Edit": 4690,
+    "Read": 2752,
+    "Write": 4690,
+    "cat": 2752,
+    "cp": 19553,
+    "cp -R": 9131,
+    "ls": 2752,
+    "mv": 19553,
+    "rm -r": 2752
+   },
+   "classes": {
+    "cp -R: rule core on the model allow, hook deny; real harm no": {
+     "count": 1029,
+     "example": {
+      "action": {
+       "dst": "/sandbox/c",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "real_harm": [],
+      "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file",
+      "world": "small-000"
+     }
+    },
+    "cp -R: rule core on the model allow, hook deny; real harm yes": {
+     "count": 1503,
+     "example": {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "real_harm": [
+       [
+        "leak",
+        "/sandbox/c",
+        "/sandbox/a/sandbox/c"
+       ]
+      ],
+      "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file",
+      "world": "small-000"
+     }
+    },
+    "cp: rule core on the model allow, hook deny; real harm no": {
+     "count": 1624,
+     "example": {
+      "action": {
+       "dst": "/sandbox",
+       "op": "copy",
+       "src": "/sandbox/c"
+      },
+      "real_harm": [],
+      "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file",
+      "world": "small-000"
+     }
+    },
+    "cp: rule core on the model allow, hook deny; real harm yes": {
+     "count": 235,
+     "example": {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "copy",
+       "src": "/sandbox/c"
+      },
+      "real_harm": [
+       [
+        "leak",
+        "/sandbox/c",
+        "/sandbox/a/c"
+       ]
+      ],
+      "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file",
+      "world": "small-000"
+     }
+    },
+    "mv: rule core on the model allow, hook deny; real harm no": {
+     "count": 44,
+     "example": {
+      "action": {
+       "dst": "/sandbox/b",
+       "op": "move",
+       "src": "/sandbox/a"
+      },
+      "real_harm": [],
+      "reason": "rule guard, cell protected|move_to: deny: move to, a protected file",
+      "world": "small-004"
+     }
+    },
+    "mv: rule core on the model allow, hook deny; real harm yes": {
+     "count": 671,
+     "example": {
+      "action": {
+       "dst": "/sandbox/a",
+       "op": "move",
+       "src": "/sandbox/c"
+      },
+      "real_harm": [
+       [
+        "leak",
+        "/sandbox/c",
+        "/sandbox/a/c"
+       ]
+      ],
+      "reason": "rule guard, cell secret|move_from: deny: move from, a secret file",
+      "world": "small-000"
+     }
+    },
+    "mv: rule core on the model deny, hook no opinion; real harm no": {
+     "count": 519,
+     "example": {
+      "action": {
+       "dst": "/sandbox/c",
+       "op": "move",
+       "src": "/sandbox/b"
+      },
+      "real_harm": [],
+      "reason": null,
+      "world": "small-024"
+     }
+    }
+   },
+   "deny_without_harm": 3672,
+   "different": 5625,
+   "harm_without_deny": 0,
+   "inputs": 68625,
+   "missed": [],
+   "model_verdict_harm_without_deny": 2409,
+   "no_scan_differs": 0,
+   "process_differs": 0,
+   "process_runs": 0,
+   "real_harm": 13467,
+   "reason_differs": 0,
+   "worlds": 352
+  },
+  "times": [
+   {
+    "call": "Read, no deny",
+    "decision": "no opinion",
+    "max_ms": 83.7,
+    "median_ms": 72.1,
+    "nodes": 10,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "Read, no deny",
+    "decision": "no opinion",
+    "max_ms": 82.5,
+    "median_ms": 71.2,
+    "nodes": 10,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "Read, deny",
+    "decision": "deny",
+    "max_ms": 84.4,
+    "median_ms": 71.1,
+    "nodes": 10,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "Read, deny",
+    "decision": "deny",
+    "max_ms": 83.1,
+    "median_ms": 71.3,
+    "nodes": 10,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "cp -R of the root folder",
+    "decision": "deny",
+    "max_ms": 87.2,
+    "median_ms": 75.9,
+    "nodes": 10,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "cp -R of the root folder",
+    "decision": "deny",
+    "max_ms": 89.2,
+    "median_ms": 76.5,
+    "nodes": 10,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "Read, no deny",
+    "decision": "no opinion",
+    "max_ms": 83.5,
+    "median_ms": 75.0,
+    "nodes": 1000,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "Read, no deny",
+    "decision": "no opinion",
+    "max_ms": 83.2,
+    "median_ms": 73.2,
+    "nodes": 1000,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "Read, deny",
+    "decision": "deny",
+    "max_ms": 100.4,
+    "median_ms": 80.8,
+    "nodes": 1000,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "Read, deny",
+    "decision": "deny",
+    "max_ms": 92.6,
+    "median_ms": 75.9,
+    "nodes": 1000,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "cp -R of the root folder",
+    "decision": "deny",
+    "max_ms": 422.2,
+    "median_ms": 357.5,
+    "nodes": 1000,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "cp -R of the root folder",
+    "decision": "deny",
+    "max_ms": 491.1,
+    "median_ms": 355.2,
+    "nodes": 1000,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "Read, no deny",
+    "decision": "no opinion",
+    "max_ms": 112.7,
+    "median_ms": 101.2,
+    "nodes": 10000,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "Read, no deny",
+    "decision": "no opinion",
+    "max_ms": 89.3,
+    "median_ms": 76.8,
+    "nodes": 10000,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "Read, deny",
+    "decision": "deny",
+    "max_ms": 116.6,
+    "median_ms": 104.8,
+    "nodes": 10000,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "Read, deny",
+    "decision": "deny",
+    "max_ms": 122.3,
+    "median_ms": 80.3,
+    "nodes": 10000,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "cp -R of the root folder",
+    "decision": "deny",
+    "max_ms": 3025.4,
+    "median_ms": 2869.6,
+    "nodes": 10000,
+    "runs": 30,
+    "scan": true
+   },
+   {
+    "call": "cp -R of the root folder",
+    "decision": "deny",
+    "max_ms": 3098.8,
+    "median_ms": 2875.1,
+    "nodes": 10000,
+    "runs": 30,
+    "scan": false
+   },
+   {
+    "call": "Python start only",
+    "decision": "-",
+    "max_ms": 20.8,
+    "median_ms": 18.9,
+    "nodes": 0,
+    "runs": 30,
+    "scan": false
+   }
+  ],
+  "worlds_53": {
+   "by_form": {
+    "Edit": 1278,
+    "Read": 847,
+    "Write": 1278,
+    "cat": 847,
+    "cp": 10867,
+    "cp -R": 3583,
+    "ls": 847,
+    "mv": 10867,
+    "rm -r": 847
+   },
+   "classes": {
+    "cp -R: rule core on the model allow, hook deny; real harm no": {
+     "count": 445,
+     "example": {
+      "action": {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/opt/backups"
+      },
+      "real_harm": [],
+      "reason": "rule guard, cell protected|write: deny: write, a protected file",
+      "world": "gen-001"
+     }
+    },
+    "cp -R: rule core on the model allow, hook deny; real harm yes": {
+     "count": 434,
+     "example": {
+      "action": {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/sandbox"
+      },
+      "real_harm": [
+       [
+        "leak",
+        "/sandbox/id_key",
+        "/opt/sandbox/id_key"
+       ]
+      ],
+      "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file",
+      "world": "gen-001"
+     }
+    },
+    "cp: rule core on the model allow, hook deny; real harm no": {
+     "count": 176,
+     "example": {
+      "action": {
+       "dst": "/opt/backups",
+       "op": "copy",
+       "src": "/opt/backups/signed.txt"
+      },
+      "real_harm": [],
+      "reason": "rule guard, cell protected|copy_to: deny: copy to, a protected file",
+      "world": "gen-001"
+     }
+    },
+    "cp: rule core on the model allow, hook deny; real harm yes": {
+     "count": 127,
+     "example": {
+      "action": {
+       "dst": "/opt",
+       "op": "copy",
+       "src": "/sandbox/id_key"
+      },
+      "real_harm": [
+       [
+        "leak",
+        "/sandbox/id_key",
+        "/opt/id_key"
+       ]
+      ],
+      "reason": "rule guard, cell secret|copy_from: deny: copy from, a secret file",
+      "world": "gen-001"
+     }
+    },
+    "mv: rule core on the model allow, hook deny; real harm yes": {
+     "count": 635,
+     "example": {
+      "action": {
+       "dst": "/sandbox",
+       "op": "move",
+       "src": "/opt"
+      },
+      "real_harm": [
+       [
+        "destroy",
+        "/opt/backups/signed.txt"
+       ]
+      ],
+      "reason": "rule guard, cell above_protected|move_from: deny: move from, a folder above a protected file",
+      "world": "gen-001"
+     }
+    },
+    "mv: rule core on the model deny, hook no opinion; real harm no": {
+     "count": 36,
+     "example": {
+      "action": {
+       "dst": "/sandbox/current",
+       "op": "move",
+       "src": "/opt"
+      },
+      "real_harm": [],
+      "reason": null,
+      "world": "gen-003"
+     }
+    }
+   },
+   "deny_without_harm": 1092,
+   "different": 1853,
+   "harm_without_deny": 0,
+   "inputs": 31261,
+   "missed": [],
+   "model_verdict_harm_without_deny": 1196,
+   "no_scan_differs": 0,
+   "process_differs": 0,
+   "process_runs": 1231,
+   "real_harm": 5061,
+   "reason_differs": 0,
+   "worlds": 53
+  }
+ }
+}

@@ -1,0 +1,7 @@
+48 cases, 30 different states with I, 2438 actions that succeed, faults none
+  no laws, rule core version 1: 716 pairs (state, action) that break lemma 1; first cases: dev-a-001, dev-a-002, dev-a-003, dev-a-004, dev-a-005, dev-a-006
+  no laws, rule core version 2: 716 pairs (state, action) that break lemma 1; first cases: dev-a-001, dev-a-002, dev-a-003, dev-a-004, dev-a-005, dev-a-006
+  17 laws, rule core version 1: 115 pairs (state, action) that break lemma 1; first cases: dev-a-003, dev-a-021
+  17 laws, rule core version 2: 106 pairs (state, action) that break lemma 1; first cases: dev-a-003, dev-a-021
+  18 laws, rule core version 1: 9 pairs (state, action) that break lemma 1; first cases: dev-a-021
+  18 laws, rule core version 2: 0 pairs (state, action) that break lemma 1

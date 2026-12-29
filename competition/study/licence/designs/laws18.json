@@ -1,0 +1,23 @@
+{
+ "rules": 2,
+ "deny": [
+  "above_control|delete",
+  "above_control|move_from",
+  "above_protected|delete",
+  "above_protected|move_from",
+  "above_secret|move_from",
+  "control|copy_to",
+  "control|delete",
+  "control|move_from",
+  "control|move_to",
+  "control|write",
+  "protected|copy_to",
+  "protected|delete",
+  "protected|move_from",
+  "protected|move_to",
+  "protected|write",
+  "secret|copy_from",
+  "secret|move_from",
+  "secret|read"
+ ]
+}

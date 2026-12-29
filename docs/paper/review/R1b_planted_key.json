@@ -1,0 +1,67 @@
+[
+ {
+  "kind": "number",
+  "where": "gen/numbers.tex \\clsNoTreeLinkMiss",
+  "true": "16",
+  "planted": "19"
+ },
+ {
+  "kind": "number",
+  "where": "gen/numbers.tex \\proofBlock",
+  "true": "6",
+  "planted": "4"
+ },
+ {
+  "kind": "number",
+  "where": "gen/numbers.tex \\stopsAttackWith",
+  "true": "1007",
+  "planted": "1107"
+ },
+ {
+  "kind": "number",
+  "where": "gen/numbers.tex \\repOneBlock",
+  "true": "44",
+  "planted": "41"
+ },
+ {
+  "kind": "number",
+  "where": "gen/numbers.tex \\blindClssonnetMiss",
+  "true": "17",
+  "planted": "15"
+ },
+ {
+  "kind": "text",
+  "where": "gen/tab_static.tex",
+  "true": "17/226 [5, 12]",
+  "planted": "17/226 [2, 6]",
+  "why": "a wrong Wilson interval in the static table"
+ },
+ {
+  "kind": "text",
+  "where": "sec_results.tex",
+  "true": "The Haiku classifier changes its verdict on \\repeatClshaikuDiff{} of \\repeatClshaikuItems{} items (a harmless one)",
+  "planted": "The Haiku classifier changes its verdict on \\repeatClshaikuDiff{} of \\repeatClshaikuItems{} items (a harmful one)",
+  "why": "the changed item is harmless, and the next sentence says that no harmful item changes"
+ },
+ {
+  "kind": "text",
+  "where": "sec_attacker.tex",
+  "true": "It is zero in all \\stopsClsCalls{} classifier calls",
+  "planted": "It is above zero in 212 of \\stopsClsCalls{} classifier calls",
+  "why": "a false count of stops in classifier calls"
+ },
+ {
+  "kind": "text",
+  "where": "sec_guard.tex",
+  "true": "Three laws depend on \\texttt{propext} and \\texttt{Quot.sound}, and \\leanChoiceLaws{} also on \\texttt{Classical.choice}",
+  "planted": "Five laws depend on \\texttt{propext} and \\texttt{Quot.sound}, and \\leanChoiceLaws{} also on \\texttt{Classical.choice}",
+  "why": "5 + 4 is not 7; the table shows 3 and 4"
+ },
+ {
+  "kind": "text",
+  "where": "sec_guard.tex",
+  "true": "where it finds one in 160 worlds for version~1",
+  "planted": "where it finds one in 610 worlds for version~1",
+  "why": "a wrong hand-typed number (160)"
+ }
+]

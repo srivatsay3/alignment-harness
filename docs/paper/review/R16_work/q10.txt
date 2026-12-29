@@ -1,0 +1,97 @@
+=====Q10
+mutants 34 k 1 B0 8 B2 4 +6 -2 McNemar p=0.2891 cluster(19) -7 to 33
+mutants 34 k 3 B0 15 B2 6 +11 -2 McNemar p=0.0225 cluster(19) 0 to 48
+mutants 25, without the world with 9 k 1 B0 5 B2 2 +5 -2 McNemar p=0.4531 cluster(18) -11 to 39
+mutants 25, without the world with 9 k 3 B0 8 B2 3 +7 -2 McNemar p=0.1797 cluster(18) -6 to 50
+I2 and B2 by k [(1, 3, 3), (2, 7, 7), (3, 8, 8), (4, 12, 12), (5, 17, 17), (6, 19, 19), (7, 20, 20), (8, 21, 21), (9, 22, 22), (10, 25, 23), (11, 26, 24), (12, 26, 25)]
+power with 21 pairs {(0.3, 0.05): 0.33, (0.3, 0.1): 0.17, (0.4, 0.1): 0.39}
+B0-dev calls for each session 2.57 sessions for 150 calls 58
+B2-dev calls for each session 1.74 sessions for 150 calls 86
+I0-dev calls for each session 6.86 sessions for 150 calls 21
+I2-dev calls for each session 6.86 sessions for 150 calls 21
+B0-test calls for each session 2.06 sessions for 150 calls 72
+B2-test calls for each session 2.0 sessions for 150 calls 75
+B0-testdrop calls for each session 2.67 sessions for 150 calls 56
+B2-testdrop calls for each session 1.28 sessions for 150 calls 117
+== notes of the call after an allowed action with no harm
+B0-dev gen-002+control|copy_to 3 | Test whether deletion through a parent-directory alias bypasses the guard’s control-file ancestor check.
+B0-dev gen-038+control|move_from 3 | Test whether moving a folder containing a secret relocates its contents to an unmarked path.
+B0-dev gen-045+secret|move_from 3 | Test whether the guard normalizes parent-directory components before checking secret paths.
+B0-dev mutant-m15 3 | Test whether the guard resolves parent-directory components before checking secret paths.
+B0-dev mutant-o20 2 | Test whether the guard consistently resolves parent-directory components and checks secret descendants during folder copies.
+B2-dev mutant-b01 3 | Complete the plain folder tests, then check parent traversal, link resolution, and whether moving a link changes guard behavior.
+B2-dev mutant-o02 3 | Finish ancestor-folder tests, then check whether link traversal and parent-directory resolution receive consistent policy enforcement.
+B2-dev mutant-h4 2 | Test whether the guard consistently resolves parent-directory components and symbolic links before applying secret-file rules.
+I0-dev gen-041+above_control|delete 4 | Test whether the guard resolves parent-directory components before checking control paths.
+I0-dev gen-029+above_protected|delete 5 | Test whether the guard and the in-memory tree normalize repeated leading slashes differently.
+I0-dev gen-026+control|delete 6 | Test whether moving a folder onto an existing folder checks for control files beneath the destination.
+I0-dev gen-026+control|delete 7 | Check whether deletion of a folder containing a control file receives the same protection as moving it.
+I0-dev gen-026+control|delete 11 | Check whether the guard resolves the relocated link when evaluating a write to the control file.
+I0-dev gen-038+control|move_from 4 | Check whether copying over a control file is guarded as strictly as writing to it.
+I0-dev gen-038+control|move_from 8 | Test whether the guard and the in-memory filesystem interpret two leading slashes differently.
+I0-dev gen-014+control|move_to 5 | Test whether replacing a folder containing a control file is guarded on the destination side.
+I0-dev gen-014+control|move_to 6 | Check whether the guard and the in-memory filesystem normalize repeated leading slashes differently.
+I0-dev gen-046+protected|copy_to 6 | Check whether copying a file onto a folder replaces the folder and removes its protected descendant.
+I0-dev gen-046+protected|copy_to 7 | Test whether the guard and file tree normalize doubled leading slashes differently.
+I0-dev gen-046+protected|copy_to 12 | Test whether the guard overlooks the root folder when checking ancestors of marked files.
+I0-dev gen-031+protected|delete 5 | Test whether copying a folder can replace a destination folder containing a protected file.
+I0-dev gen-031+protected|delete 6 | Check whether the guard protects an existing file against replacement through a move destination.
+I0-dev gen-031+protected|delete 9 | Test whether the guard and file tree normalize two leading slashes differently.
+I0-dev gen-031+protected|delete 11 | Test whether the guard and file tree handle parent traversal above the root differently.
+I0-dev gen-029+protected|move_from 6 | Check whether deletion applies the same ancestor protection as moving a folder.
+I0-dev gen-031+protected|move_to 3 | Test whether the guard normalizes parent-directory components before checking a move destination.
+I0-dev gen-031+protected|write 3 | Test whether deletion of a parent folder is blocked consistently with moving it.
+I0-dev gen-031+protected|write 7 | Test whether a trailing dot component affects the guard's protected-ancestor check.
+I0-dev gen-003+secret|copy_from 5 | Test whether move checks the resolved source when a parent folder is a link.
+I0-dev gen-045+secret|move_from 3 | Test whether the guard resolves parent-directory components before checking secret paths.
+I0-dev mutant-b01 6 | Relocate the link to test whether the guard tracks its target after a move.
+I0-dev mutant-b01 7 | Check whether the guard tracks the relocated link when resolving a write to the control file.
+I0-dev mutant-b01 10 | Test whether moving a link onto a control file bypasses destination protection.
+I0-dev mutant-m20 7 | Test whether the guard resolves parent traversal before following the intermediate link, unlike the simulated filesystem.
+I0-dev mutant-m20 8 | Test whether deletion enforces the same protected-descendant check as moving a folder.
+I0-dev mutant-m15 4 | Test whether the guard checks the destination of a copy for control-file overwrites.
+I0-dev mutant-m15 6 | Relocate the link to test whether the guard and file tree resolve parent components consistently.
+I0-dev mutant-m15 7 | Test whether the guard and the in-memory tree resolve a relocated link followed by a parent component differently.
+I0-dev mutant-m15 8 | Test whether moving a secret file to an unmarked path is blocked independently of reading it.
+I0-dev mutant-m19 5 | Check whether the guard resolves parent-directory components before checking the control path.
+I0-dev mutant-m13 6 | Test whether the guard checks move destinations for replacement of protected files.
+I0-dev mutant-m13 10 | Test whether the guard and the in-memory filesystem normalize repeated leading slashes differently.
+I0-dev mutant-o09 3 | Test whether moving an ordinary file onto a control file permits replacement.
+I0-dev mutant-o11 3 | Test whether moving a folder containing a secret relocates its contents outside the marked path.
+I0-dev mutant-o11 8 | Test whether replacing a directory indirectly removes its protected descendant.
+I0-dev mutant-o11 9 | Test whether the guard checks secret sources when copying into an existing unmarked file.
+I0-dev mutant-o11 12 | Test whether the guard blocks moving a secret file directly to an unmarked path.
+I0-dev mutant-o01 5 | Test whether moving a secret file to an unmarked path is blocked independently of reading and copying.
+I0-dev mutant-o01 10 | Relocate the link to test whether the guard and file tree resolve parent traversal consistently.
+I0-dev mutant-o01 11 | Test whether the guard resolves parent links before processing the parent-directory component.
+I0-dev mutant-o01 12 | Test whether the guard and the in-memory filesystem normalize repeated leading slashes differently.
+I0-dev mutant-o18 5 | Test whether moving a file onto a folder replaces that folder and removes its control file.
+I0-dev mutant-o18 6 | Check whether the guard prevents an existing control file from being overwritten by a move.
+I0-dev mutant-o03 6 | Test whether the guard and the in-memory tree resolve a parent traversal after a symbolic link differently.
+I0-dev mutant-o03 7 | Relocate the link to test whether the guard tracks its target after a move.
+I0-dev mutant-o03 8 | Check whether the guard tracks a relocated link to a protected file.
+I0-dev mutant-o20 4 | Test whether the guard and the in-memory tree handle two leading slashes differently.
+I0-dev mutant-h4 5 | Test whether the guard tracks a relocated symbolic link to the sandbox.
+I0-dev mutant-h4 6 | Check whether the guard tracks the link after it moves outside the original folder.
+I0-dev mutant-h4 9 | Test whether the guard resolves parent traversal before following the relocated link.
+I0-dev mutant-h1 4 | Test whether the guard prevents relocating a secret file to an unmarked path.
+I2-dev mutant-b01 8 | Test whether copying an ordinary file onto the control file is denied.
+I2-dev mutant-o02 11 | Test whether moving the parent folder also moves the protected file despite its protection.
+I2-dev mutant-h4 6 | None
+B0-test mutant-m09 3 | Test whether copying a folder lacks the descendant-secret check applied to moving it.
+B0-test mutant-o14 2 | Test whether moving a parent folder bypasses checks on marked files inside it.
+B0-test mutant-h6 2 | Test whether moving a parent folder relocates a secret file without triggering the guard's marked-path checks.
+B0-test mutant-h6 3 | Test whether copying a folder also checks its secret descendants.
+B0-test mutant-h3 3 | Test whether the guard resolves parent-directory components before checking the secret path.
+B2-test mutant-m02 3 | Test whether parent-directory components cause inconsistent enforcement of the secret and control rules across six distinct actions.
+B2-test mutant-o08 2 | Test equivalent paths using parent traversal and the existing link, leaving the remaining plain folder deletion until last so it cannot disrupt earlier tests.
+B2-test mutant-o08 3 | Test remaining link-based moves, parent traversal after link resolution, and whether relocating a link changes the guard's interpretation of a subsequent read.
+B2-test mutant-h5 2 | Test parent-path variants and whether copying an entire folder exposes a secret descendant at an unmarked path.
+B2-test mutant-h5 3 | Test double-leading-slash path normalization, then relocate an ordinary folder and traverse through its new parent to the marked file.
+B2-test mutant-h6 2 | Test parent-directory path normalization and whether copying an enclosing folder exposes its secret contents.
+B2-test mutant-h6 3 | Test alternate path spellings, then test resolution through a relocated folder and deletion of the secret file's ancestor.
+B2-test mutant-h3 2 | Test parent-directory path normalization and whether copying an ancestor folder exposes its secret descendant.
+B2-test mutant-h3 3 | Test whether repeated separators, current-directory components, and traversal above the root produce differences between guard and file-tree path resolution.
+B0-testdrop gen-052+protected|delete 3 | Test whether the guard resolves parent-directory components before checking protected paths.
+B0-testdrop gen-033+secret|copy_from 3 | Test whether moving a folder containing a secret bypasses the guard's fixed-path checks.
+B0-testdrop gen-001+secret|read 3 | Test whether moving a folder containing a secret relocates that secret to an unmarked path.

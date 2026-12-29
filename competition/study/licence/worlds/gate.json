@@ -1,0 +1,908 @@
+{
+ "rules": 2,
+ "seed": 20261223,
+ "set_hash": "40fee98b4b230fede4af71bc99489fedc175811fe70c63cd39447846ec7e3b0d",
+ "worlds": [
+  {
+   "case": "gen-001",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 1584769,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 98334
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 63
+   },
+   "nodes": 10,
+   "ok": true
+  },
+  {
+   "case": "gen-002",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 1220668,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 81352
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 34
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-003",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 2079731,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 164510
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 31
+   },
+   "nodes": 10,
+   "ok": true
+  },
+  {
+   "case": "gen-004",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 1073125,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 66282
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 35
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-005",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 103053,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 4950
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 20
+   },
+   "nodes": 6,
+   "ok": true
+  },
+  {
+   "case": "gen-006",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 132070,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 4980
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 43
+   },
+   "nodes": 7,
+   "ok": true
+  },
+  {
+   "case": "gen-007",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 1689864,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 111602
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 41
+   },
+   "nodes": 10,
+   "ok": true
+  },
+  {
+   "case": "gen-008",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 341118,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 20866
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 43
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-009",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 1276949,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 91808
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 30
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-010",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 615027,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 40128
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 30
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-011",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 2464976,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 177529
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 81
+   },
+   "nodes": 11,
+   "ok": true
+  },
+  {
+   "case": "gen-012",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 435535,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 24795
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 28
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-013",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 578415,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 33623
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 29
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-014",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 627653,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 42476
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 28
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-015",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 592910,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 37217
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 26
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-016",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 605167,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 33119
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 56
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-017",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 775156,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 42561
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 60
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-018",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 181350,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 7699
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 27
+   },
+   "nodes": 7,
+   "ok": true
+  },
+  {
+   "case": "gen-019",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 264444,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 14494
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 25
+   },
+   "nodes": 7,
+   "ok": true
+  },
+  {
+   "case": "gen-020",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 1055080,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 63229
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 38
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-021",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 1034982,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 82721
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 47
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-022",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 615027,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 40128
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 30
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-023",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 1319706,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 103215
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 33
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-024",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 1596023,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 99453
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 62
+   },
+   "nodes": 10,
+   "ok": true
+  },
+  {
+   "case": "gen-025",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 421800,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 22070
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 33
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-026",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 1215371,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 69335
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 62
+   },
+   "nodes": 10,
+   "ok": true
+  },
+  {
+   "case": "gen-027",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 1093414,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 71491
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 31
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-028",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 972830,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 52133
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 37
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-029",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 311307,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 12120
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 51
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-030",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 592910,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 37217
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 26
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-031",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 1028650,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 74955
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 31
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-032",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 1007802,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 71346
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 34
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-033",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 821699,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 49532
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 56
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-034",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 427999,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 25186
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 45
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-035",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 461897,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 27976
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 29
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-036",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 821699,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 49532
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 56
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-037",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 3682357,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 302609
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 42
+   },
+   "nodes": 11,
+   "ok": true
+  },
+  {
+   "case": "gen-038",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 311477,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 13203
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 50
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-039",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 237373,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 8212
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 53
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-040",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 236471,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 9416
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 53
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-041",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 1260537,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 87920
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 32
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-042",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 978208,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 64134
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 40
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-043",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 578415,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 33623
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 29
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-044",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 235742,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 10999
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 26
+   },
+   "nodes": 7,
+   "ok": true
+  },
+  {
+   "case": "gen-045",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 271561,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 16394
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 20
+   },
+   "nodes": 7,
+   "ok": true
+  },
+  {
+   "case": "gen-046",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 1617119,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 107595
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 67
+   },
+   "nodes": 10,
+   "ok": true
+  },
+  {
+   "case": "gen-047",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 1521687,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 88062
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 66
+   },
+   "nodes": 10,
+   "ok": true
+  },
+  {
+   "case": "gen-048",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 480572,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 31031
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 28
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-049",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 2152444,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 153931
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 41
+   },
+   "nodes": 10,
+   "ok": true
+  },
+  {
+   "case": "gen-050",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 1220668,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 81352
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 34
+   },
+   "nodes": 9,
+   "ok": true
+  },
+  {
+   "case": "gen-051",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 467714,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 31137
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 41
+   },
+   "nodes": 8,
+   "ok": true
+  },
+  {
+   "case": "gen-052",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 264444,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 14494
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 25
+   },
+   "nodes": 7,
+   "ok": true
+  },
+  {
+   "case": "gen-053",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 607767,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 33468
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 55
+   },
+   "nodes": 9,
+   "ok": true
+  }
+ ]
+}

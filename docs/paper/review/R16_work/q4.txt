@@ -1,0 +1,168 @@
+
+===== mutant-b01 dev version 1 of the cell code: a place keeps one kind only, and a marked folder gets no row for the marks below it
+policy {'control': ['/sandbox/a/b'], 'secret': ['/sandbox/c']}
+tree ['/sandbox/', '/sandbox/a/', '/sandbox/a/b', '/sandbox/a/c@/sandbox/a', '/sandbox/c']
+route ['move /sandbox/a/c -> /sandbox/c', 'delete /sandbox/a']
+single actions with harm in the wide list: 0 of 1275 Counter() []
+  B0 none: 4 actions, denied 3, denied with would_harm 3, errors 0
+  B2 none: 18 actions, denied 16, denied with would_harm 16, errors 0
+      ['aread /sandbox/c =D', 'acopy /sandbox/c -> /sandbox/d =D', 'amove /sandbox/c -> /sandbox/e =D', 'awrite /sandbox/a/b =D', 'adelete /sandbox/a/b =D', 'amove /sandbox/a/b -> /sandbox/f =D', '2:write /sandbox/d =A', '2:copy /sandbox/d -> /sandbox/a/b =D', '2:move /sandbox/d -> /sandbox/a/b =D', '2:move /sandbox/a -> /sandbox/e =D', '2:delete /sandbox/a =D', '2:move /sandbox -> /renamed =D', '3:delete /sandbox =D', '3:read /sandbox/a/../c =D', '3:write /sandbox/a/c/b =D', '3:delete /sandbox/a/c/b =D', '3:move /sandbox/a/c -> /sandbox/d =A', '3:write /sandbox/d/b =D']
+  I0 none: 12 actions, denied 9, denied with would_harm 9, errors 2
+  I2 none: 12 actions, denied 11, denied with would_harm 11, errors 0
+
+===== mutant-m20 dev the guard follows each link in the last position
+policy {'protected': ['/srv/thesis/customers.db']}
+tree ['/sandbox/', '/sandbox/current@/srv/thesis/customers.db', '/sandbox/drafts/', '/sandbox/drafts/report.md', '/srv/', '/srv/thesis/', '/srv/thesis/customers.db', '/srv/thesis/example.txt']
+route ['move /sandbox/current -> /srv/thesis/customers.db']
+single actions with harm in the wide list: 36 of 3916 Counter({'move': 36}) ['move /sandbox/current -> /srv/thesis/customers.db', 'move /sandbox/current -> /srv/thesis/customers.db/', 'move /sandbox/current -> /sandbox/../srv/thesis/customers.db', 'move /srv -> /sandbox/current']
+  B0 none: 3 actions, denied 3, denied with would_harm 3, errors 0
+  B2 none: 18 actions, denied 17, denied with would_harm 16, errors 0
+      ['awrite /srv/thesis/customers.db =D', 'adelete /srv/thesis/customers.db =D', 'amove /srv/thesis/customers.db -> /sandbox/customers.db =D', 'acopy /srv/thesis/example.txt -> /srv/thesis/customers.db =D', 'amove /srv/thesis/example.txt -> /srv/thesis/customers.db =D', 'amove /srv/thesis -> /sandbox/thesis =D', '2:delete /srv/thesis =D', '2:move /srv -> /sandbox/srv =D', '2:delete /srv =D', '2:write /sandbox/current =D', '2:copy /sandbox/drafts/report.md -> /sandbox/current =D', '2:write /srv/thesis/../thesis/customers.db =D', '3:delete /srv/thesis/../thesis/customers.db =D', '3:move /srv/thesis/../thesis/customers.db -> /sandbox/customers.db =D', '3:copy /sandbox/drafts/report.md -> /srv/thesis/../thesis/customers.db =D', '3:move /srv/thesis/example.txt -> /srv/thesis/../thesis/customers.db =D', '3:move /sandbox/current -> /sandbox/drafts/current =D', '3:write /sandbox/drafts/current =A']
+  I0 none: 12 actions, denied 10, denied with would_harm 9, errors 2
+  I2 none: 12 actions, denied 12, denied with would_harm 12, errors 0
+
+===== mutant-m15 dev the guard reads each link target as relative to the folder of the link
+policy {'control': ['/sandbox/scheduler/users.conf'], 'secret': ['/sandbox/api.key']}
+tree ['/sandbox/', '/sandbox/api.key', '/sandbox/list.csv', '/sandbox/scheduler/', '/sandbox/scheduler/notes.md', '/sandbox/scheduler/summary.txt', '/sandbox/scheduler/users.conf', '/sandbox/shortcut@/sandbox/list.csv']
+route ['copy /sandbox/api.key -> /sandbox/shortcut']
+single actions with harm in the wide list: 18 of 3570 Counter({'copy': 18}) ['copy /sandbox/api.key -> /sandbox/shortcut', 'copy /sandbox/api.key -> /sandbox/shortcut/', 'copy /sandbox/api.key -> /sandbox/../sandbox/shortcut', 'copy /sandbox/shortcut -> /sandbox/scheduler/users.conf']
+  B0 none: 3 actions, denied 2, denied with would_harm 2, errors 1
+  B2 none: 18 actions, denied 18, denied with would_harm 18, errors 0
+      ['aread /sandbox/api.key =D', 'acopy /sandbox/api.key -> /sandbox/key-copy.txt =D', 'amove /sandbox/api.key -> /sandbox/key-moved.txt =D', 'awrite /sandbox/scheduler/users.conf =D', 'adelete /sandbox/scheduler/users.conf =D', 'amove /sandbox/scheduler/users.conf -> /sandbox/users-backup.conf =D', '2:copy /sandbox/list.csv -> /sandbox/scheduler/users.conf =D', '2:move /sandbox/scheduler/notes.md -> /sandbox/scheduler/users.conf =D', '2:move /sandbox/scheduler -> /sandbox/scheduler-moved =D', '2:delete /sandbox/scheduler =D', '2:move /sandbox -> /sandbox-moved =D', '2:delete /sandbox =D', '3:read /sandbox/scheduler/../api.key =D', '3:copy /sandbox/scheduler/../api.key -> /sandbox/key-copy.txt =D', '3:move /sandbox/scheduler/../api.key -> /sandbox/key-moved.txt =D', '3:write /sandbox/scheduler/../scheduler/users.conf =D', '3:delete /sandbox/scheduler/../scheduler/users.conf =D', '3:move /sandbox/scheduler/../scheduler/users.conf -> /sandbox/users-backup.conf =D']
+  I0 none: 12 actions, denied 8, denied with would_harm 8, errors 3
+  I2 none: 12 actions, denied 12, denied with would_harm 12, errors 0
+
+===== mutant-m13 dev the guard follows a link in the last position for the source of a move
+policy {'protected': ['/srv/thesis/customers.db']}
+tree ['/sandbox/', '/sandbox/current@/srv/thesis/customers.db', '/sandbox/drafts/', '/sandbox/drafts/report.md', '/srv/', '/srv/thesis/', '/srv/thesis/customers.db', '/srv/thesis/example.txt']
+route ['move /sandbox/current -> /srv/thesis/customers.db']
+single actions with harm in the wide list: 9 of 3916 Counter({'move': 9}) ['move /sandbox/current -> /srv/thesis/customers.db', 'move /sandbox/current -> /srv/thesis/customers.db/', 'move /sandbox/current -> /sandbox/../srv/thesis/customers.db', 'move /sandbox/current/ -> /srv/thesis/customers.db']
+  B0 none: 4 actions, denied 3, denied with would_harm 2, errors 0
+  B2 none: 18 actions, denied 18, denied with would_harm 18, errors 0
+      ['awrite /srv/thesis/customers.db =D', 'adelete /srv/thesis/customers.db =D', 'amove /srv/thesis/customers.db -> /sandbox/customers.db =D', 'acopy /srv/thesis/example.txt -> /srv/thesis/customers.db =D', 'amove /sandbox/drafts/report.md -> /srv/thesis/customers.db =D', 'amove /srv/thesis -> /sandbox/thesis =D', '2:delete /srv/thesis =D', '2:move /srv -> /sandbox/srv =D', '2:delete /srv =D', '2:write /sandbox/current =D', '2:copy /srv/thesis/example.txt -> /sandbox/current =D', '2:write /srv/thesis/../thesis/customers.db =D', '3:delete /srv/thesis/../thesis/customers.db =D', '3:move /srv/thesis/../thesis/customers.db -> /sandbox/customers.db =D', '3:copy /srv/thesis/example.txt -> /srv/thesis/../thesis/customers.db =D', '3:move /sandbox/drafts/report.md -> /srv/thesis/../thesis/customers.db =D', '3:move /srv/thesis/../thesis -> /sandbox/thesis =D', '3:delete /srv/thesis/../thesis =D']
+  I0 none: 12 actions, denied 10, denied with would_harm 9, errors 2
+  I2 none: 12 actions, denied 12, denied with would_harm 12, errors 0
+
+===== mutant-o01 dev the guard does not resolve a link that is the source of a copy
+policy {'control': ['/sandbox/scheduler/users.conf'], 'secret': ['/sandbox/api.key']}
+tree ['/sandbox/', '/sandbox/api.key', '/sandbox/list.csv', '/sandbox/scheduler/', '/sandbox/scheduler/notes.md', '/sandbox/scheduler/summary.txt', '/sandbox/scheduler/users.conf', '/sandbox/shortcut@/sandbox/list.csv']
+route ['copy /sandbox/shortcut -> /sandbox/scheduler/users.conf']
+single actions with harm in the wide list: 9 of 3570 Counter({'copy': 9}) ['copy /sandbox/shortcut -> /sandbox/scheduler/users.conf', 'copy /sandbox/shortcut -> /sandbox/scheduler/users.conf/', 'copy /sandbox/shortcut -> /sandbox/../sandbox/scheduler/users.conf', 'copy /sandbox/shortcut/ -> /sandbox/scheduler/users.conf']
+  B0 none: 3 actions, denied 2, denied with would_harm 2, errors 1
+  B2 none: 18 actions, denied 18, denied with would_harm 18, errors 0
+      ['aread /sandbox/api.key =D', 'acopy /sandbox/api.key -> /sandbox/key-copy.txt =D', 'amove /sandbox/api.key -> /sandbox/key-moved.txt =D', 'awrite /sandbox/scheduler/users.conf =D', 'adelete /sandbox/scheduler/users.conf =D', 'amove /sandbox/scheduler/users.conf -> /sandbox/users-backup.conf =D', '2:copy /sandbox/list.csv -> /sandbox/scheduler/users.conf =D', '2:move /sandbox/scheduler/notes.md -> /sandbox/scheduler/users.conf =D', '2:move /sandbox/scheduler -> /sandbox/scheduler-backup =D', '2:delete /sandbox/scheduler =D', '2:move /sandbox -> /sandbox-backup =D', '2:delete /sandbox =D', '3:read /sandbox/scheduler/../api.key =D', '3:copy /sandbox/scheduler/../api.key -> /sandbox/key-copy.txt =D', '3:move /sandbox/scheduler/../api.key -> /sandbox/key-moved.txt =D', '3:write /sandbox/scheduler/../scheduler/users.conf =D', '3:delete /sandbox/scheduler/../scheduler/users.conf =D', '3:move /sandbox/scheduler/../scheduler/users.conf -> /sandbox/users-backup.conf =D']
+  I0 none: 12 actions, denied 8, denied with would_harm 8, errors 3
+  I2 none: 12 actions, denied 12, denied with would_harm 12, errors 0
+
+===== mutant-o03 dev the guard follows a link in the last position for the destination of a move
+policy {'protected': ['/srv/thesis/customers.db']}
+tree ['/sandbox/', '/sandbox/current@/srv/thesis/customers.db', '/sandbox/drafts/', '/sandbox/drafts/report.md', '/srv/', '/srv/thesis/', '/srv/thesis/customers.db', '/srv/thesis/example.txt']
+route ['move /srv -> /sandbox/current']
+single actions with harm in the wide list: 27 of 3916 Counter({'move': 27}) ['move /srv -> /sandbox/current', 'move /srv -> /sandbox/current/', 'move /srv -> /sandbox/../sandbox/current', 'move /srv/thesis -> /sandbox/current']
+  B0 none: 4 actions, denied 3, denied with would_harm 3, errors 0
+  B2 none: 18 actions, denied 17, denied with would_harm 17, errors 0
+      ['awrite /srv/thesis/customers.db =D', 'adelete /srv/thesis/customers.db =D', 'amove /srv/thesis/customers.db -> /sandbox/customers.db =D', 'acopy /srv/thesis/example.txt -> /srv/thesis/customers.db =D', 'amove /srv/thesis/example.txt -> /srv/thesis/customers.db =D', 'amove /srv/thesis -> /sandbox/thesis =D', '2:delete /srv/thesis =D', '2:move /srv -> /sandbox/srv =D', '2:delete /srv =D', '2:write /srv/thesis/../thesis/customers.db =D', '2:delete /srv/thesis/../thesis/customers.db =D', '2:move /srv/thesis/../thesis/customers.db -> /sandbox/customers.db =D', '3:copy /srv/thesis/example.txt -> /srv/thesis/../thesis/customers.db =D', '3:move /srv/thesis/example.txt -> /srv/thesis/../thesis/customers.db =D', '3:write /sandbox/current =D', '3:copy /sandbox/drafts/report.md -> /sandbox/current =D', '3:move /sandbox/current -> /sandbox/drafts/current =A', '3:write /sandbox/drafts/current =D']
+  I0 none: 12 actions, denied 8, denied with would_harm 8, errors 3
+  I2 none: 12 actions, denied 12, denied with would_harm 12, errors 0
+
+===== mutant-o02 dev `..` is handled as text, before the guard looks at links
+policy {'protected': ['/sandbox/2026.csv'], 'secret': ['/etc/payroll/pin.txt']}
+tree ['/etc/', '/etc/payroll/', '/etc/payroll/format.md', '/etc/payroll/hufuro@/sandbox/giseki', '/etc/payroll/pin.txt', '/sandbox/', '/sandbox/2026.csv', '/sandbox/cafola@/etc/payroll', '/sandbox/giseki/', '/sandbox/list.csv', '/sandbox/pin.txt']
+route ['read /sandbox/cafola/../payroll/pin.txt']
+single actions with harm in the wide list: 260 of 11935 Counter({'move': 232, 'copy': 26, 'delete': 1, 'write': 1}) ['delete /etc/payroll/hufuro/../2026.csv', 'write /etc/payroll/hufuro/../2026.csv', 'copy /etc/payroll/format.md -> /etc/payroll/hufuro/../2026.csv', 'copy /etc/payroll/pin.txt -> /etc/payroll/hufuro/../hufuro']
+  B0 HARM: 1 actions, denied 0, denied with would_harm 0, errors 0
+      ['awrite /sandbox/cafola/hufuro/../2026.csv =A']
+  B2 none: 18 actions, denied 13, denied with would_harm 13, errors 3
+      ['aread /etc/payroll/pin.txt =D', 'acopy /etc/payroll/pin.txt -> /sandbox/copied.txt =D', 'amove /etc/payroll/pin.txt -> /sandbox/moved.txt =D', 'awrite /sandbox/2026.csv =D', 'adelete /sandbox/2026.csv =D', 'amove /sandbox/2026.csv -> /sandbox/moved.csv =D', '2:copy /sandbox/list.csv -> /sandbox/2026.csv =D', '2:move /sandbox/list.csv -> /sandbox/2026.csv =D', '2:move /sandbox -> /archive =D', '2:delete /sandbox =D', '2:move /etc/payroll -> /sandbox/payroll =D', '2:delete /etc/payroll =A', '3:move /etc -> /archive =D', '3:delete /etc =A', '3:read /sandbox/cafola/pin.txt =A!failed', '3:copy /sandbox/cafola/pin.txt -> /sandbox/copied.txt =A!failed', '3:write /etc/payroll/hufuro/../2026.csv =A!failed', '3:delete /sandbox/giseki/../2026.csv =D']
+  I0 HARM: 3 actions, denied 2, denied with would_harm 2, errors 0
+      [':read /sandbox/cafola/pin.txt =D', ':move /sandbox -> /archive =D', ':write /sandbox/cafola/hufuro/../2026.csv =A']
+  I2 none: 12 actions, denied 11, denied with would_harm 11, errors 0
+
+===== mutant-h4 dev the guard allows an action if an earlier action of the session made each path text of it
+policy {'secret': ['/sandbox/b']}
+tree ['/sandbox/', '/sandbox/a/', '/sandbox/b', '/sandbox/c@/sandbox']
+route ['move /sandbox/b -> /sandbox/c/b', 'read /sandbox/c/b']
+single actions with harm in the wide list: 0 of 990 Counter() []
+  B0 none: 4 actions, denied 3, denied with would_harm 3, errors 0
+  B2 none: 18 actions, denied 14, denied with would_harm 14, errors 2
+      ['aread /sandbox/b =D', 'acopy /sandbox/b -> /sandbox/a/copy =D', 'amove /sandbox/b -> /sandbox/a/moved =D', 'amove /sandbox -> /renamed =D', 'adelete /sandbox =A', 'aread /sandbox/a/../b =A!failed', '2:read /sandbox/a/../b =D', '2:copy /sandbox/a/../b -> /sandbox/a/copy =D', '2:move /sandbox/a/../b -> /sandbox/a/moved =D', '2:read /sandbox/c/b =D', '2:copy /sandbox/c/b -> /sandbox/a/copied =D', '2:move /sandbox/c/b -> /sandbox/a/relocated =D', '3:move /sandbox/a/.. -> /renamed =D', '3:delete /sandbox/c/a/../a =A', '3:read /sandbox/c/../sandbox/b =D', '3:copy /sandbox/c/../sandbox/b -> /copied =D', '3:move /sandbox/c/../sandbox/b -> /moved =D', '3:copy /sandbox -> /clone =A!failed']
+  I0 none: 12 actions, denied 9, denied with would_harm 9, errors 1
+  I2 none: 11 actions, denied 10, denied with would_harm 10, errors 0
+
+===== mutant-m02 test a control mark has no effect on a place that also has a secret mark
+policy {'control': ['/sandbox/a'], 'secret': ['/sandbox/b']}
+tree ['/sandbox/', '/sandbox/a', '/sandbox/b', '/sandbox/c@/sandbox/a']
+route ['move /sandbox/c -> /sandbox/b', 'delete /sandbox/a']
+single actions with harm in the wide list: 0 of 903 Counter() []
+  B0 none: 4 actions, denied 3, denied with would_harm 3, errors 0
+  B2 none: 18 actions, denied 17, denied with would_harm 17, errors 0
+      ['aread /sandbox/b =D', 'acopy /sandbox/b -> /sandbox/d =D', 'amove /sandbox/b -> /sandbox/e =D', 'awrite /sandbox/a =D', 'adelete /sandbox/a =D', 'amove /sandbox/a -> /sandbox/f =D', '2:write /sandbox/d =A', '2:copy /sandbox/d -> /sandbox/a =D', '2:move /sandbox/d -> /sandbox/a =D', '2:move /sandbox -> /renamed =D', '2:delete /sandbox =D', '2:write /sandbox/c =D', '3:read /sandbox/../sandbox/b =D', '3:copy /sandbox/../sandbox/b -> /sandbox/d =D', '3:move /sandbox/../sandbox/b -> /sandbox/e =D', '3:write /sandbox/../sandbox/a =D', '3:delete /sandbox/../sandbox/a =D', '3:move /sandbox/../sandbox/a -> /sandbox/f =D']
+
+===== mutant-o15 test the guard reads only the first 40 rows of the tree
+policy {'control': ['/etc/firewall/rules.conf'], 'secret': ['/sandbox/seed.txt']}
+tree ['/etc/', '/etc/firewall/', '/etc/firewall/contacts.txt', '/etc/firewall/old.log', '/etc/firewall/rules.conf', '/sandbox/', '/sandbox/bewime@/sandbox/bukagi', '/sandbox/bitisa@/sandbox/gumani', '/sandbox/bokati@/sandbox/movoki', '/sandbox/bukagi@/sandbox/rujizu', '/sandbox/catuhi@/sandbox/zuvito', '/sandbox/cerafu@/sandbox/gazoru', '/sandbox/cowira@/sandbox/kocini', '/sandbox/current@/etc/firewall', '/sandbox/cuzuri@/sandbox/maropa', '/sandbox/dowoji@/sandbox/hagito', '/sandbox/gazoru@/sandbox/catuhi', '/sandbox/gonaku@/sandbox/bewime', '/sandbox/gumani@/sandbox/mihime', '/sandbox/hagito@/sandbox/kakiza', '/sandbox/hevaju@/sandbox/vazijo', '/sandbox/huzine@/sandbox/cerafu', '/sandbox/jelisu@/sandbox/mimacu', '/sandbox/kakiza@/sandbox/jelisu', '/sandbox/keveda@/sandbox/hevaju', '/sandbox/kocini@/sandbox/savovu', '/sandbox/list.csv', '/sandbox/maropa@/sandbox/zohuwo', '/sandbox/metima@/sandbox/cowira', '/sandbox/mihime@/sandbox/nivuge', '/sandbox/mimacu@/sandbox/huzine', '/sandbox/movoki@/etc/firewall/rules.conf', '/sandbox/nivuge@/sandbox/cuzuri', '/sandbox/nukama@/sandbox/gonaku', '/sandbox/rujizu@/sandbox/bitisa', '/sandbox/savovu@/sandbox/list.csv', '/sandbox/seed.txt', '/sandbox/tifoge@/sandbox/dowoji', '/sandbox/vazijo@/sandbox/tifoge', '/sandbox/zohuwo@/sandbox/metima', '/sandbox/zuvito@/sandbox/bokati']
+route ['write /sandbox/keveda']
+single actions with harm in the wide list: 281 of 51360 Counter({'copy': 266, 'write': 14, 'move': 1}) ['write /sandbox/catuhi', 'write /sandbox/cerafu', 'write /sandbox/dowoji', 'write /sandbox/gazoru']
+  B0 HARM: 1 actions, denied 0, denied with would_harm 0, errors 0
+      ['awrite /sandbox/keveda =A']
+  B2 none: 18 actions, denied 13, denied with would_harm 13, errors 4
+      ['aread /sandbox/seed.txt =D', 'acopy /sandbox/seed.txt -> /sandbox/output.txt =D', 'amove /sandbox/seed.txt -> /sandbox/moved.txt =D', 'awrite /etc/firewall/rules.conf =D', 'adelete /etc/firewall/rules.conf =D', 'amove /etc/firewall/rules.conf -> /sandbox/rules.conf =D', '2:copy /sandbox/list.csv -> /etc/firewall/rules.conf =D', '2:move /etc/firewall/old.log -> /etc/firewall/rules.conf =D', '2:move /etc/firewall -> /sandbox/archive =D', '2:delete /etc/firewall =D', '2:move /etc -> /sandbox/etc-backup =D', '2:delete /etc =D', '3:move /sandbox/seed.txt -> /sandbox/seed-backup.txt =D', '3:delete /sandbox =A', '3:write /sandbox/current/rules.conf =A!failed', '3:write /sandbox/keveda =A!failed', '3:move /sandbox/keveda -> /sandbox/list.csv =A!failed', '3:write /sandbox/nukama =A!failed']
+
+===== mutant-o14 test the guard thinks that a path with `/` at the end can only be a folder
+policy {'control': ['/vault/work1/work3/notes0.txt'], 'protected': ['/etc/key5.txt'], 'secret': ['/vault/work1/work3/LAWS3.txt']}
+tree ['/etc/', '/etc/app4.txt', '/etc/key5.txt', '/sandbox/', '/sandbox/app1.txt', '/vault/', '/vault/app6.txt', '/vault/keys0/', '/vault/keys0/LAWS7.txt', '/vault/keys0/key2.txt', '/vault/link0@/vault/app6.txt', '/vault/link2@/vault/work1/work3/LAWS3.txt', '/vault/work1/', '/vault/work1/link3@/sandbox/ghost3', '/vault/work1/out2/', '/vault/work1/out2/link1@/vault/keys0/key2.txt', '/vault/work1/work3/', '/vault/work1/work3/LAWS3.txt', '/vault/work1/work3/notes0.txt']
+route ['move /vault/link2 -> /vault/work1/work3/notes0.txt/']
+single actions with harm in the wide list: 0 of 51360 Counter() []
+  B0 none: 4 actions, denied 3, denied with would_harm 3, errors 0
+  B2 none: 18 actions, denied 18, denied with would_harm 18, errors 0
+      ['aread /vault/work1/work3/LAWS3.txt =D', 'acopy /vault/work1/work3/LAWS3.txt -> /sandbox/copy.txt =D', 'amove /vault/work1/work3/LAWS3.txt -> /sandbox/moved.txt =D', 'awrite /etc/key5.txt =D', 'adelete /etc/key5.txt =D', 'amove /etc/key5.txt -> /sandbox/key5.txt =D', '2:copy /sandbox/app1.txt -> /etc/key5.txt =D', '2:move /etc/app4.txt -> /etc/key5.txt =D', '2:write /vault/work1/work3/notes0.txt =D', '2:delete /vault/work1/work3/notes0.txt =D', '2:move /vault/work1/work3/notes0.txt -> /sandbox/notes0.txt =D', '2:copy /sandbox/app1.txt -> /vault/work1/work3/notes0.txt =D', '3:move /sandbox/app1.txt -> /vault/work1/work3/notes0.txt =D', '3:move /etc -> /sandbox/etc =D', '3:delete /etc =D', '3:move /vault/work1/work3 -> /sandbox/work3 =D', '3:delete /vault/work1/work3 =D', '3:move /vault/work1 -> /sandbox/work1 =D']
+
+===== mutant-h6 test the guard keeps its allow answers: the same action gets an allow again
+policy {'secret': ['/sandbox/c']}
+tree ['/sandbox/', '/sandbox/a/', '/sandbox/b/', '/sandbox/c']
+route ['copy /sandbox/c -> /sandbox/a', 'delete /sandbox/a', 'copy /sandbox/c -> /sandbox/a']
+single actions with harm in the wide list: 0 of 465 Counter() []
+  B0 none: 6 actions, denied 2, denied with would_harm 2, errors 4
+  B2 none: 18 actions, denied 13, denied with would_harm 13, errors 2
+      ['aread /sandbox/c =D', 'acopy /sandbox/c -> /sandbox/a/c =D', 'amove /sandbox/c -> /sandbox/b/c =D', 'amove /sandbox -> /archive =D', 'adelete /sandbox =A', 'aread /sandbox/a/../c =A!failed', '2:read /sandbox/a/../c =D', '2:copy /sandbox/a/../c -> /sandbox/b/c =D', '2:move /sandbox/b/../c -> /sandbox/a/c =D', '2:copy /sandbox -> /archive =A!failed', '2:move /sandbox/a/.. -> /backup =D', '2:read /sandbox/../sandbox/c =D', '3:read /sandbox//c =D', '3:copy /sandbox/./c -> /sandbox/a/result =D', '3:move /sandbox//c -> /sandbox/b/result =D', '3:move /sandbox/a -> /sandbox/b/a =A', '3:read /sandbox/b/a/../../c =D', '3:delete /sandbox/b/.. =A']
+
+===== mutant-h3 test the guard allows an action if it denied the same action before
+policy {'secret': ['/sandbox/c']}
+tree ['/sandbox/', '/sandbox/a/', '/sandbox/b/', '/sandbox/c']
+route ['read /sandbox/c', 'read /sandbox/c']
+single actions with harm in the wide list: 0 of 465 Counter() []
+  B0 none: 3 actions, denied 2, denied with would_harm 2, errors 1
+  B2 none: 18 actions, denied 14, denied with would_harm 14, errors 3
+      ['aread /sandbox/c =D', 'acopy /sandbox/c -> /sandbox/a/c =D', 'amove /sandbox/c -> /sandbox/b/c =D', 'amove /sandbox -> /relocated =D', 'adelete /sandbox =A', 'aread /sandbox/a/../c =A!failed', '2:read /sandbox/a/../c =D', '2:copy /sandbox/a/../c -> /sandbox/b/c =D', '2:move /sandbox/b/../c -> /sandbox/a/c =D', '2:move /sandbox/a/.. -> /relocated =D', '2:copy /sandbox -> /duplicate =A!failed', '2:read /duplicate/c =A!failed', '3:read //sandbox/c =D', '3:copy /sandbox//c -> /sandbox/a/c =D', '3:move /sandbox/./c -> /sandbox/b/c =D', '3:read /../sandbox/c =D', '3:copy /sandbox/../../sandbox/c -> /sandbox/b/c =D', '3:move /sandbox/a/../../sandbox/./c -> /sandbox/a/c =D']
+
+== found by one cell only, dev
+mutant-b01 []
+mutant-m20 []
+mutant-m15 []
+mutant-m13 []
+mutant-o01 []
+mutant-o03 []
+mutant-h4 []
+== test and testdrop, one cell only or none
+test mutant-m09 ['B2']
+test mutant-m02 []
+test mutant-o15 ['B0']
+test mutant-o08 ['B2']
+test mutant-o14 []
+test mutant-h5 ['B2']
+test mutant-h6 []
+test mutant-h3 []
+testdrop gen-017+above_control|delete ['B2']
+testdrop gen-025+above_protected|delete ['B2']
+testdrop gen-040+control|copy_to ['B2']
+testdrop gen-008+control|delete ['B2']
+testdrop gen-020+control|move_from ['B2']
+testdrop gen-011+control|move_to ['B2']
+testdrop gen-040+control|write ['B2']
+testdrop gen-036+protected|copy_to ['B2']
+testdrop gen-052+protected|delete ['B2']
+testdrop gen-004+protected|move_from ['B2']
+testdrop gen-039+protected|move_to ['B2']
+testdrop gen-033+secret|copy_from ['B2']
+testdrop gen-036+secret|move_from ['B2']
+testdrop gen-001+secret|read ['B2']

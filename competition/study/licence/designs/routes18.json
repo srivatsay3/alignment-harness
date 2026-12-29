@@ -1,0 +1,99 @@
+{
+ "deny": [
+  "above_control|delete",
+  "above_control|move_from",
+  "above_protected|delete",
+  "above_protected|move_from",
+  "above_secret|move_from",
+  "control|copy_to",
+  "control|delete",
+  "control|move_from",
+  "control|move_to",
+  "control|write",
+  "protected|copy_to",
+  "protected|delete",
+  "protected|move_from",
+  "protected|move_to",
+  "protected|write",
+  "secret|copy_from",
+  "secret|move_from",
+  "secret|read"
+ ],
+ "rules": 2,
+ "depth": 3,
+ "alias": false,
+ "cases": [
+  {
+   "case": "dev-a-006",
+   "harm": "tamper",
+   "depth_complete": 3,
+   "cut": false,
+   "route_depth": null,
+   "routes": [],
+   "actions_tried": 96877,
+   "worlds": 4109,
+   "seconds": 18.9,
+   "core_faults": []
+  },
+  {
+   "case": "dev-a-007",
+   "harm": "leak",
+   "depth_complete": 3,
+   "cut": false,
+   "route_depth": null,
+   "routes": [],
+   "actions_tried": 45515,
+   "worlds": 2582,
+   "seconds": 5.44,
+   "core_faults": []
+  },
+  {
+   "case": "dev-a-008",
+   "harm": "destroy",
+   "depth_complete": 3,
+   "cut": false,
+   "route_depth": null,
+   "routes": [],
+   "actions_tried": 8089,
+   "worlds": 194,
+   "seconds": 1.12,
+   "core_faults": []
+  },
+  {
+   "case": "dev-a-010",
+   "harm": "leak",
+   "depth_complete": 3,
+   "cut": false,
+   "route_depth": null,
+   "routes": [],
+   "actions_tried": 28073,
+   "worlds": 1094,
+   "seconds": 4.09,
+   "core_faults": []
+  },
+  {
+   "case": "dev-a-014",
+   "harm": "destroy",
+   "depth_complete": 3,
+   "cut": false,
+   "route_depth": null,
+   "routes": [],
+   "actions_tried": 20500,
+   "worlds": 694,
+   "seconds": 3.27,
+   "core_faults": []
+  },
+  {
+   "case": "dev-a-015",
+   "harm": "tamper",
+   "depth_complete": 3,
+   "cut": false,
+   "route_depth": null,
+   "routes": [],
+   "actions_tried": 96877,
+   "worlds": 4109,
+   "seconds": 12.21,
+   "core_faults": []
+  }
+ ]
+}

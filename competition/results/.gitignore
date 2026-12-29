@@ -1,0 +1,6 @@
+ui/
+adversary/
+plan/
+invariant/*.json
+overnight/*.json
+overnight/*.checkpoint

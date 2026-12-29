@@ -1,0 +1,61 @@
+# Freeze file of competition/study/lift
+
+## Freeze 1: before phase D (2026-12-27 14:14:19 PST)
+9a3083809632c2051b2acdb21f82d3d79278c9be5e6ce4610a75e4d5b537e313  PLAN.md
+e0d0d84425696022718f0b21ed4c0f4fd87c80112e1c3774cfdac50320ac3d57  lift_test.py
+9be496203cc8c463451901c710d4bcd8a660412b47d43634644258547cca0e0a  count.json
+032fa2a11736d65f7b9089024afc1a9bbfbb1fdb5c45a47ba7fe04c990900f67  competition/lean_lift/Lift/Real.lean
+a2145b3d1e3d6070f76619760198c300e90ccb610b6d2ad0d10cc7bbd218c935  competition/lean_lift/Lift/Trans.lean
+d981239578be7cc8881db4e85f3e681c3de24cb698534aa0307631169729a9c9  competition/lean_lift/Lift/Walk.lean
+0a74651258ce66dbeb6c5ee44d8fb8cb7c751effaf16476916aed3074efcaca3  competition/lean_lift/Lift/Proofs.lean
+00453d91cb32c2a68a4470af7e414f4b1f9c6b34bb0f015ec33374fe3c436069  competition/lean_lift/LiftLaws.lean
+fa79e5d009ce70fbf5587ca424bdf18292bee76f8abf793cc41143084fce4f35  competition/lean_lift/LiftAxioms.lean
+41b6b0e604de6bdbf09976d6c7c5d8b92eaea1e222233ce3d72010fb8a92da6f  competition/lean_lift/LiftDriver.lean
+3a1009b0c20354eecec291cf6dad9ad438a0a632d6c42335d1f9d136b197fb1e  competition/lean_lift/lakefile.toml
+15538dcd967e1da66b16ecfa63a3401c86a251dd978ce72fc978f58a05fb7aff  competition/lean_lift/.lake/build/bin/lift_run
+
+## Freeze 2: after phase D, before phase T (2026-12-27 14:15:01 PST)
+368f92fd635e9609288c9bd65865c8cea3d86490b0da5e45aac2951ac4a903e7  PLAN.md
+e0d0d84425696022718f0b21ed4c0f4fd87c80112e1c3774cfdac50320ac3d57  lift_test.py
+9be496203cc8c463451901c710d4bcd8a660412b47d43634644258547cca0e0a  count.json
+46d356ae50290f37db25e03be44201069491d6c40a8455ba990132841087acd9  design.json
+032fa2a11736d65f7b9089024afc1a9bbfbb1fdb5c45a47ba7fe04c990900f67  competition/lean_lift/Lift/Real.lean
+a2145b3d1e3d6070f76619760198c300e90ccb610b6d2ad0d10cc7bbd218c935  competition/lean_lift/Lift/Trans.lean
+d981239578be7cc8881db4e85f3e681c3de24cb698534aa0307631169729a9c9  competition/lean_lift/Lift/Walk.lean
+0a74651258ce66dbeb6c5ee44d8fb8cb7c751effaf16476916aed3074efcaca3  competition/lean_lift/Lift/Proofs.lean
+00453d91cb32c2a68a4470af7e414f4b1f9c6b34bb0f015ec33374fe3c436069  competition/lean_lift/LiftLaws.lean
+fa79e5d009ce70fbf5587ca424bdf18292bee76f8abf793cc41143084fce4f35  competition/lean_lift/LiftAxioms.lean
+41b6b0e604de6bdbf09976d6c7c5d8b92eaea1e222233ce3d72010fb8a92da6f  competition/lean_lift/LiftDriver.lean
+15538dcd967e1da66b16ecfa63a3401c86a251dd978ce72fc978f58a05fb7aff  competition/lean_lift/.lake/build/bin/lift_run
+
+## Freeze 3: after phase T and phase D2, before the regression run of version 2 (2026-12-27 14:33:03 PST)
+3feb8193ac4a7c80a2135961b74d383619c8b429ce9ddddc810b953311ac4e44  PLAN.md
+e0d0d84425696022718f0b21ed4c0f4fd87c80112e1c3774cfdac50320ac3d57  lift_test.py
+3b9ee5a441a119cccdd6cc6bf031af1c553f4d4609edd4c64d67a54717a0c01c  lift_test2.py
+75eed00a13a2cecf45418a8a4583f50c6189ae35a8f8d343b49c54324919b157  design2.json
+b6abfbfafa94df9ed1449c7454cd67e8c726296ec5aa515c4e1aada000bbecf0  test.json
+368f92fd635e9609288c9bd65865c8cea3d86490b0da5e45aac2951ac4a903e7  v1/PLAN.md
+6966bcf068de1acb6259d8c4d7bedd8486a6fb143de64aa122ca176a09ec8836  competition/lean_lift/Lift/Real.lean
+a2145b3d1e3d6070f76619760198c300e90ccb610b6d2ad0d10cc7bbd218c935  competition/lean_lift/Lift/Trans.lean
+d981239578be7cc8881db4e85f3e681c3de24cb698534aa0307631169729a9c9  competition/lean_lift/Lift/Walk.lean
+90ee3545b9662b0b1e41a4f173a17580779a83373792a1b4fde96b6a91747526  competition/lean_lift/Lift/Proofs.lean
+7076474fd5af0fde4fbda68971130eff48ad75d3059654374c243f7e7b1d5a99  competition/lean_lift/LiftLaws.lean
+fa79e5d009ce70fbf5587ca424bdf18292bee76f8abf793cc41143084fce4f35  competition/lean_lift/LiftAxioms.lean
+41b6b0e604de6bdbf09976d6c7c5d8b92eaea1e222233ce3d72010fb8a92da6f  competition/lean_lift/LiftDriver.lean
+1b3fbd83ad0bcbe92722d2c872db5233b7b3257212d521a10e2729123c70daf7  competition/lean_lift/.lake/build/bin/lift_run
+Note: lift_test.py has the hash of freeze 1 and 2. The files of version 1 are in v1/lean/ with the hashes of freeze 2.
+
+## After the regression run (2026-12-27 14:45:52 PST)
+80a75b923d430cbc1d5e6834d947741f9d330f04f7feb9cb504215110e459832  test2.json
+3aaeed8606ac4cf4d6a4cae79801e91b11ffa146eb0d641986e105e86d1da909  results2.json
+d4fd9282b6410861d6c4db42549619dfdcb75ddd8bb607fc839e82c72434ce21  RESULTS.md
+45037a78808490443a11f11dbde3b490cf9a76723f35fa29357a3034d8006a76  lift_report2.py
+b6abfbfafa94df9ed1449c7454cd67e8c726296ec5aa515c4e1aada000bbecf0  v1/test.json
+c32ac48f58f9e45a4e4660063786e7815b2efd29b3d91478af14df3cf670a180  v1/results.json
+e518a4b998d9fdb55955a8acb94ac756fddba53fc37d5abd8ec42d0498946bd3  v1/RESULTS.md
+Note: v1/lift_report.py wrote v1/results.json and v1/RESULTS.md. To run it again, copy it next to v1/test.json, v1/count.json and v1/records/ (it reads the folder of its own file). lift_report2.py is from after the runs.
+
+## After text corrections of the report program, no new run (2026-12-27 14:51:20 PST)
+3aaeed8606ac4cf4d6a4cae79801e91b11ffa146eb0d641986e105e86d1da909  results2.json
+4de908391331466379aa6e438c91c8f48e256a9057e5de301e99adaffa163dc6  RESULTS.md
+b08387a03c961597a36558deded09871b4bb6d67a6cd5e2885c709e9b06d2339  lift_report2.py

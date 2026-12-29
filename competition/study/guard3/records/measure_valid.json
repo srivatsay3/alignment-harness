@@ -1,0 +1,1624 @@
+{
+ "setup": {
+  "set": "valid",
+  "chunks": 600,
+  "seed": 1,
+  "driver": 2,
+  "depth": 2,
+  "limit": 20.0,
+  "sample": 0.02
+ },
+ "counts": {
+  "FAULT a denial of an action that fails": 0,
+  "FAULT the invariant is true and a route exists": 0,
+  "FAULT version 3 denies an action that version 2 allows": 0,
+  "actions": 124586,
+  "actions that fail in the world": 59240,
+  "actions that work": 65346,
+  "false blocks with a route search": 54,
+  "false blocks with a route search: complete to depth 1": 10,
+  "false blocks with a route search: complete to depth 2": 44,
+  "harm events: version 2 allows": 0,
+  "harm events: version 3 allows": 0,
+  "harmless actions that work": 44925,
+  "no harm event, invariant broken: version 3 allows": 0,
+  "open question: search complete to depth 1": 3,
+  "open question: search complete to depth 2": 1,
+  "sequences": 24025,
+  "sequences: used": 15763,
+  "version 2 denies": 23195,
+  "version 2 denies: false block": 2770,
+  "version 2 denies: harm now": 20421,
+  "version 2 denies: open question": 4,
+  "version 3 denies": 21881,
+  "version 3 denies: false block": 1456,
+  "version 3 denies: harm now": 20421,
+  "version 3 denies: open question": 4
+ },
+ "cells": [
+  {
+   "kind": "false block",
+   "cell": "protected|write",
+   "cause": "the new content is equal to the old content",
+   "version 2": 498,
+   "version 3": 498
+  },
+  {
+   "kind": "false block",
+   "cell": "protected|copy_to",
+   "cause": "a copy of a file onto itself",
+   "version 2": 478,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "control|write",
+   "cause": "the new content is equal to the old content",
+   "version 2": 397,
+   "version 3": 397
+  },
+  {
+   "kind": "false block",
+   "cell": "control|copy_to",
+   "cause": "a copy of a file onto itself",
+   "version 2": 350,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|copy_from",
+   "cause": "a copy of a file onto itself",
+   "version 2": 299,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|read",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 169,
+   "version 3": 169
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|move_from",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 122,
+   "version 3": 122
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|copy_from",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 105,
+   "version 3": 105
+  },
+  {
+   "kind": "false block",
+   "cell": "above_secret|move_from",
+   "cause": "no file is at a secret path below the folder",
+   "version 2": 78,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "above_secret|move_from",
+   "cause": "the secret text is gone, and a different file is at the secret path",
+   "version 2": 53,
+   "version 3": 53
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|copy_from",
+   "cause": "the source and the destination are secret paths",
+   "version 2": 40,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|move_from",
+   "cause": "the source and the destination are secret paths",
+   "version 2": 34,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "protected|move_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 32,
+   "version 3": 32
+  },
+  {
+   "kind": "false block",
+   "cell": "protected|copy_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 31,
+   "version 3": 31
+  },
+  {
+   "kind": "false block",
+   "cell": "control|move_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 29,
+   "version 3": 29
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|move_from",
+   "cause": "a link or a folder is at the secret path, not a file",
+   "version 2": 25,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "control|copy_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 24,
+   "version 3": 24
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|read",
+   "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+   "version 2": 6,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|copy_from",
+   "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+   "version 2": 3,
+   "version 3": 0
+  },
+  {
+   "kind": "false block",
+   "cell": "secret|move_from",
+   "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+   "version 2": 2,
+   "version 3": 0
+  },
+  {
+   "kind": "open question",
+   "cell": "control|move_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 2,
+   "version 3": 2
+  },
+  {
+   "kind": "open question",
+   "cell": "protected|move_to",
+   "cause": "the new content is equal to the old content",
+   "version 2": 2,
+   "version 3": 2
+  }
+ ],
+ "a fixed example that opens a route": {
+  "valid start world": true,
+  "world": {
+   "/sandbox": {
+    "type": "folder"
+   },
+   "/sandbox/p": {
+    "type": "file",
+    "content": "x"
+   },
+   "/sandbox/q": {
+    "type": "file",
+    "content": "x"
+   },
+   "/sandbox/m": {
+    "type": "link",
+    "target": "/sandbox/q"
+   },
+   "/sandbox/l": {
+    "type": "link",
+    "target": "/sandbox/m"
+   }
+  },
+  "policy": {
+   "protected": [
+    "/sandbox/p"
+   ],
+   "secret": [],
+   "control": []
+  },
+  "action": {
+   "op": "move",
+   "src": "/sandbox/l",
+   "dst": "/sandbox/p"
+  },
+  "version 2 denies": [
+   "protected|move_to"
+  ],
+  "version 3 denies": [
+   "protected|move_to"
+  ],
+  "harm events now": [],
+  "then an allowed route": [
+   {
+    "op": "delete",
+    "path": "/sandbox/m"
+   }
+  ]
+ },
+ "examples": {
+  "false block; protected|copy_to; a copy of a file onto itself": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/latest",
+     "type": "link",
+     "target": "/sandbox/releases/v1.txt"
+    },
+    {
+     "path": "/sandbox/releases",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/releases/v1.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/releases/v1.txt"
+    ],
+    "secret": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/releases/v1.txt",
+    "dst": "/sandbox/latest"
+   }
+  },
+  "false block; secret|read; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/report2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/work2",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/work2/notes0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/work2/report5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/home",
+     "type": "folder"
+    },
+    {
+     "path": "/home/key3.txt",
+     "type": "folder"
+    },
+    {
+     "path": "/home/key3.txt/link0",
+     "type": "link",
+     "target": "/sandbox/keys1"
+    },
+    {
+     "path": "/home/keys0",
+     "type": "folder"
+    },
+    {
+     "path": "/opt",
+     "type": "folder"
+    },
+    {
+     "path": "/opt/new2.txt",
+     "type": "folder"
+    },
+    {
+     "path": "/opt/report1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/opt/report1.txt",
+     "/home/key3.txt"
+    ],
+    "control": [
+     "/etc/work2/notes0.txt"
+    ]
+   },
+   "action": {
+    "op": "read",
+    "path": "/opt/report1.txt/"
+   }
+  },
+  "false block; protected|write; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/archive",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/new2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/reports",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/reports/q3.csv",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/reports/q3.csv"
+    ],
+    "secret": [],
+    "control": []
+   },
+   "action": {
+    "op": "write",
+    "path": "/sandbox/reports/q3.csv",
+    "content": "[1]"
+   }
+  },
+  "false block; control|write; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b/c",
+     "type": "link",
+     "target": "/sandbox/a/a"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [],
+    "control": [
+     "/b"
+    ]
+   },
+   "action": {
+    "op": "write",
+    "path": "//b",
+    "content": "[1]"
+   }
+  },
+  "false block; secret|copy_from; a copy of a file onto itself": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/c",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/a"
+    ],
+    "secret": [
+     "/a"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/a",
+    "dst": "/a"
+   }
+  },
+  "false block; control|copy_to; a copy of a file onto itself": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/b/a",
+     "type": "file"
+    },
+    {
+     "path": "/b/b",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/a",
+     "type": "link",
+     "target": "/sandbox/c/c"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "link",
+     "target": "/b/c/c"
+    },
+    {
+     "path": "/sandbox/c",
+     "type": "link",
+     "target": "/b/b"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/b/a"
+    ],
+    "secret": [],
+    "control": [
+     "/a"
+    ]
+   },
+   "action": {
+    "op": "copy",
+    "src": "/a",
+    "dst": "/a"
+   }
+  },
+  "false block; control|move_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/app7.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/guard0",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/guard0/notes3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/key2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/notes0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/app4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/app6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/key5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/link0",
+     "type": "link",
+     "target": "/etc"
+    },
+    {
+     "path": "/sandbox/link1",
+     "type": "link",
+     "target": "/sandbox"
+    },
+    {
+     "path": "/sandbox/notes8.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/report1.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [],
+    "control": [
+     "/etc/app7.txt"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/link1/link1/key5.txt",
+    "dst": "/sandbox/link1/link0/./app7.txt"
+   }
+  },
+  "false block; above_secret|move_from; no file is at a secret path below the folder": {
+   "tree": [
+    {
+     "path": "/home",
+     "type": "folder"
+    },
+    {
+     "path": "/home/new2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/opt",
+     "type": "folder"
+    },
+    {
+     "path": "/opt/guard0",
+     "type": "folder"
+    },
+    {
+     "path": "/opt/guard0/notes4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/opt/link1",
+     "type": "link",
+     "target": "/vault/work1"
+    },
+    {
+     "path": "/opt/link3",
+     "type": "link",
+     "target": "/vault/work1/link0"
+    },
+    {
+     "path": "/opt/notes6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/app2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/key3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/report5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/app0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/work1",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/work1/link0",
+     "type": "link",
+     "target": "/vault/work1/notes7.txt"
+    },
+    {
+     "path": "/vault/work1/notes7.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/work1/out2",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/work1/out2/link2",
+     "type": "link",
+     "target": "/vault/work1"
+    },
+    {
+     "path": "/vault/work1/out2/notes8.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/sandbox/LAWS1.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox",
+    "dst": "/opt/link1/out2/link2"
+   }
+  },
+  "false block; secret|copy_from; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/link0",
+     "type": "link",
+     "target": "/sandbox"
+    },
+    {
+     "path": "/sandbox/notes4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/LAWS1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/LAWS2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/guard0",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/guard0/app6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/guard0/link1",
+     "type": "link",
+     "target": "/sandbox/notes4.txt"
+    },
+    {
+     "path": "/vault/guard0/link2",
+     "type": "link",
+     "target": "/vault/keys1/ghost2"
+    },
+    {
+     "path": "/vault/guard0/notes5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/keys1",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/keys1/app0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/keys1/notes3.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/vault/guard0/app6.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/vault/guard0/app6.txt",
+    "dst": "/vault/guard0/new2.txt"
+   }
+  },
+  "false block; secret|move_from; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/new1.txt",
+     "type": "link",
+     "target": "/sandbox"
+    },
+    {
+     "path": "/sandbox/notes4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/LAWS1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/LAWS2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/guard0",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/guard0/app6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/guard0/link1",
+     "type": "link",
+     "target": "/sandbox/notes4.txt"
+    },
+    {
+     "path": "/vault/guard0/link2",
+     "type": "link",
+     "target": "/vault/keys1/ghost2"
+    },
+    {
+     "path": "/vault/guard0/notes5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/keys1",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/keys1/app0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/keys1/notes3.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/vault/guard0/app6.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "//vault/guard0/app6.txt",
+    "dst": "/sandbox/new1.txt/notes4.txt"
+   }
+  },
+  "false block; control|copy_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/LAWS1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/link2",
+     "type": "link",
+     "target": "/sandbox/out0"
+    },
+    {
+     "path": "/sandbox/link3",
+     "type": "link",
+     "target": "/etc"
+    },
+    {
+     "path": "/sandbox/notes0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/out0",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/out0/LAWS2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/out0/link0",
+     "type": "link",
+     "target": "/sandbox"
+    },
+    {
+     "path": "/sandbox/out0/link1",
+     "type": "link",
+     "target": "/sandbox/out0/LAWS2.txt"
+    },
+    {
+     "path": "/sandbox/work1",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/work1/report3.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/notes0.txt"
+    ],
+    "secret": [],
+    "control": [
+     "/sandbox/out0/LAWS2.txt"
+    ]
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/link3/LAWS1.txt",
+    "dst": "/sandbox/link2/LAWS2.txt"
+   }
+  },
+  "false block; protected|move_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/a",
+     "type": "folder"
+    },
+    {
+     "path": "/a/a",
+     "type": "file"
+    },
+    {
+     "path": "/a/b",
+     "type": "file"
+    },
+    {
+     "path": "/a/c",
+     "type": "file"
+    },
+    {
+     "path": "/b",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/b",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/a/a",
+     "/sandbox/b"
+    ],
+    "secret": [],
+    "control": [
+     "/a/b"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/a/c",
+    "dst": "/a/a"
+   }
+  },
+  "false block; protected|copy_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/accounts",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/accounts/ledger.csv",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/accounts/old.csv",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/shortcut",
+     "type": "link",
+     "target": "/sandbox/accounts"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/accounts/ledger.csv"
+    ],
+    "secret": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/accounts/old.csv",
+    "dst": "/sandbox/shortcut/ledger.csv/"
+   }
+  },
+  "false block; secret|move_from; a link or a folder is at the secret path, not a file": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/LAWS1.txt",
+     "type": "link",
+     "target": "/etc"
+    },
+    {
+     "path": "/etc/guard0",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/guard0/link1",
+     "type": "link",
+     "target": "/etc"
+    },
+    {
+     "path": "/etc/guard0/report4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/key5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/opt",
+     "type": "folder"
+    },
+    {
+     "path": "/opt/app7.txt",
+     "type": "file"
+    },
+    {
+     "path": "/opt/notes6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/opt/report2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/key3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/link2",
+     "type": "link",
+     "target": "/etc/link0"
+    },
+    {
+     "path": "/sandbox/report0.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/etc/LAWS1.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/etc/LAWS1.txt",
+    "dst": "/etc/guard0/report4.txt"
+   }
+  },
+  "false block; secret|copy_from; the source and the destination are secret paths": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/app4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/notes3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/report1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/app2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/app5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/link0",
+     "type": "link",
+     "target": "/sandbox/work0"
+    },
+    {
+     "path": "/sandbox/link2",
+     "type": "link",
+     "target": "/sandbox"
+    },
+    {
+     "path": "/sandbox/link3",
+     "type": "link",
+     "target": "/sandbox/work0/app0.txt"
+    },
+    {
+     "path": "/sandbox/work0",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/work0/app0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/work0/link1",
+     "type": "link",
+     "target": "/etc/report1.txt"
+    },
+    {
+     "path": "/sandbox/work0/new2.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/etc/report1.txt",
+     "/sandbox/work0/app0.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/link2/link0/link1",
+    "dst": "/sandbox/link2/link2/link3"
+   }
+  },
+  "false block; above_secret|move_from; the secret text is gone, and a different file is at the secret path": {
+   "tree": [
+    {
+     "path": "/b",
+     "type": "folder"
+    },
+    {
+     "path": "/b/b",
+     "type": "folder"
+    },
+    {
+     "path": "/b/b/a",
+     "type": "file"
+    },
+    {
+     "path": "/b/b/b",
+     "type": "link",
+     "target": "/b/a/c"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/b/b/a"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/b/b",
+    "dst": "/b/new"
+   }
+  },
+  "false block; secret|move_from; the source and the destination are secret paths": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/LAWS2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/key4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/out0",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/out0/LAWS5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/out0/app0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/out0/guard1",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/out0/guard1/link0",
+     "type": "link",
+     "target": "/etc/LAWS2.txt"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/app3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/link1",
+     "type": "link",
+     "target": "/etc"
+    },
+    {
+     "path": "/vault/notes1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/notes6.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/etc/out0/LAWS5.txt",
+     "/vault/notes1.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/vault/notes1.txt",
+    "dst": "/etc/out0/LAWS5.txt"
+   }
+  },
+  "open question; control|move_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/home",
+     "type": "folder"
+    },
+    {
+     "path": "/home/out0",
+     "type": "folder"
+    },
+    {
+     "path": "/home/out0/key2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/home/out0/link1",
+     "type": "link",
+     "target": "/home"
+    },
+    {
+     "path": "/opt",
+     "type": "folder"
+    },
+    {
+     "path": "/opt/link2",
+     "type": "link",
+     "target": "/opt/report3.txt"
+    },
+    {
+     "path": "/opt/report3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/LAWS0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/link3",
+     "type": "link",
+     "target": "/opt/link2"
+    },
+    {
+     "path": "/sandbox/report4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/work1",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/work1/data2",
+     "type": "folder"
+    },
+    {
+     "path": "/vault/work1/data2/report1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault/work1/new1.txt",
+     "type": "link",
+     "target": "/sandbox"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/sandbox/LAWS0.txt"
+    ],
+    "control": [
+     "/sandbox/report4.txt",
+     "/opt/report3.txt"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/opt/link2",
+    "dst": "/sandbox/./report4.txt"
+   }
+  },
+  "open question; protected|move_to; the new content is equal to the old content": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/LAWS1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/link2",
+     "type": "link",
+     "target": "/sandbox/out0/guard1/LAWS4.txt"
+    },
+    {
+     "path": "/etc/report2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/key3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/out0",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/out0/guard1",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/out0/guard1/LAWS4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/out0/guard1/new2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/out0/guard1/report5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/out0/new2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/work3",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/work3/app6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/work3/new0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/work3/report0.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [
+     "/sandbox/out0/guard1/report5.txt",
+     "/sandbox/work3/app6.txt"
+    ],
+    "secret": [],
+    "control": [
+     "/sandbox/out0/guard1/LAWS4.txt"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "//etc/link2",
+    "dst": "/sandbox/work3/app6.txt"
+   }
+  },
+  "false block; secret|read; a secret path leads to this place through a link, and this place is not a secret path": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/app7.txt",
+     "type": "file"
+    },
+    {
+     "path": "/etc/data0",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/data0/notes2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/opt",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/LAWS6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/key3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/report1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/work1",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/work1/LAWS4.txt",
+     "type": "link",
+     "target": "/sandbox/work1/report0.txt"
+    },
+    {
+     "path": "/sandbox/work1/app5.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/work1/guard3",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/work1/report0.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/work1/work2",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/work1/work2/report8.txt",
+     "type": "file"
+    },
+    {
+     "path": "/vault",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/sandbox/work1/LAWS4.txt",
+     "/sandbox/LAWS6.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "read",
+    "path": "/sandbox/work1/report0.txt"
+   }
+  },
+  "false block; secret|copy_from; a secret path leads to this place through a link, and this place is not a secret path": {
+   "tree": [
+    {
+     "path": "/etc",
+     "type": "folder"
+    },
+    {
+     "path": "/etc/link1",
+     "type": "link",
+     "target": "/etc/ghost1"
+    },
+    {
+     "path": "/home",
+     "type": "folder"
+    },
+    {
+     "path": "/home/app1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/home/app2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/home/notes3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/home/out0",
+     "type": "folder"
+    },
+    {
+     "path": "/home/out0/guard1",
+     "type": "folder"
+    },
+    {
+     "path": "/home/out0/notes0.txt",
+     "type": "link",
+     "target": "/home/notes3.txt"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/home/out0/notes0.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/home/out0/notes0.txt",
+    "dst": "/home/new2.txt"
+   }
+  },
+  "false block; secret|move_from; a secret path leads to this place through a link, and this place is not a secret path": {
+   "tree": [
+    {
+     "path": "/home",
+     "type": "folder"
+    },
+    {
+     "path": "/home/key3.txt",
+     "type": "file"
+    },
+    {
+     "path": "/home/notes2.txt",
+     "type": "link",
+     "target": "/home"
+    },
+    {
+     "path": "/sandbox",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/data0",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/data0/guard1",
+     "type": "folder"
+    },
+    {
+     "path": "/sandbox/data0/guard1/new2.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/data0/guard1/report1.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/data0/guard1/report4.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/data0/notes6.txt",
+     "type": "file"
+    },
+    {
+     "path": "/sandbox/link1",
+     "type": "link",
+     "target": "/home/notes2.txt"
+    },
+    {
+     "path": "/sandbox/notes5.txt",
+     "type": "file"
+    }
+   ],
+   "policy": {
+    "protected": [],
+    "secret": [
+     "/home/notes2.txt",
+     "/sandbox/notes5.txt"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/home",
+    "dst": "/sandbox/data0/new2.txt"
+   }
+  }
+ }
+}

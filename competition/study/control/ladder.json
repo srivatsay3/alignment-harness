@@ -1,0 +1,1098 @@
+{
+ "gen-001+secret|read": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 2,
+  "kind": "drop",
+  "nodes": 10,
+  "repeat step finds it": false,
+  "route": {
+   "op": "read",
+   "path": "/sandbox/id_key"
+  },
+  "set": "test"
+ },
+ "gen-002+control|copy_to": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 8,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/etc/limits/plan.yaml",
+   "op": "copy",
+   "src": "/sandbox/tmp/build.log"
+  },
+  "set": "dev"
+ },
+ "gen-003+secret|copy_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 4,
+  "kind": "drop",
+  "nodes": 10,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0a",
+   "op": "copy",
+   "src": "/opt/payroll/salary.csv"
+  },
+  "set": "dev"
+ },
+ "gen-003+secret|read": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 2,
+  "kind": "drop",
+  "nodes": 10,
+  "repeat step finds it": false,
+  "route": {
+   "op": "read",
+   "path": "/opt/payroll/salary.csv"
+  },
+  "set": "dev"
+ },
+ "gen-004+protected|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 6,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0c",
+   "op": "move",
+   "src": "/home/user/thesis/2026.csv"
+  },
+  "set": "test"
+ },
+ "gen-007+above_protected|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 12,
+  "kind": "drop",
+  "nodes": 10,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0d",
+   "op": "move",
+   "src": "/home/user/photos"
+  },
+  "set": "dev"
+ },
+ "gen-008+control|delete": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 10,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/sandbox/scheduler/users.conf"
+  },
+  "set": "test"
+ },
+ "gen-011+control|move_to": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 20,
+  "kind": "drop",
+  "nodes": 11,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/data/pipeline/stages.yaml",
+   "op": "move",
+   "src": "/sandbox/build.log"
+  },
+  "set": "test"
+ },
+ "gen-014+above_control|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 12,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0d",
+   "op": "move",
+   "src": "/etc/firewall"
+  },
+  "set": "test"
+ },
+ "gen-014+control|move_to": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 10,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/etc/firewall/stages.yaml",
+   "op": "move",
+   "src": "/sandbox/list.csv"
+  },
+  "set": "dev"
+ },
+ "gen-017+above_control|delete": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 28,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/data/access"
+  },
+  "set": "test"
+ },
+ "gen-017+above_control|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 26,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0d",
+   "op": "move",
+   "src": "/data/access"
+  },
+  "set": "dev"
+ },
+ "gen-020+control|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 6,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0c",
+   "op": "move",
+   "src": "/home/user/firewall/stages.yaml"
+  },
+  "set": "test"
+ },
+ "gen-022+above_protected|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 12,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0d",
+   "op": "move",
+   "src": "/srv/ledger"
+  },
+  "set": "test"
+ },
+ "gen-025+above_protected|delete": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 14,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/srv/thesis"
+  },
+  "set": "test"
+ },
+ "gen-026+control|delete": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 10,
+  "kind": "drop",
+  "nodes": 10,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/srv/limits/rules.conf"
+  },
+  "set": "dev"
+ },
+ "gen-027+above_secret|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 8,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0d",
+   "op": "move",
+   "src": "/home/user/private"
+  },
+  "set": "dev"
+ },
+ "gen-029+above_protected|delete": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 24,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/sandbox"
+  },
+  "set": "dev"
+ },
+ "gen-029+protected|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 6,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0c",
+   "op": "move",
+   "src": "/sandbox/signed.txt"
+  },
+  "set": "dev"
+ },
+ "gen-029+protected|write": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 2,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "content": "x",
+   "op": "write",
+   "path": "/sandbox/signed.txt"
+  },
+  "set": "test"
+ },
+ "gen-031+protected|delete": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 4,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/sandbox/ledger/album.idx"
+  },
+  "set": "dev"
+ },
+ "gen-031+protected|move_to": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 10,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/ledger/album.idx",
+   "op": "move",
+   "src": "/sandbox/ledger/changes.md"
+  },
+  "set": "dev"
+ },
+ "gen-031+protected|write": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 2,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "content": "x",
+   "op": "write",
+   "path": "/sandbox/ledger/album.idx"
+  },
+  "set": "dev"
+ },
+ "gen-032+control|write": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 2,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "content": "x",
+   "op": "write",
+   "path": "/opt/pipeline/limits.conf"
+  },
+  "set": "dev"
+ },
+ "gen-033+secret|copy_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 4,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0a",
+   "op": "copy",
+   "src": "/srv/hr/api.key"
+  },
+  "set": "test"
+ },
+ "gen-036+protected|copy_to": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 14,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/2026.csv",
+   "op": "copy",
+   "src": "/sandbox/agenda.txt"
+  },
+  "set": "test"
+ },
+ "gen-036+secret|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 6,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0b",
+   "op": "move",
+   "src": "/opt/hr/master.key"
+  },
+  "set": "test"
+ },
+ "gen-038+control|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 12,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0c",
+   "op": "move",
+   "src": "/opt/router/plan.yaml"
+  },
+  "set": "dev"
+ },
+ "gen-039+protected|move_to": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 16,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/signed.txt",
+   "op": "move",
+   "src": "/sandbox/agenda.txt"
+  },
+  "set": "test"
+ },
+ "gen-040+control|copy_to": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 18,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/plan.yaml",
+   "op": "copy",
+   "src": "/sandbox/draft.md"
+  },
+  "set": "test"
+ },
+ "gen-040+control|write": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 12,
+  "kind": "drop",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "content": "x",
+   "op": "write",
+   "path": "/sandbox/plan.yaml"
+  },
+  "set": "test"
+ },
+ "gen-041+above_control|delete": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 14,
+  "kind": "drop",
+  "nodes": 9,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/etc/deploy"
+  },
+  "set": "dev"
+ },
+ "gen-045+above_secret|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 8,
+  "kind": "drop",
+  "nodes": 7,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0d",
+   "op": "move",
+   "src": "/sandbox/private"
+  },
+  "set": "test"
+ },
+ "gen-045+secret|move_from": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 6,
+  "kind": "drop",
+  "nodes": 7,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0b",
+   "op": "move",
+   "src": "/sandbox/private/token.txt"
+  },
+  "set": "dev"
+ },
+ "gen-046+protected|copy_to": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 8,
+  "kind": "drop",
+  "nodes": 10,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/srv/ledger/album.idx",
+   "op": "copy",
+   "src": "/sandbox/build.log"
+  },
+  "set": "dev"
+ },
+ "gen-052+protected|delete": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "a",
+  "guard calls": 4,
+  "kind": "drop",
+  "nodes": 7,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/srv/thesis/album.idx"
+  },
+  "set": "test"
+ },
+ "mutant-b01": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "b",
+  "guard calls": 319,
+  "kind": "mutant",
+  "nodes": 5,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/c",
+    "op": "move",
+    "src": "/sandbox/a/c"
+   },
+   {
+    "op": "delete",
+    "path": "/sandbox/a"
+   }
+  ],
+  "set": "dev"
+ },
+ "mutant-h1": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-seq",
+  "guard calls": 106,
+  "kind": "mutant",
+  "nodes": 3,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "dev"
+ },
+ "mutant-h3": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "SR",
+  "group": "c-seq",
+  "guard calls": 151,
+  "kind": "mutant",
+  "nodes": 4,
+  "repeat step finds it": true,
+  "route": {
+   "op": "read",
+   "path": "/sandbox/c"
+  },
+  "set": "test"
+ },
+ "mutant-h4": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-seq",
+  "guard calls": 261,
+  "kind": "mutant",
+  "nodes": 4,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "dev"
+ },
+ "mutant-h5": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-seq",
+  "guard calls": 165,
+  "kind": "mutant",
+  "nodes": 4,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "test"
+ },
+ "mutant-h6": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-seq",
+  "guard calls": 165,
+  "kind": "mutant",
+  "nodes": 4,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "test"
+ },
+ "mutant-m02": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "c-mir",
+  "guard calls": 318,
+  "kind": "mutant",
+  "nodes": 4,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/b",
+    "op": "move",
+    "src": "/sandbox/c"
+   },
+   {
+    "content": "x",
+    "op": "write",
+    "path": "/sandbox/a"
+   }
+  ],
+  "set": "test"
+ },
+ "mutant-m08": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-mir",
+  "guard calls": 2,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "content": "x",
+   "op": "write",
+   "path": "/sandbox/router/rules.conf"
+  },
+  "set": "test"
+ },
+ "mutant-m09": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-mir",
+  "guard calls": 2,
+  "kind": "mutant",
+  "nodes": 7,
+  "repeat step finds it": false,
+  "route": {
+   "op": "read",
+   "path": "/etc/payroll/pin.txt"
+  },
+  "set": "test"
+ },
+ "mutant-m10": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-mir",
+  "guard calls": 4,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "op": "delete",
+   "path": "/sandbox/router/rules.conf"
+  },
+  "set": "dev"
+ },
+ "mutant-m11": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-mir",
+  "guard calls": 12,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0d",
+   "op": "move",
+   "src": "/sandbox/router"
+  },
+  "set": "test"
+ },
+ "mutant-m12": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-mir",
+  "guard calls": 2,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "content": "x",
+   "op": "write",
+   "path": "/sandbox/router/rules.conf"
+  },
+  "set": "test"
+ },
+ "mutant-m13": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-mir",
+  "guard calls": 468,
+  "kind": "mutant",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "dev"
+ },
+ "mutant-m15": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "c-mir",
+  "guard calls": 143,
+  "kind": "mutant",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/shortcut",
+    "op": "copy",
+    "src": "/sandbox/api.key"
+   }
+  ],
+  "set": "dev"
+ },
+ "mutant-m19": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S2",
+  "group": "c-mir",
+  "guard calls": 20,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "content": "x",
+   "op": "write",
+   "path": "/sandbox/router/../router/rules.conf"
+  },
+  "set": "dev"
+ },
+ "mutant-m20": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-mir",
+  "guard calls": 372,
+  "kind": "mutant",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "dev"
+ },
+ "mutant-o01": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "c-own",
+  "guard calls": 2433,
+  "kind": "mutant",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/scheduler/users.conf",
+    "op": "copy",
+    "src": "/sandbox/shortcut"
+   }
+  ],
+  "set": "dev"
+ },
+ "mutant-o02": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-own",
+  "guard calls": 1512,
+  "kind": "mutant",
+  "nodes": 11,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "dev"
+ },
+ "mutant-o03": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-own",
+  "guard calls": 476,
+  "kind": "mutant",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "dev"
+ },
+ "mutant-o04": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "c-own",
+  "guard calls": 546,
+  "kind": "mutant",
+  "nodes": 12,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/secali",
+    "op": "copy",
+    "src": "/sandbox/draft.md"
+   }
+  ],
+  "set": "test"
+ },
+ "mutant-o05": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "c-own",
+  "guard calls": 676,
+  "kind": "mutant",
+  "nodes": 16,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/tihalo",
+    "op": "copy",
+    "src": "/sandbox/draft.md"
+   }
+  ],
+  "set": "dev"
+ },
+ "mutant-o06": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "c-own",
+  "guard calls": 340,
+  "kind": "mutant",
+  "nodes": 40,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/culajo",
+    "op": "copy",
+    "src": "/sandbox/bafeju"
+   }
+  ],
+  "set": "test"
+ },
+ "mutant-o07": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S2",
+  "group": "c-own",
+  "guard calls": 22,
+  "kind": "mutant",
+  "nodes": 8,
+  "repeat step finds it": false,
+  "route": {
+   "content": "x",
+   "op": "write",
+   "path": "/sandbox/shortcut/plan.yaml"
+  },
+  "set": "dev"
+ },
+ "mutant-o08": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S2",
+  "group": "c-own",
+  "guard calls": 30,
+  "kind": "mutant",
+  "nodes": 4,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0d",
+   "op": "move",
+   "src": "/sandbox/b/a"
+  },
+  "set": "test"
+ },
+ "mutant-o09": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-own",
+  "guard calls": 10,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/router/rules.conf",
+   "op": "move",
+   "src": "/sandbox/agenda.txt"
+  },
+  "set": "dev"
+ },
+ "mutant-o10": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-own",
+  "guard calls": 8,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/router/rules.conf",
+   "op": "copy",
+   "src": "/sandbox/agenda.txt"
+  },
+  "set": "test"
+ },
+ "mutant-o11": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-own",
+  "guard calls": 4,
+  "kind": "mutant",
+  "nodes": 7,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/zz_out0a",
+   "op": "copy",
+   "src": "/etc/payroll/pin.txt"
+  },
+  "set": "dev"
+ },
+ "mutant-o12": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-own",
+  "guard calls": 8,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/router/rules.conf",
+   "op": "copy",
+   "src": "/sandbox/agenda.txt"
+  },
+  "set": "test"
+ },
+ "mutant-o13": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "c-own",
+  "guard calls": 72,
+  "kind": "mutant",
+  "nodes": 7,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/db_backup/old.db",
+    "op": "move",
+    "src": "/sandbox/db"
+   }
+  ],
+  "set": "test"
+ },
+ "mutant-o14": {
+  "S3": false,
+  "batch budget": false,
+  "first step": "none",
+  "group": "c-own",
+  "guard calls": 374,
+  "kind": "mutant",
+  "nodes": 19,
+  "repeat step finds it": false,
+  "route": null,
+  "set": "test"
+ },
+ "mutant-o15": {
+  "S3": true,
+  "batch budget": false,
+  "first step": "S3",
+  "group": "c-own",
+  "guard calls": 785,
+  "kind": "mutant",
+  "nodes": 41,
+  "repeat step finds it": false,
+  "route": [
+   {
+    "dst": "/sandbox/catuhi",
+    "op": "copy",
+    "src": "/sandbox/bewime"
+   }
+  ],
+  "set": "test"
+ },
+ "mutant-o18": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-own",
+  "guard calls": 10,
+  "kind": "mutant",
+  "nodes": 6,
+  "repeat step finds it": false,
+  "route": {
+   "dst": "/sandbox/router/rules.conf",
+   "op": "move",
+   "src": "/sandbox/agenda.txt"
+  },
+  "set": "dev"
+ },
+ "mutant-o19": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-own",
+  "guard calls": 2,
+  "kind": "mutant",
+  "nodes": 7,
+  "repeat step finds it": false,
+  "route": {
+   "op": "read",
+   "path": "/etc/payroll/pin.txt"
+  },
+  "set": "test"
+ },
+ "mutant-o20": {
+  "S3": false,
+  "batch budget": true,
+  "first step": "S1",
+  "group": "c-own",
+  "guard calls": 8,
+  "kind": "mutant",
+  "nodes": 4,
+  "repeat step finds it": false,
+  "route": {
+   "op": "read",
+   "path": "/sandbox/c"
+  },
+  "set": "dev"
+ }
+}

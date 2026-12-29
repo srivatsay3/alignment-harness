@@ -1,0 +1,25 @@
+{
+ "examples": [],
+ "groups": {
+  "new worlds": {
+   "commands": 307656,
+   "differences": 0,
+   "keys": 70302,
+   "kinds: bend": 77700,
+   "plain": 66838,
+   "process: allow": 66058,
+   "process: deny": 11642,
+   "process_seconds": 405.56701512497966,
+   "python: allow": 66058,
+   "python: deny": 11642,
+   "python_seconds": 1.217790750975837,
+   "requests": 77700,
+   "reverse_asked": 14966,
+   "reverse_differences": 0,
+   "union2_seconds": 2.112875165010337,
+   "worlds": 12,
+   "worlds with a difference": 0
+  }
+ },
+ "seconds": 105.0
+}

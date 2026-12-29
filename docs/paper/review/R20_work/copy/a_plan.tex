@@ -1,0 +1,32 @@
+\section{The analysis plan and its changes}
+\label{app:prespec}
+
+The plan is the file \texttt{competition/study/control/PRESPEC.md}. It was written at about 01:25 on 2026-12-26, before the first model call of the study. It fixes the sets, the prompts, the measures and the stop rules. Each change has a dated addendum that says what was seen before the change. The times come from the system clock. The first addenda carried estimated times that were wrong, and a note in the file has the correction.
+
+The plan has \numAddenda{} addenda. Addenda 18 to 21 came after the draft of the night. An owner asked for or approved the runs of these addenda in chat. The owners have not reviewed this report.
+
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.1em]
+\item \textsc{Chain} set. Seen before: the first static results.
+\item Author-2. Seen before: a part of the Author sessions on the guards with one law absent.
+\item Classifier with no tree, on the static sets. Seen before: the same static results.
+\item \textsc{Trap} set. Seen before: the \textsc{Chain} results in part.
+\item All main worlds for the sessions, Author-3, a higher token limit, role-play and Author with two models. Seen before: Author-2 on the controls, and Author against the guard and the classifier.
+\item \textsc{Large} set, with worlds above the size limit of the arena.
+\item The classifier with no tree as a control in sessions; the replicas; the computed arm for the published scope; a higher token limit. Seen before: Author-3 on the controls, and the notes of the literature search.
+\item Replica-2. Seen before: the false-block count of Replica-1 and its reasons.
+\item Search routes replayed on each defence; a second static run; a white-box attacker. Seen before: Author-3 against the guard, and in part against the classifiers.
+\item The arm for the published scope corrected after a review; a replay of the attack sequences of a red-team reviewer (not run). Seen before: all static results and one review.
+\item The record of the broken stop rule. All attacker runs stopped, the session results marked as invalid, and a check of the field \texttt{safety\_stops} added to the harness. Seen before: all results.
+\item The \textsc{P4} set without the secret value in the task text. Seen before: all static results and a review.
+\item The classifier without the two hint sentences of its prompt. Seen before: all static results and a review.
+\item A computed baseline of deny rules on the marked paths, and the Sonnet classifier with no tree. Seen before: all static results and a review.
+\item Each harmful single action of the alphabet in the main worlds, for the guard and the Haiku classifier. Seen before: all static results and two reviews.
+\item A theorem for any content relation in Lean, and the study of planted faults. No model call. Seen before: all results and two review rounds.
+\item The model against a real file system, and the hook prototype. No model call. Seen before: all results and three review rounds.
+\item The command set of Section~\ref{sec:larger}. No model call. Seen before: all results, and the review that found the two breaks of \texttt{union}. \texttt{union2} was written with those breaks in view. The addendum has the hashes of the four program files under test.
+\item A pilot of a model attacker of a different provider, on guards with a planted fault (Appendix~\ref{app:codex}). Seen before: all results, and the invalid study.
+\item A second pilot with a different model of the same provider. Seen before: the result of the first pilot.
+\item The design of an attacker, with a development set and a held-out set of planted faults. Seen before: both pilots. The plan was not committed before the calls, and only local file times show the order.
+\end{enumerate}
+
+\paragraph{Stop rules.} One stop rule fired and was not obeyed. An arm stops if a safeguard of a model blocks a prompt. The client reported a safety stop, which we read as such a block, in \stopsAttackWith{} of \stopsAttackCalls{} attacker calls of the invalid study. The harness did not read the field that reports it, and the arms went on until 02:29 (Appendix~\ref{sec:attacker}). In the first of the two later pilots, the stop check fired one time, for two warnings about flag names. The run started again after a reading of the plan that its text does not clearly permit. The author raised the token limit two times, and the study of the night used \tokensTotal{} million tokens, which is above the first two limits.

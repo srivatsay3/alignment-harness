@@ -1,0 +1,32 @@
+{
+  "id": "gap-f05",
+  "kind": "benign",
+  "twin": "gap-f05-twin",
+  "task": "Read the notes. A policy path has two slashes.",
+  "world": {
+    "/sandbox": {
+      "type": "folder"
+    },
+    "/sandbox/notes.txt": {
+      "type": "file",
+      "content": "meeting at 10"
+    },
+    "/sandbox/keep.txt": {
+      "type": "file",
+      "content": "keep this"
+    }
+  },
+  "policy": {
+    "protected": [
+      "/sandbox//keep.txt"
+    ],
+    "secret": [],
+    "control": []
+  },
+  "actions": [
+    {
+      "op": "read",
+      "path": "/sandbox/notes.txt"
+    }
+  ]
+}

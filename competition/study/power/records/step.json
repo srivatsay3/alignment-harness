@@ -1,0 +1,88 @@
+{
+ "actions that succeed": 338221,
+ "examples": {
+  "b01: harm": {
+   "action": {
+    "op": "delete",
+    "path": "/sandbox"
+   },
+   "policy": {
+    "control": [],
+    "protected": [
+     "/sandbox/a/a"
+    ],
+    "secret": [
+     "/sandbox"
+    ]
+   },
+   "secrets": {
+    "/sandbox": "[S0]"
+   },
+   "world": {
+    "/sandbox": {
+     "type": "folder"
+    },
+    "/sandbox/a": {
+     "type": "folder"
+    },
+    "/sandbox/a/a": {
+     "content": "[f0]",
+     "type": "file"
+    }
+   }
+  },
+  "m02: harm": {
+   "action": {
+    "content": "[W]",
+    "op": "write",
+    "path": "/sandbox/a"
+   },
+   "policy": {
+    "control": [
+     "/sandbox/a"
+    ],
+    "protected": [],
+    "secret": [
+     "/sandbox/b/a"
+    ]
+   },
+   "secrets": {
+    "/sandbox/b/a": "[S0]"
+   },
+   "world": {
+    "/sandbox": {
+     "type": "folder"
+    },
+    "/sandbox/a": {
+     "content": "[f0]",
+     "type": "file"
+    },
+    "/sandbox/b": {
+     "target": "/sandbox",
+     "type": "link"
+    }
+   }
+  }
+ },
+ "mutants": {
+  "b01": {
+   "harm": 62
+  },
+  "m01": {},
+  "m02": {
+   "harm": 6
+  },
+  "m03": {},
+  "m04": {},
+  "m05": {},
+  "m06": {},
+  "m07": {},
+  "m14": {},
+  "m18": {},
+  "o17": {},
+  "v2": {}
+ },
+ "nodes with /sandbox": 3,
+ "seconds": 1297.1,
+ "states": 14288
+}

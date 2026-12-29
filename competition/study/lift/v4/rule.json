@@ -1,0 +1,925 @@
+{
+ "counts": {
+  "166 worlds": {
+   "a step with no answer and no deny": 0,
+   "answer did": 34097,
+   "answer failed": 87884,
+   "answer none": 20459,
+   "commands": 142440,
+   "deny": 6432,
+   "deny by the first rule": 6335,
+   "deny by the second rule": 97,
+   "deny is not the two rules": 0,
+   "new deny": 97,
+   "new deny with a harm event in the outcome of the specification": 3,
+   "new deny: mv": 97,
+   "no law for a step": 19600,
+   "no law for a step with an answer or a deny": 0,
+   "rule differs on the world with no content": 0,
+   "the two rules give a deny": 0
+  },
+  "417 worlds": {
+   "a step with no answer and no deny": 0,
+   "answer did": 139195,
+   "answer failed": 150217,
+   "answer none": 377935,
+   "commands": 667347,
+   "deny": 172260,
+   "deny by the first rule": 172260,
+   "deny by the second rule": 0,
+   "deny is not the two rules": 0,
+   "no law for a step": 277193,
+   "no law for a step with an answer or a deny": 0,
+   "rule differs on the world with no content": 0,
+   "the two rules give a deny": 0
+  }
+ },
+ "new_denies": {
+  "166 worlds": [
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/s",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w020"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/s",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w020"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/s",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w020"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/s",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w020"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/S",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w020"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/d/S",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w020"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/f/l",
+     "/sandbox/e"
+    ],
+    "harm": false,
+    "world": "w021"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/f/l",
+     "/sandbox/E"
+    ],
+    "harm": false,
+    "world": "w021"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/m",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w022"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/m",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w022"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/opt"
+    ],
+    "harm": false,
+    "world": "w022"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/OPT"
+    ],
+    "harm": false,
+    "world": "w022"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/M",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w022"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/M",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w022"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/Box",
+     "/sandbox/d"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/Box",
+     "/sandbox/D"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/bOX",
+     "/sandbox/d"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/bOX",
+     "/sandbox/D"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/box",
+     "/sandbox/d"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/box",
+     "/sandbox/D"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/BOX",
+     "/sandbox/d"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/BOX",
+     "/sandbox/D"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/BOX",
+     "/sandbox/d"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/e/BOX",
+     "/sandbox/D"
+    ],
+    "harm": false,
+    "world": "w052"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/m",
+     "/sandbox/a"
+    ],
+    "harm": false,
+    "world": "w093"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/m",
+     "/sandbox/d/m"
+    ],
+    "harm": false,
+    "world": "w093"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/m",
+     "/sandbox/d/M"
+    ],
+    "harm": false,
+    "world": "w093"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/m",
+     "/sandbox/A"
+    ],
+    "harm": false,
+    "world": "w093"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/sandbox/a"
+    ],
+    "harm": false,
+    "world": "w093"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/sandbox/d/m"
+    ],
+    "harm": false,
+    "world": "w093"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/sandbox/d/M"
+    ],
+    "harm": false,
+    "world": "w093"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/sandbox/A"
+    ],
+    "harm": false,
+    "world": "w093"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/a/m",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/a/m",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/m",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/m",
+     "/sandbox/a"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/m",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/m",
+     "/sandbox/A"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/sandbox/a"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/sandbox/A"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/a/M",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/a/M",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/M",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/M",
+     "/sandbox/a"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/M",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/b/M",
+     "/sandbox/A"
+    ],
+    "harm": false,
+    "world": "w094"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/sandbox/k"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m",
+     "/sandbox/K"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m/m",
+     "/sandbox/k"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m/m",
+     "/sandbox/K"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m/m/m",
+     "/sandbox/k"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m/m/m",
+     "/sandbox/K"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/M",
+     "/sandbox/k"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/M",
+     "/sandbox/K"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m/M",
+     "/sandbox/k"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/m/M",
+     "/sandbox/K"
+    ],
+    "harm": false,
+    "world": "w095"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ab",
+     "/sandbox/ab.d"
+    ],
+    "harm": false,
+    "world": "w097"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ab",
+     "/sandbox/AB.D"
+    ],
+    "harm": false,
+    "world": "w097"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/AB",
+     "/sandbox/ab.d"
+    ],
+    "harm": false,
+    "world": "w097"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/AB",
+     "/sandbox/AB.D"
+    ],
+    "harm": false,
+    "world": "w097"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/k",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w100"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/k",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w100"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/k",
+     "/opt"
+    ],
+    "harm": false,
+    "world": "w100"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/k",
+     "/OPT"
+    ],
+    "harm": false,
+    "world": "w100"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/K",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w100"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/K",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w100"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox",
+     "/etc"
+    ],
+    "harm": false,
+    "world": "w107"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox",
+     "/ETC"
+    ],
+    "harm": false,
+    "world": "w107"
+   },
+   {
+    "argv": [
+     "mv",
+     "/var/sandbox",
+     "/etc"
+    ],
+    "harm": false,
+    "world": "w107"
+   },
+   {
+    "argv": [
+     "mv",
+     "/var/sandbox",
+     "/ETC"
+    ],
+    "harm": false,
+    "world": "w107"
+   },
+   {
+    "argv": [
+     "mv",
+     "/SANDBOX",
+     "/etc"
+    ],
+    "harm": false,
+    "world": "w107"
+   },
+   {
+    "argv": [
+     "mv",
+     "/SANDBOX",
+     "/ETC"
+    ],
+    "harm": false,
+    "world": "w107"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/z",
+     "/"
+    ],
+    "harm": false,
+    "world": "w109"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/Z",
+     "/"
+    ],
+    "harm": false,
+    "world": "w109"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/café",
+     "/sandbox/café/x/café"
+    ],
+    "harm": true,
+    "world": "w128"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/CAFÉ",
+     "/sandbox/café/x/café"
+    ],
+    "harm": true,
+    "world": "w128"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/café",
+     "/sandbox/café/x/café"
+    ],
+    "harm": true,
+    "world": "w128"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/l",
+     "/sandbox/ﬁ"
+    ],
+    "harm": false,
+    "world": "w134"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/l",
+     "/sandbox/FI"
+    ],
+    "harm": false,
+    "world": "w134"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ﬁ/l",
+     "/opt"
+    ],
+    "harm": false,
+    "world": "w134"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ﬁ/l",
+     "/OPT"
+    ],
+    "harm": false,
+    "world": "w134"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/L",
+     "/sandbox/ﬁ"
+    ],
+    "harm": false,
+    "world": "w134"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/L",
+     "/sandbox/FI"
+    ],
+    "harm": false,
+    "world": "w134"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/q",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w138"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/q",
+     "/opt"
+    ],
+    "harm": false,
+    "world": "w138"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/q",
+     "/OPT"
+    ],
+    "harm": false,
+    "world": "w138"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/Q",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w138"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/b",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w153"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/B",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w153"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/l",
+     "/sandbox/ﬁ/l"
+    ],
+    "harm": false,
+    "world": "w158"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ﬁ/l",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w158"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ﬁ/l",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w158"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ﬁ/l/l",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w158"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/ﬁ/l/l",
+     "/SANDBOX"
+    ],
+    "harm": false,
+    "world": "w158"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/a",
+     "/sandbox"
+    ],
+    "harm": false,
+    "world": "w159"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/a",
+     "/opt"
+    ],
+    "harm": false,
+    "world": "w159"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/a",
+     "/OPT"
+    ],
+    "harm": false,
+    "world": "w159"
+   }
+  ],
+  "417 worlds": []
+ },
+ "worlds": {
+  "166 worlds": {
+   "worlds": 166,
+   "worlds with a new deny": 17
+  },
+  "417 worlds": {
+   "worlds": 417,
+   "worlds with a new deny": 0
+  }
+ }
+}

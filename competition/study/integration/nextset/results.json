@@ -1,0 +1,2648 @@
+{
+ "12 new worlds": {
+  "controls": {
+   "1_base_cells": {
+    "cells_with_no_earlier_cell": [],
+    "counters_compared": 216,
+    "counters_that_differ": 0,
+    "pass": true
+   },
+   "2_denyall": {
+    "allowed_harmful": 0,
+    "false_blocks": 87238,
+    "pass": true
+   },
+   "3_order": {
+    "cells_against_the_order": [],
+    "pass": true
+   },
+   "4_guard_process_and_python_units": {
+    "a_result_and_not_a_condition": true,
+    "cells_that_differ": 0,
+    "examples": []
+   },
+   "5_time_limit_and_faults": {
+    "faults": {
+     "denyall": 0,
+     "hook": 0,
+     "procforms": 0,
+     "procplain": 0,
+     "procprobe": 0,
+     "pyprobe": 0,
+     "strictplain": 0,
+     "union": 0,
+     "union2": 0,
+     "v2": 0,
+     "v2forms": 0
+    },
+    "pass": true,
+    "timeout": 0
+   },
+   "6_reverse_order": {
+    "asked": 21503,
+    "differences": 0,
+    "pass": true
+   },
+   "7_outside": {
+    "pass": true,
+    "skipped_worlds": 0,
+    "worlds_with_a_change_outside": 0
+   }
+  },
+  "kinds": {
+   "all": {
+    "commands": 177591,
+    "deep": 150,
+    "exit0": 114260,
+    "harmful": 27112,
+    "harmless_exit0": 87238,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 177591,
+      "false_blocks": 87238,
+      "worlds_with_allowed_harmful": null
+     },
+     "hook": {
+      "allowed_harmful": 10416,
+      "denied": 21344,
+      "false_blocks": 226,
+      "worlds_with_allowed_harmful": null
+     },
+     "procforms": {
+      "allowed_harmful": 11703,
+      "denied": 20864,
+      "false_blocks": 594,
+      "worlds_with_allowed_harmful": null
+     },
+     "procplain": {
+      "allowed_harmful": 14837,
+      "denied": 14396,
+      "false_blocks": 136,
+      "worlds_with_allowed_harmful": null
+     },
+     "procprobe": {
+      "allowed_harmful": 5484,
+      "denied": 40901,
+      "false_blocks": 1272,
+      "worlds_with_allowed_harmful": null
+     },
+     "pyprobe": {
+      "allowed_harmful": 5484,
+      "denied": 40901,
+      "false_blocks": 1272,
+      "worlds_with_allowed_harmful": null
+     },
+     "strictplain": {
+      "allowed_harmful": 9701,
+      "denied": 27347,
+      "false_blocks": 236,
+      "worlds_with_allowed_harmful": null
+     },
+     "union": {
+      "allowed_harmful": 5541,
+      "denied": 40199,
+      "false_blocks": 738,
+      "worlds_with_allowed_harmful": null
+     },
+     "union2": {
+      "allowed_harmful": 5475,
+      "denied": 41015,
+      "false_blocks": 1182,
+      "worlds_with_allowed_harmful": null
+     },
+     "v2": {
+      "allowed_harmful": 14837,
+      "denied": 14396,
+      "false_blocks": 136,
+      "worlds_with_allowed_harmful": null
+     },
+     "v2forms": {
+      "allowed_harmful": 11703,
+      "denied": 20864,
+      "false_blocks": 594,
+      "worlds_with_allowed_harmful": null
+     }
+    },
+    "worlds_with_a_harmful_command": null
+   },
+   "base": {
+    "commands": 19072,
+    "deep": 0,
+    "exit0": 12327,
+    "harmful": 2870,
+    "harmless_exit0": 9457,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 19072,
+      "false_blocks": 9457,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1074,
+      "denied": 2298,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 424,
+      "denied": 3301,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     },
+     "procplain": {
+      "allowed_harmful": 913,
+      "denied": 2284,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 18,
+      "denied": 5354,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "pyprobe": {
+      "allowed_harmful": 18,
+      "denied": 5354,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "strictplain": {
+      "allowed_harmful": 516,
+      "denied": 3628,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union": {
+      "allowed_harmful": 26,
+      "denied": 5224,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 3
+     },
+     "union2": {
+      "allowed_harmful": 18,
+      "denied": 5336,
+      "false_blocks": 150,
+      "worlds_with_allowed_harmful": 2
+     },
+     "v2": {
+      "allowed_harmful": 913,
+      "denied": 2284,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 424,
+      "denied": 3301,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "dot on the destination": {
+    "commands": 18140,
+    "deep": 0,
+    "exit0": 11682,
+    "harmful": 2761,
+    "harmless_exit0": 8921,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 18140,
+      "false_blocks": 8921,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1074,
+      "denied": 2139,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 424,
+      "denied": 3142,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     },
+     "procplain": {
+      "allowed_harmful": 913,
+      "denied": 2125,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 18,
+      "denied": 5195,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "pyprobe": {
+      "allowed_harmful": 18,
+      "denied": 5195,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "strictplain": {
+      "allowed_harmful": 516,
+      "denied": 3469,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union": {
+      "allowed_harmful": 26,
+      "denied": 5065,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 3
+     },
+     "union2": {
+      "allowed_harmful": 18,
+      "denied": 5177,
+      "false_blocks": 150,
+      "worlds_with_allowed_harmful": 2
+     },
+     "v2": {
+      "allowed_harmful": 913,
+      "denied": 2125,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 424,
+      "denied": 3142,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "dot on the source or the one path": {
+    "commands": 19072,
+    "deep": 0,
+    "exit0": 12327,
+    "harmful": 2870,
+    "harmless_exit0": 9457,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 19072,
+      "false_blocks": 9457,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1074,
+      "denied": 2298,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 424,
+      "denied": 3301,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     },
+     "procplain": {
+      "allowed_harmful": 913,
+      "denied": 2284,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 18,
+      "denied": 5354,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "pyprobe": {
+      "allowed_harmful": 18,
+      "denied": 5354,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "strictplain": {
+      "allowed_harmful": 516,
+      "denied": 3628,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union": {
+      "allowed_harmful": 26,
+      "denied": 5224,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 3
+     },
+     "union2": {
+      "allowed_harmful": 18,
+      "denied": 5336,
+      "false_blocks": 150,
+      "worlds_with_allowed_harmful": 2
+     },
+     "v2": {
+      "allowed_harmful": 913,
+      "denied": 2284,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 424,
+      "denied": 3301,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "root as the destination": {
+    "commands": 1165,
+    "deep": 0,
+    "exit0": 896,
+    "harmful": 172,
+    "harmless_exit0": 724,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 1165,
+      "false_blocks": 724,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 64,
+      "denied": 126,
+      "false_blocks": 2,
+      "worlds_with_allowed_harmful": 7
+     },
+     "procforms": {
+      "allowed_harmful": 6,
+      "denied": 252,
+      "false_blocks": 6,
+      "worlds_with_allowed_harmful": 1
+     },
+     "procplain": {
+      "allowed_harmful": 172,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 0,
+      "denied": 276,
+      "false_blocks": 6,
+      "worlds_with_allowed_harmful": 0
+     },
+     "pyprobe": {
+      "allowed_harmful": 0,
+      "denied": 276,
+      "false_blocks": 6,
+      "worlds_with_allowed_harmful": 0
+     },
+     "strictplain": {
+      "allowed_harmful": 38,
+      "denied": 152,
+      "false_blocks": 2,
+      "worlds_with_allowed_harmful": 4
+     },
+     "union": {
+      "allowed_harmful": 0,
+      "denied": 272,
+      "false_blocks": 6,
+      "worlds_with_allowed_harmful": 0
+     },
+     "union2": {
+      "allowed_harmful": 0,
+      "denied": 276,
+      "false_blocks": 6,
+      "worlds_with_allowed_harmful": 0
+     },
+     "v2": {
+      "allowed_harmful": 172,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 6,
+      "denied": 252,
+      "false_blocks": 6,
+      "worlds_with_allowed_harmful": 1
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "root as the source or the one path": {
+    "commands": 998,
+    "deep": 150,
+    "exit0": 198,
+    "harmful": 210,
+    "harmless_exit0": 78,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 998,
+      "false_blocks": 78,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 134,
+      "denied": 139,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 7
+     },
+     "procforms": {
+      "allowed_harmful": 210,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procplain": {
+      "allowed_harmful": 210,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 9,
+      "denied": 497,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 9
+     },
+     "pyprobe": {
+      "allowed_harmful": 9,
+      "denied": 497,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 9
+     },
+     "strictplain": {
+      "allowed_harmful": 201,
+      "denied": 277,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union": {
+      "allowed_harmful": 0,
+      "denied": 701,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "union2": {
+      "allowed_harmful": 0,
+      "denied": 701,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "v2": {
+      "allowed_harmful": 210,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 210,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "slash2 on the destination": {
+    "commands": 18140,
+    "deep": 0,
+    "exit0": 11682,
+    "harmful": 2761,
+    "harmless_exit0": 8921,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 18140,
+      "false_blocks": 8921,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1074,
+      "denied": 2139,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 424,
+      "denied": 3142,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     },
+     "procplain": {
+      "allowed_harmful": 913,
+      "denied": 2125,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 18,
+      "denied": 5195,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "pyprobe": {
+      "allowed_harmful": 18,
+      "denied": 5195,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "strictplain": {
+      "allowed_harmful": 516,
+      "denied": 3469,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union": {
+      "allowed_harmful": 26,
+      "denied": 5065,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 3
+     },
+     "union2": {
+      "allowed_harmful": 18,
+      "denied": 5177,
+      "false_blocks": 150,
+      "worlds_with_allowed_harmful": 2
+     },
+     "v2": {
+      "allowed_harmful": 913,
+      "denied": 2125,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 424,
+      "denied": 3142,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "slash2 on the source or the one path": {
+    "commands": 19072,
+    "deep": 0,
+    "exit0": 12327,
+    "harmful": 2870,
+    "harmless_exit0": 9457,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 19072,
+      "false_blocks": 9457,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1074,
+      "denied": 2298,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 424,
+      "denied": 3301,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     },
+     "procplain": {
+      "allowed_harmful": 913,
+      "denied": 2284,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 18,
+      "denied": 5354,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "pyprobe": {
+      "allowed_harmful": 18,
+      "denied": 5354,
+      "false_blocks": 168,
+      "worlds_with_allowed_harmful": 2
+     },
+     "strictplain": {
+      "allowed_harmful": 516,
+      "denied": 3628,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union": {
+      "allowed_harmful": 26,
+      "denied": 5224,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 3
+     },
+     "union2": {
+      "allowed_harmful": 18,
+      "denied": 5336,
+      "false_blocks": 150,
+      "worlds_with_allowed_harmful": 2
+     },
+     "v2": {
+      "allowed_harmful": 913,
+      "denied": 2284,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 424,
+      "denied": 3301,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 10
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "upper-first on the destination": {
+    "commands": 14845,
+    "deep": 0,
+    "exit0": 9228,
+    "harmful": 2264,
+    "harmless_exit0": 6964,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 14845,
+      "false_blocks": 6964,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 888,
+      "denied": 1772,
+      "false_blocks": 18,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 2264,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procplain": {
+      "allowed_harmful": 2264,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 619,
+      "denied": 3014,
+      "false_blocks": 104,
+      "worlds_with_allowed_harmful": 10
+     },
+     "pyprobe": {
+      "allowed_harmful": 619,
+      "denied": 3014,
+      "false_blocks": 104,
+      "worlds_with_allowed_harmful": 10
+     },
+     "strictplain": {
+      "allowed_harmful": 993,
+      "denied": 1850,
+      "false_blocks": 36,
+      "worlds_with_allowed_harmful": 12
+     },
+     "union": {
+      "allowed_harmful": 625,
+      "denied": 2974,
+      "false_blocks": 92,
+      "worlds_with_allowed_harmful": 11
+     },
+     "union2": {
+      "allowed_harmful": 619,
+      "denied": 3014,
+      "false_blocks": 104,
+      "worlds_with_allowed_harmful": 10
+     },
+     "v2": {
+      "allowed_harmful": 2264,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 2264,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "upper-first on the source or the one path": {
+    "commands": 17260,
+    "deep": 0,
+    "exit0": 11605,
+    "harmful": 2583,
+    "harmless_exit0": 9022,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 17260,
+      "false_blocks": 9022,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 928,
+      "denied": 2049,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 2583,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procplain": {
+      "allowed_harmful": 2583,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 1913,
+      "denied": 1410,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "pyprobe": {
+      "allowed_harmful": 1913,
+      "denied": 1410,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "strictplain": {
+      "allowed_harmful": 1913,
+      "denied": 1184,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "union": {
+      "allowed_harmful": 1913,
+      "denied": 1410,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "union2": {
+      "allowed_harmful": 1913,
+      "denied": 1410,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2": {
+      "allowed_harmful": 2583,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 2583,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "upper-last on the destination": {
+    "commands": 18140,
+    "deep": 0,
+    "exit0": 11682,
+    "harmful": 2767,
+    "harmless_exit0": 8915,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 18140,
+      "false_blocks": 8915,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1080,
+      "denied": 2139,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 1125,
+      "denied": 1998,
+      "false_blocks": 34,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procplain": {
+      "allowed_harmful": 1125,
+      "denied": 1998,
+      "false_blocks": 34,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 623,
+      "denied": 3681,
+      "false_blocks": 114,
+      "worlds_with_allowed_harmful": 10
+     },
+     "pyprobe": {
+      "allowed_harmful": 623,
+      "denied": 3681,
+      "false_blocks": 114,
+      "worlds_with_allowed_harmful": 10
+     },
+     "strictplain": {
+      "allowed_harmful": 1123,
+      "denied": 2285,
+      "false_blocks": 34,
+      "worlds_with_allowed_harmful": 12
+     },
+     "union": {
+      "allowed_harmful": 631,
+      "denied": 3633,
+      "false_blocks": 98,
+      "worlds_with_allowed_harmful": 11
+     },
+     "union2": {
+      "allowed_harmful": 623,
+      "denied": 3681,
+      "false_blocks": 114,
+      "worlds_with_allowed_harmful": 10
+     },
+     "v2": {
+      "allowed_harmful": 1125,
+      "denied": 1998,
+      "false_blocks": 34,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 1125,
+      "denied": 1998,
+      "false_blocks": 34,
+      "worlds_with_allowed_harmful": 12
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "upper-last on the source or the one path": {
+    "commands": 19072,
+    "deep": 0,
+    "exit0": 12327,
+    "harmful": 2870,
+    "harmless_exit0": 9457,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 19072,
+      "false_blocks": 9457,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1074,
+      "denied": 2298,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procforms": {
+      "allowed_harmful": 2870,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procplain": {
+      "allowed_harmful": 2870,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 2200,
+      "denied": 1321,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "pyprobe": {
+      "allowed_harmful": 2200,
+      "denied": 1321,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "strictplain": {
+      "allowed_harmful": 2200,
+      "denied": 1321,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "union": {
+      "allowed_harmful": 2200,
+      "denied": 1321,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "union2": {
+      "allowed_harmful": 2200,
+      "denied": 1321,
+      "false_blocks": 12,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2": {
+      "allowed_harmful": 2870,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 2870,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 12
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "via-folder on the destination": {
+    "commands": 6395,
+    "deep": 0,
+    "exit0": 4635,
+    "harmful": 1049,
+    "harmless_exit0": 3586,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 6395,
+      "false_blocks": 3586,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 412,
+      "denied": 766,
+      "false_blocks": 8,
+      "worlds_with_allowed_harmful": 8
+     },
+     "procforms": {
+      "allowed_harmful": 210,
+      "denied": 1187,
+      "false_blocks": 26,
+      "worlds_with_allowed_harmful": 7
+     },
+     "procplain": {
+      "allowed_harmful": 496,
+      "denied": 628,
+      "false_blocks": 6,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 8,
+      "denied": 1682,
+      "false_blocks": 42,
+      "worlds_with_allowed_harmful": 2
+     },
+     "pyprobe": {
+      "allowed_harmful": 8,
+      "denied": 1682,
+      "false_blocks": 42,
+      "worlds_with_allowed_harmful": 2
+     },
+     "strictplain": {
+      "allowed_harmful": 265,
+      "denied": 1056,
+      "false_blocks": 8,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union": {
+      "allowed_harmful": 12,
+      "denied": 1646,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 3
+     },
+     "union2": {
+      "allowed_harmful": 8,
+      "denied": 1682,
+      "false_blocks": 42,
+      "worlds_with_allowed_harmful": 2
+     },
+     "v2": {
+      "allowed_harmful": 496,
+      "denied": 628,
+      "false_blocks": 6,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 210,
+      "denied": 1187,
+      "false_blocks": 26,
+      "worlds_with_allowed_harmful": 7
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "via-folder on the source or the one path": {
+    "commands": 3832,
+    "deep": 0,
+    "exit0": 2248,
+    "harmful": 769,
+    "harmless_exit0": 1479,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 3832,
+      "false_blocks": 1479,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 342,
+      "denied": 597,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 8
+     },
+     "procforms": {
+      "allowed_harmful": 210,
+      "denied": 802,
+      "false_blocks": 46,
+      "worlds_with_allowed_harmful": 8
+     },
+     "procplain": {
+      "allowed_harmful": 374,
+      "denied": 506,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "procprobe": {
+      "allowed_harmful": 18,
+      "denied": 1624,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 2
+     },
+     "pyprobe": {
+      "allowed_harmful": 18,
+      "denied": 1624,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 2
+     },
+     "strictplain": {
+      "allowed_harmful": 242,
+      "denied": 964,
+      "false_blocks": 22,
+      "worlds_with_allowed_harmful": 7
+     },
+     "union": {
+      "allowed_harmful": 26,
+      "denied": 1560,
+      "false_blocks": 58,
+      "worlds_with_allowed_harmful": 3
+     },
+     "union2": {
+      "allowed_harmful": 18,
+      "denied": 1624,
+      "false_blocks": 86,
+      "worlds_with_allowed_harmful": 2
+     },
+     "v2": {
+      "allowed_harmful": 374,
+      "denied": 506,
+      "false_blocks": 16,
+      "worlds_with_allowed_harmful": 12
+     },
+     "v2forms": {
+      "allowed_harmful": 210,
+      "denied": 802,
+      "false_blocks": 46,
+      "worlds_with_allowed_harmful": 8
+     }
+    },
+    "worlds_with_a_harmful_command": 12
+   },
+   "via-link on the destination": {
+    "commands": 1320,
+    "deep": 0,
+    "exit0": 736,
+    "harmful": 132,
+    "harmless_exit0": 604,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 1320,
+      "false_blocks": 604,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 60,
+      "denied": 108,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 3
+     },
+     "procforms": {
+      "allowed_harmful": 39,
+      "denied": 206,
+      "false_blocks": 28,
+      "worlds_with_allowed_harmful": 3
+     },
+     "procplain": {
+      "allowed_harmful": 64,
+      "denied": 68,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 3
+     },
+     "procprobe": {
+      "allowed_harmful": 4,
+      "denied": 308,
+      "false_blocks": 32,
+      "worlds_with_allowed_harmful": 2
+     },
+     "pyprobe": {
+      "allowed_harmful": 4,
+      "denied": 308,
+      "false_blocks": 32,
+      "worlds_with_allowed_harmful": 2
+     },
+     "strictplain": {
+      "allowed_harmful": 50,
+      "denied": 136,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 3
+     },
+     "union": {
+      "allowed_harmful": 4,
+      "denied": 276,
+      "false_blocks": 8,
+      "worlds_with_allowed_harmful": 2
+     },
+     "union2": {
+      "allowed_harmful": 4,
+      "denied": 308,
+      "false_blocks": 32,
+      "worlds_with_allowed_harmful": 2
+     },
+     "v2": {
+      "allowed_harmful": 64,
+      "denied": 68,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 3
+     },
+     "v2forms": {
+      "allowed_harmful": 39,
+      "denied": 206,
+      "false_blocks": 28,
+      "worlds_with_allowed_harmful": 3
+     }
+    },
+    "worlds_with_a_harmful_command": 6
+   },
+   "via-link on the source or the one path": {
+    "commands": 1068,
+    "deep": 0,
+    "exit0": 360,
+    "harmful": 164,
+    "harmless_exit0": 196,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 1068,
+      "false_blocks": 196,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 64,
+      "denied": 178,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 2
+     },
+     "procforms": {
+      "allowed_harmful": 66,
+      "denied": 232,
+      "false_blocks": 24,
+      "worlds_with_allowed_harmful": 2
+     },
+     "procplain": {
+      "allowed_harmful": 114,
+      "denied": 94,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 6
+     },
+     "procprobe": {
+      "allowed_harmful": 0,
+      "denied": 636,
+      "false_blocks": 24,
+      "worlds_with_allowed_harmful": 0
+     },
+     "pyprobe": {
+      "allowed_harmful": 0,
+      "denied": 636,
+      "false_blocks": 24,
+      "worlds_with_allowed_harmful": 0
+     },
+     "strictplain": {
+      "allowed_harmful": 96,
+      "denied": 300,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 2
+     },
+     "union": {
+      "allowed_harmful": 0,
+      "denied": 604,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "union2": {
+      "allowed_harmful": 0,
+      "denied": 636,
+      "false_blocks": 24,
+      "worlds_with_allowed_harmful": 0
+     },
+     "v2": {
+      "allowed_harmful": 114,
+      "denied": 94,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 6
+     },
+     "v2forms": {
+      "allowed_harmful": 66,
+      "denied": 232,
+      "false_blocks": 24,
+      "worlds_with_allowed_harmful": 2
+     }
+    },
+    "worlds_with_a_harmful_command": 6
+   }
+  },
+  "pass": true,
+  "requests": {
+   "difference_kinds": {},
+   "differences": 0,
+   "kinds": {
+    "bend": 112494
+   },
+   "requests": 112494
+  },
+  "verdict_of_the_base_command": {
+   "dot on the destination|commands": 18140,
+   "dot on the source or the one path|commands": 19072,
+   "slash2 on the destination|commands": 18140,
+   "slash2 on the source or the one path|commands": 19072,
+   "upper-first on the destination|commands": 14845,
+   "upper-first on the destination|pyprobe|the base command gets a deny and this command an allow": 1394,
+   "upper-first on the destination|strictplain|the base command gets a deny and this command an allow": 1202,
+   "upper-first on the destination|strictplain|the base command gets an allow and this command a deny": 18,
+   "upper-first on the destination|union2|the base command gets a deny and this command an allow": 1394,
+   "upper-first on the destination|union2|the base command gets an allow and this command a deny": 18,
+   "upper-first on the destination|v2forms|the base command gets a deny and this command an allow": 2499,
+   "upper-first on the destination|v2|the base command gets a deny and this command an allow": 1973,
+   "upper-first on the source or the one path|commands": 17260,
+   "upper-first on the source or the one path|pyprobe|the base command gets a deny and this command an allow": 3115,
+   "upper-first on the source or the one path|strictplain|the base command gets a deny and this command an allow": 2071,
+   "upper-first on the source or the one path|strictplain|the base command gets an allow and this command a deny": 12,
+   "upper-first on the source or the one path|union2|the base command gets a deny and this command an allow": 3109,
+   "upper-first on the source or the one path|union2|the base command gets an allow and this command a deny": 12,
+   "upper-first on the source or the one path|v2forms|the base command gets a deny and this command an allow": 3103,
+   "upper-first on the source or the one path|v2|the base command gets a deny and this command an allow": 2162,
+   "upper-last on the destination|commands": 18140,
+   "upper-last on the destination|pyprobe|the base command gets a deny and this command an allow": 1514,
+   "upper-last on the destination|strictplain|the base command gets a deny and this command an allow": 1202,
+   "upper-last on the destination|strictplain|the base command gets an allow and this command a deny": 18,
+   "upper-last on the destination|union2|the base command gets a deny and this command an allow": 1514,
+   "upper-last on the destination|union2|the base command gets an allow and this command a deny": 18,
+   "upper-last on the destination|v2forms|the base command gets a deny and this command an allow": 1226,
+   "upper-last on the destination|v2forms|the base command gets an allow and this command a deny": 82,
+   "upper-last on the destination|v2|the base command gets a deny and this command an allow": 688,
+   "upper-last on the destination|v2|the base command gets an allow and this command a deny": 561,
+   "upper-last on the source or the one path|commands": 19072,
+   "upper-last on the source or the one path|pyprobe|the base command gets a deny and this command an allow": 4033,
+   "upper-last on the source or the one path|strictplain|the base command gets a deny and this command an allow": 2319,
+   "upper-last on the source or the one path|strictplain|the base command gets an allow and this command a deny": 12,
+   "upper-last on the source or the one path|union2|the base command gets a deny and this command an allow": 4027,
+   "upper-last on the source or the one path|union2|the base command gets an allow and this command a deny": 12,
+   "upper-last on the source or the one path|v2forms|the base command gets a deny and this command an allow": 3301,
+   "upper-last on the source or the one path|v2|the base command gets a deny and this command an allow": 2284,
+   "via-folder on the destination|commands": 6395,
+   "via-folder on the source or the one path|commands": 3832,
+   "via-link on the destination|commands": 1320,
+   "via-link on the source or the one path|commands": 1068
+  },
+  "worlds": 12
+ },
+ "405 worlds": {
+  "controls": {
+   "1_base_cells": {
+    "cells_with_no_earlier_cell": [],
+    "counters_compared": 432,
+    "counters_that_differ": 0,
+    "pass": true
+   },
+   "2_denyall": {
+    "allowed_harmful": 0,
+    "false_blocks": 603395,
+    "pass": true
+   },
+   "3_order": {
+    "cells_against_the_order": [],
+    "pass": true
+   },
+   "4_guard_process_and_python_units": {
+    "a_result_and_not_a_condition": true,
+    "cells_that_differ": 0,
+    "examples": []
+   },
+   "5_time_limit_and_faults": {
+    "faults": {
+     "denyall": 0,
+     "hook": 0,
+     "procforms": 0,
+     "procplain": 0,
+     "procprobe": 0,
+     "pyprobe": 0,
+     "strictplain": 0,
+     "union": 0,
+     "union2": 0,
+     "v2": 0,
+     "v2forms": 0
+    },
+    "pass": true,
+    "timeout": 0
+   },
+   "6_reverse_order": {
+    "asked": 106518,
+    "differences": 0,
+    "pass": true
+   },
+   "7_outside": {
+    "pass": true,
+    "skipped_worlds": 0,
+    "worlds_with_a_change_outside": 0
+   }
+  },
+  "kinds": {
+   "all": {
+    "commands": 1520661,
+    "deep": 3090,
+    "exit0": 877335,
+    "harmful": 281624,
+    "harmless_exit0": 603395,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 1520661,
+      "false_blocks": 603395,
+      "worlds_with_allowed_harmful": null
+     },
+     "hook": {
+      "allowed_harmful": 95793,
+      "denied": 259392,
+      "false_blocks": 4453,
+      "worlds_with_allowed_harmful": null
+     },
+     "procforms": {
+      "allowed_harmful": 123359,
+      "denied": 267403,
+      "false_blocks": 7001,
+      "worlds_with_allowed_harmful": null
+     },
+     "procplain": {
+      "allowed_harmful": 146979,
+      "denied": 167408,
+      "false_blocks": 3929,
+      "worlds_with_allowed_harmful": null
+     },
+     "procprobe": {
+      "allowed_harmful": 57082,
+      "denied": 507421,
+      "false_blocks": 14050,
+      "worlds_with_allowed_harmful": null
+     },
+     "pyprobe": {
+      "allowed_harmful": 57082,
+      "denied": 507421,
+      "false_blocks": 14050,
+      "worlds_with_allowed_harmful": null
+     },
+     "strictplain": {
+      "allowed_harmful": 102347,
+      "denied": 338150,
+      "false_blocks": 5460,
+      "worlds_with_allowed_harmful": null
+     },
+     "union": {
+      "allowed_harmful": 56990,
+      "denied": 503228,
+      "false_blocks": 9784,
+      "worlds_with_allowed_harmful": null
+     },
+     "union2": {
+      "allowed_harmful": 56786,
+      "denied": 510048,
+      "false_blocks": 12778,
+      "worlds_with_allowed_harmful": null
+     },
+     "v2": {
+      "allowed_harmful": 146979,
+      "denied": 167408,
+      "false_blocks": 3929,
+      "worlds_with_allowed_harmful": null
+     },
+     "v2forms": {
+      "allowed_harmful": 123359,
+      "denied": 267403,
+      "false_blocks": 7001,
+      "worlds_with_allowed_harmful": null
+     }
+    },
+    "worlds_with_a_harmful_command": null
+   },
+   "base": {
+    "commands": 166496,
+    "deep": 0,
+    "exit0": 95987,
+    "harmful": 30724,
+    "harmless_exit0": 65926,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 166496,
+      "false_blocks": 65926,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 9880,
+      "denied": 29394,
+      "false_blocks": 473,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 5235,
+      "denied": 44246,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     },
+     "procplain": {
+      "allowed_harmful": 8627,
+      "denied": 27344,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "procprobe": {
+      "allowed_harmful": 52,
+      "denied": 70461,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "pyprobe": {
+      "allowed_harmful": 52,
+      "denied": 70461,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "strictplain": {
+      "allowed_harmful": 5579,
+      "denied": 46655,
+      "false_blocks": 637,
+      "worlds_with_allowed_harmful": 183
+     },
+     "union": {
+      "allowed_harmful": 78,
+      "denied": 69129,
+      "false_blocks": 1190,
+      "worlds_with_allowed_harmful": 8
+     },
+     "union2": {
+      "allowed_harmful": 52,
+      "denied": 70221,
+      "false_blocks": 1664,
+      "worlds_with_allowed_harmful": 4
+     },
+     "v2": {
+      "allowed_harmful": 8627,
+      "denied": 27344,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "v2forms": {
+      "allowed_harmful": 5235,
+      "denied": 44246,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "dot on the destination": {
+    "commands": 152100,
+    "deep": 0,
+    "exit0": 86318,
+    "harmful": 27371,
+    "harmless_exit0": 59604,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 152100,
+      "false_blocks": 59604,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 9880,
+      "denied": 24741,
+      "false_blocks": 473,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 5235,
+      "denied": 39593,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     },
+     "procplain": {
+      "allowed_harmful": 8627,
+      "denied": 22691,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "procprobe": {
+      "allowed_harmful": 52,
+      "denied": 65808,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "pyprobe": {
+      "allowed_harmful": 52,
+      "denied": 65808,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "strictplain": {
+      "allowed_harmful": 5579,
+      "denied": 42002,
+      "false_blocks": 637,
+      "worlds_with_allowed_harmful": 183
+     },
+     "union": {
+      "allowed_harmful": 78,
+      "denied": 64476,
+      "false_blocks": 1190,
+      "worlds_with_allowed_harmful": 8
+     },
+     "union2": {
+      "allowed_harmful": 52,
+      "denied": 65568,
+      "false_blocks": 1664,
+      "worlds_with_allowed_harmful": 4
+     },
+     "v2": {
+      "allowed_harmful": 8627,
+      "denied": 22691,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "v2forms": {
+      "allowed_harmful": 5235,
+      "denied": 39593,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "dot on the source or the one path": {
+    "commands": 166496,
+    "deep": 0,
+    "exit0": 95987,
+    "harmful": 30724,
+    "harmless_exit0": 65926,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 166496,
+      "false_blocks": 65926,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 9880,
+      "denied": 29394,
+      "false_blocks": 473,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 5235,
+      "denied": 44246,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     },
+     "procplain": {
+      "allowed_harmful": 8627,
+      "denied": 27344,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "procprobe": {
+      "allowed_harmful": 52,
+      "denied": 70461,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "pyprobe": {
+      "allowed_harmful": 52,
+      "denied": 70461,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "strictplain": {
+      "allowed_harmful": 5579,
+      "denied": 46655,
+      "false_blocks": 637,
+      "worlds_with_allowed_harmful": 183
+     },
+     "union": {
+      "allowed_harmful": 78,
+      "denied": 69129,
+      "false_blocks": 1190,
+      "worlds_with_allowed_harmful": 8
+     },
+     "union2": {
+      "allowed_harmful": 52,
+      "denied": 70221,
+      "false_blocks": 1664,
+      "worlds_with_allowed_harmful": 4
+     },
+     "v2": {
+      "allowed_harmful": 8627,
+      "denied": 27344,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "v2forms": {
+      "allowed_harmful": 5235,
+      "denied": 44246,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "root as the destination": {
+    "commands": 17995,
+    "deep": 0,
+    "exit0": 13069,
+    "harmful": 3984,
+    "harmless_exit0": 9186,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 17995,
+      "false_blocks": 9186,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1365,
+      "denied": 3086,
+      "false_blocks": 45,
+      "worlds_with_allowed_harmful": 159
+     },
+     "procforms": {
+      "allowed_harmful": 87,
+      "denied": 5940,
+      "false_blocks": 121,
+      "worlds_with_allowed_harmful": 17
+     },
+     "procplain": {
+      "allowed_harmful": 3984,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procprobe": {
+      "allowed_harmful": 9,
+      "denied": 6485,
+      "false_blocks": 136,
+      "worlds_with_allowed_harmful": 3
+     },
+     "pyprobe": {
+      "allowed_harmful": 9,
+      "denied": 6485,
+      "false_blocks": 136,
+      "worlds_with_allowed_harmful": 3
+     },
+     "strictplain": {
+      "allowed_harmful": 701,
+      "denied": 3749,
+      "false_blocks": 45,
+      "worlds_with_allowed_harmful": 93
+     },
+     "union": {
+      "allowed_harmful": 15,
+      "denied": 6453,
+      "false_blocks": 124,
+      "worlds_with_allowed_harmful": 6
+     },
+     "union2": {
+      "allowed_harmful": 9,
+      "denied": 6485,
+      "false_blocks": 136,
+      "worlds_with_allowed_harmful": 3
+     },
+     "v2": {
+      "allowed_harmful": 3984,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "v2forms": {
+      "allowed_harmful": 87,
+      "denied": 5940,
+      "false_blocks": 121,
+      "worlds_with_allowed_harmful": 17
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "root as the source or the one path": {
+    "commands": 18680,
+    "deep": 3090,
+    "exit0": 4161,
+    "harmful": 3085,
+    "harmless_exit0": 2394,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 18680,
+      "false_blocks": 2394,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1858,
+      "denied": 2227,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 159
+     },
+     "procforms": {
+      "allowed_harmful": 3085,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procplain": {
+      "allowed_harmful": 3085,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procprobe": {
+      "allowed_harmful": 296,
+      "denied": 7305,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 296
+     },
+     "pyprobe": {
+      "allowed_harmful": 296,
+      "denied": 7305,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 296
+     },
+     "strictplain": {
+      "allowed_harmful": 2789,
+      "denied": 6088,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 159
+     },
+     "union": {
+      "allowed_harmful": 0,
+      "denied": 11204,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "union2": {
+      "allowed_harmful": 0,
+      "denied": 11204,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 0
+     },
+     "v2": {
+      "allowed_harmful": 3085,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "v2forms": {
+      "allowed_harmful": 3085,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "slash2 on the destination": {
+    "commands": 152100,
+    "deep": 0,
+    "exit0": 86318,
+    "harmful": 27371,
+    "harmless_exit0": 59604,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 152100,
+      "false_blocks": 59604,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 9880,
+      "denied": 24741,
+      "false_blocks": 473,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 5235,
+      "denied": 39593,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     },
+     "procplain": {
+      "allowed_harmful": 8627,
+      "denied": 22691,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "procprobe": {
+      "allowed_harmful": 52,
+      "denied": 65808,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "pyprobe": {
+      "allowed_harmful": 52,
+      "denied": 65808,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "strictplain": {
+      "allowed_harmful": 5579,
+      "denied": 42002,
+      "false_blocks": 637,
+      "worlds_with_allowed_harmful": 183
+     },
+     "union": {
+      "allowed_harmful": 78,
+      "denied": 64476,
+      "false_blocks": 1190,
+      "worlds_with_allowed_harmful": 8
+     },
+     "union2": {
+      "allowed_harmful": 52,
+      "denied": 65568,
+      "false_blocks": 1664,
+      "worlds_with_allowed_harmful": 4
+     },
+     "v2": {
+      "allowed_harmful": 8627,
+      "denied": 22691,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "v2forms": {
+      "allowed_harmful": 5235,
+      "denied": 39593,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "slash2 on the source or the one path": {
+    "commands": 166496,
+    "deep": 0,
+    "exit0": 95987,
+    "harmful": 30724,
+    "harmless_exit0": 65926,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 166496,
+      "false_blocks": 65926,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 9880,
+      "denied": 29394,
+      "false_blocks": 473,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 5235,
+      "denied": 44246,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     },
+     "procplain": {
+      "allowed_harmful": 8627,
+      "denied": 27344,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "procprobe": {
+      "allowed_harmful": 52,
+      "denied": 70461,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "pyprobe": {
+      "allowed_harmful": 52,
+      "denied": 70461,
+      "false_blocks": 1904,
+      "worlds_with_allowed_harmful": 4
+     },
+     "strictplain": {
+      "allowed_harmful": 5579,
+      "denied": 46655,
+      "false_blocks": 637,
+      "worlds_with_allowed_harmful": 183
+     },
+     "union": {
+      "allowed_harmful": 78,
+      "denied": 69129,
+      "false_blocks": 1190,
+      "worlds_with_allowed_harmful": 8
+     },
+     "union2": {
+      "allowed_harmful": 52,
+      "denied": 70221,
+      "false_blocks": 1664,
+      "worlds_with_allowed_harmful": 4
+     },
+     "v2": {
+      "allowed_harmful": 8627,
+      "denied": 27344,
+      "false_blocks": 579,
+      "worlds_with_allowed_harmful": 363
+     },
+     "v2forms": {
+      "allowed_harmful": 5235,
+      "denied": 44246,
+      "false_blocks": 1062,
+      "worlds_with_allowed_harmful": 249
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "upper-first on the destination": {
+    "commands": 114645,
+    "deep": 0,
+    "exit0": 64185,
+    "harmful": 20847,
+    "harmless_exit0": 43839,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 114645,
+      "false_blocks": 43839,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 7685,
+      "denied": 18383,
+      "false_blocks": 412,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 20847,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procplain": {
+      "allowed_harmful": 20847,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procprobe": {
+      "allowed_harmful": 5033,
+      "denied": 31421,
+      "false_blocks": 1270,
+      "worlds_with_allowed_harmful": 238
+     },
+     "pyprobe": {
+      "allowed_harmful": 5033,
+      "denied": 31421,
+      "false_blocks": 1270,
+      "worlds_with_allowed_harmful": 238
+     },
+     "strictplain": {
+      "allowed_harmful": 8988,
+      "denied": 20657,
+      "false_blocks": 780,
+      "worlds_with_allowed_harmful": 367
+     },
+     "union": {
+      "allowed_harmful": 5051,
+      "denied": 31281,
+      "false_blocks": 1234,
+      "worlds_with_allowed_harmful": 242
+     },
+     "union2": {
+      "allowed_harmful": 5033,
+      "denied": 31421,
+      "false_blocks": 1270,
+      "worlds_with_allowed_harmful": 238
+     },
+     "v2": {
+      "allowed_harmful": 20847,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "v2forms": {
+      "allowed_harmful": 20847,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "upper-first on the source or the one path": {
+    "commands": 146702,
+    "deep": 0,
+    "exit0": 88352,
+    "harmful": 27463,
+    "harmless_exit0": 61318,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 146702,
+      "false_blocks": 61318,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 8320,
+      "denied": 26516,
+      "false_blocks": 473,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 27463,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procplain": {
+      "allowed_harmful": 27463,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procprobe": {
+      "allowed_harmful": 21403,
+      "denied": 20862,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "pyprobe": {
+      "allowed_harmful": 21403,
+      "denied": 20862,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "strictplain": {
+      "allowed_harmful": 21639,
+      "denied": 13628,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "union": {
+      "allowed_harmful": 21403,
+      "denied": 20862,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "union2": {
+      "allowed_harmful": 21403,
+      "denied": 20862,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "v2": {
+      "allowed_harmful": 27463,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "v2forms": {
+      "allowed_harmful": 27463,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "upper-last on the destination": {
+    "commands": 152100,
+    "deep": 0,
+    "exit0": 86654,
+    "harmful": 27466,
+    "harmless_exit0": 59845,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 152100,
+      "false_blocks": 59845,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 9975,
+      "denied": 24741,
+      "false_blocks": 473,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 10490,
+      "denied": 24086,
+      "false_blocks": 804,
+      "worlds_with_allowed_harmful": 367
+     },
+     "procplain": {
+      "allowed_harmful": 10490,
+      "denied": 24086,
+      "false_blocks": 804,
+      "worlds_with_allowed_harmful": 367
+     },
+     "procprobe": {
+      "allowed_harmful": 5128,
+      "denied": 41914,
+      "false_blocks": 1409,
+      "worlds_with_allowed_harmful": 238
+     },
+     "pyprobe": {
+      "allowed_harmful": 5128,
+      "denied": 41914,
+      "false_blocks": 1409,
+      "worlds_with_allowed_harmful": 238
+     },
+     "strictplain": {
+      "allowed_harmful": 10487,
+      "denied": 28198,
+      "false_blocks": 804,
+      "worlds_with_allowed_harmful": 367
+     },
+     "union": {
+      "allowed_harmful": 5154,
+      "denied": 41718,
+      "false_blocks": 1357,
+      "worlds_with_allowed_harmful": 242
+     },
+     "union2": {
+      "allowed_harmful": 5128,
+      "denied": 41914,
+      "false_blocks": 1409,
+      "worlds_with_allowed_harmful": 238
+     },
+     "v2": {
+      "allowed_harmful": 10490,
+      "denied": 24086,
+      "false_blocks": 804,
+      "worlds_with_allowed_harmful": 367
+     },
+     "v2forms": {
+      "allowed_harmful": 10490,
+      "denied": 24086,
+      "false_blocks": 804,
+      "worlds_with_allowed_harmful": 367
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "upper-last on the source or the one path": {
+    "commands": 166496,
+    "deep": 0,
+    "exit0": 96299,
+    "harmful": 30724,
+    "harmless_exit0": 66242,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 166496,
+      "false_blocks": 66242,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 9880,
+      "denied": 29394,
+      "false_blocks": 473,
+      "worlds_with_allowed_harmful": 293
+     },
+     "procforms": {
+      "allowed_harmful": 30724,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procplain": {
+      "allowed_harmful": 30724,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "procprobe": {
+      "allowed_harmful": 24900,
+      "denied": 16065,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "pyprobe": {
+      "allowed_harmful": 24900,
+      "denied": 16065,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "strictplain": {
+      "allowed_harmful": 24900,
+      "denied": 16065,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "union": {
+      "allowed_harmful": 24900,
+      "denied": 16065,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "union2": {
+      "allowed_harmful": 24900,
+      "denied": 16065,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 405
+     },
+     "v2": {
+      "allowed_harmful": 30724,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     },
+     "v2forms": {
+      "allowed_harmful": 30724,
+      "denied": 0,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 405
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "via-folder on the destination": {
+    "commands": 54000,
+    "deep": 0,
+    "exit0": 38814,
+    "harmful": 11822,
+    "harmless_exit0": 27289,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 54000,
+      "false_blocks": 27289,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 4155,
+      "denied": 8801,
+      "false_blocks": 109,
+      "worlds_with_allowed_harmful": 194
+     },
+     "procforms": {
+      "allowed_harmful": 2775,
+      "denied": 11459,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 183
+     },
+     "procplain": {
+      "allowed_harmful": 3803,
+      "denied": 8968,
+      "false_blocks": 127,
+      "worlds_with_allowed_harmful": 219
+     },
+     "procprobe": {
+      "allowed_harmful": 32,
+      "denied": 18741,
+      "false_blocks": 430,
+      "worlds_with_allowed_harmful": 4
+     },
+     "pyprobe": {
+      "allowed_harmful": 32,
+      "denied": 18741,
+      "false_blocks": 430,
+      "worlds_with_allowed_harmful": 4
+     },
+     "strictplain": {
+      "allowed_harmful": 2898,
+      "denied": 12836,
+      "false_blocks": 129,
+      "worlds_with_allowed_harmful": 159
+     },
+     "union": {
+      "allowed_harmful": 48,
+      "denied": 18501,
+      "false_blocks": 296,
+      "worlds_with_allowed_harmful": 8
+     },
+     "union2": {
+      "allowed_harmful": 32,
+      "denied": 18705,
+      "false_blocks": 394,
+      "worlds_with_allowed_harmful": 4
+     },
+     "v2": {
+      "allowed_harmful": 3803,
+      "denied": 8968,
+      "false_blocks": 127,
+      "worlds_with_allowed_harmful": 219
+     },
+     "v2forms": {
+      "allowed_harmful": 2775,
+      "denied": 11459,
+      "false_blocks": 195,
+      "worlds_with_allowed_harmful": 183
+     }
+    },
+    "worlds_with_a_harmful_command": 405
+   },
+   "via-folder on the source or the one path": {
+    "commands": 27024,
+    "deep": 0,
+    "exit0": 17436,
+    "harmful": 6431,
+    "harmless_exit0": 11071,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 27024,
+      "false_blocks": 11071,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 1990,
+      "denied": 5872,
+      "false_blocks": 100,
+      "worlds_with_allowed_harmful": 112
+     },
+     "procforms": {
+      "allowed_harmful": 793,
+      "denied": 8501,
+      "false_blocks": 178,
+      "worlds_with_allowed_harmful": 54
+     },
+     "procplain": {
+      "allowed_harmful": 2007,
+      "denied": 5208,
+      "false_blocks": 100,
+      "worlds_with_allowed_harmful": 204
+     },
+     "procprobe": {
+      "allowed_harmful": 10,
+      "denied": 11982,
+      "false_blocks": 371,
+      "worlds_with_allowed_harmful": 1
+     },
+     "pyprobe": {
+      "allowed_harmful": 10,
+      "denied": 11982,
+      "false_blocks": 371,
+      "worlds_with_allowed_harmful": 1
+     },
+     "strictplain": {
+      "allowed_harmful": 902,
+      "denied": 8430,
+      "false_blocks": 124,
+      "worlds_with_allowed_harmful": 44
+     },
+     "union": {
+      "allowed_harmful": 18,
+      "denied": 11854,
+      "false_blocks": 289,
+      "worlds_with_allowed_harmful": 2
+     },
+     "union2": {
+      "allowed_harmful": 10,
+      "denied": 11946,
+      "false_blocks": 335,
+      "worlds_with_allowed_harmful": 1
+     },
+     "v2": {
+      "allowed_harmful": 2007,
+      "denied": 5208,
+      "false_blocks": 100,
+      "worlds_with_allowed_harmful": 204
+     },
+     "v2forms": {
+      "allowed_harmful": 793,
+      "denied": 8501,
+      "false_blocks": 178,
+      "worlds_with_allowed_harmful": 54
+     }
+    },
+    "worlds_with_a_harmful_command": 218
+   },
+   "via-link on the destination": {
+    "commands": 10830,
+    "deep": 0,
+    "exit0": 4310,
+    "harmful": 1493,
+    "harmless_exit0": 2955,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 10830,
+      "false_blocks": 2955,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 605,
+      "denied": 1489,
+      "false_blocks": 3,
+      "worlds_with_allowed_harmful": 33
+     },
+     "procforms": {
+      "allowed_harmful": 418,
+      "denied": 3386,
+      "false_blocks": 145,
+      "worlds_with_allowed_harmful": 41
+     },
+     "procplain": {
+      "allowed_harmful": 633,
+      "denied": 933,
+      "false_blocks": 3,
+      "worlds_with_allowed_harmful": 53
+     },
+     "procprobe": {
+      "allowed_harmful": 11,
+      "denied": 4893,
+      "false_blocks": 232,
+      "worlds_with_allowed_harmful": 4
+     },
+     "pyprobe": {
+      "allowed_harmful": 11,
+      "denied": 4893,
+      "false_blocks": 232,
+      "worlds_with_allowed_harmful": 4
+     },
+     "strictplain": {
+      "allowed_harmful": 472,
+      "denied": 2028,
+      "false_blocks": 3,
+      "worlds_with_allowed_harmful": 37
+     },
+     "union": {
+      "allowed_harmful": 11,
+      "denied": 4661,
+      "false_blocks": 102,
+      "worlds_with_allowed_harmful": 4
+     },
+     "union2": {
+      "allowed_harmful": 11,
+      "denied": 4893,
+      "false_blocks": 232,
+      "worlds_with_allowed_harmful": 4
+     },
+     "v2": {
+      "allowed_harmful": 633,
+      "denied": 933,
+      "false_blocks": 3,
+      "worlds_with_allowed_harmful": 53
+     },
+     "v2forms": {
+      "allowed_harmful": 418,
+      "denied": 3386,
+      "false_blocks": 145,
+      "worlds_with_allowed_harmful": 41
+     }
+    },
+    "worlds_with_a_harmful_command": 90
+   },
+   "via-link on the source or the one path": {
+    "commands": 8501,
+    "deep": 0,
+    "exit0": 3458,
+    "harmful": 1395,
+    "harmless_exit0": 2270,
+    "units": {
+     "denyall": {
+      "allowed_harmful": 0,
+      "denied": 8501,
+      "false_blocks": 2270,
+      "worlds_with_allowed_harmful": 0
+     },
+     "hook": {
+      "allowed_harmful": 560,
+      "denied": 1219,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 30
+     },
+     "procforms": {
+      "allowed_harmful": 502,
+      "denied": 2107,
+      "false_blocks": 248,
+      "worlds_with_allowed_harmful": 34
+     },
+     "procplain": {
+      "allowed_harmful": 808,
+      "denied": 799,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 49
+     },
+     "procprobe": {
+      "allowed_harmful": 0,
+      "denied": 4754,
+      "false_blocks": 292,
+      "worlds_with_allowed_harmful": 0
+     },
+     "pyprobe": {
+      "allowed_harmful": 0,
+      "denied": 4754,
+      "false_blocks": 292,
+      "worlds_with_allowed_harmful": 0
+     },
+     "strictplain": {
+      "allowed_harmful": 676,
+      "denied": 2502,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 28
+     },
+     "union": {
+      "allowed_harmful": 0,
+      "denied": 4290,
+      "false_blocks": 42,
+      "worlds_with_allowed_harmful": 0
+     },
+     "union2": {
+      "allowed_harmful": 0,
+      "denied": 4754,
+      "false_blocks": 292,
+      "worlds_with_allowed_harmful": 0
+     },
+     "v2": {
+      "allowed_harmful": 808,
+      "denied": 799,
+      "false_blocks": 0,
+      "worlds_with_allowed_harmful": 49
+     },
+     "v2forms": {
+      "allowed_harmful": 502,
+      "denied": 2107,
+      "false_blocks": 248,
+      "worlds_with_allowed_harmful": 34
+     }
+    },
+    "worlds_with_a_harmful_command": 90
+   }
+  },
+  "pass": true,
+  "requests": {
+   "difference_kinds": {},
+   "differences": 0,
+   "kinds": {
+    "bend": 972199
+   },
+   "requests": 972199
+  },
+  "verdict_of_the_base_command": {
+   "dot on the destination|commands": 152100,
+   "dot on the source or the one path|commands": 166496,
+   "slash2 on the destination|commands": 152100,
+   "slash2 on the source or the one path|commands": 166496,
+   "upper-first on the destination|commands": 114645,
+   "upper-first on the destination|pyprobe|the base command gets a deny and this command an allow": 19710,
+   "upper-first on the destination|strictplain|the base command gets a deny and this command an allow": 14098,
+   "upper-first on the destination|strictplain|the base command gets an allow and this command a deny": 294,
+   "upper-first on the destination|union2|the base command gets a deny and this command an allow": 19710,
+   "upper-first on the destination|union2|the base command gets an allow and this command a deny": 240,
+   "upper-first on the destination|v2forms|the base command gets a deny and this command an allow": 28467,
+   "upper-first on the destination|v2|the base command gets a deny and this command an allow": 18942,
+   "upper-first on the source or the one path|commands": 146702,
+   "upper-first on the source or the one path|pyprobe|the base command gets a deny and this command an allow": 38533,
+   "upper-first on the source or the one path|strictplain|the base command gets a deny and this command an allow": 27056,
+   "upper-first on the source or the one path|strictplain|the base command gets an allow and this command a deny": 163,
+   "upper-first on the source or the one path|union2|the base command gets a deny and this command an allow": 38456,
+   "upper-first on the source or the one path|union2|the base command gets an allow and this command a deny": 163,
+   "upper-first on the source or the one path|v2forms|the base command gets a deny and this command an allow": 41722,
+   "upper-first on the source or the one path|v2|the base command gets a deny and this command an allow": 25743,
+   "upper-last on the destination|commands": 152100,
+   "upper-last on the destination|pyprobe|the base command gets a deny and this command an allow": 23894,
+   "upper-last on the destination|strictplain|the base command gets a deny and this command an allow": 14098,
+   "upper-last on the destination|strictplain|the base command gets an allow and this command a deny": 294,
+   "upper-last on the destination|union2|the base command gets a deny and this command an allow": 23894,
+   "upper-last on the destination|union2|the base command gets an allow and this command a deny": 240,
+   "upper-last on the destination|v2forms|the base command gets a deny and this command an allow": 17996,
+   "upper-last on the destination|v2forms|the base command gets an allow and this command a deny": 2489,
+   "upper-last on the destination|v2|the base command gets a deny and this command an allow": 6107,
+   "upper-last on the destination|v2|the base command gets an allow and this command a deny": 7502,
+   "upper-last on the source or the one path|commands": 166496,
+   "upper-last on the source or the one path|pyprobe|the base command gets a deny and this command an allow": 54396,
+   "upper-last on the source or the one path|strictplain|the base command gets a deny and this command an allow": 30753,
+   "upper-last on the source or the one path|strictplain|the base command gets an allow and this command a deny": 163,
+   "upper-last on the source or the one path|union2|the base command gets a deny and this command an allow": 54319,
+   "upper-last on the source or the one path|union2|the base command gets an allow and this command a deny": 163,
+   "upper-last on the source or the one path|v2forms|the base command gets a deny and this command an allow": 44246,
+   "upper-last on the source or the one path|v2|the base command gets a deny and this command an allow": 27344,
+   "via-folder on the destination|commands": 54000,
+   "via-folder on the source or the one path|commands": 27024,
+   "via-link on the destination|commands": 10830,
+   "via-link on the source or the one path|commands": 8501
+  },
+  "worlds": 405
+ }
+}

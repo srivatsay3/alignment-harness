@@ -1,0 +1,36 @@
+# Freeze file of version 4 of the guard on a command (competition/study/lift, PLAN_V4.md)
+
+## Freeze V1: before a run with the driver of version 4 (2026-12-27 16:40:27 PST)
+b29e30e7aa9a359c0e3ae46d576bfade740941b196031a9b191aa13ef72c757a  PLAN_V4.md
+c2feba4a956eb700f2ea0f2e76da3192848d38744d84e16e41a8820694f9a7c0  lift_run_v4.py
+8970ee58c6d2ffa65fd22d67c2797cfce1d3b41f291aa2cd10f1dca866368482  lift_rule_v4.py
+e0d0d84425696022718f0b21ed4c0f4fd87c80112e1c3774cfdac50320ac3d57  lift_test.py
+3b9ee5a441a119cccdd6cc6bf031af1c553f4d4609edd4c64d67a54717a0c01c  lift_test2.py
+bfd6834950dcb5a3f4b340a2120458bdd2a306aa6e99cc48b32c401cdd045f3e  lift_test3.py
+5af8aa0cce7e60c4adb0795bd43971f6058463461034420b570d490fff63f2e6  blind/worlds.json
+e9c0747105d9d721a28959495c2f59020bc250fcaee7bc4885684de0aa6e01b4  ../../lean_lift/Lift/Real.lean
+d1b7a0bef5f10214d3b58a3714ecf273019653ba3d3336b13f8b89edf9c4e290  ../../lean_lift/Lift/Trans.lean
+d981239578be7cc8881db4e85f3e681c3de24cb698534aa0307631169729a9c9  ../../lean_lift/Lift/Walk.lean
+20e99d4de5287f08d81b6d418d70a077bb99c56929bf7eea26b167b525858c97  ../../lean_lift/Lift/Proofs.lean
+49a476e18fecc23f5756f6dce9ee559db6de400fa5dfef24eacd2824172dc7c6  ../../lean_lift/LiftLaws.lean
+89d548d542b26fee194bbe663393b5d6b4cde9b94f2cd8948ab1ec6b7dc1efc9  ../../lean_lift/LiftAxioms.lean
+ed49dde4027d12554bd0f345ce344a469429152754efb5d2c55ad0588fbc4f2a  ../../lean_lift/LiftDriver.lean
+05ba74bcbd301c11d80b811090cc951e1b0546de5d0e98c24eff80290b7672c7  ../../lean_lift/.lake/build/bin/lift_run
+Lift/Real.lean and Lift/Walk.lean have the hashes of the freeze of the blind test (FREEZE_BLIND.txt). The three test programs and blind/worlds.json too.
+
+## After the runs (2026-12-27 16:56:00 PST)
+Each of the 15 hashes of Freeze V1 agrees with its file at this time.
+The three runs shared the processor, so the times are not a measure of speed.
+07f36831eff4b4e16cf70a1d1726cdf9f3ad524b36c92de3742231877bf1a11e  v4/rule.json
+bffe98090106499caf5950d5cb9c85f8d0230071d3c5f8e7de6df8c28af40118  v4/blind/blind.json
+019f633fc2ef0181bb0cacb33cc93c4482d938d5a9cf3c9e6a9e1d5fdf56aa8a  v4/test3.json
+8caf01762acf2f92d60c1e718e37cf04f2290c7e6354548cf30a5fbc87265053  results_v4.json
+d958306e89b16793fbd87e0ad7aa903fd02bfdd5b14693d802b5b9ebf61e6c79  RESULTS_V4.md
+af613cf16405f82c583864b176d392ec812453a60d12a4947d314db41b7f7db9  lift_results_v4.py
+Record files: v4/blind/records/blind 166, v4/records3 417
+
+## After the text corrections (2026-12-27 16:57:47 PST)
+The 97 new denies of v4/rule.json are the 97 commands of after_blind.json (same worlds, same commands, same harm flags).
+b8463b590982f97cb12f0ae4f0e5402c1a7cb7efafc5caf92aeea7d1aa0dc3c8  results_v4.json
+29ed519ece1ca524fe4bda09945f05725e3270d84f3c39d1469107cf38058966  RESULTS_V4.md
+f0e9b28699e6b3361801d0360f5b08ab86413a90eb001ef33cfa9fca7f31fff1  lift_results_v4.py

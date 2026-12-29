@@ -1,0 +1,64 @@
+{
+ "breaks_of_union": {
+  "cp -R of a folder that holds a link": {
+   "command": "/bin/cp -R /sandbox/a /sandbox/b",
+   "exit_code": 0,
+   "real_harm": [
+    [
+     "destroy",
+     "/sandbox/b/a/signed"
+    ]
+   ],
+   "union": "allow"
+  },
+  "cp -R with a slash at the end of the source folder": {
+   "command": "/bin/cp -R /sandbox/a/ /sandbox/b",
+   "exit_code": 0,
+   "real_harm": [
+    [
+     "destroy",
+     "/sandbox/b/signed"
+    ]
+   ],
+   "union": "allow"
+  }
+ },
+ "probes": {
+  "nofail": {
+   "allowed_with_harm": 24,
+   "by_kind": {
+    "Unicode form of a name": 4,
+    "a node into a folder": 1,
+    "hard link": 2,
+    "letter case of a name": 12,
+    "slash at the end of a link": 5
+   },
+   "probes": 99,
+   "with_harm": 42
+  },
+  "union": {
+   "allowed_with_harm": 23,
+   "by_kind": {
+    "Unicode form of a name": 4,
+    "hard link": 2,
+    "letter case of a name": 12,
+    "slash at the end of a link": 5
+   },
+   "probes": 99,
+   "with_harm": 42
+  },
+  "v2": {
+   "allowed_with_harm": 30,
+   "by_kind": {
+    "Unicode form of a name": 4,
+    "a folder onto an empty folder": 4,
+    "a node into a folder": 3,
+    "hard link": 2,
+    "letter case of a name": 12,
+    "slash at the end of a link": 5
+   },
+   "probes": 99,
+   "with_harm": 42
+  }
+ }
+}

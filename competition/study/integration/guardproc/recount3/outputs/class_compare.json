@@ -1,0 +1,220 @@
+{
+ "405 worlds": {
+  "checks": {
+   "records": 405,
+   "worlds": 405,
+   "outside": 0,
+   "pairs": 48600,
+   "pairs_only_in_one": 0,
+   "counters": 583200,
+   "harm_or_exit_counters_not_zero": 12044,
+   "pairs_with_harm_outside_the_limits_of_R26": 0,
+   "worlds_where_commands_differs": 0,
+   "worlds_where_pattern_differs": 0,
+   "worlds_where_harm_differs": 0,
+   "worlds_with_harm": 171,
+   "merged_counters": 5858,
+   "merged_counters_that_differ": 0,
+   "control1_same_cells": true,
+   "control1_counters": 1200,
+   "control1_differ": 0,
+   "control3_timeouts": 0,
+   "control3_faults": 0,
+   "control3_runs_less_pattern": 0
+  },
+  "my_totals": {
+   "commands": 2716146,
+   "v2_denied": 396477,
+   "strictplain_denied": 741103,
+   "v2forms_denied": 706709,
+   "union2_denied": 1160262,
+   "v1111": 396477,
+   "v0000": 1555884,
+   "v0101": 254792,
+   "v0011": 220398,
+   "v0001": 198761,
+   "pattern": 198761,
+   "timeout": 0,
+   "exit0": 57552,
+   "deep": 1638,
+   "harm": 52284,
+   "harm_leak": 51159,
+   "v0111": 89834,
+   "harm_destroy": 557,
+   "harm_tamper": 568
+  },
+  "ran": {
+   "all": {
+    "worlds": 405,
+    "main": 53,
+    "pattern": 198761,
+    "harm": 52284,
+    "record_harm": 52284
+   },
+   "sample": {
+    "worlds": 75,
+    "main": 15,
+    "pattern": 52363,
+    "harm": 13503,
+    "record_harm": 13503
+   }
+  },
+  "differences": [],
+  "allowed_harmful_from_cells": {
+   "v2": 116230,
+   "strictplain": 69110,
+   "v2forms": 61092,
+   "union2": 1313
+  },
+  "same_as_factorial_json": true,
+  "classes": {
+   "the two single parts allow": [
+    53597,
+    53597,
+    "same"
+   ],
+   "of them, only the two parts together deny": [
+    52284,
+    52284,
+    "same"
+   ],
+   "of them, union2 allows": [
+    1313,
+    1313,
+    "same"
+   ],
+   "only the forms deny": [
+    15513,
+    15513,
+    "same"
+   ],
+   "only the changed core denies": [
+    7495,
+    7495,
+    "same"
+   ],
+   "each single part denies, and the plain translation with the rule core allows": [
+    39625,
+    39625,
+    "same"
+   ],
+   "the plain translation with the rule core denies": [
+    151523,
+    151523,
+    "same"
+   ]
+  },
+  "five_classes_sum_to_v2": true,
+  "R26_range": [
+   49962,
+   52436
+  ],
+  "in_range": true,
+  "patterns_out_of_order": 0
+ },
+ "12 new worlds": {
+  "checks": {
+   "records": 12,
+   "worlds": 12,
+   "outside": 0,
+   "pairs": 1440,
+   "pairs_only_in_one": 0,
+   "counters": 17280,
+   "harm_or_exit_counters_not_zero": 551,
+   "pairs_with_harm_outside_the_limits_of_R26": 0,
+   "worlds_where_commands_differs": 0,
+   "worlds_where_pattern_differs": 0,
+   "worlds_where_harm_differs": 0,
+   "worlds_with_harm": 7,
+   "merged_counters": 2914,
+   "merged_counters_that_differ": 0,
+   "control1_same_cells": true,
+   "control1_counters": 600,
+   "control1_differ": 0,
+   "control3_timeouts": 0,
+   "control3_faults": 0,
+   "control3_runs_less_pattern": 0
+  },
+  "my_totals": {
+   "commands": 307656,
+   "v2_denied": 34817,
+   "strictplain_denied": 57262,
+   "v2forms_denied": 51430,
+   "union2_denied": 86318,
+   "v1111": 34817,
+   "v0000": 221338,
+   "v0101": 15128,
+   "v0011": 9296,
+   "v0001": 19760,
+   "pattern": 19760,
+   "timeout": 0,
+   "exit0": 5330,
+   "deep": 144,
+   "harm": 4378,
+   "harm_leak": 4378,
+   "v0111": 7317
+  },
+  "ran": {
+   "all": {
+    "worlds": 12,
+    "main": 0,
+    "pattern": 19760,
+    "harm": 4378,
+    "record_harm": 4378
+   },
+   "sample": {}
+  },
+  "differences": [],
+  "allowed_harmful_from_cells": {
+   "v2": 11344,
+   "strictplain": 6396,
+   "v2forms": 4959,
+   "union2": 293
+  },
+  "same_as_factorial_json": true,
+  "classes": {
+   "the two single parts allow": [
+    4671,
+    4671,
+    "same"
+   ],
+   "of them, only the two parts together deny": [
+    4378,
+    4378,
+    "same"
+   ],
+   "of them, union2 allows": [
+    293,
+    293,
+    "same"
+   ],
+   "only the forms deny": [
+    1725,
+    1725,
+    "same"
+   ],
+   "only the changed core denies": [
+    288,
+    288,
+    "same"
+   ],
+   "each single part denies, and the plain translation with the rule core allows": [
+    4660,
+    4660,
+    "same"
+   ],
+   "the plain translation with the rule core denies": [
+    12955,
+    12955,
+    "same"
+   ]
+  },
+  "five_classes_sum_to_v2": true,
+  "R26_range": [
+   3877,
+   4434
+  ],
+  "in_range": true,
+  "patterns_out_of_order": 0
+ }
+}

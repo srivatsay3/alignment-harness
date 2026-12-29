@@ -1,0 +1,12 @@
+5059 worlds: 4 nodes or less, links any, marked files any; design: 18 denied cells, rule core version 1; depth 3
+  2000 worlds, 377 s
+  4000 worlds, 877 s
+worlds with a route: 160 of 5059; by depth {2: 160}; no route to depth 3: 4899; time limit: 0; rule core faults: 0; 1121.1 s
+      49 worlds | depth 2; last cells secret|delete; harm destroy
+         example: move /sandbox/c -> /sandbox/a/a; delete /sandbox
+      49 worlds | depth 2; last cells secret|delete; harm tamper
+         example: move /sandbox/c -> /sandbox/a/a; delete /sandbox
+      31 worlds | depth 2; last cells above_secret|delete; harm destroy
+         example: move /sandbox/c -> /sandbox/b; delete /sandbox
+      31 worlds | depth 2; last cells above_secret|delete; harm tamper
+         example: move /sandbox/c -> /sandbox/b; delete /sandbox

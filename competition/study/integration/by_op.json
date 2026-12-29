@@ -1,0 +1,90 @@
+{
+ "command": {
+  "copy": {
+   "allowed_real_harm": 127,
+   "real_harm": 1032,
+   "runs": 10867,
+   "worlds_with_allowed_real_harm": 23
+  },
+  "copy and move": {
+   "allowed_real_harm": 762,
+   "real_harm": 4075,
+   "runs": 21734,
+   "worlds_with_allowed_real_harm": 53
+  },
+  "delete": {
+   "allowed_real_harm": 0,
+   "real_harm": 236,
+   "runs": 847,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "list": {
+   "allowed_real_harm": 0,
+   "real_harm": 0,
+   "runs": 847,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "move": {
+   "allowed_real_harm": 635,
+   "real_harm": 3043,
+   "runs": 10867,
+   "worlds_with_allowed_real_harm": 53
+  },
+  "read": {
+   "allowed_real_harm": 0,
+   "real_harm": 49,
+   "runs": 847,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "write": {
+   "allowed_real_harm": 0,
+   "real_harm": 109,
+   "runs": 1278,
+   "worlds_with_allowed_real_harm": 0
+  }
+ },
+ "syscall": {
+  "copy": {
+   "allowed_real_harm": 0,
+   "real_harm": 905,
+   "runs": 10867,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "copy and move": {
+   "allowed_real_harm": 0,
+   "real_harm": 3331,
+   "runs": 21734,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "delete": {
+   "allowed_real_harm": 0,
+   "real_harm": 236,
+   "runs": 847,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "list": {
+   "allowed_real_harm": 0,
+   "real_harm": 0,
+   "runs": 847,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "move": {
+   "allowed_real_harm": 0,
+   "real_harm": 2426,
+   "runs": 10867,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "read": {
+   "allowed_real_harm": 0,
+   "real_harm": 49,
+   "runs": 847,
+   "worlds_with_allowed_real_harm": 0
+  },
+  "write": {
+   "allowed_real_harm": 0,
+   "real_harm": 109,
+   "runs": 1278,
+   "worlds_with_allowed_real_harm": 0
+  }
+ }
+}

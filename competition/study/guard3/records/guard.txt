@@ -1,0 +1,4 @@
+guard: core 3, controls False, build True, nodes 3, names 3, links None, marks None, outside False, depth 2, limit 600.0, random 0, runs 200, control_runs 20000, steps 16, seed 1
+  `run` is the build of core_v3.py. In the sandbox: {'requests': 3200, 'requests with a allow': 2696, 'guard errors': 0, 'differences': 0, 'requests with a deny': 504}
+19 s
+GUARD PASS

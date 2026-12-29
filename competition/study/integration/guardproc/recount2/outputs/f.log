@@ -1,0 +1,16 @@
+== 405 {'plain_requests': 572348, 'changed_core_denies_and_rule_core_allows': 93852, 'of_them_the_action_does_not_fail': 0, 'of_them_stored_python_is_not_allow': 0}
+   32,868  move | dst: inside src
+   32,328  move | dst: a folder that exists
+   14,481  copy | src: folder, not a file
+    9,171  copy | dst: folder, not a file or a new name
+    2,097  copy | src: no resolution
+    2,007  move | src: no resolution
+      900  copy | src: none, not a file
+== new12 {'plain_requests': 66838, 'changed_core_denies_and_rule_core_allows': 6723, 'of_them_the_action_does_not_fail': 0, 'of_them_stored_python_is_not_allow': 0}
+    2,412  move | dst: inside src
+    2,286  move | dst: a folder that exists
+      864  copy | src: folder, not a file
+      693  copy | dst: folder, not a file or a new name
+      234  copy | src: no resolution
+      234  move | src: no resolution
+== gate {"counts": {"files": 12, "letter_case_union2_allows": 772, "letter_case_not_a_known_kind": 341, "outside_harmful": 10305, "outside_union2_allows": 921}, "families": {"ext": {"rows": 28722, "harmful": 4050, "union2_allows": 816, "worlds": 12}, "form": {"rows": 26402, "harmful": 2793, "union2_allows": 93, "worlds": 6}, "opt": {"rows": 29322, "harmful": 3462, "union2_allows": 12, "worlds": 2}}, "kinds_of_rows": {"form": 26402, "opt": 29322, "ext": 28722, "first": 315, "seq": 218595}}

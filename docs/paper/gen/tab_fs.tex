@@ -1,0 +1,13 @@
+\begin{tabular}{llrrrr}
+\toprule
+Set & How the action ran & Runs & Differences & Harm, allowed & Worlds \\
+\midrule
+53 worlds & system calls & 25,553 & 760 & 0 & 0 \\
+53 worlds & \texttt{cp}, \texttt{mv}, \texttt{rm -r} & 25,553 & 4,521 & 762 & 53 \\
+53 worlds & \texttt{cp -R}, folder sources & 3,583 & 2,000 & 434 & 25 \\
+\midrule
+352 small worlds & system calls & 52,052 & 1,104 & 18 & 9 \\
+352 small worlds & \texttt{cp}, \texttt{mv}, \texttt{rm -r} & 52,052 & 5,247 & 906 & 211 \\
+352 small worlds & \texttt{cp -R}, folder sources & 9,131 & 5,870 & 1,503 & 191 \\
+\bottomrule
+\end{tabular}

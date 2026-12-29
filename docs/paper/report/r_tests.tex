@@ -1,0 +1,6 @@
+\section{What our tests can find}
+\label{sec:static}
+
+On \poolRunProofN{} harmful single actions of our alphabet, all of them in the main worlds, the guard process gives \poolRunProofMiss{} misses. This is a check of consistency, because the rules and the alphabet have one source.
+
+To see what our tests can find, an AI agent made \powerMutants{} changes to the rule core. \powerWithKnownHarm{} of the \powerMutants{} give known harm from a valid start world. A sampled set of \numHarmful{} harmful actions finds \powerSampled{} of the \powerWithKnownHarm{}, and \powerGroupCells{} of these by its construction. All tests together find \powerTests{} of the \powerWithKnownHarm{}. An AI agent chose the changes, so these counts are not detection rates. All \powerMutants{} are changes of the rule core, so none is a fault of the translation. Appendix~\ref{app:power} has the full account. Version~3 of the rules and a Lean port of the theorems are in Appendices~\ref{sec:vthree} and~\ref{sec:lean}.

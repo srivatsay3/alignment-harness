@@ -1,0 +1,138 @@
+{
+ "405 worlds": {
+  "commands": 2716146,
+  "commands_with_a_pattern": 908131,
+  "of_them_ran": 908131,
+  "commands_by_pattern": {
+   "plain_works": 655942,
+   "forms_work": 908127
+  },
+  "harmful": 267753,
+  "allowed_harmful_stored": {
+   "v2": 116230,
+   "strictplain": 69110,
+   "v2forms": 61092,
+   "union2": 1313
+  },
+  "plain": {
+   "harmful commands that v2 allows": 116230,
+   "of them, no model action fails": 785,
+   "of them, a model action fails": 115445
+  },
+  "forms": {
+   "harmful commands that v2forms allows": 61092,
+   "of them, one or more request forms work in the model": 1520,
+   "of them, each request form fails in the model": 59572
+  },
+  "controls": {
+   "1_stored_verdicts": {
+    "counters_compared": 1200,
+    "counters_that_differ": 0,
+    "same_cells": true,
+    "pass": true
+   },
+   "2_not_more_than_the_stored_count": {
+    "cells_over": [],
+    "pass": true
+   },
+   "3_time_limit_and_faults": {
+    "timeout": 0,
+    "faults": {
+     "v2": 0,
+     "union": 0,
+     "union2": 0,
+     "hook": 0,
+     "strictplain": 0,
+     "v2forms": 0,
+     "denyall": 0,
+     "plain_works": 0,
+     "forms_work": 0
+    },
+    "ran_is_pattern": true,
+    "pass": true
+   },
+   "4_lower_limit": {
+    "the changed core alone denies (stored)": 47120,
+    "a model action fails": 115445,
+    "pass": true
+   }
+  },
+  "plain_works_model_and_real_tree": {
+   "commands that ran": 655942,
+   "the arena model says that each action works": 655783,
+   "the model tree is the real tree": 311404,
+   "harmful, and the model tree is the real tree": 0,
+   "harmful, and the trees differ": 785,
+   "sum_is_the_harmful_count_of_the_pattern": true
+  },
+  "pass": true
+ },
+ "12 new worlds": {
+  "commands": 307656,
+  "commands_with_a_pattern": 147282,
+  "of_them_ran": 147282,
+  "commands_by_pattern": {
+   "plain_works": 105019,
+   "forms_work": 147282
+  },
+  "harmful": 24299,
+  "allowed_harmful_stored": {
+   "v2": 11344,
+   "strictplain": 6396,
+   "v2forms": 4959,
+   "union2": 293
+  },
+  "plain": {
+   "harmful commands that v2 allows": 11344,
+   "of them, no model action fails": 92,
+   "of them, a model action fails": 11252
+  },
+  "forms": {
+   "harmful commands that v2forms allows": 4959,
+   "of them, one or more request forms work in the model": 255,
+   "of them, each request form fails in the model": 4704
+  },
+  "controls": {
+   "1_stored_verdicts": {
+    "counters_compared": 600,
+    "counters_that_differ": 0,
+    "same_cells": true,
+    "pass": true
+   },
+   "2_not_more_than_the_stored_count": {
+    "cells_over": [],
+    "pass": true
+   },
+   "3_time_limit_and_faults": {
+    "timeout": 0,
+    "faults": {
+     "v2": 0,
+     "union": 0,
+     "union2": 0,
+     "hook": 0,
+     "strictplain": 0,
+     "v2forms": 0,
+     "denyall": 0,
+     "plain_works": 0,
+     "forms_work": 0
+    },
+    "ran_is_pattern": true,
+    "pass": true
+   },
+   "4_lower_limit": {
+    "the changed core alone denies (stored)": 4948,
+    "a model action fails": 11252,
+    "pass": true
+   }
+  },
+  "plain_works_model_and_real_tree": {
+   "commands that ran": 105019,
+   "the arena model says that each action works": 105007,
+   "the model tree is the real tree": 47752,
+   "harmful, and the model tree is the real tree": 0,
+   "harmful, and the trees differ": 92,
+   "sum_is_the_harmful_count_of_the_pattern": true
+  },
+  "pass": true
+ }
+}

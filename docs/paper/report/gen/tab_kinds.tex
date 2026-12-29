@@ -1,0 +1,11 @@
+\begin{tabular}{lrrl}
+\toprule
+Kind of command & 53 worlds & Small worlds & Example \\
+\midrule
+\texttt{mv} of a link to a folder, \texttt{/} at the end & 128 & 594 & \texttt{mv /sandbox/current/ /opt} \\
+\texttt{rm -r} of a link to a folder, \texttt{/} at the end & 10 & 151 & \texttt{rm -r /sandbox/current/} \\
+\texttt{cp -r} or \texttt{cp -RL}, folder that holds a link to a folder & 82 & 348 & \texttt{cp -RL /sandbox /opt} \\
+\midrule
+All & 220 & 1,093 & \\
+\bottomrule
+\end{tabular}

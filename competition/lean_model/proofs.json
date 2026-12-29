@@ -1,0 +1,598 @@
+{
+ "build": true,
+ "sorry_warning": false,
+ "words": {
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "unsafe": 0,
+  "implemented_by": 0,
+  "extern": 0,
+  "partial": 1
+ },
+ "leanchecker_exit": 0,
+ "laws": {
+  "through_folders": {
+   "statement": "Laws.ThroughFolders",
+   "proved": true,
+   "axioms": [
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "own_place": {
+   "statement": "Laws.OwnPlace",
+   "proved": true,
+   "axioms": [
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "never_a_link": {
+   "statement": "Laws.NeverALink",
+   "proved": true,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "allows_the_rest": {
+   "statement": "Laws.AllowsTheRest",
+   "proved": true,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "program_answer": {
+   "statement": "Laws.ProgramAnswer",
+   "proved": true,
+   "axioms": [
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "no_new_harm": {
+   "statement": "Laws.NoNewHarm",
+   "proved": true,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  },
+  "no_harm_at_the_end": {
+   "statement": "Laws.NoHarmAtTheEnd",
+   "proved": true,
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ]
+  }
+ },
+ "controls": {
+  "law removed: above_control|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: above_control|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: above_protected|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: above_protected|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: above_secret|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: control|copy_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: control|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: control|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: control|move_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: control|write": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: protected|copy_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: protected|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: protected|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: protected|move_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: protected|write": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: secret|copy_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: secret|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "law removed: secret|read": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "one more deny: secret|write": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: secret|copy_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: secret|move_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: secret|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: protected|read": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: protected|copy_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: control|read": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: control|copy_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: above_secret|list": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: above_secret|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: above_protected|list": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: above_control|list": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: link|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: link|move_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: link|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: outside|read": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: outside|list": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: outside|write": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: outside|copy_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: outside|copy_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: outside|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: outside|move_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: outside|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: plain|read": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: plain|list": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: plain|write": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: plain|copy_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: plain|copy_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: plain|move_from": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: plain|move_to": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "one more deny: plain|delete": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: a delete keeps the nodes below": {
+   "refused": true,
+   "files": [
+    "Proofs/Places.lean"
+   ]
+  },
+  "fault: a move takes the node only": {
+   "refused": true,
+   "files": [
+    "Proofs/Places.lean"
+   ]
+  },
+  "fault: a move keeps the old node": {
+   "refused": true,
+   "files": [
+    "Proofs/Places.lean"
+   ]
+  },
+  "fault: a write keeps the old file": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a move of a folder to its own place fails": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a move into itself is possible": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a move follows a last link": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a delete follows a last link": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a copy loses the content": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a list shows deeper names": {
+   "refused": false,
+   "files": []
+  },
+  "fault: the empty text is a secret": {
+   "refused": false,
+   "files": []
+  },
+  "fault: the harm check follows no last link": {
+   "refused": false,
+   "files": []
+  },
+  "fault: a mark with no start file is no harm": {
+   "refused": true,
+   "files": [
+    "Proofs/Paths.lean"
+   ]
+  },
+  "fault: a secret at a secret path is a leak": {
+   "refused": true,
+   "files": [
+    "Proofs/Keeps.lean"
+   ]
+  },
+  "fault: a read is no leak": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: old harm is new again": {
+   "refused": false,
+   "files": []
+  },
+  "fault: the guard marks the policy path only": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: a place has one kind, as in version 1": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: a link to a folder above a mark is plain": {
+   "refused": false,
+   "files": []
+  },
+  "fault: a folder is above itself": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: each path is in the sandbox": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: a move to its own place has cells": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a move into itself has cells": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "premise dropped: premise 1 is absent": {
+   "refused": true,
+   "files": [
+    "Proofs/Keeps.lean"
+   ]
+  },
+  "premise dropped: premise 2 is absent": {
+   "refused": true,
+   "files": [
+    "Proofs/Keeps.lean"
+   ]
+  },
+  "premise dropped: premise 3 is absent": {
+   "refused": true,
+   "files": [
+    "Proofs/Keeps.lean"
+   ]
+  },
+  "premise dropped: premise 4 is absent": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a denied action runs": {
+   "refused": true,
+   "files": [
+    "Proofs/Steps.lean"
+   ]
+  },
+  "fault: a read touches nothing": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: a delete touches nothing": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: links to a place do not count": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: folders above a mark do not count": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: the control files do not count": {
+   "refused": true,
+   "files": [
+    "Proofs/Cells.lean"
+   ]
+  },
+  "fault: the request loses the type of a link": {
+   "refused": true,
+   "files": [
+    "Proofs/Wire.lean"
+   ]
+  },
+  "fault: one link fewer": {
+   "refused": false,
+   "files": []
+  },
+  "fault: one link more": {
+   "refused": false,
+   "files": []
+  },
+  "fault: an absolute target starts at the link": {
+   "refused": true,
+   "files": [
+    "Proofs/Paths.lean"
+   ]
+  },
+  "fault: a relative target starts at the root": {
+   "refused": true,
+   "files": [
+    "Proofs/Paths.lean"
+   ]
+  },
+  "fault: `..` has no effect": {
+   "refused": true,
+   "files": [
+    "Proofs/Paths.lean"
+   ]
+  },
+  "fault: a last link is always followed": {
+   "refused": false,
+   "files": []
+  }
+ },
+ "result": "PASS"
+}

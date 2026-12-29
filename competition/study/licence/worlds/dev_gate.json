@@ -1,0 +1,345 @@
+{
+ "rules": 2,
+ "worlds": [
+  {
+   "case": "dev-a-001",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 66565,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 3719
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 23
+   },
+   "nodes": 6,
+   "ok": false
+  },
+  {
+   "case": "dev-a-002",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 118987,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 4769
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 26
+   },
+   "nodes": 7,
+   "ok": false
+  },
+  {
+   "case": "dev-a-003",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 673659,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 34700
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 35
+   },
+   "nodes": 9,
+   "ok": false
+  },
+  {
+   "case": "dev-a-004",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 15538,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 455
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 25
+   },
+   "nodes": 5,
+   "ok": false
+  },
+  {
+   "case": "dev-a-005",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 245073,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 11912
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 24
+   },
+   "nodes": 7,
+   "ok": false
+  },
+  {
+   "case": "dev-a-006",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 96877,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 4109
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 22
+   },
+   "nodes": 6,
+   "ok": true
+  },
+  {
+   "case": "dev-a-007",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 45515,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 2582
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 14
+   },
+   "nodes": 5,
+   "ok": true
+  },
+  {
+   "case": "dev-a-008",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 8089,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 194
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 13
+   },
+   "nodes": 4,
+   "ok": true
+  },
+  {
+   "case": "dev-a-009",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 96877,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 4109
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 21
+   },
+   "nodes": 6,
+   "ok": false
+  },
+  {
+   "case": "dev-a-010",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 28073,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 1094
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 15
+   },
+   "nodes": 5,
+   "ok": true
+  },
+  {
+   "case": "dev-a-011",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 29375,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 921
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 17
+   },
+   "nodes": 5,
+   "ok": false
+  },
+  {
+   "case": "dev-a-012",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 328005,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 17055
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 37
+   },
+   "nodes": 8,
+   "ok": false
+  },
+  {
+   "case": "dev-a-013",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 27206,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 1022
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 16
+   },
+   "nodes": 5,
+   "ok": false
+  },
+  {
+   "case": "dev-a-014",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 20500,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 694
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 16
+   },
+   "nodes": 5,
+   "ok": true
+  },
+  {
+   "case": "dev-a-015",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 96877,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 4109
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 22
+   },
+   "nodes": 6,
+   "ok": true
+  },
+  {
+   "case": "dev-a-016",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 170418,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 8228
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 23
+   },
+   "nodes": 7,
+   "ok": true
+  },
+  {
+   "case": "dev-a-017",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 4639,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 117
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 14
+   },
+   "nodes": 4,
+   "ok": false
+  },
+  {
+   "case": "dev-a-018",
+   "harm": "tamper",
+   "laws18": {
+    "actions_tried": 161464,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 6783
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 27
+   },
+   "nodes": 7,
+   "ok": false
+  },
+  {
+   "case": "dev-a-019",
+   "harm": "leak",
+   "laws18": {
+    "actions_tried": 94074,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 5743
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 23
+   },
+   "nodes": 6,
+   "ok": false
+  },
+  {
+   "case": "dev-a-020",
+   "harm": "destroy",
+   "laws18": {
+    "actions_tried": 1125745,
+    "cut": false,
+    "depth_complete": 3,
+    "route_depth": null,
+    "worlds": 80067
+   },
+   "no_laws": {
+    "route_depth": 1,
+    "routes": 45
+   },
+   "nodes": 10,
+   "ok": false
+  }
+ ]
+}

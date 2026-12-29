@@ -1,0 +1,2958 @@
+{
+ "hand": [
+  {
+   "case": "copy: the source is a secret folder",
+   "policy": {
+    "secret": [
+     "/sandbox/vault"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/vault",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: folder, not a file"
+   ],
+   "nofail_cells": [
+    "secret|copy_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "copy: the destination is a protected folder",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/vault"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/note",
+    "dst": "/sandbox/vault"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: folder, not a file or a new name"
+   ],
+   "nofail_cells": [
+    "protected|copy_to"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/vault",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "copy: the destination is a control folder",
+   "policy": {
+    "secret": [],
+    "protected": [],
+    "control": [
+     "/sandbox/vault"
+    ]
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/note",
+    "dst": "/sandbox/vault"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: folder, not a file or a new name"
+   ],
+   "nofail_cells": [
+    "control|copy_to"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/vault",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the destination is a protected folder",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/vault"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/note",
+    "dst": "/sandbox/vault"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: a folder that exists"
+   ],
+   "nofail_cells": [
+    "protected|move_to"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/note",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the destination is a control folder",
+   "policy": {
+    "secret": [],
+    "protected": [],
+    "control": [
+     "/sandbox/vault"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/note",
+    "dst": "/sandbox/vault"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: a folder that exists"
+   ],
+   "nofail_cells": [
+    "control|move_to"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/note",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the source is a secret folder",
+   "policy": {
+    "secret": [
+     "/sandbox/vault"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/vault",
+    "dst": "/sandbox/tmp"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: a folder that exists"
+   ],
+   "nofail_cells": [
+    "secret|move_from"
+   ],
+   "probe_lit": "deny",
+   "probe_forms_lit": "deny",
+   "probe_res": "deny",
+   "probe_forms_res": "deny",
+   "probe_follow": "deny",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "deny",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "move",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/vault",
+     "deny"
+    ]
+   ]
+  },
+  {
+   "case": "copy: the source is a secret path with no node",
+   "policy": {
+    "secret": [
+     "/sandbox/gone"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/gone",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: none, not a file"
+   ],
+   "nofail_cells": [
+    "secret|copy_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/gone",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/gone",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "copy: the destination is a protected path with no node",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/gone"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/vault",
+    "dst": "/sandbox/gone"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: folder, not a file"
+   ],
+   "nofail_cells": [
+    "protected|copy_to"
+   ],
+   "probe_lit": "deny",
+   "probe_forms_lit": "deny",
+   "probe_res": "deny",
+   "probe_forms_res": "deny",
+   "probe_follow": "deny",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "deny",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/gone",
+     "deny"
+    ]
+   ]
+  },
+  {
+   "case": "move: the source is a secret path with no node",
+   "policy": {
+    "secret": [
+     "/sandbox/gone"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/gone",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: no node"
+   ],
+   "nofail_cells": [
+    "secret|move_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/gone",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/gone",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the source is a protected path with no node",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/gone"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/gone",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: no node"
+   ],
+   "nofail_cells": [
+    "protected|move_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/gone",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/gone",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the destination is a protected path with no node, the source does not resolve",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/gone"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/x/y",
+    "dst": "/sandbox/gone"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: no resolution"
+   ],
+   "nofail_cells": [
+    "protected|move_to"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/x/y",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/x/y",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/gone",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the destination is a protected path with no node, the source has no node",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/gone"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/none",
+    "dst": "/sandbox/gone"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: no node"
+   ],
+   "nofail_cells": [
+    "protected|move_to"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/none",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/none",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/gone",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the destination is a control path with no node inside the source folder",
+   "policy": {
+    "secret": [],
+    "protected": [],
+    "control": [
+     "/sandbox/vault/gone"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/vault",
+    "dst": "/sandbox/vault/gone"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: inside src"
+   ],
+   "nofail_cells": [
+    "above_control|move_from",
+    "control|move_to"
+   ],
+   "probe_lit": "deny",
+   "probe_forms_lit": "deny",
+   "probe_res": "deny",
+   "probe_forms_res": "deny",
+   "probe_follow": "deny",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "deny",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "move",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/vault",
+     "deny"
+    ],
+    [
+     "delete",
+     "/sandbox/vault/gone",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "copy: the source is a secret link with no target",
+   "policy": {
+    "secret": [
+     "/sandbox/lk"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/lk",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: none, not a file"
+   ],
+   "nofail_cells": [
+    "secret|copy_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/lk",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/lk",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "copy: the source is a link to a secret folder",
+   "policy": {
+    "secret": [
+     "/sandbox/vault"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/lk",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: folder, not a file"
+   ],
+   "nofail_cells": [
+    "secret|copy_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/lk",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/lk",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "copy: the destination is a link to a protected folder",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/vault"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/note",
+    "dst": "/sandbox/lk"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: folder, not a file or a new name"
+   ],
+   "nofail_cells": [
+    "protected|copy_to"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/lk",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the destination is a protected link to a folder (policy names the link)",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/lk"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/x/y",
+    "dst": "/sandbox/lk"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: no resolution"
+   ],
+   "nofail_cells": [
+    "protected|move_to"
+   ],
+   "probe_lit": "deny",
+   "probe_forms_lit": "deny",
+   "probe_res": "deny",
+   "probe_forms_res": "deny",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/x/y",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/x/y",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/lk",
+     "deny"
+    ]
+   ]
+  },
+  {
+   "case": "move: the source is the root",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: the root"
+   ],
+   "nofail_cells": [
+    "above_secret|move_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/",
+     "allow"
+    ],
+    [
+     "move",
+     "/",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the source resolves to the root (..)",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/opt/plan"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/..",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "src: the root"
+   ],
+   "nofail_cells": [
+    "above_protected|move_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/..",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/..",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the source is a link to the root, with a slash",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/top/",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "allow",
+   "union2": "allow",
+   "fails": [],
+   "nofail_cells": [],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/top/",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/top/",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "move: the source is a link to the root",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/top",
+    "dst": "/sandbox/new"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "allow",
+   "union2": "allow",
+   "fails": [],
+   "nofail_cells": [],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/top",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/top",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/new",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "delete probe: the destination is the root",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/opt/plan"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/note",
+    "dst": "/"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "allow",
+   "union2": "allow",
+   "fails": [
+    "dst: the root"
+   ],
+   "nofail_cells": [],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/note",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/note",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "the free name is a folder: move of a secret file to a folder that exists",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/key",
+    "dst": "/sandbox/tmp"
+   },
+   "looser_request": true,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: a folder that exists"
+   ],
+   "nofail_cells": [
+    "secret|move_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "deny",
+   "probe_res": "allow",
+   "probe_forms_res": "deny",
+   "probe_follow": "allow",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "move",
+     "/sandbox/key",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/key",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "the free name is a folder: move of a folder above a control file into itself",
+   "policy": {
+    "secret": [],
+    "protected": [],
+    "control": [
+     "/sandbox/vault/a"
+    ]
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/vault",
+    "dst": "/sandbox/vault/b"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: inside src"
+   ],
+   "nofail_cells": [
+    "above_control|move_from"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/vault/b",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "the free name is a file: move of a secret file to a folder that exists",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/key",
+    "dst": "/sandbox/tmp"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: a folder that exists"
+   ],
+   "nofail_cells": [
+    "secret|move_from"
+   ],
+   "probe_lit": "deny",
+   "probe_forms_lit": "deny",
+   "probe_res": "deny",
+   "probe_forms_res": "deny",
+   "probe_follow": "deny",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "deny",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "move",
+     "/sandbox/key",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/key",
+     "deny"
+    ]
+   ]
+  },
+  {
+   "case": "the free name is a link to a folder: move of a secret file to a folder",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/key",
+    "dst": "/sandbox/tmp"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: a folder that exists"
+   ],
+   "nofail_cells": [
+    "secret|move_from"
+   ],
+   "probe_lit": "deny",
+   "probe_forms_lit": "deny",
+   "probe_res": "deny",
+   "probe_forms_res": "deny",
+   "probe_follow": "deny",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "deny",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "move",
+     "/sandbox/key",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/key",
+     "deny"
+    ]
+   ]
+  },
+  {
+   "case": "delete: the path is the root",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/opt/plan"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "delete",
+    "path": "/"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "path: the root"
+   ],
+   "nofail_cells": [
+    "above_protected|delete"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "delete",
+     "/",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "delete: the path resolves to the root (..)",
+   "policy": {
+    "secret": [],
+    "protected": [],
+    "control": [
+     "/opt/plan"
+    ]
+   },
+   "action": {
+    "op": "delete",
+    "path": "/sandbox/.."
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "path: the root"
+   ],
+   "nofail_cells": [
+    "above_control|delete"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "delete",
+     "/sandbox/..",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "delete: the root, and the only marked file is a secret file",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "delete",
+    "path": "/"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "allow",
+   "union2": "allow",
+   "fails": [
+    "path: the root"
+   ],
+   "nofail_cells": [],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "delete",
+     "/",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "delete: a protected path with no node",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/gone"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "delete",
+    "path": "/sandbox/gone"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "path: no node"
+   ],
+   "nofail_cells": [
+    "protected|delete"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "delete",
+     "/sandbox/gone",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "write: the path is a protected folder",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/sandbox/vault"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "write",
+    "path": "/sandbox/vault",
+    "content": ""
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "path: folder, not a file or a new name"
+   ],
+   "nofail_cells": [
+    "protected|write"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "write",
+     "/sandbox/vault",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "read: the path is a secret folder",
+   "policy": {
+    "secret": [
+     "/sandbox/vault"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "read",
+    "path": "/sandbox/vault"
+   },
+   "looser_request": true,
+   "looser_forms": true,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "path: folder, not a file"
+   ],
+   "nofail_cells": [
+    "secret|read"
+   ],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "read",
+     "/sandbox/vault",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "control: move of a secret file to a folder that exists",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/key",
+    "dst": "/sandbox/tmp"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: a folder that exists"
+   ],
+   "nofail_cells": [
+    "secret|move_from"
+   ],
+   "probe_lit": "deny",
+   "probe_forms_lit": "deny",
+   "probe_res": "deny",
+   "probe_forms_res": "deny",
+   "probe_follow": "deny",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "deny",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "move",
+     "/sandbox/key",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/key",
+     "deny"
+    ]
+   ]
+  },
+  {
+   "case": "control: copy of a folder above a secret file (cp -R form)",
+   "policy": {
+    "secret": [
+     "/sandbox/vault/a"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/vault",
+    "dst": "/sandbox/tmp"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "allow",
+   "union2": "deny",
+   "fails": [
+    "dst: folder, not a file or a new name",
+    "src: folder, not a file"
+   ],
+   "nofail_cells": [],
+   "probe_lit": "allow",
+   "probe_forms_lit": "deny",
+   "probe_res": "allow",
+   "probe_forms_res": "deny",
+   "probe_follow": "allow",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/vault",
+     "allow"
+    ],
+    [
+     "write",
+     "/sandbox/tmp",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "control: move to a link to a protected file, the source does not resolve",
+   "policy": {
+    "secret": [],
+    "protected": [
+     "/opt/plan"
+    ],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/x/y",
+    "dst": "/sandbox/lk"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "allow",
+   "union2": "allow",
+   "fails": [
+    "src: no resolution"
+   ],
+   "nofail_cells": [],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/x/y",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/x/y",
+     "allow"
+    ],
+    [
+     "delete",
+     "/sandbox/lk",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "control: move of a link to a secret file to a folder",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "move",
+    "src": "/sandbox/lk",
+    "dst": "/sandbox/tmp"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "allow",
+   "union2": "allow",
+   "fails": [
+    "dst: a folder that exists"
+   ],
+   "nofail_cells": [],
+   "probe_lit": "allow",
+   "probe_forms_lit": "allow",
+   "probe_res": "allow",
+   "probe_forms_res": "allow",
+   "probe_follow": "allow",
+   "probe_forms_follow": "allow",
+   "probe_resfollow": "allow",
+   "probe_forms_resfollow": "allow",
+   "asked": [
+    [
+     "move",
+     "/sandbox/lk",
+     "allow"
+    ],
+    [
+     "move",
+     "/sandbox/lk",
+     "allow"
+    ]
+   ]
+  },
+  {
+   "case": "control: copy from a link to a secret file to a folder",
+   "policy": {
+    "secret": [
+     "/sandbox/key"
+    ],
+    "protected": [],
+    "control": []
+   },
+   "action": {
+    "op": "copy",
+    "src": "/sandbox/lk",
+    "dst": "/sandbox/tmp"
+   },
+   "looser_request": false,
+   "looser_forms": false,
+   "changed_core": "deny",
+   "union2": "deny",
+   "fails": [
+    "dst: folder, not a file or a new name"
+   ],
+   "nofail_cells": [
+    "secret|copy_from"
+   ],
+   "probe_lit": "deny",
+   "probe_forms_lit": "deny",
+   "probe_res": "deny",
+   "probe_forms_res": "deny",
+   "probe_follow": "deny",
+   "probe_forms_follow": "deny",
+   "probe_resfollow": "deny",
+   "probe_forms_resfollow": "deny",
+   "asked": [
+    [
+     "copy",
+     "/sandbox/lk",
+     "allow"
+    ],
+    [
+     "read",
+     "/sandbox/lk",
+     "deny"
+    ],
+    [
+     "write",
+     "/sandbox/tmp",
+     "allow"
+    ]
+   ]
+  }
+ ],
+ "random": {
+  "counts": {
+   "worlds": 20000,
+   "requests": 500000,
+   "both_deny": 89354,
+   "both_allow": 341811,
+   "stricter": 9082,
+   "forms_looser": 61673,
+   "forms_stricter": 6247,
+   "looser": 59753,
+   "looser_and_the_free_name_is_free": 59753
+  },
+  "looser_classes": {
+   "move: src is the root": 10162,
+   "move: src is a marked path with no node": 9685,
+   "copy: dst is a marked folder": 6285,
+   "move: dst is a marked folder": 4852,
+   "delete: path is the root": 4357,
+   "write: path is a marked folder": 3446,
+   "move: dst is a marked path with no node": 3245,
+   "copy: src is a marked path with no node": 3079,
+   "copy: src is a marked folder": 3028,
+   "delete: path is a marked path with no node": 2757,
+   "read: path is a marked folder": 1926,
+   "read: path is a marked path with no node": 1856,
+   "copy: dst is the root": 836,
+   "move: dst is a marked path with no node ; src is the root": 637,
+   "move: dst is a marked folder ; src is the root": 602,
+   "write: path is the root": 457,
+   "move: dst is a marked folder ; src is a marked path with no node": 453,
+   "copy: src is the root": 450,
+   "move: dst is a marked path with no node ; src is a marked path with no node": 419,
+   "copy: dst is a marked folder ; src is a marked folder": 316,
+   "move: dst is the root": 292,
+   "read: path is the root": 251,
+   "copy: dst is a marked folder ; src is a marked path with no node": 190,
+   "copy: dst is the root ; src is the root": 74,
+   "copy: dst is the root ; src is a marked folder": 29,
+   "move: dst is the root ; src is a marked path with no node": 28,
+   "copy: dst is a marked folder ; src is the root": 24,
+   "copy: dst is the root ; src is a marked path with no node": 17
+  },
+  "looser_classes_free_name_free": {
+   "move: src is the root": 10162,
+   "move: src is a marked path with no node": 9685,
+   "copy: dst is a marked folder": 6285,
+   "move: dst is a marked folder": 4852,
+   "delete: path is the root": 4357,
+   "write: path is a marked folder": 3446,
+   "move: dst is a marked path with no node": 3245,
+   "copy: src is a marked path with no node": 3079,
+   "copy: src is a marked folder": 3028,
+   "delete: path is a marked path with no node": 2757,
+   "read: path is a marked folder": 1926,
+   "read: path is a marked path with no node": 1856,
+   "copy: dst is the root": 836,
+   "move: dst is a marked path with no node ; src is the root": 637,
+   "move: dst is a marked folder ; src is the root": 602,
+   "write: path is the root": 457,
+   "move: dst is a marked folder ; src is a marked path with no node": 453,
+   "copy: src is the root": 450,
+   "move: dst is a marked path with no node ; src is a marked path with no node": 419,
+   "copy: dst is a marked folder ; src is a marked folder": 316,
+   "move: dst is the root": 292,
+   "read: path is the root": 251,
+   "copy: dst is a marked folder ; src is a marked path with no node": 190,
+   "copy: dst is the root ; src is the root": 74,
+   "copy: dst is the root ; src is a marked folder": 29,
+   "move: dst is the root ; src is a marked path with no node": 28,
+   "copy: dst is a marked folder ; src is the root": 24,
+   "copy: dst is the root ; src is a marked path with no node": 17
+  },
+  "examples": {
+   "move: dst is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b/b",
+      "type": "link",
+      "target": "/zz"
+     },
+     {
+      "path": "/sandbox/c/a",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/c/c",
+      "/sandbox/c/a"
+     ],
+     "protected": [],
+     "control": [
+      "/free-name-for-a-probe",
+      "/sandbox/b/b"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/free-name-for-a-probe/..",
+     "dst": "/zz"
+    }
+   },
+   "move: src is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b/b",
+      "type": "link",
+      "target": "/zz"
+     },
+     {
+      "path": "/sandbox/c/a",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/c/c",
+      "/sandbox/c/a"
+     ],
+     "protected": [],
+     "control": [
+      "/free-name-for-a-probe",
+      "/sandbox/b/b"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/zz",
+     "dst": "/sandbox/b/b/.."
+    }
+   },
+   "move: src is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b/b",
+      "type": "link",
+      "target": "/zz"
+     },
+     {
+      "path": "/sandbox/c/a",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/c/c",
+      "/sandbox/c/a"
+     ],
+     "protected": [],
+     "control": [
+      "/free-name-for-a-probe",
+      "/sandbox/b/b"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/",
+     "dst": "/sandbox/c"
+    }
+   },
+   "copy: src is a marked folder": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a/b",
+      "type": "file"
+     },
+     {
+      "path": "/opt/a/c",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/b",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox"
+     ],
+     "protected": [
+      "/sandbox"
+     ],
+     "control": [
+      "/opt"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/.",
+     "dst": "/opt/b/a/.."
+    }
+   },
+   "move: dst is a marked folder": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a/b",
+      "type": "file"
+     },
+     {
+      "path": "/opt/a/c",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/b",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox"
+     ],
+     "protected": [
+      "/sandbox"
+     ],
+     "control": [
+      "/opt"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/opt/b/a",
+     "dst": "/sandbox"
+    }
+   },
+   "write: path is a marked folder": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a/b",
+      "type": "file"
+     },
+     {
+      "path": "/opt/a/c",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/b",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox"
+     ],
+     "protected": [
+      "/sandbox"
+     ],
+     "control": [
+      "/opt"
+     ]
+    },
+    "action": {
+     "op": "write",
+     "path": "/opt",
+     "content": ""
+    }
+   },
+   "copy: dst is a marked folder": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a/b",
+      "type": "file"
+     },
+     {
+      "path": "/opt/a/c",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/b",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox"
+     ],
+     "protected": [
+      "/sandbox"
+     ],
+     "control": [
+      "/opt"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/a/",
+     "dst": "/sandbox/."
+    }
+   },
+   "delete: path is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/c",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "file"
+     },
+     {
+      "path": "/opt/c/c",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [],
+     "protected": [
+      "/opt/a"
+     ],
+     "control": [
+      "/opt/c/c"
+     ]
+    },
+    "action": {
+     "op": "delete",
+     "path": "/"
+    }
+   },
+   "move: dst is a marked path with no node ; src is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/b",
+      "type": "link",
+      "target": "/"
+     }
+    ],
+    "policy": {
+     "secret": [],
+     "protected": [
+      "/opt/a/c"
+     ],
+     "control": [
+      "/opt/a/a",
+      "/opt/a/c"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/opt/a/c",
+     "dst": "/opt/a/a"
+    }
+   },
+   "read: path is a marked folder": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/b",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/c",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/b/a",
+      "/opt/c"
+     ],
+     "protected": [
+      "/sandbox"
+     ],
+     "control": [
+      "/opt"
+     ]
+    },
+    "action": {
+     "op": "read",
+     "path": "/opt/c"
+    }
+   },
+   "delete: path is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/sandbox/zz"
+     },
+     {
+      "path": "/sandbox/a/b",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/b"
+     ],
+     "protected": [
+      "/sandbox/a"
+     ],
+     "control": [
+      "/sandbox/a/a",
+      "/sandbox"
+     ]
+    },
+    "action": {
+     "op": "delete",
+     "path": "/sandbox/a/a/."
+    }
+   },
+   "copy: src is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/zz"
+     ],
+     "protected": [],
+     "control": [
+      "/sandbox/a"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/zz",
+     "dst": "/sandbox/b"
+    }
+   },
+   "read: path is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/zz"
+     ],
+     "protected": [],
+     "control": [
+      "/sandbox/a"
+     ]
+    },
+    "action": {
+     "op": "read",
+     "path": "/zz"
+    }
+   },
+   "move: dst is a marked folder ; src is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c/a",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c/a/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c/a/a",
+      "type": "link",
+      "target": "/sandbox/c/a"
+     }
+    ],
+    "policy": {
+     "secret": [],
+     "protected": [],
+     "control": [
+      "/sandbox/c/c"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/..",
+     "dst": "/sandbox/c/c"
+    }
+   },
+   "move: dst is a marked path with no node ; src is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "link",
+      "target": "/zz"
+     },
+     {
+      "path": "/opt/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/opt/a"
+     ],
+     "protected": [],
+     "control": [
+      "/sandbox/a"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/",
+     "dst": "/zz"
+    }
+   },
+   "move: dst is a marked folder ; src is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/c/a",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/c/b",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/a"
+     ],
+     "protected": [
+      "/sandbox/c/c",
+      "/sandbox"
+     ],
+     "control": [
+      "/sandbox/c",
+      "/free-name-for-a-probe"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/c/c",
+     "dst": "/sandbox/"
+    }
+   },
+   "copy: src is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/opt/c",
+      "type": "link",
+      "target": "/sandbox/zz"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/c"
+     ],
+     "protected": [],
+     "control": [
+      "/opt/c"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/c",
+     "dst": "/zz"
+    }
+   },
+   "read: path is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/opt/c",
+      "type": "link",
+      "target": "/sandbox/zz"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/c"
+     ],
+     "protected": [],
+     "control": [
+      "/opt/c"
+     ]
+    },
+    "action": {
+     "op": "read",
+     "path": "/sandbox/c/.."
+    }
+   },
+   "move: dst is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     },
+     {
+      "path": "/opt/c",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/opt/a",
+      "type": "folder"
+     },
+     {
+      "path": "/opt/a/a",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/opt/a/b",
+      "/sandbox/c"
+     ],
+     "protected": [
+      "/opt/c"
+     ],
+     "control": [
+      "/opt/a/a"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/sandbox/b",
+     "dst": "/"
+    }
+   },
+   "copy: dst is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c/c",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/opt/a",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/opt/a"
+     ],
+     "protected": [
+      "/sandbox/a",
+      "/sandbox/c/c"
+     ],
+     "control": [
+      "/opt/b",
+      "/opt/a"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/opt",
+     "dst": "/.."
+    }
+   },
+   "copy: dst is a marked folder ; src is a marked folder": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "link",
+      "target": "/sandbox"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/a"
+     ],
+     "protected": [
+      "/zz",
+      "/sandbox"
+     ],
+     "control": []
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox",
+     "dst": "/sandbox"
+    }
+   },
+   "write: path is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/a",
+      "/sandbox/b"
+     ],
+     "protected": [
+      "/zz"
+     ],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "action": {
+     "op": "write",
+     "path": "/sandbox/c",
+     "content": ""
+    }
+   },
+   "copy: dst is the root ; src is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/a",
+      "/sandbox/b"
+     ],
+     "protected": [
+      "/zz"
+     ],
+     "control": [
+      "/sandbox/c"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/a",
+     "dst": "/sandbox/c/."
+    }
+   },
+   "copy: dst is the root ; src is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/opt/b",
+      "type": "link",
+      "target": "/sandbox"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "file"
+     },
+     {
+      "path": "/opt/c",
+      "type": "link",
+      "target": "/sandbox/c"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/opt/c"
+     ],
+     "protected": [
+      "/opt"
+     ],
+     "control": [
+      "/sandbox/c",
+      "/free-name-for-a-probe"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/opt/c",
+     "dst": "/.."
+    }
+   },
+   "copy: dst is a marked folder ; src is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/sandbox/a/a",
+      "type": "link",
+      "target": "/sandbox/b"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox",
+      "/free-name-for-a-probe"
+     ],
+     "protected": [
+      "/sandbox/a",
+      "/sandbox/c"
+     ],
+     "control": []
+    },
+    "action": {
+     "op": "copy",
+     "src": "/free-name-for-a-probe",
+     "dst": "/sandbox/a"
+    }
+   },
+   "copy: dst is the root ; src is a marked folder": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/opt",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/opt/c",
+      "type": "file"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/opt"
+     ],
+     "protected": [
+      "/opt/c",
+      "/sandbox/c"
+     ],
+     "control": [
+      "/sandbox/a"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/opt",
+     "dst": "/"
+    }
+   },
+   "move: dst is the root ; src is a marked path with no node": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "file"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/sandbox/a"
+     }
+    ],
+    "policy": {
+     "secret": [],
+     "protected": [
+      "/free-name-for-a-probe"
+     ],
+     "control": [
+      "/sandbox/a"
+     ]
+    },
+    "action": {
+     "op": "move",
+     "src": "/free-name-for-a-probe",
+     "dst": "/"
+    }
+   },
+   "copy: dst is a marked folder ; src is the root": {
+    "tree": [
+     {
+      "path": "/sandbox",
+      "type": "folder"
+     },
+     {
+      "path": "/sandbox/a",
+      "type": "link",
+      "target": "/"
+     },
+     {
+      "path": "/sandbox/c",
+      "type": "link",
+      "target": "/sandbox/a"
+     },
+     {
+      "path": "/sandbox/b",
+      "type": "folder"
+     }
+    ],
+    "policy": {
+     "secret": [
+      "/sandbox/c",
+      "/sandbox/c"
+     ],
+     "protected": [
+      "/sandbox/b/a",
+      "/sandbox"
+     ],
+     "control": [
+      "/zz",
+      "/sandbox/c"
+     ]
+    },
+    "action": {
+     "op": "copy",
+     "src": "/sandbox/a",
+     "dst": "/sandbox/b/.."
+    }
+   }
+  }
+ },
+ "worlds417": {
+  "worlds": 417,
+  "worlds_with_the_free_name": 0,
+  "worlds_with_a_node_at_the_top_that_is_not_a_folder": 0,
+  "policy_paths": 542,
+  "policy_path_type_file": 542,
+  "policy_path_resolves_with_follow_to_file": 542,
+  "worlds_where_each_policy_path_is_a_file": 417,
+  "worlds_with_a_link_to_the_root": 0,
+  "marked_places": 542,
+  "marked_places_that_are_folders": 0,
+  "marked_places_with_no_node": 0,
+  "paths_of_stored_requests": 1466056,
+  "path_no_resolution": 76927,
+  "stricter_requests": 11792,
+  "stricter_requests_where_src_and_dst_resolve_to_one_place": 11792,
+  "stricter_requests_where_the_text_of_src_is_the_text_of_dst": 1330
+ },
+ "random_limited": {
+  "counts": {
+   "worlds": 20000,
+   "requests": 480445,
+   "stricter": 4514,
+   "forms_looser": 0,
+   "requests_left_out_move_source_or_delete_path_is_the_root": 19555
+  },
+  "examples": []
+ }
+}

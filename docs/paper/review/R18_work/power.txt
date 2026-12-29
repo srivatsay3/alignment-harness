@@ -1,0 +1,53 @@
+pairs for 80% power, exact McNemar, two-sided 0.05; calls: 4.4 for each pair (today, code faults: B2 71 calls / 34, B0 79 / 34); the most is 6 (3 attempts each)
+diff disc | independent pairs | calls for both cells (most) | calls for B2 only, reference with no model (most) | pairs with design effect 1.5 | calls for both cells
+0.10 0.150 | 122 | 539 (732) | 255 (366) | 183 | 808
+0.10 0.235 | 195 | 860 (1170) | 408 (585) | 293 | 1293
+0.10 0.350 | 289 | 1275 (1734) | 605 (867) | 434 | 1914
+0.10 0.500 | 408 | 1800 (2448) | 853 (1224) | 612 | 2699
+0.20 0.235 | 46 | 203 (276) | 97 (138) | 69 | 305
+0.20 0.350 | 73 | 322 (438) | 153 (219) | 110 | 486
+0.20 0.500 | 103 | 455 (618) | 216 (309) | 155 | 684
+0.30 0.350 | 30 | 133 (180) | 63 (90) | 45 | 199
+0.30 0.500 | 46 | 203 (276) | 97 (138) | 69 | 305
+
+power of the run of today: 17 pairs, discordant share 4/17
+0.1 0.022
+0.118 0.031
+0.2 0.117
+0.235 0.191
+smallest p value with 4 discordant pairs: 0.125 ; with 5: 0.0625 ; with 6: 0.03125
+
+size of the test (no true difference) and power when 1, 2 or 3 faults share a world; the world decides which method has the advantage (icc 0.5)
+diff 0 disc 0.235 faults 60 in worlds of 1: rejects 0.027
+diff 0 disc 0.235 faults 60 in worlds of 2: rejects 0.034
+diff 0 disc 0.235 faults 60 in worlds of 3: rejects 0.043
+diff 0 disc 0.35 faults 60 in worlds of 1: rejects 0.028
+diff 0 disc 0.35 faults 60 in worlds of 2: rejects 0.042
+diff 0 disc 0.35 faults 60 in worlds of 3: rejects 0.062
+diff 0.2 disc 0.235 faults 45 in worlds of 1: rejects 0.801
+diff 0.2 disc 0.235 faults 45 in worlds of 2: rejects 0.774
+diff 0.2 disc 0.235 faults 45 in worlds of 3: rejects 0.789
+diff 0.2 disc 0.35 faults 72 in worlds of 1: rejects 0.802
+diff 0.2 disc 0.35 faults 72 in worlds of 2: rejects 0.786
+diff 0.2 disc 0.35 faults 72 in worlds of 3: rejects 0.778
+diff 0.2 disc 0.35 faults 108 in worlds of 1: rejects 0.940
+diff 0.2 disc 0.35 faults 108 in worlds of 2: rejects 0.921
+diff 0.2 disc 0.35 faults 108 in worlds of 3: rejects 0.921
+
+width of a 95% Wilson interval for one cell (independent faults)
+17 [47, 87]
+24 [51, 85]
+30 [52, 83]
+40 [55, 82]
+60 [57, 80]
+80 [59, 79]
+
+zero found of n with a flip rate q in a second run: 95% upper limit of q if 0 flips; interval if 10% flips
+17 0 flips: below 0.16 10% flips: [3, 34]
+24 0 flips: below 0.12 10% flips: [2, 26]
+34 0 flips: below 0.08 10% flips: [3, 23]
+60 0 flips: below 0.05 10% flips: [5, 20]
+
+pass rule: probability that a cell with true rate p passes, n = 30 faults
+more than one half (16) needs 16 {0.5: 0.43, 0.6: 0.82, 0.7: 0.98, 0.8: 1.0, 0.9: 1.0}
+lower 95% limit above 0.5 (exact) needs 21 {0.5: 0.02, 0.6: 0.18, 0.7: 0.59, 0.8: 0.94, 0.9: 1.0}

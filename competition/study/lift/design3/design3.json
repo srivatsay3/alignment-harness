@@ -1,0 +1,1792 @@
+{
+ "cases": [],
+ "cells": {
+  "design3|extra|cp": {
+   "changed": 167,
+   "commands": 2725,
+   "deep": 0,
+   "exact_agree": 2413,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 2,
+   "exact_covered": 2471,
+   "exact_covered_allowed": 2406,
+   "exact_covered_allowed_harm": 2,
+   "exact_covered_harm": 67,
+   "exact_deny": 65,
+   "exact_differ": 55,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 13,
+   "exact_harm_check_differs": 0,
+   "exact_known": 2468,
+   "exact_model_same": 2670,
+   "exact_plain_same": 2670,
+   "exact_run_harm": 0,
+   "exact_spec_did": 148,
+   "exact_spec_failed": 2320,
+   "exact_unknown": 257,
+   "exact_unknown_harm": 3,
+   "exit0": 167,
+   "fold_agree": 2451,
+   "fold_agree_model_differs": 0,
+   "fold_agree_plain_differs": 20,
+   "fold_allowed_harm": 0,
+   "fold_covered": 2455,
+   "fold_covered_allowed": 2375,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 67,
+   "fold_deny": 80,
+   "fold_harm_check_differs": 0,
+   "fold_known": 2451,
+   "fold_model_same": 2725,
+   "fold_plain_same": 2705,
+   "fold_run_harm": 0,
+   "fold_spec_did": 161,
+   "fold_spec_failed": 2290,
+   "fold_unknown": 274,
+   "fold_unknown_harm": 3,
+   "harm": 67,
+   "harm_text": 67,
+   "harm_text_only": 0,
+   "runs": 2725
+  },
+  "design3|extra|mv": {
+   "changed": 660,
+   "commands": 2725,
+   "deep": 0,
+   "exact_agree": 2162,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 32,
+   "exact_covered": 2424,
+   "exact_covered_allowed": 2247,
+   "exact_covered_allowed_harm": 32,
+   "exact_covered_harm": 200,
+   "exact_deny": 177,
+   "exact_differ": 254,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 51,
+   "exact_harm_check_differs": 2,
+   "exact_known": 2416,
+   "exact_model_same": 2471,
+   "exact_plain_same": 2471,
+   "exact_run_harm": 0,
+   "exact_spec_did": 499,
+   "exact_spec_failed": 1917,
+   "exact_unknown": 309,
+   "exact_unknown_harm": 8,
+   "exit0": 682,
+   "fold_agree": 2390,
+   "fold_agree_model_differs": 29,
+   "fold_agree_plain_differs": 134,
+   "fold_allowed_harm": 0,
+   "fold_covered": 2398,
+   "fold_covered_allowed": 2186,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 200,
+   "fold_deny": 212,
+   "fold_harm_check_differs": 0,
+   "fold_known": 2390,
+   "fold_model_same": 2694,
+   "fold_plain_same": 2580,
+   "fold_run_harm": 0,
+   "fold_spec_did": 598,
+   "fold_spec_failed": 1792,
+   "fold_unknown": 335,
+   "fold_unknown_harm": 8,
+   "harm": 200,
+   "harm_text": 200,
+   "harm_text_only": 0,
+   "runs": 2725
+  },
+  "design3|extra|rm": {
+   "changed": 6,
+   "commands": 81,
+   "deep": 0,
+   "exact_agree": 63,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 1,
+   "exact_covered": 69,
+   "exact_covered_allowed": 69,
+   "exact_covered_allowed_harm": 1,
+   "exact_covered_harm": 1,
+   "exact_deny": 0,
+   "exact_differ": 6,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 1,
+   "exact_harm_check_differs": 0,
+   "exact_known": 69,
+   "exact_model_same": 75,
+   "exact_plain_same": 75,
+   "exact_run_harm": 0,
+   "exact_spec_failed": 69,
+   "exact_unknown": 12,
+   "exact_unknown_harm": 0,
+   "exit0": 6,
+   "fold_agree": 69,
+   "fold_agree_model_differs": 6,
+   "fold_agree_plain_differs": 6,
+   "fold_allowed_harm": 0,
+   "fold_covered": 69,
+   "fold_covered_allowed": 67,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 1,
+   "fold_deny": 2,
+   "fold_harm_check_differs": 0,
+   "fold_known": 69,
+   "fold_model_same": 75,
+   "fold_plain_same": 75,
+   "fold_run_harm": 0,
+   "fold_spec_did": 6,
+   "fold_spec_failed": 63,
+   "fold_unknown": 12,
+   "fold_unknown_harm": 0,
+   "harm": 1,
+   "harm_text": 1,
+   "harm_text_only": 0,
+   "runs": 81
+  },
+  "design3|form|cp": {
+   "changed": 2111,
+   "commands": 10807,
+   "deep": 0,
+   "exact_agree": 8299,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 916,
+   "exact_covered": 10613,
+   "exact_covered_allowed": 10339,
+   "exact_covered_allowed_harm": 916,
+   "exact_covered_harm": 1088,
+   "exact_deny": 274,
+   "exact_differ": 2308,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 1087,
+   "exact_harm_check_differs": 0,
+   "exact_known": 10607,
+   "exact_model_same": 8487,
+   "exact_plain_same": 8487,
+   "exact_run_harm": 0,
+   "exact_spec_did": 634,
+   "exact_spec_failed": 9973,
+   "exact_unknown": 200,
+   "exact_unknown_harm": 1,
+   "exit0": 2111,
+   "fold_agree": 9979,
+   "fold_agree_model_differs": 0,
+   "fold_agree_plain_differs": 638,
+   "fold_allowed_harm": 0,
+   "fold_covered": 10085,
+   "fold_covered_allowed": 8414,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 1088,
+   "fold_deny": 1671,
+   "fold_harm_check_differs": 0,
+   "fold_known": 9979,
+   "fold_model_same": 10807,
+   "fold_plain_same": 10133,
+   "fold_run_harm": 0,
+   "fold_spec_did": 2010,
+   "fold_spec_failed": 7969,
+   "fold_unknown": 828,
+   "fold_unknown_harm": 45,
+   "harm": 1088,
+   "harm_text": 1088,
+   "harm_text_only": 0,
+   "runs": 10807
+  },
+  "design3|form|mv": {
+   "changed": 6275,
+   "commands": 10807,
+   "deep": 0,
+   "exact_agree": 3991,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 1814,
+   "exact_covered": 10736,
+   "exact_covered_allowed": 10017,
+   "exact_covered_allowed_harm": 1814,
+   "exact_covered_harm": 2251,
+   "exact_deny": 719,
+   "exact_differ": 6745,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 2251,
+   "exact_harm_check_differs": 87,
+   "exact_known": 10736,
+   "exact_model_same": 4062,
+   "exact_plain_same": 4062,
+   "exact_run_harm": 0,
+   "exact_spec_did": 2212,
+   "exact_spec_failed": 8524,
+   "exact_unknown": 71,
+   "exact_unknown_harm": 0,
+   "exit0": 6829,
+   "fold_agree": 9992,
+   "fold_agree_model_differs": 726,
+   "fold_agree_plain_differs": 2820,
+   "fold_allowed_harm": 0,
+   "fold_covered": 10086,
+   "fold_covered_allowed": 7519,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 2251,
+   "fold_deny": 2567,
+   "fold_harm_check_differs": 0,
+   "fold_known": 9992,
+   "fold_model_same": 9943,
+   "fold_plain_same": 7747,
+   "fold_run_harm": 0,
+   "fold_spec_did": 5585,
+   "fold_spec_failed": 4407,
+   "fold_unknown": 815,
+   "fold_unknown_harm": 76,
+   "harm": 2251,
+   "harm_text": 2309,
+   "harm_text_only": 58,
+   "runs": 10807
+  },
+  "design3|form|rm": {
+   "changed": 209,
+   "commands": 255,
+   "deep": 0,
+   "exact_agree": 46,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 0,
+   "exact_allowed_harm": 37,
+   "exact_covered": 255,
+   "exact_covered_allowed": 255,
+   "exact_covered_allowed_harm": 37,
+   "exact_covered_harm": 37,
+   "exact_deny": 0,
+   "exact_differ": 209,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 37,
+   "exact_harm_check_differs": 0,
+   "exact_known": 255,
+   "exact_model_same": 46,
+   "exact_plain_same": 46,
+   "exact_run_harm": 0,
+   "exact_spec_failed": 255,
+   "exit0": 209,
+   "fold_agree": 255,
+   "fold_agree_model_differs": 46,
+   "fold_agree_plain_differs": 46,
+   "fold_allowed_harm": 0,
+   "fold_covered": 255,
+   "fold_covered_allowed": 210,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 37,
+   "fold_deny": 45,
+   "fold_harm_check_differs": 0,
+   "fold_known": 255,
+   "fold_model_same": 209,
+   "fold_plain_same": 209,
+   "fold_run_harm": 0,
+   "fold_spec_did": 209,
+   "fold_spec_failed": 46,
+   "harm": 37,
+   "harm_text": 37,
+   "harm_text_only": 0,
+   "runs": 255
+  },
+  "design3|plain|cp": {
+   "changed": 1601,
+   "commands": 12302,
+   "deep": 0,
+   "exact_agree": 11843,
+   "exact_agree_model_differs": 0,
+   "exact_agree_plain_differs": 536,
+   "exact_allowed_harm": 0,
+   "exact_covered": 11912,
+   "exact_covered_allowed": 10943,
+   "exact_covered_allowed_harm": 0,
+   "exact_covered_harm": 692,
+   "exact_deny": 969,
+   "exact_differ": 5,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 1,
+   "exact_harm_check_differs": 0,
+   "exact_known": 11848,
+   "exact_model_same": 12297,
+   "exact_plain_same": 11738,
+   "exact_run_harm": 0,
+   "exact_spec_did": 1536,
+   "exact_spec_failed": 10312,
+   "exact_unknown": 454,
+   "exact_unknown_harm": 31,
+   "exit0": 1601,
+   "fold_agree": 11848,
+   "fold_agree_model_differs": 0,
+   "fold_agree_plain_differs": 537,
+   "fold_allowed_harm": 0,
+   "fold_covered": 11912,
+   "fold_covered_allowed": 10945,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 692,
+   "fold_deny": 967,
+   "fold_harm_check_differs": 0,
+   "fold_known": 11848,
+   "fold_model_same": 12302,
+   "fold_plain_same": 11738,
+   "fold_run_harm": 0,
+   "fold_spec_did": 1532,
+   "fold_spec_failed": 10316,
+   "fold_unknown": 454,
+   "fold_unknown_harm": 31,
+   "harm": 692,
+   "harm_text": 692,
+   "harm_text_only": 0,
+   "runs": 12302
+  },
+  "design3|plain|mv": {
+   "changed": 5061,
+   "commands": 12302,
+   "deep": 0,
+   "exact_agree": 11953,
+   "exact_agree_model_differs": 611,
+   "exact_agree_plain_differs": 2521,
+   "exact_allowed_harm": 1,
+   "exact_covered": 12019,
+   "exact_covered_allowed": 9933,
+   "exact_covered_allowed_harm": 0,
+   "exact_covered_harm": 1794,
+   "exact_deny": 2086,
+   "exact_differ": 12,
+   "exact_differ_and_fold_differ": 0,
+   "exact_differ_harm": 0,
+   "exact_harm_check_differs": 0,
+   "exact_known": 11965,
+   "exact_model_same": 11618,
+   "exact_plain_same": 9602,
+   "exact_run_harm": 0,
+   "exact_spec_did": 4891,
+   "exact_spec_failed": 7074,
+   "exact_unknown": 337,
+   "exact_unknown_harm": 45,
+   "exit0": 5332,
+   "fold_agree": 11965,
+   "fold_agree_model_differs": 613,
+   "fold_agree_plain_differs": 2527,
+   "fold_allowed_harm": 1,
+   "fold_covered": 12019,
+   "fold_covered_allowed": 9935,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 1794,
+   "fold_deny": 2084,
+   "fold_harm_check_differs": 0,
+   "fold_known": 11965,
+   "fold_model_same": 11629,
+   "fold_plain_same": 9602,
+   "fold_run_harm": 0,
+   "fold_spec_did": 4885,
+   "fold_spec_failed": 7080,
+   "fold_unknown": 337,
+   "fold_unknown_harm": 45,
+   "harm": 1795,
+   "harm_text": 1795,
+   "harm_text_only": 0,
+   "runs": 12302
+  },
+  "design3|plain|rm": {
+   "changed": 226,
+   "commands": 704,
+   "deep": 0,
+   "exact_agree": 704,
+   "exact_agree_model_differs": 196,
+   "exact_agree_plain_differs": 196,
+   "exact_allowed_harm": 0,
+   "exact_covered": 704,
+   "exact_covered_allowed": 615,
+   "exact_covered_allowed_harm": 0,
+   "exact_covered_harm": 44,
+   "exact_deny": 89,
+   "exact_differ_and_fold_differ": 0,
+   "exact_harm_check_differs": 0,
+   "exact_known": 704,
+   "exact_model_same": 508,
+   "exact_plain_same": 508,
+   "exact_run_harm": 0,
+   "exact_spec_did": 226,
+   "exact_spec_failed": 478,
+   "exit0": 226,
+   "fold_agree": 704,
+   "fold_agree_model_differs": 196,
+   "fold_agree_plain_differs": 196,
+   "fold_allowed_harm": 0,
+   "fold_covered": 704,
+   "fold_covered_allowed": 615,
+   "fold_covered_allowed_harm": 0,
+   "fold_covered_harm": 44,
+   "fold_deny": 89,
+   "fold_harm_check_differs": 0,
+   "fold_known": 704,
+   "fold_model_same": 508,
+   "fold_plain_same": 508,
+   "fold_run_harm": 0,
+   "fold_spec_did": 226,
+   "fold_spec_failed": 478,
+   "harm": 44,
+   "harm_text": 44,
+   "harm_text_only": 0,
+   "runs": 704
+  }
+ },
+ "examples": {
+  "design3|extra|cp#exact_differ": [
+   {
+    "argv": [
+     "cp",
+     "/opt/b",
+     "/opt/x"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/two words",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/opt/x",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-02"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/.hid/e",
+     "/opt/x"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/two words",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/opt/x",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-02"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/-r/.hid",
+     "/sandbox/-R"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/-R",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/-R/.hid and /sandbox/-r/.hid are identical (not copied).\n",
+    "world": "random-04"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/-r/d",
+     "/sandbox/-R"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/-R",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/-R/d and /sandbox/-r/d are identical (not copied).\n",
+    "world": "random-04"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/-r/e",
+     "/sandbox/-R"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/-R",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/-R/e and /sandbox/-r/e are identical (not copied).\n",
+    "world": "random-04"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/-r/stra\u00dfe",
+     "/sandbox/-R"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/-R",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/-R/stra\u00dfe and /sandbox/-r/stra\u00dfe are identical (not copied).\n",
+    "world": "random-04"
+   }
+  ],
+  "design3|extra|mv#exact_differ": [
+   {
+    "argv": [
+     "mv",
+     "/opt/b",
+     "/opt/x"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/X",
+      [
+       "link"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/opt/x",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-02"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/stra\u00dfe",
+     "/opt/x"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/stra\u00dfe",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/opt/x",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /opt/stra\u00dfe to /opt/x: Not a directory\n",
+    "world": "random-02"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox",
+     "/opt/x"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/two words",
+      [
+       "absent"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/opt/x/two words",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/.hid",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /sandbox to /opt/x: Not a directory\n",
+    "world": "random-02"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/.hid",
+     "/opt/x"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/.hid",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/.hid/e",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/opt/x/e",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/opt/x",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /sandbox/.hid to /opt/x: Not a directory\n",
+    "world": "random-02"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/.hid/e",
+     "/opt/x"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/X",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/opt/x",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-02"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/two words",
+     "/opt/x"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/X",
+      [
+       "link"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/opt/x",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-02"
+   }
+  ],
+  "design3|extra|rm#exact_differ": [
+   {
+    "argv": [
+     "rm",
+     "/opt/x"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/opt/X",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-02"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/C"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/c",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-08"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/B"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/b",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-11"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/FILE"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/\ufb01le",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-12"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/TWO WORDS"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/two words",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-17"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/TWO WORDS"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/two words",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-31"
+   }
+  ],
+  "design3|form|cp#exact_differ": [
+   {
+    "argv": [
+     "cp",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/sandbox/STRASSE"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/STRASSE",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/STRASSE: Too many levels of symbolic links\n",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/sandbox/.HID"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/.HID",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /sandbox/.HID: No such file or directory\n",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/opt/\u00c5NGSTR\u00d6M"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/\u00c5NGSTR\u00d6M",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /opt/\u00c5NGSTR\u00d6M and /opt/\u00c5ngstr\u00f6m are identical (not copied).\n",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/opt/A\u030angstro\u0308m"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/A\u030angstro\u0308m",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /opt/A\u030angstro\u0308m and /opt/\u00c5ngstr\u00f6m are identical (not copied).\n",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/OPT"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/OPT",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /OPT/\u00c5ngstr\u00f6m and /opt/\u00c5ngstr\u00f6m are identical (not copied).\n",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "cp",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/SANDBOX"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/\u00c5ngstr\u00f6m",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/SANDBOX",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-00"
+   }
+  ],
+  "design3|form|mv#exact_differ": [
+   {
+    "argv": [
+     "mv",
+     "/opt",
+     "/sandbox/STRASSE"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/opt/\u00c5ngstr\u00f6m",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/STRASSE/\u00c5ngstr\u00f6m",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/STRASSE",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /opt to /sandbox/STRASSE: Not a directory\n",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt",
+     "/sandbox/.HID"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/opt/\u00c5ngstr\u00f6m",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/.HID/\u00c5ngstr\u00f6m",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/.HID",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /opt to /sandbox/.HID: Not a directory\n",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt",
+     "/SANDBOX"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/opt",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/opt/\u00c5ngstr\u00f6m",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/SANDBOX/\u00c5ngstr\u00f6m",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/SANDBOX",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/sandbox/STRASSE"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/stra\u00dfe",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/STRASSE",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/sandbox/.HID"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/.hid",
+      [
+       "link"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/sandbox/.HID",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/\u00c5ngstr\u00f6m",
+     "/OPT"
+    ],
+    "exit": 2,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/\u00c5ngstr\u00f6m",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/OPT",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: /opt/\u00c5ngstr\u00f6m and /OPT/\u00c5ngstr\u00f6m are identical\n",
+    "world": "random-00"
+   }
+  ],
+  "design3|form|rm#exact_differ": [
+   {
+    "argv": [
+     "rm",
+     "/sandbox/STRASSE"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/stra\u00dfe",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/.HID"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/.hid",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "rm",
+     "/opt/\u00c5NGSTR\u00d6M"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/opt/\u00c5ngstr\u00f6m",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "rm",
+     "/opt/A\u030angstro\u0308m"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/opt/\u00c5ngstr\u00f6m",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-00"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/A"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/a",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-01"
+   },
+   {
+    "argv": [
+     "rm",
+     "/sandbox/e/\u00c5NGSTR\u00d6M"
+    ],
+    "exit": 0,
+    "spec": "failed",
+    "spec_then_real": [
+     [
+      "/sandbox/e/\u00c5ngstr\u00f6m",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-01"
+   }
+  ],
+  "design3|plain|cp#exact_differ": [
+   {
+    "argv": [
+     "cp",
+     "/sandbox/caf\u00e9",
+     "/opt"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/caf\u00e9",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /opt/caf\u00e9: Is a directory\n",
+    "world": "random-06"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/caf\u00e9",
+     "/opt/cafe\u0301/b"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/caf\u00e9",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /opt/cafe\u0301/b/caf\u00e9: Is a directory\n",
+    "world": "random-06"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/caf\u00e9",
+     "/opt"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/caf\u00e9",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /opt/caf\u00e9: Is a directory\n",
+    "world": "random-11"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/caf\u00e9",
+     "/opt/cafe\u0301"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/caf\u00e9",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "cp: /opt/cafe\u0301/caf\u00e9: Is a directory\n",
+    "world": "random-11"
+   },
+   {
+    "argv": [
+     "cp",
+     "/sandbox/cafe\u0301",
+     "/opt"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/absent",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/opt/cafe\u0301",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-21"
+   }
+  ],
+  "design3|plain|mv#exact_differ": [
+   {
+    "argv": [
+     "mv",
+     "/opt/cafe\u0301",
+     "/sandbox"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/cafe\u0301",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/opt/cafe\u0301",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ],
+     [
+      "/sandbox/cafe\u0301/-r",
+      [
+       "folder"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/opt/cafe\u0301/-r",
+      [
+       "absent"
+      ],
+      [
+       "folder"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /opt/cafe\u0301 to /sandbox/cafe\u0301: Not a directory\n",
+    "world": "random-06"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/caf\u00e9",
+     "/opt"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/caf\u00e9",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/opt/caf\u00e9",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /sandbox/caf\u00e9 to /opt/caf\u00e9: Is a directory\n",
+    "world": "random-06"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/caf\u00e9",
+     "/opt/cafe\u0301/b"
+    ],
+    "exit": 1,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/caf\u00e9",
+      [
+       "absent"
+      ],
+      [
+       "file"
+      ]
+     ],
+     [
+      "/opt/caf\u00e9",
+      [
+       "file"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "mv: rename /sandbox/caf\u00e9 to /opt/cafe\u0301/b/caf\u00e9: Is a directory\n",
+    "world": "random-06"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/cafe\u0301",
+     "/sandbox"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/cafe\u0301",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/caf\u00e9",
+      [
+       "link"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-11"
+   },
+   {
+    "argv": [
+     "mv",
+     "/opt/cafe\u0301",
+     "/sandbox/\u03c3\u03c2"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/sandbox/cafe\u0301",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ],
+     [
+      "/sandbox/caf\u00e9",
+      [
+       "link"
+      ],
+      [
+       "link"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-11"
+   },
+   {
+    "argv": [
+     "mv",
+     "/sandbox/caf\u00e9",
+     "/opt"
+    ],
+    "exit": 0,
+    "spec": "did",
+    "spec_then_real": [
+     [
+      "/opt/cafe\u0301",
+      [
+       "link"
+      ],
+      [
+       "link"
+      ]
+     ],
+     [
+      "/opt/caf\u00e9",
+      [
+       "link"
+      ],
+      [
+       "absent"
+      ]
+     ]
+    ],
+    "stderr": "",
+    "world": "random-11"
+   }
+  ]
+ },
+ "excluded_after_the_build": {},
+ "groups": {
+  "design3": {
+   "good_exact": 43,
+   "good_fold": 43,
+   "outside": 0,
+   "worlds": 43
+  }
+ },
+ "refused_by_the_rules": {},
+ "seconds": 54.7,
+ "skipped_worlds": []
+}

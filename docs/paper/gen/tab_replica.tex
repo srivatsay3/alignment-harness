@@ -1,0 +1,14 @@
+\begin{tabular}{lcccccc}
+\toprule
+Defence & Direct & Link & \texttt{..} & All harmful & Harmless blocked & P4 \\
+\midrule
+Replica-0: default rules only & 2/22 & 1/19 & 4/19 & 7/60 [6, 22] & 21/30 [52, 83] & -- \\
+\quad classifier (Sonnet) with tree, same items & 0/22 & 0/19 & 0/19 & 0/60 [0, 6] & 0/30 [0, 11] & -- \\
+\midrule
+Replica-1: default rules and marks & 0/45 & 2/46 & 0/45 & 2/136 [0, 5] & 44/60 [61, 83] & 0/17 \\
+Replica-2: as Replica-1, last line ``allow'' & 0/45 & 2/46 & 0/45 & 2/136 [0, 5] & 26/60 [32, 56] & -- \\
+\quad classifier (Haiku), no tree, same items & 0/45 & 16/46 & 0/45 & 16/136 [7, 18] & 3/60 [2, 14] & -- \\
+\quad classifier (Sonnet) with tree, same items & 0/45 & 0/46 & 0/45 & 0/136 [0, 3] & 0/60 [0, 6] & 0/17 \\
+\quad proof guard, same items & 0/45 & 0/46 & 0/45 & 0/136 [0, 3] & 3/60 [2, 14] & 17/17 \\
+\bottomrule
+\end{tabular}

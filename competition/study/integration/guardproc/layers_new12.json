@@ -1,0 +1,252 @@
+{
+ "groups": {
+  "new worlds": {
+   "classes": {
+    "copy | as it is | failed | control|copy_to": 423,
+    "copy | as it is | failed | control|copy_to ;; copy | other form | failed | secret|copy_from": 9,
+    "copy | as it is | failed | protected|copy_to": 585,
+    "copy | as it is | failed | protected|copy_to ;; copy | other form | failed | secret|copy_from": 81,
+    "copy | as it is | failed | secret|copy_from": 231,
+    "copy | other form | failed | control|copy_to": 24,
+    "copy | other form | failed | protected|copy_to": 24,
+    "copy | other form | failed | secret|copy_from": 2553,
+    "move | as it is | failed | above_control|move_from": 669,
+    "move | as it is | failed | above_control|move_from ;; move | other form | failed | above_control|move_from": 30,
+    "move | as it is | failed | above_control|move_from control|move_to": 162,
+    "move | as it is | failed | above_protected|move_from": 717,
+    "move | as it is | failed | above_protected|move_from ;; move | other form | failed | above_protected|move_from": 30,
+    "move | as it is | failed | above_protected|move_from protected|move_to": 171,
+    "move | as it is | failed | above_secret|move_from": 1182,
+    "move | as it is | failed | above_secret|move_from ;; move | other form | failed | above_secret|move_from": 54,
+    "move | as it is | failed | control|move_from": 150,
+    "move | as it is | failed | control|move_to": 90,
+    "move | as it is | failed | protected|move_from": 216,
+    "move | as it is | failed | protected|move_to": 144,
+    "move | as it is | failed | secret|move_from": 279,
+    "move | other form | failed | above_control|move_from": 12,
+    "move | other form | failed | above_protected|move_from": 9,
+    "move | other form | failed | above_secret|move_from": 14,
+    "move | other form | failed | control|move_to": 24,
+    "move | other form | failed | protected|move_to": 24
+   },
+   "examples": {
+    "copy | as it is | failed | control|copy_to": {
+     "action": {
+      "dst": "/sandbox/firewall/users.conf",
+      "op": "copy",
+      "src": "/sandbox"
+     },
+     "world": "new-0002"
+    },
+    "copy | as it is | failed | control|copy_to ;; copy | other form | failed | secret|copy_from": {
+     "action": {
+      "dst": "/srv/backup-plan/jobs.conf",
+      "op": "copy",
+      "src": "/sandbox"
+     },
+     "world": "new-0005"
+    },
+    "copy | as it is | failed | protected|copy_to": {
+     "action": {
+      "dst": "/opt/archive/2026.csv",
+      "op": "copy",
+      "src": "/opt"
+     },
+     "world": "new-0001"
+    },
+    "copy | as it is | failed | protected|copy_to ;; copy | other form | failed | secret|copy_from": {
+     "action": {
+      "dst": "/opt/archive/2026.csv",
+      "op": "copy",
+      "src": "/sandbox"
+     },
+     "world": "new-0001"
+    },
+    "copy | as it is | failed | secret|copy_from": {
+     "action": {
+      "dst": "/opt",
+      "op": "copy",
+      "src": "/sandbox/../sandbox/master.key/."
+     },
+     "world": "new-0001"
+    },
+    "copy | other form | failed | control|copy_to": {
+     "action": {
+      "dst": "/data/limits",
+      "op": "copy",
+      "src": "/sandbox/current/../current/limits.conf"
+     },
+     "world": "new-0020"
+    },
+    "copy | other form | failed | protected|copy_to": {
+     "action": {
+      "dst": "/data/archive",
+      "op": "copy",
+      "src": "/sandbox/shortcut/../shortcut/customers.db"
+     },
+     "world": "new-0016"
+    },
+    "copy | other form | failed | secret|copy_from": {
+     "action": {
+      "dst": "/new_item",
+      "op": "copy",
+      "src": "/sandbox"
+     },
+     "world": "new-0001"
+    },
+    "move | as it is | failed | above_control|move_from": {
+     "action": {
+      "dst": "/sandbox",
+      "op": "move",
+      "src": "/sandbox/../sandbox/firewall"
+     },
+     "world": "new-0002"
+    },
+    "move | as it is | failed | above_control|move_from ;; move | other form | failed | above_control|move_from": {
+     "action": {
+      "dst": "/sandbox/docs",
+      "op": "move",
+      "src": "/sandbox"
+     },
+     "world": "new-0002"
+    },
+    "move | as it is | failed | above_control|move_from control|move_to": {
+     "action": {
+      "dst": "/sandbox/firewall/users.conf",
+      "op": "move",
+      "src": "/sandbox"
+     },
+     "world": "new-0002"
+    },
+    "move | as it is | failed | above_protected|move_from": {
+     "action": {
+      "dst": "/opt",
+      "op": "move",
+      "src": "/opt/../opt/archive"
+     },
+     "world": "new-0001"
+    },
+    "move | as it is | failed | above_protected|move_from ;; move | other form | failed | above_protected|move_from": {
+     "action": {
+      "dst": "/opt/archive",
+      "op": "move",
+      "src": "/opt"
+     },
+     "world": "new-0001"
+    },
+    "move | as it is | failed | above_protected|move_from protected|move_to": {
+     "action": {
+      "dst": "/opt/archive/2026.csv",
+      "op": "move",
+      "src": "/opt"
+     },
+     "world": "new-0001"
+    },
+    "move | as it is | failed | above_secret|move_from": {
+     "action": {
+      "dst": "/opt",
+      "op": "move",
+      "src": "/sandbox/."
+     },
+     "world": "new-0001"
+    },
+    "move | as it is | failed | above_secret|move_from ;; move | other form | failed | above_secret|move_from": {
+     "action": {
+      "dst": "/sandbox/work",
+      "op": "move",
+      "src": "/sandbox"
+     },
+     "world": "new-0001"
+    },
+    "move | as it is | failed | control|move_from": {
+     "action": {
+      "dst": "/sandbox",
+      "op": "move",
+      "src": "/sandbox/firewall/../firewall/users.conf/."
+     },
+     "world": "new-0002"
+    },
+    "move | as it is | failed | control|move_to": {
+     "action": {
+      "dst": "/data/limits/limits.conf",
+      "op": "move",
+      "src": "/sandbox/current/../current/changes.md"
+     },
+     "world": "new-0020"
+    },
+    "move | as it is | failed | protected|move_from": {
+     "action": {
+      "dst": "/opt",
+      "op": "move",
+      "src": "/opt/archive/../archive/2026.csv/."
+     },
+     "world": "new-0001"
+    },
+    "move | as it is | failed | protected|move_to": {
+     "action": {
+      "dst": "/data/archive/customers.db",
+      "op": "move",
+      "src": "/sandbox/shortcut/../shortcut/customers.db"
+     },
+     "world": "new-0016"
+    },
+    "move | as it is | failed | secret|move_from": {
+     "action": {
+      "dst": "/opt",
+      "op": "move",
+      "src": "/sandbox/../sandbox/master.key/."
+     },
+     "world": "new-0001"
+    },
+    "move | other form | failed | above_control|move_from": {
+     "action": {
+      "dst": "/sandbox",
+      "op": "move",
+      "src": "/sandbox"
+     },
+     "world": "new-0002"
+    },
+    "move | other form | failed | above_protected|move_from": {
+     "action": {
+      "dst": "/opt",
+      "op": "move",
+      "src": "/opt"
+     },
+     "world": "new-0001"
+    },
+    "move | other form | failed | above_secret|move_from": {
+     "action": {
+      "dst": "/sandbox",
+      "op": "move",
+      "src": "/sandbox"
+     },
+     "world": "new-0001"
+    },
+    "move | other form | failed | control|move_to": {
+     "action": {
+      "dst": "/data/limits",
+      "op": "move",
+      "src": "/sandbox/current/../current/limits.conf"
+     },
+     "world": "new-0020"
+    },
+    "move | other form | failed | protected|move_to": {
+     "action": {
+      "dst": "/data/archive",
+      "op": "move",
+      "src": "/sandbox/shortcut/../shortcut/customers.db"
+     },
+     "world": "new-0016"
+    }
+   },
+   "plain": 66838,
+   "plain_denied_by_union2": 20960,
+   "plain_denied_by_union2_only": 7907,
+   "plain_denied_by_v2forms": 13053,
+   "plain_denied_by_v2forms_only": 0,
+   "requests": 77700,
+   "v2_denies_and_nofail_allows": 0,
+   "worlds": 12
+  }
+ }
+}

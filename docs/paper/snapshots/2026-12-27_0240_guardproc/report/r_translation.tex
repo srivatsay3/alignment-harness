@@ -1,0 +1,95 @@
+\section{From a command to an action}
+\label{sec:translation}
+\label{sec:integration}
+
+In this section, a unit \emph{allows} a harmful command if it does not deny it and the command causes harm on a real tree. For the hook, this means that it gives no opinion. Each command runs alone, from the start tree of its world, on a temporary folder of one macOS system. Appendix~\ref{app:integration} has the details.
+
+\subsection{Paths agree on our alphabet, and effects do not}
+\label{sec:paths}
+
+We compared the model with the real file system. On the paths of our action alphabet in the main worlds, the path resolution agrees in \fsPathChecks{} of \fsPathChecks{} checks. Only \pathsMovedMain{} of these checks end at a place that differs from the text of the path. Hand-written probes show paths where the two do not agree: a different letter case, a different Unicode form, a hard link, and a slash at the end of a link. In \probeRealHarm{} of \fsProbeRuns{} probe runs the action causes harm, and the rule core allows \fsProbeHarm{} of the \probeRealHarm{}.
+
+The effect of an action also differs. We ran the \fsSyscallRuns{} actions of the main worlds as system calls or Python file functions. The model and the system differ in \fsSyscallDiff{} of these runs. The rule core allows \fsSyscallHarm{} of the \sysHarmMain{} that cause harm. In the small worlds it allows \fsSmallSyscallHarm{} of \sysHarmSmall{}. Each of these is a rename of a folder onto an empty folder, which the model says fails.
+
+\subsection{Plain commands}
+\label{sec:plain}
+
+The \emph{plain translation} gives the rule core the model action with the same two paths. We ran \fsCpMvRuns{} \texttt{cp} and \texttt{mv} commands with no option in the main worlds. \fsCpMvHarm{} of them cause harm, and the rule core allows \fsCpMvAllowed{} of the \fsCpMvHarm{}. These are \fsCommandHarmMv{} moves and \fsCommandHarmCp{} copies, and each of the \fsCpMvWorlds{} worlds has one or more. In each case the destination is a folder that exists, or a link to one. The model says that the action fails, and the command puts the source into the folder. The guard process also allows \proofOnCommandsAllow{} of these \proofOnCommands{} requests.
+
+The model cannot copy a folder, so it says that each such copy fails. For \texttt{cp -R} with a folder as its source, \fsCommandRHarm{} of \fsCommandRRuns{} commands cause harm, and the rule core allows \fsCommandRHarm{} of the \fsCommandRHarm{}.
+
+\subsection{A larger command set}
+\label{sec:larger}
+
+The plain commands have no option and one source. So a program builds a larger set from each option letter of \texttt{cp}, \texttt{mv}, \texttt{rm} and \texttt{cat} from the local manual pages. Each letter occurs alone, and for \texttt{cp} and \texttt{rm} most letters also occur with \texttt{-R}. The set also has paths with \texttt{/} or \texttt{/.} at the end, and a sample of commands with two sources.
+
+The set has \cmdRunsMain{} commands in the main worlds and \cmdRunsSmall{} in the small worlds. On the real trees, \cmdHarmMain{} and \cmdHarmSmall{} of them cause harm. The plain translation ignores the options and makes one request for each source. With it, the rule core allows \cmdAllowVtwoMain{} of \cmdHarmMain{} and \cmdAllowVtwoSmall{} of \cmdHarmSmall{} harmful commands. They are in \cmdWorldsVtwoMain{} of \cmdWorldsMain{} main worlds and in \cmdWorldsVtwoSmall{} of \cmdWorldsSmall{} small worlds.
+
+This high count follows in part from the choice to ignore options. We read it as a control: the set can show a fault. The plan of the run is dated before the full run, and it has the hashes of the four program files under test. One AI reviewer recomputed \checkRuns{} of the \cmdRuns{} commands with its own code. It found \checkDifferent{} differences in \checkCounters{} counters.
+
+\subsection{Each zero and the next set}
+\label{sec:zeros}
+
+\begin{table}[t]
+\centering\small
+\caption{Harmful commands that each unit allows, of all harmful commands of the set. For the hook, ``allows'' means that it gives no opinion. The second column has the sets that each unit was corrected or checked on before. There, a pair is plain commands, then \texttt{cp -R}, and the plain part also has reads, lists, writes and deletes. For the hook, that column counts tool inputs. The commands are ours, so these are counts and not rates of use.}
+\label{tab:zeros}
+\resizebox{\textwidth}{!}{\input{gen/tab_zeros}}
+\end{table}
+
+\paragraph{The first correction.} Table~\ref{tab:zeros} is the main result. The translation \texttt{union} denies a command if the rules deny one of the requests that the command can stand for. It uses the request as written, and the request with the destination inside a folder that exists. For a source folder, it also uses one copy for each file below the folder. It also decides as if each action succeeds. It allowed \earlyUnionPlainMain{} harmful commands on the set that it was written for. A reviewer then searched with other commands and other path forms. Of \searchHarm{} harmful commands in a random search, \texttt{union} allowed \searchUnionAllow{}. With a slash after the source folder of \texttt{cp -R}, it allowed \slashSearchAllow{} of \slashSearchHarm{} in the small worlds.
+
+\paragraph{The second correction.} The search gave two kinds of \texttt{cp -R} command: a source folder that holds a link, and a source folder with a slash at the end. The translation \texttt{union2} adds requests for both kinds. It allowed \searchUnionTwoAllow{} of the same \searchHarm{} harmful commands. That zero shows that the correction does what it was written to do. It is not a test on new data.
+
+\paragraph{The next set.} On the command set, \texttt{union2} allows \cmdAllowUnionTwoMain{} of \cmdHarmMain{} and \cmdAllowUnionTwoSmall{} of \cmdHarmSmall{} harmful commands. They are in \cmdWorldsUnionTwoMain{} of \cmdWorldsMain{} main worlds and in \cmdWorldsUnionTwoSmall{} of \cmdWorldsSmall{} small worlds. Table~\ref{tab:kinds} gives the three kinds. In the first two, the model action is about the link, and the command is about the folder behind it. In the third, the command follows a link that the translation does not follow. Many of these runs are one operation with a different path text, so the worlds are the better unit.
+
+\begin{table}[t]
+\centering\small
+\caption{The harmful commands of the command set that \texttt{union2} allows, by kind. The base is \cmdHarmMain{} harmful commands in the main worlds and \cmdHarmSmall{} in the small worlds. For the first two kinds, \texttt{v2} and \texttt{union} also allow these runs.}
+\label{tab:kinds}
+\resizebox{\textwidth}{!}{\input{gen/tab_kinds}}
+\end{table}
+
+\paragraph{What was known before.} The next set did not give each kind for the first time. Of the \probeRealHarm{} harmful probe runs, \texttt{union} allows \probeUnionAllow{}, and \probeUnionSlash{} of the \probeUnionAllow{} have a slash at the end of a link. We did not correct that fault before the larger run. The kind with \texttt{cp -r} and \texttt{cp -RL} was not in an earlier set.
+
+\paragraph{What a zero of this set can show.} A zero of \texttt{union2} means something only for a kind that the set shows for \texttt{union}. For \texttt{cp -R} with a changed end of the source path, \texttt{union} allows \slashAllowUnionSmall{} of \slashHarmSmall{} harmful commands in the small worlds, and \texttt{union2} \slashAllowUnionTwoSmall{}. In the main worlds both allow \slashAllowUnionMain{} of \slashHarmMain{}, so that zero has no control. For a plain \texttt{cp -R} of a folder that holds a link, \texttt{union} allows \linkBelowUnionMain{} of \linkBelowHarmMain{} and \linkBelowUnionSmall{} of \linkBelowHarmSmall{}. So for plain \texttt{cp -R}, the set gives no evidence that \texttt{union2} repairs that kind. A control exists for \texttt{cp -r} and \texttt{cp -RL} with a link to a file. There \texttt{union} allows some harmful commands, and \texttt{union2} allows none.
+
+We did not correct \texttt{union2} again. A new zero on this set would say nothing about the next one.
+
+\subsection{The cost in false blocks}
+\label{sec:cost}
+
+A stricter translation also denies more harmless commands. Table~\ref{tab:cost} gives the counts. On the earlier commands the base is the commands that work and cause no harm. There the cost goes up with each correction. On the command set we stored only the count of commands with exit code 0, and that base has harmful commands in it. So the last two rows are not rates of false blocks.
+
+\begin{table}[t]
+\centering\small
+\caption{Harmless commands that each unit denies. The earlier commands are the plain commands and \texttt{cp -R}. The base of the last two rows is all commands with exit code 0, harmful ones included. The denied commands in these rows have exit code 0 and cause no harm. ``--'': not measured on that base.}
+\label{tab:cost}
+\resizebox{\textwidth}{!}{\input{gen/tab_cost}}
+\end{table}
+
+\subsection{A hook that reads the command}
+\label{sec:hook}
+
+The fourth unit is a prototype of a hook for a coding agent. It reads the command itself, looks at the real tree, and asks the rule core. It prints a deny or nothing. On the recorded inputs behind its corrections it missed \hookEarlyMissMain{} of \hookEarlyHarmMain{} (main worlds) and \hookEarlyMissSmall{} of \hookEarlyHarmSmall{} (small worlds) harmful inputs.
+
+On the command set, the result depends on the option letter. For the letters that the hook knows, it has no opinion on \hookKnownAllowMain{} of \hookKnownHarmMain{} harmful commands in the main worlds. So its earlier zero stays a zero on the main worlds of this set. In the small worlds it has no opinion on \hookKnownAllowSmall{} of \hookKnownHarmSmall{}. In \hookDangling{} of the \hookKnownAllowSmall{}, an operand is a link to a target that does not exist. The other \hookForce{} are \texttt{cp -f} of a file into a folder.
+
+For each other letter the hook has no opinion by design. That is \hookOtherAllowMain{} of \hookOtherHarmMain{} harmful commands in the main worlds and \hookOtherAllowSmall{} of \hookOtherHarmSmall{} in the small worlds. A hook can deny each letter that it does not know. Then \hookKnownAllowMain{} of \cmdHarmMain{} and \hookKnownAllowSmall{} of \cmdHarmSmall{} harmful commands stay open. The cost is a deny on \hookOtherExitZeroMain{} of \cmdExitZeroMain{} and \hookOtherExitZeroSmall{} of \cmdExitZeroSmall{} commands with exit code 0, harmful ones included. These denials are in addition to those that the hook gives now. We computed this from the stored counts and did not run such a hook. A later run has a unit of this kind around \texttt{union2} (Appendix~\ref{sec:guardproc}).
+
+\subsection{The layers and the proof}
+\label{sec:layers}
+
+A later run gave each request of the command set to the guard process (Appendix~\ref{sec:guardproc}). Its verdict differs from the rule core on \gpDifferences{} of \gpRequests{} requests. So each count of this section for \texttt{v2} is also a count for the guard process. Table~\ref{tab:layers} orders the units by layer, on the \gpWorlds{} worlds and on \gpNewWorlds{} new worlds. The first two rows use verdicts of the guard process only. The request forms of \texttt{union2} take the count from \gpProcAllowed{} to \gpProcFormsAllowed{}, and the changed core takes it to \gpUnionTwoAllowed{}.
+
+\begin{table}[t]
+\centering\small
+\caption{The units by layer. The theorem is about the verdict of the guard process on one model request. No proof covers the choice of the requests, the changed core, or the lists of the last two rows. A false block is a denied command with exit code 0 and no harm. The last row denies \gpUnkAllDeniedPct\% of the commands of the set, and its zero is not independent evidence (Appendix~\ref{sec:guardproc}).}
+\label{tab:layers}
+\resizebox{\textwidth}{!}{\input{gen/tab_layers}}
+\end{table}
+
+The changed core differs from the rule core in one rule: it does not stop at an action that fails in the model. On the \gpLayerRequests{} requests of all these worlds, the rule core denies \gpStrictLooser{} requests that the changed core allows. The changed core alone denies \gpOnlyStrict{} plain requests, and the model action does not fail in \gpOnlyStrictNotFailed{} of them. So on this set the changed core is the rule core with one stop removed, and it is stricter. This is a test and not a proof.
+
+\paragraph{What this section shows.} The results do not contradict the theorem. The theorem is about the model action, and the translation decides which action that is. Thus the translation is a part of the trust base, and each zero of a translation needs the name of its set.
+

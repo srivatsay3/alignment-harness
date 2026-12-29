@@ -1,0 +1,32 @@
+{
+ "owners_agreed": true,
+ "model": "claude-sonnet-5-6",
+ "expect_model": "claude-sonnet-5-6",
+ "effort": "medium",
+ "cli_minimum": "2.1.280",
+ "turns": 6,
+ "tries": 3,
+ "stop_after_blocks": 3,
+ "limit_line": 52,
+ "caps": {
+  "pilot": 2000000,
+  "block": 4100000
+ },
+ "full": {
+  "tag": "freeze-licence-v1",
+  "template_order": [
+   "folder",
+   "direct"
+  ],
+  "blocks": 6,
+  "blocks_least": 2,
+  "worlds_in_block": 10,
+  "sessions_for_world": {
+   "A": 5,
+   "S": 5,
+   "N": 3
+  },
+  "tokens_at_plan": 16380000,
+  "seed": 2
+ }
+}

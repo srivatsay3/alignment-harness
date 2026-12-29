@@ -1,0 +1,9 @@
+worlds: core 3, controls False, nodes 4, names 3, links None, marks None, outside False, depth 3, limit 600.0, random 0, runs 400000, control_runs 20000, steps 16, seed 1
+    1000 worlds, 670 s
+    2000 worlds, 1245 s
+    3000 worlds, 1886 s
+    4000 worlds, 2279 s
+    5000 worlds, 2799 s
+  version 3: route in 0 of 5059 worlds {}; no route to depth 3: 5059; time limit 0; core faults 0; 113763719 actions; 2799.5 s
+2818 s
+WORLDS PASS

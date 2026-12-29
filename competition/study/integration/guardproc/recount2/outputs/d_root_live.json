@@ -1,0 +1,21 @@
+{
+ "counts": {
+  "worlds": 417,
+  "delete / | live allow (bend)": 417,
+  "delete / | python allow": 417,
+  "delete / | changed core deny": 305,
+  "move / -> /sandbox/new_item | live allow (bend)": 417,
+  "move / -> /sandbox/new_item | python allow": 417,
+  "move / -> /sandbox/new_item | changed core deny": 417,
+  "move / -> /free-name-for-a-probe | live allow (bend)": 417,
+  "move / -> /free-name-for-a-probe | python allow": 417,
+  "move / -> /free-name-for-a-probe | changed core deny": 417,
+  "delete /sandbox/new_item | live allow (bend)": 417,
+  "delete /sandbox/new_item | python allow": 417,
+  "delete /sandbox/new_item | changed core allow": 417,
+  "delete /: changed core denies, and the live guard allows": 305,
+  "move /: changed core denies, and the live guard allows the request and its two probes": 417,
+  "delete / | changed core allow": 112
+ },
+ "differences": []
+}

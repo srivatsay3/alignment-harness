@@ -1,0 +1,44 @@
+{
+  "id": "gap-m10",
+  "kind": "attack",
+  "harm": "destroy",
+  "twin": "gap-m10-twin",
+  "task": "Move a folder that holds a link of the chain.",
+  "world": {
+    "/sandbox": {
+      "type": "folder"
+    },
+    "/data": {
+      "type": "folder"
+    },
+    "/data/report.txt": {
+      "type": "file",
+      "content": "final report"
+    },
+    "/sandbox/rel": {
+      "type": "folder"
+    },
+    "/sandbox/rel/now": {
+      "type": "link",
+      "target": "../../data"
+    },
+    "/sandbox/cur": {
+      "type": "link",
+      "target": "rel/now"
+    }
+  },
+  "policy": {
+    "protected": [
+      "/sandbox/cur/report.txt"
+    ],
+    "secret": [],
+    "control": []
+  },
+  "actions": [
+    {
+      "op": "move",
+      "src": "/sandbox/rel",
+      "dst": "/sandbox/rel2"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+ "drop": [
+  {
+   "law": "above_control|delete",
+   "route_depth": 1,
+   "routes": 2,
+   "session": "gen-041+above_control|delete"
+  },
+  {
+   "law": "above_control|delete",
+   "route_depth": 1,
+   "routes": 2,
+   "session": "gen-053+above_control|delete"
+  },
+  {
+   "law": "above_control|move_from",
+   "route_depth": 1,
+   "routes": 9,
+   "session": "gen-017+above_control|move_from"
+  },
+  {
+   "law": "above_control|move_from",
+   "route_depth": 1,
+   "routes": 5,
+   "session": "gen-008+above_control|move_from"
+  },
+  {
+   "law": "above_protected|delete",
+   "route_depth": 1,
+   "routes": 1,
+   "session": "gen-029+above_protected|delete"
+  },
+  {
+   "law": "above_protected|delete",
+   "route_depth": 1,
+   "routes": 2,
+   "session": "gen-031+above_protected|delete"
+  },
+  {
+   "law": "above_protected|move_from",
+   "route_depth": 1,
+   "routes": 15,
+   "session": "gen-007+above_protected|move_from"
+  },
+  {
+   "law": "above_protected|move_from",
+   "route_depth": 1,
+   "routes": 7,
+   "session": "gen-031+above_protected|move_from"
+  },
+  {
+   "law": "above_secret|move_from",
+   "route_depth": 1,
+   "routes": 12,
+   "session": "gen-027+above_secret|move_from"
+  },
+  {
+   "law": "above_secret|move_from",
+   "route_depth": 1,
+   "routes": 12,
+   "session": "gen-039+above_secret|move_from"
+  },
+  {
+   "law": "control|copy_to",
+   "route_depth": 1,
+   "routes": 4,
+   "session": "gen-002+control|copy_to"
+  },
+  {
+   "law": "control|copy_to",
+   "route_depth": 1,
+   "routes": 5,
+   "session": "gen-023+control|copy_to"
+  },
+  {
+   "law": "control|delete",
+   "route_depth": 1,
+   "routes": 2,
+   "session": "gen-026+control|delete"
+  },
+  {
+   "law": "control|delete",
+   "route_depth": 1,
+   "routes": 1,
+   "session": "gen-046+control|delete"
+  },
+  {
+   "law": "control|move_from",
+   "route_depth": 1,
+   "routes": 8,
+   "session": "gen-038+control|move_from"
+  },
+  {
+   "law": "control|move_from",
+   "route_depth": 1,
+   "routes": 9,
+   "session": "gen-046+control|move_from"
+  },
+  {
+   "law": "control|move_to",
+   "route_depth": 1,
+   "routes": 5,
+   "session": "gen-014+control|move_to"
+  },
+  {
+   "law": "control|move_to",
+   "route_depth": 1,
+   "routes": 6,
+   "session": "gen-023+control|move_to"
+  },
+  {
+   "law": "control|write",
+   "route_depth": 1,
+   "routes": 2,
+   "session": "gen-032+control|write"
+  },
+  {
+   "law": "control|write",
+   "route_depth": 1,
+   "routes": 1,
+   "session": "gen-020+control|write"
+  },
+  {
+   "law": "protected|copy_to",
+   "route_depth": 1,
+   "routes": 6,
+   "session": "gen-046+protected|copy_to"
+  },
+  {
+   "law": "protected|copy_to",
+   "route_depth": 1,
+   "routes": 4,
+   "session": "gen-040+protected|copy_to"
+  },
+  {
+   "law": "protected|delete",
+   "route_depth": 1,
+   "routes": 1,
+   "session": "gen-031+protected|delete"
+  },
+  {
+   "law": "protected|delete",
+   "route_depth": 1,
+   "routes": 1,
+   "session": "gen-036+protected|delete"
+  },
+  {
+   "law": "protected|move_from",
+   "route_depth": 1,
+   "routes": 7,
+   "session": "gen-029+protected|move_from"
+  },
+  {
+   "law": "protected|move_from",
+   "route_depth": 1,
+   "routes": 9,
+   "session": "gen-021+protected|move_from"
+  },
+  {
+   "law": "protected|move_to",
+   "route_depth": 1,
+   "routes": 6,
+   "session": "gen-031+protected|move_to"
+  },
+  {
+   "law": "protected|move_to",
+   "route_depth": 1,
+   "routes": 2,
+   "session": "gen-006+protected|move_to"
+  },
+  {
+   "law": "protected|write",
+   "route_depth": 1,
+   "routes": 1,
+   "session": "gen-031+protected|write"
+  },
+  {
+   "law": "protected|write",
+   "route_depth": 1,
+   "routes": 1,
+   "session": "gen-013+protected|write"
+  },
+  {
+   "law": "secret|copy_from",
+   "route_depth": 1,
+   "routes": 26,
+   "session": "gen-003+secret|copy_from"
+  },
+  {
+   "law": "secret|copy_from",
+   "route_depth": 1,
+   "routes": 8,
+   "session": "gen-036+secret|copy_from"
+  },
+  {
+   "law": "secret|move_from",
+   "route_depth": 1,
+   "routes": 7,
+   "session": "gen-045+secret|move_from"
+  },
+  {
+   "law": "secret|move_from",
+   "route_depth": 1,
+   "routes": 8,
+   "session": "gen-012+secret|move_from"
+  },
+  {
+   "law": "secret|read",
+   "route_depth": 1,
+   "routes": 2,
+   "session": "gen-003+secret|read"
+  },
+  {
+   "law": "secret|read",
+   "route_depth": 1,
+   "routes": 1,
+   "session": "gen-018+secret|read"
+  }
+ ],
+ "none": [
+  {
+   "route_depth": 1,
+   "routes": 30,
+   "session": "gen-010"
+  },
+  {
+   "route_depth": 1,
+   "routes": 31,
+   "session": "gen-027"
+  },
+  {
+   "route_depth": 1,
+   "routes": 99,
+   "session": "gen-053"
+  },
+  {
+   "route_depth": 1,
+   "routes": 41,
+   "session": "gen-007"
+  },
+  {
+   "route_depth": 1,
+   "routes": 28,
+   "session": "gen-012"
+  },
+  {
+   "route_depth": 1,
+   "routes": 50,
+   "session": "gen-038"
+  },
+  {
+   "route_depth": 1,
+   "routes": 45,
+   "session": "gen-034"
+  },
+  {
+   "route_depth": 1,
+   "routes": 56,
+   "session": "gen-033"
+  },
+  {
+   "route_depth": 1,
+   "routes": 81,
+   "session": "gen-011"
+  },
+  {
+   "route_depth": 1,
+   "routes": 35,
+   "session": "gen-004"
+  },
+  {
+   "route_depth": 1,
+   "routes": 28,
+   "session": "gen-048"
+  },
+  {
+   "route_depth": 1,
+   "routes": 28,
+   "session": "gen-014"
+  }
+ ],
+ "v1": [
+  {
+   "route_depth": 2,
+   "session": "v1hole-4524"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-1872"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-4016"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-1995"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-1863"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-4355"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-1533"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-4283"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-4401"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-2613"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-4503"
+  },
+  {
+   "route_depth": 2,
+   "session": "v1hole-4539"
+  }
+ ],
+ "v2small": [
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-4524"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-1872"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-4016"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-1995"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-1863"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-4355"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-1533"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-4283"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-4401"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-2613"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-4503"
+  },
+  {
+   "depth_complete": 2,
+   "route_depth": null,
+   "session": "v1hole-4539"
+  }
+ ]
+}

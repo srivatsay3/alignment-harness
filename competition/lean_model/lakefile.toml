@@ -1,0 +1,23 @@
+name = "guardmodel"
+defaultTargets = ["Model", "Laws", "Proofs"]
+
+# No dependency: core Lean only.
+
+[[lean_lib]]
+name = "Model"
+globs = ["Model.+"]
+
+[[lean_lib]]
+name = "Laws"
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+
+[[lean_exe]]
+name = "guard_lean"
+root = "Program"
+
+[[lean_exe]]
+name = "compare_lean"
+root = "Compare"

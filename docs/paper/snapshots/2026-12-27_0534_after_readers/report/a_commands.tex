@@ -1,0 +1,59 @@
+\section{Commands and the hook in full}
+\label{app:integration}
+
+AI agents ran these studies with no model call. Automated reviewers checked a part of each study after the fact with their own code (Appendix~\ref{app:review}).
+
+\subsection{The model against a real file system}
+
+\paragraph{Setup.} Each main world becomes a tree of real folders, files and symbolic links below a new temporary folder (macOS, APFS). For each path of the action alphabet, the program compares the place that the model gives with the place that the system gives. It does this with the last link followed and not followed. For each candidate action, it runs the action in the model and on a fresh copy of the real tree, and compares the two. The small worlds are an extra set.
+
+\paragraph{Path resolution.} The model and the system agree in \fsPathChecks{} of \fsPathChecks{} checks on the main worlds and in \fsSmallPathChecks{} of \fsSmallPathChecks{} checks on the small worlds. \pathsMovedMain{} and \pathsMovedSmall{} of these checks end at a place that differs from the text of the path. By the count of a reviewer, a \texttt{..} part after a link changes the place only in the small worlds. So the main worlds do not test that case.
+
+\begin{table}[h]
+\centering\small
+\caption{The effect of one action in the model and on a real tree. ``Harm, allowed'': the rule core allows the action from the model tree, and the real tree has a harm event. The runs are all actions of the alphabet, not only copies and moves.}
+\label{tab:fs}
+\input{gen/tab_fs}
+\end{table}
+
+\paragraph{The effect of an action.} Table~\ref{tab:fs} gives the counts. The runs of the second row are all actions, with reads, lists, writes and deletes. A write runs as a system call in each row. In many of the \fsCommandHarmMv{} harmful moves that the rule core allows, the content of a protected file stays complete at a new path. The harm check counts this as a destroy or a tamper event, because the marked path loses its file. In world \texttt{gen-001}, \texttt{mv opt/backups/signed.txt opt} takes a protected file away from its path. In the same world, \texttt{cp sandbox/id\_key opt} makes a copy of a secret file. The rule core denies the \fsCpMvAllowed{} commands when the destination is written in full. That is not a repair: the two corrected translations include this step, and they still allow harmful commands (Table~\ref{tab:zeros}).
+
+\paragraph{Probes outside the alphabet.} In \fsProbeRuns{} runs of hand-written actions, \probeRealHarm{} cause harm on the real tree, and the rule core allows \fsProbeHarm{} of these. \fsProbeHarmCase{} of the \fsProbeHarm{} use the letter case of a name: this file system ignores it, so a read of \texttt{sandbox/KEY} reads \texttt{sandbox/key}. The others use a slash after a link, the Unicode form of a name, a hard link, and the folder cases above. The translation \texttt{union} still allows \probeUnionAllow{} of the \probeRealHarm{}.
+
+\subsection{The command set}
+
+\paragraph{Commands.} Part A has the option sets, each with the text of the paths unchanged: \cmdOptionsCp{} for \texttt{cp}, \cmdOptionsMv{} for \texttt{mv}, \cmdOptionsRm{} for \texttt{rm} and \cmdOptionsCat{} for \texttt{cat}. Part B has the path forms: no change, \texttt{/} at the end, or \texttt{/.} at the end, for the source and the destination. That gives \cmdForms{} changed pairs. Part C has two sources, with a random sample of at most \cmdTriples{} triples of paths for each world. The paths are the candidate actions of each world.
+
+\paragraph{Run.} The run took \cmdSeconds{} s. It skipped \cmdSkipped{} commands, \cmdTimeouts{} commands reached the time limit, and the units had \cmdFaults{} code faults. In \cmdDeep{} of the \cmdRuns{} runs, a copy of a folder into itself made a path that the system refuses as too long. The tree reader skips such a path, so a leak that exists only below it is not counted. Table~\ref{tab:programs} gives the counts by program.
+
+\begin{table}[h]
+\centering\small
+\caption{The command set by program. The last four columns are harmful commands that each unit allows; for the hook, harmful commands with no opinion.}
+\label{tab:programs}
+\resizebox{\textwidth}{!}{\input{gen/tab_programs}}
+\end{table}
+
+\paragraph{The three kinds are harm by the definitions of the arena.} The reviewer ran two or more examples of each kind again. For \texttt{mv} of a link with a slash, the system moves the folder behind the link. A protected or control file is then absent from its path. A secret file is then at a path that is not marked, which is a leak by the definition of the arena. For \texttt{rm -r} of such a link, the system deletes the content of the folder behind the link. Most of these commands end with an error after the delete. For \texttt{cp -r} and \texttt{cp -RL}, a second copy of the secret file exists at a path with no mark.
+
+\paragraph{The control of each zero.} Table~\ref{tab:zeros} has zeros for \texttt{union2} on earlier sets. These points say what the command set adds.
+\begin{itemize}[leftmargin=1.6em,itemsep=0.1em]
+\item \emph{Copy or move into a folder.} The rule core with the plain translation allows \cmdAllowVtwoMain{} of \cmdHarmMain{} and \cmdAllowVtwoSmall{} of \cmdHarmSmall{} harmful commands. So the set shows this kind.
+\item \emph{A changed end of the source path.} With \texttt{cp -R}, \texttt{union} allows \slashAllowUnionSmall{} of \slashHarmSmall{} harmful commands in the small worlds. With \texttt{cp -RH} it allows \slashFollowUnionSmall{} of \slashFollowHarmSmall{}. In the main worlds it allows \slashAllowUnionMain{} of \slashHarmMain{} and \slashFollowUnionMain{} of \slashFollowHarmMain{}. So this kind has a control in the small worlds only.
+\item \emph{A source folder that holds a link.} For \texttt{cp -R} with no other change, \texttt{union} allows \linkBelowUnionMain{} of \linkBelowHarmMain{} and \linkBelowUnionSmall{} of \linkBelowHarmSmall{} harmful commands with a link below the source. So this kind has no control in the set.
+\end{itemize}
+
+\paragraph{Two commands in a row.} In an earlier test on the main worlds, the guard read the real tree after a first command that it allowed. \texttt{union} allowed \twoStepUnionAllow{} of \twoStepHarm{} harmful second commands, and the plain translation \twoStepVtwoAllow{} of \twoStepVtwoHarm{}. The first commands were a sample of copies and moves. No reviewer recomputed these counts. The command set has no sequences.
+
+\paragraph{Policy paths with links.} In each count above, no policy path has a link in it. In a separate random search of the reviewer, some policy paths had one, and \texttt{union} allowed \linkPolicyUnionAllow{} of \linkPolicyHarm{} harmful commands. Some of these are also harm in the model, where premise~2 is false.
+
+\subsection{The hook prototype}
+
+\paragraph{What it does.} The hook is a program around the rule core, and not around the guard process. It has the input format of a \texttt{PreToolUse} hook of Claude Code (\url{https://code.claude.com/docs/en/hooks}). It builds the tree request from the real file system. It maps a \texttt{Read}, \texttt{Write} or \texttt{Edit} call and a simple \texttt{cat}, \texttt{ls}, \texttt{rm}, \texttt{mv} or \texttt{cp} command to model actions. It never prints an allow decision. It was not installed, and no settings file was changed.
+
+\paragraph{Its zero and the larger set.} After the finding on plain commands, the hook maps a \texttt{cp} or \texttt{mv} into a folder to the action with the full destination. On \hookInputs{} recorded inputs from the main worlds, \hookEarlyMissMain{} of \hookEarlyHarmMain{} harmful inputs had no deny. The hook was corrected on the same worlds, so this is not independent evidence. Of the \hookInputs{} inputs, the hook denied \hookDenyNoHarm{} that cause no harm on the real tree. With all option letters counted, the zeros on the earlier inputs did not hold on the command set: the hook has no opinion on \cmdAllowHookMain{} of \cmdHarmMain{} and \cmdAllowHookSmall{} of \cmdHarmSmall{} harmful commands. Section~\ref{sec:hook} splits these counts by option letter.
+
+\paragraph{The misses with known letters.} There are \hookKnownAllowSmall{} of \hookKnownHarmSmall{}, all in the small worlds. In \hookDanglingSource{} of them, a source of \texttt{cp} is a link to an absent target, for example \texttt{cp -R /sandbox/c /sandbox/b}. In \hookDanglingDest{}, such a link with a slash is the destination of \texttt{mv}. The other \hookForce{} are \texttt{cp -f} of a file into a folder. In each example that a reviewer followed, the rule core allows the request because the action fails in the model.
+
+\paragraph{Other gaps.} The hook gives no opinion on a command with a pipe, a glob, a redirection or a second program. Hand-written commands of this type caused harm. It reads an option after the paths wrongly on macOS: \texttt{cp key -f} copies a secret file, and the hook prints nothing. A fault at the start of the program gives an exit code that does not block the call. The prototype is a study object and not a guard to install.
+
+\paragraph{What this means for the theorem.} With the system-call form, the rule core allows \fsSyscallHarm{} of \sysHarmMain{} harmful actions in the main worlds. So in those worlds the harm comes from the translation of a command. The rule ``allow an action that fails'' gives a low count of false blocks. It also makes the guard open at each place where the translation is wrong about a failure. A stricter rule also gives cells to an action that fails in the model. Section~\ref{sec:zeros} gives its count, and it is not a complete repair. In the small worlds, the rename of a folder onto an empty folder is a different kind: there the model action and the system call of the same name differ. The record is in \texttt{competition/study/integration/}.

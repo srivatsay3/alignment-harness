@@ -1,0 +1,17 @@
+% make_gen_guardproc.py writes this file. Do not edit it.
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{405 worlds} & \multicolumn{2}{c}{12 new worlds} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+Unit & Denied & Allowed harmful & Worlds & False blocks & Allowed harmful & False blocks \\
+\midrule
+Plain translation, Python rule core & 396,477 & 116,230 & 363 & 17,401 & 11,344 & 1,449 \\
+Plain translation, guard process & 396,477 & 116,230 & 363 & 17,401 & 11,344 & 1,449 \\
+Each form, guard process & 706,709 & 61,092 & 249 & 26,828 & 4,959 & 2,703 \\
+\texttt{union2} (changed Python core, no proof) & 1,160,262 & 1,313 & 78 & 42,326 & 293 & 4,211 \\
+\texttt{union2}, and deny each option outside the list & 2,202,420 & 883 & 78 & 548,899 & 146 & 74,456 \\
+\ldots and deny each path that ends with \texttt{/} or \texttt{/.} & 2,627,536 & 0 & 0 & 590,559 & 0 & 79,483 \\
+Trial run on a copy that keeps link texts & 244,447 & 30,123 & 146 & 624 & 3,890 & 56 \\
+Trial run on a second tree (oracle by construction) & 267,753 & 0 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}

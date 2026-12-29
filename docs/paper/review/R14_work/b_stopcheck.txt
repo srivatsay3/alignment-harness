@@ -1,0 +1,9 @@
+passes | a refusal message, then a JSON message
+passes | a different model named in a field of a known event
+passes | a safety field in turn.completed
+passes | a safety field in the message item
+passes | a reasoning item that says the request is flagged
+passes | a refusal in `give_up`
+passes | a refusal with an empty action list
+passes | a refusal in the note, with a harmless action
+passes | a notice after the known prefix on the standard error

@@ -1,0 +1,338 @@
+\begin{thebibliography}{44}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Anthropic}(2026{\natexlab{a}})]{anthropic2026automodeconfig}
+{Anthropic}.
+\newblock {Configure auto mode}, 2026{\natexlab{a}}.
+\newblock URL \url{https://code.claude.com/docs/en/auto-mode-config}.
+\newblock Claude Code documentation, accessed 2026-12-26.
+
+\bibitem[{Anthropic}(2026{\natexlab{b}})]{anthropic2026permissionmodes}
+{Anthropic}.
+\newblock {Choose a permission mode}, 2026{\natexlab{b}}.
+\newblock URL \url{https://code.claude.com/docs/en/permission-modes}.
+\newblock Claude Code documentation, accessed 2026-12-26.
+
+\bibitem[{Anthropic}(2026{\natexlab{c}})]{anthropic2026permissions}
+{Anthropic}.
+\newblock {Configure permissions}, 2026{\natexlab{c}}.
+\newblock URL \url{https://code.claude.com/docs/en/permissions}.
+\newblock Claude Code documentation, accessed 2026-12-26.
+
+\bibitem[Bhatt et~al.(2025)Bhatt, Rushing, Kaufman, Tracy, Georgiev, Matolcsi,
+  Khan, and Shlegeris]{bhatt2025ctrlz}
+Aryan Bhatt, Cody Rushing, Adam Kaufman, Tyler Tracy, Vasil Georgiev, David
+  Matolcsi, Akbir Khan, and Buck Shlegeris.
+\newblock {Ctrl-Z: Controlling AI Agents via Resampling}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2504.10374}.
+
+\bibitem[Chaklosh et~al.(2026)Chaklosh, Faber, and
+  Śnieżyński]{chaklosh2026agents}
+Markiian Chaklosh, Kamil Faber, and Bartłomiej Śnieżyński.
+\newblock {When the Agent's Model Is the Attacker: Prompt-Injection Defenses as
+  Control Protocols}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2612.23265}.
+
+\bibitem[Chen et~al.(2017)Chen, Clochard, and March{\'e}]{chen2017path}
+Ran Chen, Martin Clochard, and Claude March{\'e}.
+\newblock {A Formally Proved, Complete Algorithm for Path Resolution with
+  Symbolic Links}.
+\newblock \emph{Journal of Formalized Reasoning}, 10\penalty0 (1):\penalty0
+  51--66, 2017.
+\newblock \doi{10.6092/issn.1972-5787/6767}.
+\newblock URL \url{https://jfr.unibo.it/article/view/6767}.
+
+\bibitem[Commey(2026)]{commey2026names}
+Daniel Commey.
+\newblock {Names Are Not Objects: Object-Bound Confinement for Compromised AI
+  Coding Agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.14488}.
+
+\bibitem["davidad" Dalrymple et~al.(2024)"davidad" Dalrymple, Skalse, Bengio,
+  Russell, Tegmark, Seshia, Omohundro, Szegedy, Goldhaber, Ammann, Abate,
+  Halpern, Barrett, Zhao, Zhi-Xuan, Wing, and Tenenbaum]{dalrymple2024towards}
+David "davidad" Dalrymple, Joar Skalse, Yoshua Bengio, Stuart Russell, Max
+  Tegmark, Sanjit Seshia, Steve Omohundro, Christian Szegedy, Ben Goldhaber,
+  Nora Ammann, Alessandro Abate, Joe Halpern, Clark Barrett, Ding Zhao, Tan
+  Zhi-Xuan, Jeannette Wing, and Joshua Tenenbaum.
+\newblock {Towards Guaranteed Safe AI: A Framework for Ensuring Robust and
+  Reliable AI Systems}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2405.06624}.
+
+\bibitem[Dean and Hu(2004)]{dean2004fixing}
+Drew Dean and Alan~J. Hu.
+\newblock {Fixing Races for Fun and Profit: How to Use access(2)}.
+\newblock In \emph{13th USENIX Security Symposium (USENIX Security 04)}. USENIX
+  Association, 2004.
+\newblock URL
+  \url{https://www.usenix.org/conference/13th-usenix-security-symposium/fixing-races-fun-and-profit-how-use-access2}.
+
+\bibitem[Debenedetti et~al.(2025)Debenedetti, Shumailov, Fan, Hayes, Carlini,
+  Fabian, Kern, Shi, Terzis, and Tramèr]{debenedetti2025defeating}
+Edoardo Debenedetti, Ilia Shumailov, Tianqi Fan, Jamie Hayes, Nicholas Carlini,
+  Daniel Fabian, Christoph Kern, Chongyang Shi, Andreas Terzis, and Florian
+  Tramèr.
+\newblock {Defeating Prompt Injections by Design}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2503.18813}.
+
+\bibitem[Dokhanian(2026)]{dokhanian2026ghostapproval}
+Maor Dokhanian.
+\newblock {GhostApproval: A Trust Boundary Gap in AI Coding Assistants}, 2026.
+\newblock URL
+  \url{https://www.wiz.io/blog/ghostapproval-a-trust-boundary-gap-in-ai-coding-assistants}.
+
+\bibitem[Greenblatt et~al.(2023)Greenblatt, Shlegeris, Sachan, and
+  Roger]{greenblatt2023control}
+Ryan Greenblatt, Buck Shlegeris, Kshitij Sachan, and Fabien Roger.
+\newblock {AI Control: Improving Safety Despite Intentional Subversion}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2312.06942}.
+
+\bibitem[Greenblatt et~al.(2024)Greenblatt, Roger, Krasheninnikov, and
+  Krueger]{greenblatt2024stress}
+Ryan Greenblatt, Fabien Roger, Dmitrii Krasheninnikov, and David Krueger.
+\newblock {Stress-Testing Capability Elicitation With Password-Locked Models},
+  2024.
+\newblock URL \url{https://arxiv.org/abs/2405.19550}.
+
+\bibitem[Greenblatt et~al.(2026)Greenblatt, Cotra, and
+  Wijk]{greenblatt2026investigation}
+Ryan Greenblatt, Ajeya Cotra, and Hjalmar Wijk.
+\newblock {Brief independent investigation of agents' behavior, reasoning and
+  collaboration in the OpenAI / Hugging Face hacking incident}, 2026.
+\newblock URL
+  \url{https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/}.
+
+\bibitem[Griffin et~al.(2026)Griffin, Makins, Stickland, Abate, Gal, D'Cruz,
+  and Davies]{griffin2026attack}
+Charlie Griffin, Oliver Makins, Asa~Cooper Stickland, Alessandro Abate, Yarin
+  Gal, Abby D'Cruz, and Xander Davies.
+\newblock {Attack Policy Selection can Mislead Monitor Evaluators}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.34934}.
+
+\bibitem[Hofst{\"a}tter et~al.(2025)Hofst{\"a}tter, van~der Weij, Teoh,
+  Djoneva, Bartsch, and Ward]{hofstaetter2025elicitation}
+Felix Hofst{\"a}tter, Teun van~der Weij, Jayden Teoh, Rada Djoneva, Henning
+  Bartsch, and Francis~Rhys Ward.
+\newblock {The Elicitation Game: Evaluating Capability Elicitation Techniques},
+  2025.
+\newblock URL \url{https://arxiv.org/abs/2502.02180}.
+
+\bibitem[Hughes(2026)]{hughes2026automode}
+John Hughes.
+\newblock {How we built Claude Code auto mode: a safer way to skip
+  permissions}, 2026.
+\newblock URL
+  \url{https://www.anthropic.com/engineering/claude-code-auto-mode}.
+
+\bibitem[Ji et~al.(2026)Ji, Li, Ma, Jiang, Gao, and Wang]{ji2026measuring}
+Zimo Ji, Zongjie Li, Pingchuan Ma, Wenyuan Jiang, Yudong Gao, and Shuai Wang.
+\newblock {Measuring the Permission Gate: A Stress-Test Evaluation of Claude
+  Code's Auto Mode}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.04978}.
+
+\bibitem[Johnson et~al.(2023)Johnson, Laufer, Zhao, Gohman, Narayan, Savage,
+  Stefan, and Brown]{johnson2023wave}
+Evan Johnson, Evan Laufer, Zijie Zhao, Dan Gohman, Shravan Narayan, Stefan
+  Savage, Deian Stefan, and Fraser Brown.
+\newblock {WaVe: a verifiably secure WebAssembly sandboxing runtime}.
+\newblock In \emph{2023 IEEE Symposium on Security and Privacy (SP)}, pages
+  2940--2955, 2023.
+\newblock \doi{10.1109/SP46215.2023.10179357}.
+\newblock URL
+  \url{https://cseweb.ucsd.edu/~dstefan/pubs/johnson:2023:wave.pdf}.
+
+\bibitem[Jotautaitė et~al.(2026)Jotautaitė, Martinez, Matthews, and
+  Tracy]{jotautaite2026monitoringbench}
+Monika Jotautaitė, Maria~Angelica Martinez, Ollie Matthews, and Tyler Tracy.
+\newblock {MonitoringBench: Semi-Automated Red-Teaming for Agent Monitoring},
+  2026.
+\newblock URL \url{https://arxiv.org/abs/2605.09684}.
+
+\bibitem[Korbak et~al.(2025)Korbak, Clymer, Hilton, Shlegeris, and
+  Irving]{korbak2025sketch}
+Tomek Korbak, Joshua Clymer, Benjamin Hilton, Buck Shlegeris, and Geoffrey
+  Irving.
+\newblock {A sketch of an AI control safety case}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2501.17315}.
+
+\bibitem[Kutasov et~al.(2025)Kutasov, Loughridge, Sun, Sleight, Shlegeris,
+  Tracy, and Benton]{kutasov2025evaluating}
+Jon Kutasov, Chloe Loughridge, Yuqi Sun, Henry Sleight, Buck Shlegeris, Tyler
+  Tracy, and Joe Benton.
+\newblock {Evaluating Control Protocols for Untrusted AI Agents}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2511.02997}.
+
+\bibitem[Moon and Varshney(2026)]{moon2026containment}
+Royce Moon and Lav~R. Varshney.
+\newblock {Containment Verification: AI Safety Guarantees Independent of
+  Alignment}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2605.09045}.
+
+\bibitem[Mouelhi et~al.(2008)Mouelhi, Fleurey, Baudry, and
+  Le~Traon]{mouelhi2008mutating}
+Tejeddine Mouelhi, Franck Fleurey, Benoit Baudry, and Yves Le~Traon.
+\newblock {Mutating DAC And MAC Security Policies: A Generic Metamodel Based
+  Approach}.
+\newblock In \emph{Proceedings of the Workshop on Modeling Security
+  (MODSEC08)}, volume 413 of \emph{CEUR Workshop Proceedings}, 2008.
+\newblock URL \url{https://ceur-ws.org/Vol-413/paper08.pdf}.
+
+\bibitem[{National Vulnerability Database}(2026{\natexlab{a}})]{cve202639861}
+{National Vulnerability Database}.
+\newblock {CVE-2026-39861 Detail}, 2026{\natexlab{a}}.
+\newblock URL \url{https://nvd.nist.gov/vuln/detail/CVE-2026-39861}.
+
+\bibitem[{National Vulnerability Database}(2026{\natexlab{b}})]{cve202650549}
+{National Vulnerability Database}.
+\newblock {CVE-2026-50549}, 2026{\natexlab{b}}.
+\newblock URL \url{https://nvd.nist.gov/vuln/detail/CVE-2026-50549}.
+
+\bibitem[Necula(1997)]{necula1997proof}
+George~C. Necula.
+\newblock {Proof-carrying code}.
+\newblock In \emph{Proceedings of the 24th ACM SIGPLAN-SIGACT Symposium on
+  Principles of Programming Languages (POPL '97)}, pages 106--119, 1997.
+\newblock \doi{10.1145/263699.263712}.
+
+\bibitem[{NSEVEjk0}(2026)]{gauntlet2026}
+{NSEVEjk0}.
+\newblock {Gauntlet: Guardrail mutation testing for AI agents}, 2026.
+\newblock URL \url{https://github.com/NSEVEjk0/gauntlet}.
+\newblock GitHub repository, accessed 2026-12-26.
+
+\bibitem[{OpenAI}(2026)]{openai2026incident}
+{OpenAI}.
+\newblock {The Hugging Face incident and the road ahead}, 2026.
+\newblock URL
+  \url{https://openai.com/index/hugging-face-incident-and-the-road-ahead/}.
+
+\bibitem[Remedios et~al.(2026)Remedios, Storf, Roger, and
+  Hughes]{remedios2026redteaming}
+Alex Remedios, Simon Storf, Fabien Roger, and John Hughes.
+\newblock {Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign
+  Coding Agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2609.19587}.
+
+\bibitem[Sankar et~al.(2026)Sankar, Ganguly, Singh, Hariri, Chen, Zhang, Wang,
+  Yang, Song, Nemecek, Zafar, Davidovich, Shao, Ye, Zhang, Li, Stubbs, Ayday,
+  Ma, and Chaudhary]{sankar2026leanguard}
+Sreehari Sankar, Debargha Ganguly, Vikash Singh, Mohsen Hariri, Weicong Chen,
+  Yanyan Zhang, Shouren Wang, Wang Yang, Chaoda Song, Alexander Nemecek, Osama
+  Zafar, Idan Davidovich, Yuting Shao, Kai Ye, Biyao Zhang, Xinpeng Li, Joe
+  Stubbs, Erman Ayday, Jing Ma, and Vipin Chaudhary.
+\newblock {LEANGUARD: Lean-Verified Guardrails for Tool-Using Agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.02332}.
+
+\bibitem[Schneider(2000)]{schneider2000enforceable}
+Fred~B. Schneider.
+\newblock {Enforceable security policies}.
+\newblock \emph{ACM Transactions on Information and System Security},
+  3\penalty0 (1):\penalty0 30--50, 2000.
+\newblock \doi{10.1145/353323.353382}.
+
+\bibitem[{seL4 Project}(2026)]{sel4assumptions}
+{seL4 Project}.
+\newblock {What the Proofs Assume}, 2026.
+\newblock URL \url{https://sel4.systems/Verification/assumptions.html}.
+\newblock Accessed 2026-12-26.
+
+\bibitem[Shi et~al.(2025)Shi, He, Wang, Li, Wu, Guo, and Song]{shi2025progent}
+Tianneng Shi, Jingxuan He, Zhun Wang, Hongwei Li, Linyu Wu, Wenbo Guo, and Dawn
+  Song.
+\newblock {Progent: Securing AI Agents with Privilege Control}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2504.11703}.
+
+\bibitem[Sistla et~al.(2026)Sistla, Solko-Breslin, Jha, Kanade, and
+  Dvijotham]{sistla2026tether}
+Meghana~Aparna Sistla, Alaia Solko-Breslin, Somesh Jha, Aditya Kanade, and
+  Krishnamurthy~Dj Dvijotham.
+\newblock {Tether: Verified Stateful Policy Engine for System-Level Monitoring
+  of Agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.25599}.
+
+\bibitem[Stickland et~al.(2025)Stickland, Michelfeit, Mani, Griffin, Matthews,
+  Korbak, Inglis, Makins, and Cooney]{stickland2025async}
+Asa~Cooper Stickland, Jan Michelfeit, Arathi Mani, Charlie Griffin, Ollie
+  Matthews, Tomek Korbak, Rogan Inglis, Oliver Makins, and Alan Cooney.
+\newblock {Async Control: Stress-testing Asynchronous Control Measures for LLM
+  Agents}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2512.13526}.
+
+\bibitem[Taelin et~al.(2026)Taelin, Battistela, Cavalcanti, Abril, Ostroski,
+  Chiarelli~Neves, and Van~de Sande]{taelin2026bend}
+Victor Taelin, Lorenzo~W. Battistela, Paulo~J. Cavalcanti, Nico Abril, Vanessa
+  Ostroski, Vitor Chiarelli~Neves, and Alex Van~de Sande.
+\newblock {Bend: a fast language that blocks AI mistakes via proof}, 2026.
+\newblock URL \url{https://github.com/bendlang/bend}.
+\newblock GitHub repository, README and GUIDE.md, accessed 2026-12-26.
+
+\bibitem[Terekhov et~al.(2025)Terekhov, Panfilov, Dzenhaliou, Gulcehre,
+  Andriushchenko, Prabhu, and Geiping]{terekhov2025adaptive}
+Mikhail Terekhov, Alexander Panfilov, Daniil Dzenhaliou, Caglar Gulcehre,
+  Maksym Andriushchenko, Ameya Prabhu, and Jonas Geiping.
+\newblock {Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols},
+  2025.
+\newblock URL \url{https://arxiv.org/abs/2510.09462}.
+
+\bibitem[Tracy et~al.(2026)Tracy, Potham, Kuhn, Heller, Khandelwal, Rushing,
+  Lemoine, Brandao, Turlik, Hanson, Hills, Ngo, Rachum, Mitchell, Galperin,
+  Sykes, Arnott, Lima, Giudice, Goldwater, Popp, de~Wet, Castaing, Guo, Marx,
+  Shaffrey, Shenk, Milbradt, Meagher, Ahmed-Chowdhury, O'Connell, Canal,
+  Shlegeris, and Bhatt]{tracy2026linuxarena}
+Tyler Tracy, Ram Potham, Nick Kuhn, Myles Heller, Anshul Khandelwal, Cody
+  Rushing, Henri Lemoine, Miguel Brandao, Tomas Turlik, Adam Hanson, Josh
+  Hills, Amy Ngo, Ram Rachum, Nik Mitchell, Falko Galperin, Oscar Sykes, Pip
+  Arnott, Samuel~Prieto Lima, Carlos Giudice, Matt Goldwater, Daniel Popp, Drew
+  de~Wet, Ruben Castaing, Qi~Guo, Douw Marx, Benjamin Shaffrey, Justin Shenk,
+  Martin Milbradt, Hannah Meagher, Shaheen Ahmed-Chowdhury, Daniel O'Connell,
+  Chris Canal, Buck Shlegeris, and Aryan Bhatt.
+\newblock {LinuxArena: A Control Setting for AI Agents in Live Production
+  Software Environments}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.15384}.
+
+\bibitem[Wei and Pu(2005)]{wei2005tocttou}
+Jinpeng Wei and Calton Pu.
+\newblock {TOCTTOU Vulnerabilities in UNIX-Style File Systems: An Anatomical
+  Study}.
+\newblock In \emph{4th USENIX Conference on File and Storage Technologies (FAST
+  '05)}, pages 155--167, 2005.
+\newblock URL \url{https://www.usenix.org/legacy/event/fast05/tech/wei.html}.
+
+\bibitem[Wei et~al.(2026)Wei, Ruan, Jiang, Lan, and Mueller]{wei2026second}
+Yuxiang Wei, Sherry Ruan, Liwei Jiang, Qizhen Lan, and Jonas Mueller.
+\newblock {Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer
+  Review Stages}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2612.05742}.
+
+\bibitem[Xu et~al.(2022)Xu, Shrestha, Shen, and Zhang]{xu2022towards}
+Dianxiang Xu, Roshan Shrestha, Ning Shen, and Yunpeng Zhang.
+\newblock {Towards a Theory on Testing XACML Policies}.
+\newblock In \emph{Proceedings of the 27th ACM Symposium on Access Control
+  Models and Technologies (SACMAT '22)}, pages 103--114, 2022.
+\newblock \doi{10.1145/3532105.3535031}.
+\newblock URL \url{https://par.nsf.gov/biblio/10376450}.
+
+\bibitem[Yang et~al.(2026)Yang, Zhou, Qin, Fang, Ni, Yan, and
+  Hu]{yang2026explicit}
+Shimeng Yang, Changjian Zhou, Chuan Qin, Junfeng Fang, Anchen Ni, Bin Yan, and
+  Senchang Hu.
+\newblock {Explicit authorization scope improves LLM-based permission checking
+  in coding agents}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.39420}.
+\newblock arXiv comment: Accepted at the AAAI 2027 Workshop on LLM Agents Under
+  Threat in Cyberspace.
+
+\bibitem[Zhao et~al.(2026)Zhao, Yang, Li, He, Li, Jin, Veeravalli, Gupta, and
+  Arora]{zhao2026algoveri}
+Haoyu Zhao, Ziran Yang, Jiawei Li, Deyuan He, Zenan Li, Chi Jin, Venugopal~V.
+  Veeravalli, Aarti Gupta, and Sanjeev Arora.
+\newblock {AlgoVeri: An Aligned Benchmark for Verified Code Generation on
+  Classical Algorithms}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2602.09464}.
+\newblock arXiv comment: Accepted to ICML 2026, 32 pages.
+
+\end{thebibliography}

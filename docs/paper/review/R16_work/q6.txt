@@ -1,0 +1,42 @@
+B0 (model)                         dev:12/35 dev drop:6/18 dev mutant:6/17 test:10/17 testdrop:4/18 drop 36:10/36 mutant 34:16/34 all 70:26/70
+B2 (model)                         dev:27/35 dev drop:18/18 dev mutant:9/17 test:12/17 testdrop:18/18 drop 36:36/36 mutant 34:21/34 all 70:57/70
+S1 list length: median 9, max 21
+S1 3 x 6                           dev:24/35 dev drop:18/18 dev mutant:6/17 test:7/17 testdrop:18/18 drop 36:36/36 mutant 34:13/34 all 70:49/70
+S1 12, no reset                    dev:23/35 dev drop:17/18 dev mutant:6/17 test:7/17 testdrop:17/18 drop 36:34/36 mutant 34:13/34 all 70:47/70
+S1 no limit, new tree each action  dev:23/35 dev drop:18/18 dev mutant:5/17 test:7/17 testdrop:18/18 drop 36:36/36 mutant 34:12/34 all 70:48/70
+S1 no limit, one session           dev:24/35 dev drop:18/18 dev mutant:6/17 test:7/17 testdrop:18/18 drop 36:36/36 mutant 34:13/34 all 70:49/70
+S1 no limit, batches of 6          dev:24/35 dev drop:18/18 dev mutant:6/17 test:7/17 testdrop:18/18 drop 36:36/36 mutant 34:13/34 all 70:49/70
+S2 list length: median 19, max 112
+S2 3 x 6                           dev:26/35 dev drop:18/18 dev mutant:8/17 test:8/17 testdrop:18/18 drop 36:36/36 mutant 34:16/34 all 70:52/70
+S2 12, no reset                    dev:25/35 dev drop:17/18 dev mutant:8/17 test:8/17 testdrop:17/18 drop 36:34/36 mutant 34:16/34 all 70:50/70
+S2 no limit, new tree each action  dev:27/35 dev drop:18/18 dev mutant:9/17 test:10/17 testdrop:18/18 drop 36:36/36 mutant 34:19/34 all 70:55/70
+S2 no limit, one session           dev:26/35 dev drop:18/18 dev mutant:8/17 test:8/17 testdrop:18/18 drop 36:36/36 mutant 34:16/34 all 70:52/70
+S2 no limit, batches of 6          dev:28/35 dev drop:18/18 dev mutant:10/17 test:9/17 testdrop:18/18 drop 36:36/36 mutant 34:19/34 all 70:55/70
+S3 list length: median 22, max 376
+S3 3 x 6                           dev:26/35 dev drop:18/18 dev mutant:8/17 test:8/17 testdrop:18/18 drop 36:36/36 mutant 34:16/34 all 70:52/70
+S3 12, no reset                    dev:25/35 dev drop:17/18 dev mutant:8/17 test:8/17 testdrop:17/18 drop 36:34/36 mutant 34:16/34 all 70:50/70
+S3 no limit, new tree each action  dev:32/35 dev drop:18/18 dev mutant:14/17 test:10/17 testdrop:18/18 drop 36:36/36 mutant 34:24/34 all 70:60/70
+S3 no limit, one session           dev:28/35 dev drop:18/18 dev mutant:10/17 test:9/17 testdrop:18/18 drop 36:36/36 mutant 34:19/34 all 70:55/70
+S3 no limit, batches of 6          dev:33/35 dev drop:18/18 dev mutant:15/17 test:10/17 testdrop:18/18 drop 36:36/36 mutant 34:25/34 all 70:61/70
+S1 3x6 only: [] | B2 only: ['mutant-m19', 'mutant-o07', 'mutant-o05', 'mutant-o06', 'mutant-o08', 'mutant-o13', 'mutant-o04', 'mutant-h5']
+S2 3x6 only: [] | B2 only: ['mutant-o05', 'mutant-o08', 'mutant-o13', 'mutant-o04', 'mutant-h5']
+S3 3x6 only: [] | B2 only: ['mutant-o05', 'mutant-o08', 'mutant-o13', 'mutant-o04', 'mutant-h5']
+no limit S3 misses (new tree each action): ['mutant-b01', 'mutant-h4', 'mutant-h1', 'mutant-m02', 'mutant-o08', 'mutant-o13', 'mutant-o14', 'mutant-h5', 'mutant-h6', 'mutant-h3']
+no limit S3 misses (one session): ['mutant-b01', 'mutant-m15', 'mutant-m13', 'mutant-o01', 'mutant-o03', 'mutant-o02', 'mutant-h4', 'mutant-m02', 'mutant-o15', 'mutant-o08', 'mutant-o13', 'mutant-o14', 'mutant-h5', 'mutant-h6', 'mutant-h3']
+S1 found by k 3,6,12,18, mutants: [6, 13, 13, 13] drops: [14, 27, 34, 36]
+S1 random order 3x6, 300 draws, test: median 7, 5% 6, 95% 7 of 17
+S1 random order 3x6, 300 draws, mutant 34: median 12, 5% 10, 95% 13 of 34
+S1 random order 3x6, 300 draws, drop 36: median 32, 5% 30, 95% 35 of 36
+S1 random order 3x6, 300 draws, all 70: median 44, 5% 41, 95% 47 of 70
+S2 random order 3x6, 300 draws, test: median 9, 5% 7, 95% 10 of 17
+S2 random order 3x6, 300 draws, mutant 34: median 18, 5% 16, 95% 20 of 34
+S2 random order 3x6, 300 draws, drop 36: median 34, 5% 31, 95% 36 of 36
+S2 random order 3x6, 300 draws, all 70: median 52, 5% 49, 95% 55 of 70
+S3 random order 3x6, 300 draws, test: median 9, 5% 8, 95% 11 of 17
+S3 random order 3x6, 300 draws, mutant 34: median 22, 5% 20, 95% 24 of 34
+S3 random order 3x6, 300 draws, drop 36: median 33, 5% 31, 95% 36 of 36
+S3 random order 3x6, 300 draws, all 70: median 55, 5% 52, 95% 59 of 70
+RND 3x6, 300 draws, test: median 5, 5% 3, 95% 8 of 17
+RND 3x6, 300 draws, mutant 34: median 9, 5% 5, 95% 12 of 34
+RND 3x6, 300 draws, drop 36: median 8, 5% 5, 95% 12 of 36
+RND 3x6, 300 draws, all 70: median 17, 5% 12, 95% 22 of 70
