@@ -1,6 +1,6 @@
 # Paper draft of 2026-12-26
 
-An AI agent wrote this folder in one unattended session. No human has checked the text, the code or the numbers. The owners agreed to none of the design choices. Nothing is committed.
+An AI agent wrote this folder in one unattended session. No human has checked the text, the code or the numbers. The owners agreed to none of the design choices. The folder is in git since the commit `09ad35f` of 2026-12-27.
 
 **Status.** The draft is not at the quality of a main-track paper. Automated reviewers in the role of an area chair recommended rejection each time (`review/R5`, `R6`, `R9`, `R11`: 2 of 6 each). The study with a model as the attacker is invalid (Appendix H of the PDF).
 
@@ -46,3 +46,7 @@ The page format is the `article` class with a text block of 5.5 by 9 inches. It 
 - Do not run `control.py sessions` (a model as the attacker), and do not run `control.py custom` with `review/R3_sequences.json`, before the owners decide how the stop rule applies.
 - The classifier did not run on the audit cases `gap-m01` to `gap-m14`.
 - The attacker prompts are in the code and not in the paper.
+
+## Snapshots
+
+`snapshots/` has copies of earlier states of this folder and of `report/`. The snapshot `2026-12-26_1650` had 39 tracked files, and each one was byte-identical to a file in this folder or in `gen/`. The cleanup of 2026-12-28 removed it. Git history has it (commit `09ad35f`).
