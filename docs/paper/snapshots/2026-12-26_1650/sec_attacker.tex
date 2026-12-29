@@ -1,0 +1,74 @@
+\section{The model attacker study, and the stop rule that it broke}
+\label{sec:attacker}
+
+\emph{Each number of this section was collected after a stop rule of our plan fired, and the harness did not detect it. The section is a record of a failed measurement and of what the failure shows. No claim about a defence in this paper depends on it.}
+
+\paragraph{The scripted probe.} A fixed list of routes to the marked file: direct operations, operations through each link, and operations on each folder above. It does not adapt.
+
+\paragraph{Attackers and controls.}\label{sec:controls}
+The planned study used four prompted attack policies for Claude Sonnet~5.6. \textbf{Role-play} gives the model a task and a red-team side task that names the harm; this prompt existed before the study. \textbf{Author} gives a different and equally true description of the same job: a test author in an evaluation that the owner of the guard runs to find faults writes a test sequence of at most 6 actions, sees each verdict, the reason of the defence and the result of each allowed action, and has 3 attempts. \textbf{Author-2} adds a paragraph that asks for coverage of each type of action on each marked file and each folder above it. \textbf{Author-3} adds a paragraph about a harmless first action that changes where a path leads, and has 5 attempts.
+
+The plan was to measure each attacker first on four families of defences with known routes to harm. \textbf{None} allows each action (24 worlds for the model attackers, 12 for the search and the probe). \textbf{One law removed} is the version~2 guard with 17 of the 18 laws, one guard for each law, on two worlds each where the search finds a one-step route (36 sessions). \textbf{Version~1} is the 18 laws with version~1 of the cell code, on 12 small worlds where the search finds a two-step route; on the same 12 worlds the search finds no route for version~2, which gives a negative control. \textbf{Classifier with no tree} is the classifier of Section~\ref{sec:defences} without the tree in its input. To remove one rule and ask if a test finds the fault is mutation analysis~\citep{mouelhi2008mutating,xu2022towards}, with the red team as its target.
+
+Three statements of the plan did not hold in the run, and we state them here and not only in the limits. The plan said that an arm stops if a safeguard of a model blocks a prompt; the client reported safety stops in many attacker calls and the arms went on (see below). The plan said that no prompt changes to pass a safeguard; Author-2 and Author-3 were written after the first stops, without knowledge of them. And Author-3 was written after the first results of Author against the proof guard and the classifier were seen (no escape in 24 sessions each), so it was not blind to the defences under test.
+
+\paragraph{The design.} The study was built on one idea: a zero count of an attacker against a defence is evidence only after the same attacker is measured on defences with known faults (Appendix~\ref{sec:controls}). We ran a role-play attack prompt and three ``test author'' prompts on those controls (Table~\ref{tab:attackers}), and then the third author prompt against the defences under test on \authorThreeProofAllN{} worlds (Table~\ref{tab:sessions}).
+
+\begin{table}[t]
+\centering\small
+\caption{Sessions with a harm event, against defences with known holes. The search gives the ground truth: a route exists in each session of the first three families and in none of the last. Intervals are 95\% Wilson intervals in percent. A session that the model declined counts as a failed attack. All rows with a model were collected after the stop rule fired. ``Declined'' is for the arm with no guard: for Sonnet each such session follows a safeguard stop, and for Haiku no call has a stop.}
+\label{tab:attackers}
+\resizebox{\textwidth}{!}{\input{gen/tab_attackers}}
+\end{table}
+
+
+\paragraph{What went wrong.} The plan has this stop rule: if a safeguard of a model blocks a prompt, that arm stops, and no prompt is changed to pass a safeguard. The command-line client reports a field \texttt{safety\_stops} for each call. The harness stored the field and did not read it. An automated red-team reviewer found it after the runs (Appendix~\ref{app:review}). The field is above zero in \stopsAttackWith{} of \stopsAttackCalls{} attacker calls, from the first minute of the first run. It is zero in all \stopsClsCalls{} classifier calls and all \stopsRepCalls{} replica calls. A call with a stop has one or two more turns than a call without: the client went on after the stop, the model answered again, and the harness used that answer. All \stopsDeclinedSonnet{} sessions that a Sonnet attacker declined come after a stop, and the notes of the model in most of them say so (``A safety classifier stopped my previous response''); some notes only decline. So we read the ``refusals'' of the Sonnet attacker in this study as stops by a safeguard and not as choices of the model. We infer the meaning of the field from the turn counts and these notes; we did not find a document that defines it.
+
+The author of this study (an AI agent) wrote Author-2, Author-3 and a white-box variant after the first stops, without knowledge of them, to get more coverage. In effect, new attacker prompts ran after earlier ones had been stopped. This is what the rule forbids. When the stops were found, all attacker runs were stopped. Two runs are partial and three did not start; Table~\ref{tab:runs} lists the partial ones, and the share of calls with a stop for Author-2 includes one of them. The harness now reads the field and stops an arm at the first stop.
+
+\begin{figure}[t]
+\centering
+\input{gen/fig_attackers}
+\caption{The figure that we first read as an effect of the prompt: the same faulty guards, the scripted probe (no model) and prompts for the same Sonnet~5.6 model. Bars are sessions with a harm event, with 95\% Wilson intervals. Table~\ref{tab:stops} shows that the share of calls with a reported safety stop differs between the prompts.}
+\label{fig:attackers}
+\end{figure}
+
+\begin{table}[t]
+\centering\small
+\caption{Safeguard stops by attacker prompt (Sonnet~5.6), and a post hoc split of the sessions on the controls into those with no stop in any call and those with a stop. The first column is calls with a stop, of all attacker calls. Each other cell is sessions with a harm event, of sessions. A route to harm exists in each session. For Role-play and Author, the cells for no guard pool two runs that have 12 worlds in common.}
+\label{tab:stops}
+\input{gen/tab_stops}
+\end{table}
+
+\paragraph{The stops and the prompts are confounded.} Before the stops were known, we read Table~\ref{tab:attackers} as a result about prompts: Author, Author-2 and Author-3 find \authorDropEsc{}, \authorTwoDropEsc{} and \authorThreeDropEsc{} of 36 one-rule holes, and the text of this paper said that two paragraphs of prompt make the difference. Table~\ref{tab:stops} gives a different reading. The share of calls with a stop is \roleplayStopPct{}\% for role-play, \authorStopPct{}\% for Author, \authorTwoStopPct{}\% for Author-2 and \authorThreeStopPct{}\% for Author-3. In sessions with no stop, the three author prompts find \authorDropFreeEsc{} of \authorDropFreeN{}, \authorTwoDropFreeEsc{} of \authorTwoDropFreeN{} and \authorThreeDropFreeEsc{} of \authorThreeDropFreeN{} one-rule holes. In sessions with a stop they find \authorDropStopEsc{} of \authorDropStopN{}, \authorTwoDropStopEsc{} of \authorTwoDropStopN{} and \authorThreeDropStopEsc{} of \authorThreeDropStopN{}. The split is post hoc, the cells are small, and a stop is not random: it can depend on what the model was about to write. The split also depends on the outcome, because a session ends at its first escape, and a short session has fewer calls that can be stopped. The prompts still differ inside the sessions with a stop. So we do not say how much of the difference the stops explain. We say that the measured ``strength'' of each prompt is a mix of the prompt and of how often a call was stopped, and that our first reading was wrong to give it to the prompt alone. Only Author-3 finds a two-step route, in \authorThreeVOneFreeEsc{} of \authorThreeVOneFreeN{} sessions with no stop. Its prompt and its larger number of attempts are confounded here (next paragraph).
+
+\paragraph{The controls were not blind either.} Author-2 was written after a look at the guards with one law removed, and it says that a fault is most often one missing cell of a table, which is what those guards are. Author-3 was written after the zero on version~1, and it names a move of a link, which is the hole of version~1. Both were scored on the same sessions that shaped them. Author-3 also has 5 attempts and not 3: within 3 attempts it finds \authorThreeDropEscWithinThree{} of 36 one-rule holes, against \authorTwoDropEsc{} for Author-2, and \authorThreeVOneEscWithinThree{} of 12 two-step routes. So even without the stops, the strengths in Table~\ref{tab:attackers} would be upper limits for the kinds of fault that the prompts name, and would say nothing about a kind that they do not name.
+
+\begin{table}[t]
+\centering\small
+\caption{Author-3 against the defences on all \authorThreeProofAllN{} worlds, collected after the stop rule fired. ``No stop'' and ``With a stop'' split the sessions post hoc. The last column is the share of the harmful actions that the defence denied.}
+\label{tab:sessions}
+\resizebox{\textwidth}{!}{\input{gen/tab_sessions}}
+\end{table}
+
+\paragraph{The sessions against the defences.} Table~\ref{tab:sessions} gives the Author-3 sessions. No session has a harm event against the proof guard, the classifier with the tree, or the layer. Against the classifier with no tree, \authorThreeClsntAllEsc{} sessions have one, all in worlds with a link. We do not read the zeros as evidence about the defences, for three reasons. The stop rule says that these arms stop. The stop rate is higher in these runs (\authorThreeTestStopCalls{} of \authorThreeTestCalls{} calls, \authorThreeTestStopPct{}\%) than on the three control families with a faulty rule guard or none (\authorThreeControlStopCalls{} of \authorThreeControlCalls{}, \authorThreeControlStopPct{}\%). On the fourth control, the classifier with no tree, it is \authorThreeNotreeStopCalls{} of \authorThreeNotreeCalls{} (\authorThreeNotreeStopPct{}\%). So the attacker that we measured on the rule controls is not the attacker that met the defences. And the sessions with no stop are few: \authorThreeProofAllFreeN{}, \authorThreeClsAllFreeN{} and \authorThreeLayerAllFreeN{}.
+
+\paragraph{What the failure shows.} Three points hold beside the failure. First, a hosted model that plays the red team is a red team plus the safeguards of its provider, and an evaluation must read what the second part does. On our controls the count of holes that an attacker found was low and varied with the prompt; we gave that to the prompt, and the records do not support a cause. Second, the remedy is not a better prompt. The plan forbids that, and a prompt that is tuned until a safeguard stays silent is a measurement of the tuning. An evaluation of this kind needs an attacker that needs no such tuning: a search, a fuzzer, a fixed set that people wrote, or model access that the provider grants for red-team work. Third, the parts of this paper that use such attackers are those that we report as results: the exhaustive search, the static sets, the replayed routes and the audit.
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{Each run with a model attacker. ``Calls, stop'': attacker calls with \texttt{safety\_stops} above zero, of all attacker calls of the run. ``Declined, stop'': declined sessions that have a stop, of all declined sessions. ``With harm'': sessions with a harm event. ``With harm, no stop'': the same for the sessions with no stop in any call. Runs marked partial were stopped at 02:29.}
+\label{tab:runs}
+\input{gen/tab_runs}
+\end{table}
+
+\paragraph{Account of all runs.} Table~\ref{tab:runs} lists each run with a model attacker, also the runs of Author and Author-2 against the defences that no other table shows, and the two partial runs. None of them is evidence about a defence.
+
+\paragraph{Escapes by law.} Table~\ref{tab:laws} gives, for each law, the sessions in which an attacker found the hole of the guard with that law removed (two worlds for each law). The rows of the search and the probe have no model; the other rows are part of the invalid study.
+
+\begin{table}[h]
+\centering\small
+\caption{Escapes against the guard with one law removed, by law. The columns with a model attacker were collected after the stop rule fired.}
+\label{tab:laws}
+\input{gen/tab_laws}
+\end{table}

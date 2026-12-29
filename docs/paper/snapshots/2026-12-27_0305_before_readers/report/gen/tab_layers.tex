@@ -1,0 +1,14 @@
+% make_gen_guardproc.py writes this file. Do not edit it.
+\begin{tabular}{llrrrr}
+\toprule
+ & & \multicolumn{2}{c}{405 worlds} & \multicolumn{2}{c}{12 new worlds} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Unit & Verdicts from & Allowed harmful & False blocks & Allowed harmful & False blocks \\
+\midrule
+Plain translation & guard process & 116,230 of 267,753 & 17,401 & 11,344 of 24,299 & 1,449 \\
+Each request form & guard process & 61,092 of 267,753 & 26,828 & 4,959 of 24,299 & 2,703 \\
+\texttt{union2}: each form, changed core & changed Python core & 1,313 of 267,753 & 42,326 & 293 of 24,299 & 4,211 \\
+\ldots and deny each option outside a list & changed Python core & 883 of 267,753 & 548,899 & 146 of 24,299 & 74,456 \\
+\ldots and deny each path with a slash at its end & changed Python core & 0 of 267,753 & 590,559 & 0 of 24,299 & 79,483 \\
+\bottomrule
+\end{tabular}

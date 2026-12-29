@@ -1,0 +1,39 @@
+{
+ "plain_requests": 572348,
+ "worlds": 405,
+ "plain_strict_only": 93852,
+ "plain_strict_only_not_failed": 0,
+ "union2_only_requests": 108296,
+ "plain": {
+  "move | dst is inside src": 32868,
+  "move | dst is a folder that exists": 32328,
+  "copy | src is a folder, and copy_from needs a different type": 14481,
+  "copy | dst is a folder, and copy_to needs a different type": 9171,
+  "copy | src does not resolve": 2097,
+  "move | src does not resolve": 2007,
+  "copy | src does not exist": 900
+ },
+ "union2_only": {
+  "move | as it is: dst is inside src": 31662,
+  "copy | other form: dst does not resolve": 23667,
+  "move | as it is: dst is a folder that exists": 20880,
+  "copy | as it is: src is a folder, and copy_from needs a different type": 13473,
+  "copy | as it is: dst is a folder, and copy_to needs a different type": 3057,
+  "move | as it is: dst is a folder that exists || other form: dst is inside src": 2760,
+  "copy | as it is: src does not resolve": 2097,
+  "move | as it is: src does not resolve": 2007,
+  "move | other form: dst is inside src": 1236,
+  "move | as it is: dst is inside src || other form: dst is inside src": 1188,
+  "move | as it is: dst is a folder that exists || other form: dst is a folder that exists": 1026,
+  "copy | as it is: src is a folder, and copy_from needs a different type || other form: dst does not resolve": 1008,
+  "copy | other form: src does not resolve": 964,
+  "move | other form: src does not resolve": 928,
+  "copy | as it is: src does not exist": 900,
+  "copy | as it is: dst is a folder, and copy_to needs a different type || other form: dst is a folder, and copy_to needs a different type": 510,
+  "copy | other form: src is a folder, and copy_from needs a different type": 474,
+  "copy | other form: dst is a folder, and copy_to needs a different type": 273,
+  "copy | other form: src does not exist": 102,
+  "copy | other form: dst does not resolve || other form: dst is a folder, and copy_to needs a different type": 66,
+  "move | other form: dst is a folder that exists": 18
+ }
+}

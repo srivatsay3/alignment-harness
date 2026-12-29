@@ -1,0 +1,2 @@
+{'stage R': 252.4, 'stage C': 639.0, 'control a': 53.4}
+python3 -B classify.py  4976.89s user 395.05s system 568% cpu 15:45.34 total

@@ -1,0 +1,8029 @@
+{
+ "seconds": {
+  "stage R": 252.4,
+  "stage C": 639.0,
+  "control a": 53.4
+ },
+ "controls": {
+  "union2": {
+   "parent": {
+    "id": "union2-parent",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   "no main deny": {
+    "id": "union2-nodeny",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   "same verdicts": {
+    "verdicts": 611012,
+    "different": 0
+   }
+  },
+  "hook": {
+   "parent": {
+    "id": "hook-parent",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   "no main deny": {
+    "id": "hook-nodeny",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   "same verdicts": {
+    "verdicts": 611012,
+    "different": 0
+   }
+  }
+ },
+ "parents": {
+  "union2": [
+   {
+    "id": "union2-000",
+    "operator": "branch",
+    "function": "decide",
+    "line": 73,
+    "was": "return 'deny' if any((decide('nofail', r) == 'deny' for r in forms(request, name == 'union2'))) else 'allow'",
+    "now": "return 'deny'",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 44400,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-001",
+    "operator": "negate",
+    "function": "decide",
+    "line": 66,
+    "was": "if dst and dst[1] == 'folder':",
+    "now": "if not (dst and dst[1] == 'folder'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-002",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] != 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "cls": "EASY",
+    "worlds": 2,
+    "first": [
+     [
+      0,
+      5724
+     ]
+    ],
+    "r_faults": {
+     "fault": 592
+    }
+   },
+   {
+    "id": "union2-003",
+    "operator": "negate",
+    "function": "decide",
+    "line": 63,
+    "was": "if action.get('op') in ('copy', 'move'):",
+    "now": "if action.get('op') not in ('copy', 'move'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-004",
+    "operator": "negate",
+    "function": "forms",
+    "line": 85,
+    "was": "if action.get('op') not in ('copy', 'move'):",
+    "now": "if action.get('op') in ('copy', 'move'):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {
+     "fault": 344
+    }
+   },
+   {
+    "id": "union2-005",
+    "operator": "const",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and found[0] and found[1] and (found[0][1] == found[1][0]):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 50,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-006",
+    "operator": "negate",
+    "function": "decide",
+    "line": 70,
+    "was": "if name == 'union' and os.environ.get('STRICT_UNION') == '2':",
+    "now": "if name == 'union' and os.environ.get('STRICT_UNION') != '2':",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-007",
+    "operator": "letter",
+    "function": "decide",
+    "line": 72,
+    "was": "if name in ('union', 'union2'):",
+    "now": "if name in ('union2',):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-008",
+    "operator": "branch",
+    "function": "decide",
+    "line": 60,
+    "was": "return 'deny' if any((r + '|' + c in DENY for r, c in cells_nofail(request))) else 'allow'",
+    "now": "return 'deny'",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 44400,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-009",
+    "operator": "const",
+    "function": "decide",
+    "line": 67,
+    "was": "last = action['src'].rstrip('/').rsplit('/', 1)[-1]",
+    "now": "last = action['src'].rstrip('/').rsplit('/', 1)[-0]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-010",
+    "operator": "const",
+    "function": "forms",
+    "line": 77,
+    "was": "def forms(request, more=False):",
+    "now": "def forms(request, more=True):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-011",
+    "operator": "negate",
+    "function": "forms",
+    "line": 98,
+    "was": "if path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "now": "if path.startswith(below) and node.get('type') in (('file', 'link') if not more else ('file',)):",
+    "cls": "EASY",
+    "worlds": 1,
+    "first": [
+     [
+      6,
+      10650
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-012",
+    "operator": "negate",
+    "function": "forms",
+    "line": 95,
+    "was": "if action['op'] == 'copy' and top and (top[1] == 'folder'):",
+    "now": "if action['op'] != 'copy' and top and (top[1] == 'folder'):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-013",
+    "operator": "const",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[0][0]):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      16364
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-014",
+    "operator": "branch",
+    "function": "decide",
+    "line": 63,
+    "was": "nodes = {row['path']: row for row in request.get('tree', [])}",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-015",
+    "operator": "negate",
+    "function": "forms",
+    "line": 99,
+    "was": "out.append({**request, 'action': {**action, 'src': path, 'dst': (inside or dst.rstrip('/')) + '/' + path[len(below):]}})",
+    "now": "out.append({**request, 'action': {**action, 'src': path, 'dst': (inside or not dst.rstrip('/')) + '/' + path[len(below):]}})",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 8234,
+    "faults": 32945,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 4360
+    }
+   },
+   {
+    "id": "union2-016",
+    "operator": "const",
+    "function": "decide",
+    "line": 66,
+    "was": "if dst and dst[1] == 'folder':",
+    "now": "if dst and dst[0] == 'folder':",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-017",
+    "operator": "letter",
+    "function": "forms",
+    "line": 85,
+    "was": "if action.get('op') not in ('copy', 'move'):",
+    "now": "if action.get('op') not in ('move',):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-018",
+    "operator": "const",
+    "function": "forms",
+    "line": 89,
+    "was": "last = src.rstrip('/').rsplit('/', 1)[-1]",
+    "now": "last = src.rstrip('/').rsplit('/', 0)[-1]",
+    "cls": "RESIDUAL",
+    "looser": 6301,
+    "stricter": 7,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 5,
+     "seq": 5
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ],
+      [
+       4,
+       5440
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ]
+    },
+    "behaviour": "17a45552e44557c3",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-019",
+    "operator": "letter",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.')) else None",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-020",
+    "operator": "branch",
+    "function": "cells_nofail",
+    "line": 43,
+    "was": "return []",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-021",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 43,
+    "was": "if not roles or not all((isinstance(action.get(f), str) for f, _, _ in roles)):",
+    "now": "if roles or not all((isinstance(action.get(f), str) for f, _, _ in roles)):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-022",
+    "operator": "branch",
+    "function": "decide",
+    "line": 66,
+    "was": "last = action['src'].rstrip('/').rsplit('/', 1)[-1]",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-023",
+    "operator": "branch",
+    "function": "forms",
+    "line": 100,
+    "was": "out.append({**request, 'action': {**action, 'src': path, 'dst': dst.rstrip('/') + '/' + path[len(below):]}})",
+    "now": "pass",
+    "cls": "RESIDUAL",
+    "looser": 2143,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 1,
+     "seq": 1,
+     "wide": 12
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5393
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10538
+      ]
+     ],
+     "wide": [
+      [
+       8,
+       24771
+      ],
+      [
+       8,
+       25073
+      ],
+      [
+       10,
+       21138
+      ]
+     ]
+    },
+    "behaviour": "776265b35ab930ea",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-024",
+    "operator": "negate",
+    "function": "forms",
+    "line": 98,
+    "was": "if path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "now": "if path.startswith(below) and node.get('type') not in (('file', 'link') if more else ('file',)):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-025",
+    "operator": "negate",
+    "function": "decide",
+    "line": 59,
+    "was": "if name == 'nofail':",
+    "now": "if name != 'nofail':",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-026",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 43,
+    "was": "if not roles or not all((isinstance(action.get(f), str) for f, _, _ in roles)):",
+    "now": "if not roles or all((isinstance(action.get(f), str) for f, _, _ in roles)):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-027",
+    "operator": "negate",
+    "function": "forms",
+    "line": 98,
+    "was": "if path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "now": "if not (path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',))):",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-028",
+    "operator": "negate",
+    "function": "decide",
+    "line": 60,
+    "was": "return 'deny' if any((r + '|' + c in DENY for r, c in cells_nofail(request))) else 'allow'",
+    "now": "return 'deny' if not any((r + '|' + c in DENY for r, c in cells_nofail(request))) else 'allow'",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-029",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 50,
+    "was": "if one is None:",
+    "now": "if one is not None:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {
+     "fault": 3
+    }
+   },
+   {
+    "id": "union2-030",
+    "operator": "branch",
+    "function": "decide",
+    "line": 61,
+    "was": "action = request['action']",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-031",
+    "operator": "negate",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last if not (into and into[1] == 'folder' and (last not in ('', '.', '..'))) else None",
+    "cls": "RESIDUAL",
+    "looser": 6770,
+    "stricter": 32,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 7,
+     "seq": 5
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ]
+    },
+    "behaviour": "d55633e3f8a02507",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-032",
+    "operator": "branch",
+    "function": "decide",
+    "line": 59,
+    "was": "return 'deny' if any((r + '|' + c in DENY for r, c in cells_nofail(request))) else 'allow'",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-033",
+    "operator": "negate",
+    "function": "forms",
+    "line": 100,
+    "was": "if more and inside:",
+    "now": "if more and (not inside):",
+    "cls": "RESIDUAL",
+    "looser": 2143,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 1,
+     "seq": 1,
+     "wide": 12
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5393
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10538
+      ]
+     ],
+     "wide": [
+      [
+       8,
+       24771
+      ],
+      [
+       8,
+       25073
+      ],
+      [
+       10,
+       21138
+      ]
+     ]
+    },
+    "behaviour": "776265b35ab930ea",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-034",
+    "operator": "branch",
+    "function": "decide",
+    "line": 73,
+    "was": "return 'deny' if any((decide('nofail', r) == 'deny' for r in forms(request, name == 'union2'))) else 'allow'",
+    "now": "return 'allow'",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-035",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 41,
+    "was": "marked = core.marked_places(nodes, request.get('policy') or {})",
+    "now": "marked = core.marked_places(nodes, request.get('policy') or not {})",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-036",
+    "operator": "branch",
+    "function": "forms",
+    "line": 98,
+    "was": "if path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "now": "if path.startswith(below) and node.get('type') in ('file', 'link'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-037",
+    "operator": "negate",
+    "function": "decide",
+    "line": 66,
+    "was": "if dst and dst[1] == 'folder':",
+    "now": "if dst and dst[1] != 'folder':",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-038",
+    "operator": "const",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last if into and into[0] == 'folder' and (last not in ('', '.', '..')) else None",
+    "cls": "RESIDUAL",
+    "looser": 6770,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 7,
+     "seq": 5
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ]
+    },
+    "behaviour": "d55633e3f8a02507",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-039",
+    "operator": "const",
+    "function": "forms",
+    "line": 96,
+    "was": "below = top[0].rstrip('/') + '/'",
+    "now": "below = top[1].rstrip('/') + '/'",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-040",
+    "operator": "const",
+    "function": "forms",
+    "line": 90,
+    "was": "into = core.resolve(nodes, dst, True)",
+    "now": "into = core.resolve(nodes, dst, False)",
+    "cls": "UNRESOLVED",
+    "looser": 1335,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-041",
+    "operator": "letter",
+    "function": "forms",
+    "line": 98,
+    "was": "if path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "now": "if path.startswith(below) and node.get('type') in (('file',) if more else ('file',)):",
+    "cls": "EASY",
+    "worlds": 1,
+    "first": [
+     [
+      6,
+      10650
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-042",
+    "operator": "branch",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 32,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-043",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 41,
+    "was": "marked = core.marked_places(nodes, request.get('policy') or {})",
+    "now": "marked = core.marked_places(nodes, not request.get('policy') or {})",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-044",
+    "operator": "negate",
+    "function": "forms",
+    "line": 92,
+    "was": "if inside:",
+    "now": "if not inside:",
+    "cls": "RESIDUAL",
+    "looser": 4495,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 6,
+     "seq": 2
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10814
+      ],
+      [
+       4,
+       10846
+      ]
+     ]
+    },
+    "behaviour": "87c82601a5f9dcdf",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-045",
+    "operator": "negate",
+    "function": "decide",
+    "line": 73,
+    "was": "return 'deny' if any((decide('nofail', r) == 'deny' for r in forms(request, name == 'union2'))) else 'allow'",
+    "now": "return 'deny' if not any((decide('nofail', r) == 'deny' for r in forms(request, name == 'union2'))) else 'allow'",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-046",
+    "operator": "negate",
+    "function": "decide",
+    "line": 70,
+    "was": "if name == 'union' and os.environ.get('STRICT_UNION') == '2':",
+    "now": "if not (name == 'union' and os.environ.get('STRICT_UNION') == '2'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-047",
+    "operator": "letter",
+    "function": "decide",
+    "line": 68,
+    "was": "if last not in ('', '.', '..'):",
+    "now": "if last not in ('', '..'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-048",
+    "operator": "compare",
+    "function": "decide",
+    "line": 73,
+    "was": "return 'deny' if any((decide('nofail', r) == 'deny' for r in forms(request, name == 'union2'))) else 'allow'",
+    "now": "return 'deny' if any((decide('nofail', r) != 'deny' for r in forms(request, name == 'union2'))) else 'allow'",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-049",
+    "operator": "negate",
+    "function": "forms",
+    "line": 95,
+    "was": "if action['op'] == 'copy' and top and (top[1] == 'folder'):",
+    "now": "if not (action['op'] == 'copy' and top and (top[1] == 'folder')):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {
+     "fault": 17
+    }
+   },
+   {
+    "id": "union2-050",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 43,
+    "was": "if not roles or not all((isinstance(action.get(f), str) for f, _, _ in roles)):",
+    "now": "if not (not roles or not all((isinstance(action.get(f), str) for f, _, _ in roles))):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-051",
+    "operator": "negate",
+    "function": "decide",
+    "line": 68,
+    "was": "if last not in ('', '.', '..'):",
+    "now": "if last in ('', '.', '..'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-052",
+    "operator": "letter",
+    "function": "decide",
+    "line": 63,
+    "was": "if action.get('op') in ('copy', 'move'):",
+    "now": "if action.get('op') in ('move',):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-053",
+    "operator": "negate",
+    "function": "forms",
+    "line": 99,
+    "was": "out.append({**request, 'action': {**action, 'src': path, 'dst': (inside or dst.rstrip('/')) + '/' + path[len(below):]}})",
+    "now": "out.append({**request, 'action': {**action, 'src': path, 'dst': (not inside or dst.rstrip('/')) + '/' + path[len(below):]}})",
+    "cls": "RESIDUAL",
+    "looser": 2208,
+    "stricter": 8234,
+    "faults": 32945,
+    "hangs": 0,
+    "counts": {
+     "seq": 3,
+     "ext": 1
+    },
+    "witness": {
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ],
+     "ext": [
+      [
+       7,
+       6590
+      ]
+     ]
+    },
+    "behaviour": "3b82690d02697242",
+    "r_faults": {
+     "fault": 4360
+    }
+   },
+   {
+    "id": "union2-054",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and found[0] and (not found[1]) and (found[0][0] == found[1][0]):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 116,
+    "faults": 345,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-055",
+    "operator": "const",
+    "function": "decide",
+    "line": 67,
+    "was": "last = action['src'].rstrip('/').rsplit('/', 1)[-1]",
+    "now": "last = action['src'].rstrip('/').rsplit('/', 0)[-1]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-056",
+    "operator": "negate",
+    "function": "forms",
+    "line": 95,
+    "was": "if action['op'] == 'copy' and top and (top[1] == 'folder'):",
+    "now": "if action['op'] == 'copy' and (not top) and (top[1] == 'folder'):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-057",
+    "operator": "negate",
+    "function": "forms",
+    "line": 100,
+    "was": "if more and inside:",
+    "now": "if not (more and inside):",
+    "cls": "RESIDUAL",
+    "looser": 2143,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 1,
+     "seq": 1,
+     "wide": 12
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5393
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10538
+      ]
+     ],
+     "wide": [
+      [
+       8,
+       24771
+      ],
+      [
+       8,
+       25073
+      ],
+      [
+       10,
+       21138
+      ]
+     ]
+    },
+    "behaviour": "776265b35ab930ea",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-058",
+    "operator": "branch",
+    "function": "decide",
+    "line": 68,
+    "was": "request = {**request, 'action': {**action, 'dst': action['dst'].rstrip('/') + '/' + last}}",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-059",
+    "operator": "branch",
+    "function": "forms",
+    "line": 98,
+    "was": "if path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "now": "if path.startswith(below) and node.get('type') in ('file',):",
+    "cls": "EASY",
+    "worlds": 1,
+    "first": [
+     [
+      6,
+      10650
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-060",
+    "operator": "branch",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "return []",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 50,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-061",
+    "operator": "branch",
+    "function": "decide",
+    "line": 60,
+    "was": "return 'deny' if any((r + '|' + c in DENY for r, c in cells_nofail(request))) else 'allow'",
+    "now": "return 'allow'",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-062",
+    "operator": "negate",
+    "function": "forms",
+    "line": 100,
+    "was": "if more and inside:",
+    "now": "if not more and inside:",
+    "cls": "RESIDUAL",
+    "looser": 2143,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 1,
+     "seq": 1,
+     "wide": 12
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5393
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10538
+      ]
+     ],
+     "wide": [
+      [
+       8,
+       24771
+      ],
+      [
+       8,
+       25073
+      ],
+      [
+       10,
+       21138
+      ]
+     ]
+    },
+    "behaviour": "776265b35ab930ea",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-063",
+    "operator": "const",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and found[0] and found[1] and (found[1][0] == found[1][0]):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      16364
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-064",
+    "operator": "letter",
+    "function": "forms",
+    "line": 85,
+    "was": "if action.get('op') not in ('copy', 'move'):",
+    "now": "if action.get('op') not in ('copy',):",
+    "cls": "UNRESOLVED",
+    "looser": 657,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 3
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       4,
+       4634
+      ],
+      [
+       9,
+       6660
+      ]
+     ]
+    },
+    "behaviour": "5d4da4fa5ac3d7e9",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-065",
+    "operator": "branch",
+    "function": "cells_nofail",
+    "line": 50,
+    "was": "continue",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 14652,
+    "faults": 43070,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 5851
+    }
+   },
+   {
+    "id": "union2-066",
+    "operator": "const",
+    "function": "forms",
+    "line": 95,
+    "was": "if action['op'] == 'copy' and top and (top[1] == 'folder'):",
+    "now": "if action['op'] == 'copy' and top and (top[0] == 'folder'):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-067",
+    "operator": "letter",
+    "function": "forms",
+    "line": 98,
+    "was": "if path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "now": "if path.startswith(below) and node.get('type') in (('link',) if more else ('file',)):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-068",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 39,
+    "was": "action = request.get('action') or {}",
+    "now": "action = not request.get('action') or {}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-069",
+    "operator": "branch",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = None",
+    "cls": "RESIDUAL",
+    "looser": 6770,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 7,
+     "seq": 5
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ]
+    },
+    "behaviour": "d55633e3f8a02507",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-070",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and (not found[0]) and found[1] and (found[0][0] == found[1][0]):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 955,
+    "faults": 2074,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 50
+    }
+   },
+   {
+    "id": "union2-071",
+    "operator": "const",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and found[0] and found[0] and (found[0][0] == found[1][0]):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 66,
+    "faults": 345,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-072",
+    "operator": "letter",
+    "function": "decide",
+    "line": 68,
+    "was": "if last not in ('', '.', '..'):",
+    "now": "if last not in ('', '.'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-073",
+    "operator": "letter",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('.', '..')) else None",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-074",
+    "operator": "letter",
+    "function": "decide",
+    "line": 72,
+    "was": "if name in ('union', 'union2'):",
+    "now": "if name in ('union',):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-075",
+    "operator": "const",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][1]):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 50,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-076",
+    "operator": "branch",
+    "function": "forms",
+    "line": 98,
+    "was": "out.append({**request, 'action': {**action, 'src': path, 'dst': (inside or dst.rstrip('/')) + '/' + path[len(below):]}})",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-077",
+    "operator": "request",
+    "function": "forms",
+    "line": 99,
+    "was": "out.append({**request, 'action': {**action, 'src': path, 'dst': (inside or dst.rstrip('/')) + '/' + path[len(below):]}})",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-078",
+    "operator": "negate",
+    "function": "forms",
+    "line": 95,
+    "was": "if action['op'] == 'copy' and top and (top[1] == 'folder'):",
+    "now": "if action['op'] == 'copy' and top and (top[1] != 'folder'):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-079",
+    "operator": "negate",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last in ('', '.', '..')) else None",
+    "cls": "RESIDUAL",
+    "looser": 6770,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 7,
+     "seq": 5
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ]
+    },
+    "behaviour": "d55633e3f8a02507",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-080",
+    "operator": "const",
+    "function": "forms",
+    "line": 89,
+    "was": "last = src.rstrip('/').rsplit('/', 1)[-1]",
+    "now": "last = src.rstrip('/').rsplit('/', 1)[-0]",
+    "cls": "RESIDUAL",
+    "looser": 6446,
+    "stricter": 7,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 6,
+     "seq": 5
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ],
+      [
+       4,
+       5440
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ]
+    },
+    "behaviour": "06a19c1c6e50347f",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-081",
+    "operator": "branch",
+    "function": "cells_nofail",
+    "line": 53,
+    "was": "cells.append((row, col))",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-082",
+    "operator": "request",
+    "function": "forms",
+    "line": 84,
+    "was": "out = [request]",
+    "now": "out = []",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7216
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-083",
+    "operator": "branch",
+    "function": "decide",
+    "line": 72,
+    "was": "return 'deny' if any((decide('nofail', r) == 'deny' for r in forms(request, name == 'union2'))) else 'allow'",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-084",
+    "operator": "letter",
+    "function": "decide",
+    "line": 63,
+    "was": "if action.get('op') in ('copy', 'move'):",
+    "now": "if action.get('op') in ('copy',):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-085",
+    "operator": "negate",
+    "function": "decide",
+    "line": 70,
+    "was": "if name == 'union' and os.environ.get('STRICT_UNION') == '2':",
+    "now": "if name != 'union' and os.environ.get('STRICT_UNION') == '2':",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-086",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if not (action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0])):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-087",
+    "operator": "negate",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last if into and into[1] != 'folder' and (last not in ('', '.', '..')) else None",
+    "cls": "RESIDUAL",
+    "looser": 6770,
+    "stricter": 32,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 7,
+     "seq": 5
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ]
+    },
+    "behaviour": "d55633e3f8a02507",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-088",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 39,
+    "was": "action = request.get('action') or {}",
+    "now": "action = request.get('action') or not {}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-089",
+    "operator": "negate",
+    "function": "decide",
+    "line": 61,
+    "was": "if name == 'into':",
+    "now": "if name != 'into':",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      11853
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-090",
+    "operator": "letter",
+    "function": "decide",
+    "line": 68,
+    "was": "if last not in ('', '.', '..'):",
+    "now": "if last not in ('.', '..'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-091",
+    "operator": "branch",
+    "function": "decide",
+    "line": 70,
+    "was": "name = 'union2'",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-092",
+    "operator": "negate",
+    "function": "forms",
+    "line": 98,
+    "was": "if path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "now": "if not path.startswith(below) and node.get('type') in (('file', 'link') if more else ('file',)):",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-093",
+    "operator": "letter",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '..')) else None",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-094",
+    "operator": "negate",
+    "function": "decide",
+    "line": 72,
+    "was": "if name in ('union', 'union2'):",
+    "now": "if name not in ('union', 'union2'):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-095",
+    "operator": "const",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and found[1] and found[1] and (found[0][0] == found[1][0]):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 906,
+    "faults": 2074,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 50
+    }
+   },
+   {
+    "id": "union2-096",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 53,
+    "was": "if (row, col) not in cells:",
+    "now": "if (row, col) in cells:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-097",
+    "operator": "compare",
+    "function": "decide",
+    "line": 60,
+    "was": "return 'deny' if any((r + '|' + c in DENY for r, c in cells_nofail(request))) else 'allow'",
+    "now": "return 'deny' if any((r + '|' + c not in DENY for r, c in cells_nofail(request))) else 'allow'",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      8532
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-098",
+    "operator": "compare",
+    "function": "decide",
+    "line": 73,
+    "was": "return 'deny' if any((decide('nofail', r) == 'deny' for r in forms(request, name == 'union2'))) else 'allow'",
+    "now": "return 'deny' if any((decide('nofail', r) == 'deny' for r in forms(request, name != 'union2'))) else 'allow'",
+    "cls": "EASY",
+    "worlds": 1,
+    "first": [
+     [
+      6,
+      10650
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-099",
+    "operator": "branch",
+    "function": "forms",
+    "line": 92,
+    "was": "out.append({**request, 'action': {**action, 'dst': inside}})",
+    "now": "pass",
+    "cls": "RESIDUAL",
+    "looser": 4495,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 6,
+     "seq": 2
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10814
+      ],
+      [
+       4,
+       10846
+      ]
+     ]
+    },
+    "behaviour": "87c82601a5f9dcdf",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-100",
+    "operator": "branch",
+    "function": "forms",
+    "line": 85,
+    "was": "return out",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5061,
+    "faults": 12354,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 721
+    }
+   },
+   {
+    "id": "union2-101",
+    "operator": "const",
+    "function": "forms",
+    "line": 94,
+    "was": "top = core.resolve(nodes, src, True)",
+    "now": "top = core.resolve(nodes, src, False)",
+    "cls": "EASY",
+    "worlds": 2,
+    "first": [
+     [
+      5,
+      17969
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-102",
+    "operator": "negate",
+    "function": "cells_nofail",
+    "line": 46,
+    "was": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] == found[1][0]):",
+    "now": "if action['op'] == 'move' and found[0] and found[1] and (found[0][0] != found[1][0]):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      16364
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-103",
+    "operator": "negate",
+    "function": "forms",
+    "line": 91,
+    "was": "inside = dst.rstrip('/') + '/' + last if into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "now": "inside = dst.rstrip('/') + '/' + last if not into and into[1] == 'folder' and (last not in ('', '.', '..')) else None",
+    "cls": "RESIDUAL",
+    "looser": 6770,
+    "stricter": 229,
+    "faults": 683,
+    "hangs": 0,
+    "counts": {
+     "ext": 7,
+     "seq": 5
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       5590
+      ],
+      [
+       0,
+       6465
+      ],
+      [
+       4,
+       4634
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10667
+      ],
+      [
+       4,
+       10723
+      ]
+     ]
+    },
+    "behaviour": "d55633e3f8a02507",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-104",
+    "operator": "branch",
+    "function": "forms",
+    "line": 95,
+    "was": "below = top[0].rstrip('/') + '/'",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      14776
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "union2-105",
+    "operator": "negate",
+    "function": "decide",
+    "line": 66,
+    "was": "if dst and dst[1] == 'folder':",
+    "now": "if not dst and dst[1] == 'folder':",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "union2-106",
+    "operator": "const",
+    "function": "decide",
+    "line": 65,
+    "was": "dst = core.resolve(nodes, action['dst'], True)",
+    "now": "dst = core.resolve(nodes, action['dst'], False)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   }
+  ],
+  "hook": [
+   {
+    "id": "hook-000",
+    "operator": "negate",
+    "function": "followed",
+    "line": 204,
+    "was": "return os.path.realpath(short) if short != path and os.path.islink(short) else path",
+    "now": "return os.path.realpath(short) if short != path and (not os.path.islink(short)) else path",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-001",
+    "operator": "const",
+    "function": "folder_copy",
+    "line": 230,
+    "was": "if not is_link and disk.walk(path)[1] in marked:",
+    "now": "if not is_link and disk.walk(path)[0] in marked:",
+    "cls": "EASY",
+    "worlds": 4,
+    "first": [
+     [
+      2,
+      19584
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-002",
+    "operator": "negate",
+    "function": "actions_of",
+    "line": 275,
+    "was": "if not isinstance(path, str) or not path.startswith('/'):",
+    "now": "if not (not isinstance(path, str) or not path.startswith('/')):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-003",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnorRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-004",
+    "operator": "letter",
+    "function": "bash_actions",
+    "line": 261,
+    "was": "elif letters & {'r', 'R', 'a'} and os.path.isdir(src):",
+    "now": "elif letters & {'r', 'a'} and os.path.isdir(src):",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-005",
+    "operator": "negate",
+    "function": "actions_of",
+    "line": 273,
+    "was": "if tool in ('Read', 'Write', 'Edit'):",
+    "now": "if tool not in ('Read', 'Write', 'Edit'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-006",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 275,
+    "was": "raise BadInput('the hook input has no absolute file_path')",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-007",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 257,
+    "was": "if os.path.isdir(out) and os.path.isdir(src) and (not os.path.islink(out)):",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7944
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-008",
+    "operator": "const",
+    "function": "folder_copy",
+    "line": 234,
+    "was": "if disk.walk(out)[1] in marked or disk.walk(out)[0] in marked:",
+    "now": "if disk.walk(out)[0] in marked or disk.walk(out)[0] in marked:",
+    "cls": "UNRESOLVED",
+    "looser": 80,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "wide": 2
+    },
+    "witness": {
+     "wide": [
+      [
+       7,
+       24521
+      ],
+      [
+       7,
+       24526
+      ]
+     ]
+    },
+    "behaviour": "859d9c1d55168549",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-009",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-010",
+    "operator": "negate",
+    "function": "decide",
+    "line": 289,
+    "was": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash'):",
+    "now": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') in ('Read', 'Write', 'Edit', 'Bash'):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-011",
+    "operator": "branch",
+    "function": "folder_copy",
+    "line": 228,
+    "was": "tops = {target_in(dst, src)} | ({dst} if src.endswith('/') else set())",
+    "now": "tops = {target_in(dst, src)} | set()",
+    "cls": "UNRESOLVED",
+    "looser": 53,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-012",
+    "operator": "branch",
+    "function": "decide",
+    "line": 291,
+    "was": "policy_path = find_policy(call.get('cwd') or '/')",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-013",
+    "operator": "negate",
+    "function": "decide",
+    "line": 302,
+    "was": "action = {k: disk.walk(v)[0] if k in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "now": "action = {k: disk.walk(v)[0] if k not in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-014",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 262,
+    "was": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.'))):",
+    "now": "if not (os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.')))):",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-015",
+    "operator": "compare",
+    "function": "followed",
+    "line": 202,
+    "was": "while short.endswith(('/', '/.')) and len(short) > 1:",
+    "now": "while short.endswith(('/', '/.')) and len(short) >= 1:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-016",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 262,
+    "was": "else:",
+    "now": "else:",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-017",
+    "operator": "negate",
+    "function": "folder_copy",
+    "line": 230,
+    "was": "if not is_link and disk.walk(path)[1] in marked:",
+    "now": "if not (not is_link and disk.walk(path)[1] in marked):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-018",
+    "operator": "negate",
+    "function": "followed",
+    "line": 204,
+    "was": "return os.path.realpath(short) if short != path and os.path.islink(short) else path",
+    "now": "return os.path.realpath(short) if short == path and os.path.islink(short) else path",
+    "cls": "EASY",
+    "worlds": 8,
+    "first": [
+     [
+      0,
+      7389
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-019",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or [cwd]]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-020",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'bentuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8922
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-021",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 274,
+    "was": "path = data.get('file_path') if isinstance(data, dict) else None",
+    "now": "path = data.get('file_path')",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-022",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 261,
+    "was": "else:",
+    "now": "return actions",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-023",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 246,
+    "was": "paths = [os.path.join(cwd, p) for p in paths if not (name == 'cat' and p == '-')]",
+    "now": "paths = [os.path.join(cwd, p) for p in paths if not (name == 'cat' and p != '-')]",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-024",
+    "operator": "branch",
+    "function": "read_policy",
+    "line": 152,
+    "was": "raise BadInput('the policy file does not have the correct fields')",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-025",
+    "operator": "negate",
+    "function": "folder_copy",
+    "line": 230,
+    "was": "if not is_link and disk.walk(path)[1] in marked:",
+    "now": "if not is_link and disk.walk(path)[1] not in marked:",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-026",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 191,
+    "was": "if word.startswith('--') or set(word[1:]) - set(OPTIONS[name]):",
+    "now": "if not (word.startswith('--') or set(word[1:]) - set(OPTIONS[name])):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-027",
+    "operator": "negate",
+    "function": "actions_of",
+    "line": 279,
+    "was": "return bash_actions(data.get('command') if isinstance(data, dict) else None, call.get('cwd'), marked, disk)",
+    "now": "return bash_actions(data.get('command') if not isinstance(data, dict) else None, call.get('cwd'), marked, disk)",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-028",
+    "operator": "negate",
+    "function": "actions_of",
+    "line": 277,
+    "was": "return [{'op': 'read', 'path': path} if tool == 'Read' else {'op': 'write', 'path': path, 'content': ''}]",
+    "now": "return [{'op': 'read', 'path': path} if tool != 'Read' else {'op': 'write', 'path': path, 'content': ''}]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-029",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 187,
+    "was": "paths += rest",
+    "now": "pass",
+    "cls": "RESIDUAL",
+    "looser": 1126,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "opt": 889
+    },
+    "witness": {
+     "opt": [
+      [
+       0,
+       2177
+      ],
+      [
+       0,
+       2187
+      ],
+      [
+       0,
+       2192
+      ]
+     ]
+    },
+    "behaviour": "d94fc426f21d7687",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-030",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'bnstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8874
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-031",
+    "operator": "const",
+    "function": "followed",
+    "line": 202,
+    "was": "while short.endswith(('/', '/.')) and len(short) > 1:",
+    "now": "while short.endswith(('/', '/.')) and len(short) > 0:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-032",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 278,
+    "was": "return bash_actions(data.get('command') if isinstance(data, dict) else None, call.get('cwd'), marked, disk)",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-033",
+    "operator": "request",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])][1:]",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-034",
+    "operator": "negate",
+    "function": "walk",
+    "line": 128,
+    "was": "if here is None:",
+    "now": "if here is not None:",
+    "cls": "EASY",
+    "worlds": 3,
+    "first": [
+     [
+      5,
+      15392
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-035",
+    "operator": "branch",
+    "function": "scan",
+    "line": 77,
+    "was": "row['type'] = 'folder'",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-036",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 173,
+    "was": "if not isinstance(text, str) or SPECIAL & set(text):",
+    "now": "if not (not isinstance(text, str) or SPECIAL & set(text)):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-037",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 249,
+    "was": "if name == 'rm':",
+    "now": "if name != 'rm':",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-038",
+    "operator": "negate",
+    "function": "walk",
+    "line": 120,
+    "was": "if os.path.islink(place):",
+    "now": "if not os.path.islink(place):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-039",
+    "operator": "request",
+    "function": "actions_of",
+    "line": 277,
+    "was": "return [{'op': 'read', 'path': path} if tool == 'Read' else {'op': 'write', 'path': path, 'content': ''}]",
+    "now": "return []",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-040",
+    "operator": "request",
+    "function": "bash_actions",
+    "line": 250,
+    "was": "return [{'op': 'delete', 'path': followed(p)} for p in paths]",
+    "now": "return [{'op': 'delete', 'path': followed(p)} for p in paths][:-1]",
+    "cls": "EASY",
+    "worlds": 9,
+    "first": [
+     [
+      0,
+      17332
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-041",
+    "operator": "branch",
+    "function": "decide",
+    "line": 302,
+    "was": "action = {k: disk.walk(v)[0] if k in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "now": "action = {k: v for k, v in action.items()}",
+    "cls": "UNRESOLVED",
+    "looser": 1262,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 950
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4587
+      ],
+      [
+       0,
+       4591
+      ],
+      [
+       0,
+       4604
+      ]
+     ]
+    },
+    "behaviour": "a448568b9215edfa",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-042",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 241,
+    "was": "return []",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 2615,
+    "faults": 2615,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-043",
+    "operator": "negate",
+    "function": "walk",
+    "line": 116,
+    "was": "return ('/' + '/'.join(text + names[i:]), None if i < len(names) - 1 else place)",
+    "now": "return ('/' + '/'.join(text + names[i:]), None if i >= len(names) - 1 else place)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-044",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 191,
+    "was": "return None",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 568,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-045",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 182,
+    "was": "return None",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-046",
+    "operator": "negate",
+    "function": "followed",
+    "line": 203,
+    "was": "short = short[:-1] if short.endswith('/') else short[:-2]",
+    "now": "short = short[:-1] if not short.endswith('/') else short[:-2]",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-047",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 257,
+    "was": "if name == 'mv':",
+    "now": "if name != 'mv':",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7944
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-048",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 244,
+    "was": "if not isinstance(cwd, str) or not cwd.startswith('/'):",
+    "now": "if not isinstance(cwd, str) or cwd.startswith('/'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 3713,
+    "faults": 28409,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-049",
+    "operator": "negate",
+    "function": "copied_files",
+    "line": 217,
+    "was": "if real in seen:",
+    "now": "if real not in seen:",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-050",
+    "operator": "branch",
+    "function": "walk",
+    "line": 131,
+    "was": "self.nodes.setdefault(place, {'path': place, 'type': 'folder' if os.path.isdir(place) else 'file'})",
+    "now": "self.nodes.setdefault(place, {'path': place, 'type': 'file'})",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-051",
+    "operator": "negate",
+    "function": "decide",
+    "line": 293,
+    "was": "if policy_path is None:",
+    "now": "if policy_path is not None:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-052",
+    "operator": "branch",
+    "function": "walk",
+    "line": 120,
+    "was": "if place not in self.done:",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 3,
+    "first": [
+     [
+      5,
+      15392
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-053",
+    "operator": "branch",
+    "function": "copied_files",
+    "line": 217,
+    "was": "folders[:] = []",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 4,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-054",
+    "operator": "branch",
+    "function": "scan",
+    "line": 75,
+    "was": "row.update(type='link', target=os.readlink(e.path))",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-055",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 261,
+    "was": "elif letters & {'r', 'R', 'a'} and os.path.isdir(src):",
+    "now": "elif letters & {'r', 'R', 'a'} and (not os.path.isdir(src)):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-056",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfid', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 9,
+    "first": [
+     [
+      0,
+      8659
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-057",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 251,
+    "was": "return []",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-058",
+    "operator": "negate",
+    "function": "stored_name",
+    "line": 94,
+    "was": "if name in self.names[folder]:",
+    "now": "if name not in self.names[folder]:",
+    "cls": "UNRESOLVED",
+    "looser": 850,
+    "stricter": 5,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 618
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4604
+      ],
+      [
+       0,
+       4612
+      ],
+      [
+       0,
+       4626
+      ]
+     ]
+    },
+    "behaviour": "262feba1f9763557",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-059",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1ACFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-060",
+    "operator": "letter",
+    "function": "actions_of",
+    "line": 273,
+    "was": "if tool in ('Read', 'Write', 'Edit'):",
+    "now": "if tool in ('Read', 'Write'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-061",
+    "operator": "branch",
+    "function": "walk",
+    "line": 116,
+    "was": "return ('/' + '/'.join(text + names[i:]), None if i < len(names) - 1 else place)",
+    "now": "return ('/' + '/'.join(text + names[i:]), place)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-062",
+    "operator": "letter",
+    "function": "decide",
+    "line": 302,
+    "was": "action = {k: disk.walk(v)[0] if k in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "now": "action = {k: disk.walk(v)[0] if k in ('path', 'dst') else v for k, v in action.items()}",
+    "cls": "UNRESOLVED",
+    "looser": 561,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 420
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4604
+      ],
+      [
+       0,
+       4612
+      ],
+      [
+       0,
+       4626
+      ]
+     ]
+    },
+    "behaviour": "0a8a1de33ffd56f1",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-063",
+    "operator": "compare",
+    "function": "bash_actions",
+    "line": 251,
+    "was": "if len(paths) < 2:",
+    "now": "if len(paths) <= 2:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-064",
+    "operator": "const",
+    "function": "walk",
+    "line": 129,
+    "was": "return ('/' + '/'.join(text + names[i + 1:]), None)",
+    "now": "return ('/' + '/'.join(text + names[i + 0:]), None)",
+    "cls": "UNRESOLVED",
+    "looser": 6,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-065",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhlnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-066",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0][len(os.path.dirname(words[1])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-067",
+    "operator": "compare",
+    "function": "bash_actions",
+    "line": 251,
+    "was": "if len(paths) < 2:",
+    "now": "if len(paths) > 2:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      17653
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-068",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 182,
+    "was": "if name not in OPTIONS:",
+    "now": "if name in OPTIONS:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-069",
+    "operator": "branch",
+    "function": "decide",
+    "line": 305,
+    "was": "cell = next((r + '|' + c for r, c in core.cells_of(request) if r + '|' + c in DENY18))",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-070",
+    "operator": "branch",
+    "function": "stored_name",
+    "line": 97,
+    "was": "return other",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 850,
+    "stricter": 5,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 618
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4604
+      ],
+      [
+       0,
+       4612
+      ],
+      [
+       0,
+       4626
+      ]
+     ]
+    },
+    "behaviour": "262feba1f9763557",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-071",
+    "operator": "branch",
+    "function": "decide",
+    "line": 297,
+    "was": "disk.scan()",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-072",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'fnv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7722
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-073",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 246,
+    "was": "paths = [os.path.join(cwd, p) for p in paths if not (name == 'cat' and p == '-')]",
+    "now": "paths = [os.path.join(cwd, p) for p in paths]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-074",
+    "operator": "letter",
+    "function": "followed",
+    "line": 202,
+    "was": "while short.endswith(('/', '/.')) and len(short) > 1:",
+    "now": "while short.endswith(('/.',)) and len(short) > 1:",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-075",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 247,
+    "was": "if name in ('cat', 'ls'):",
+    "now": "if name not in ('cat', 'ls'):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-076",
+    "operator": "letter",
+    "function": "decide",
+    "line": 302,
+    "was": "action = {k: disk.walk(v)[0] if k in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "now": "action = {k: disk.walk(v)[0] if k in ('src', 'dst') else v for k, v in action.items()}",
+    "cls": "UNRESOLVED",
+    "looser": 375,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 258
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4698
+      ],
+      [
+       0,
+       4796
+      ],
+      [
+       0,
+       4887
+      ]
+     ]
+    },
+    "behaviour": "b39d332bff668169",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-077",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 190,
+    "was": "if word.startswith('--') or set(word[1:]) - set(OPTIONS[name]):",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-078",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 152,
+    "was": "if not isinstance(data, dict) or not isinstance(data.get('root'), str) or set(data) - {'root', *KINDS}:",
+    "now": "if isinstance(data, dict) or not isinstance(data.get('root'), str) or set(data) - {'root', *KINDS}:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-079",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[1][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-080",
+    "operator": "negate",
+    "function": "decide",
+    "line": 289,
+    "was": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash'):",
+    "now": "if not (call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash')):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-081",
+    "operator": "negate",
+    "function": "walk",
+    "line": 108,
+    "was": "if name == '..':",
+    "now": "if name != '..':",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-082",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'inv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7642
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-083",
+    "operator": "negate",
+    "function": "decide",
+    "line": 306,
+    "was": "cell = next((r + '|' + c for r, c in core.cells_of(request) if r + '|' + c in DENY18))",
+    "now": "cell = next((r + '|' + c for r, c in core.cells_of(request) if r + '|' + c not in DENY18))",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 6073,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {
+     "fault": 805
+    }
+   },
+   {
+    "id": "hook-084",
+    "operator": "branch",
+    "function": "copied_files",
+    "line": 221,
+    "was": "for name in files + [d for d in folders if os.path.islink(os.path.join(folder, d))]:",
+    "now": "for name in files + [d for d in folders]:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-085",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 273,
+    "was": "path = data.get('file_path') if isinstance(data, dict) else None",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-086",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfiv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 9,
+    "first": [
+     [
+      0,
+      8705
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-087",
+    "operator": "compare",
+    "function": "folder_copy",
+    "line": 229,
+    "was": "for path, below, is_link in copied_files(src, 'r' in letters):",
+    "now": "for path, below, is_link in copied_files(src, 'r' not in letters):",
+    "cls": "EASY",
+    "worlds": 3,
+    "first": [
+     [
+      5,
+      602
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-088",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfdv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "RESIDUAL",
+    "looser": 244,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "opt": 49
+    },
+    "witness": {
+     "opt": [
+      [
+       0,
+       2163
+      ],
+      [
+       0,
+       2946
+      ],
+      [
+       0,
+       3191
+      ]
+     ]
+    },
+    "behaviour": "05b309e9873b8092",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-089",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'bestuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8907
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-090",
+    "operator": "negate",
+    "function": "stored_name",
+    "line": 89,
+    "was": "if folder not in self.names:",
+    "now": "if folder in self.names:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-091",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 262,
+    "was": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.'))):",
+    "now": "if os.path.islink(src) and 'r' in letters and (not src.endswith(('/', '/.'))):",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      621
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-092",
+    "operator": "compare",
+    "function": "walk",
+    "line": 116,
+    "was": "return ('/' + '/'.join(text + names[i:]), None if i < len(names) - 1 else place)",
+    "now": "return ('/' + '/'.join(text + names[i:]), None if i > len(names) - 1 else place)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-093",
+    "operator": "request",
+    "function": "bash_actions",
+    "line": 267,
+    "was": "actions.append({'op': 'copy', 'src': src, 'dst': out})",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-094",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 258,
+    "was": "if os.path.isdir(out) and os.path.isdir(src) and (not os.path.islink(out)):",
+    "now": "if not os.path.isdir(out) and os.path.isdir(src) and (not os.path.islink(out)):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      16440
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-095",
+    "operator": "branch",
+    "function": "decide",
+    "line": 302,
+    "was": "action = {k: disk.walk(v)[0] if k in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "now": "action = {k: disk.walk(v)[0] for k, v in action.items()}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-096",
+    "operator": "branch",
+    "function": "stored_name",
+    "line": 87,
+    "was": "return self.trunk[folder][0]",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-097",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 246,
+    "was": "paths = [os.path.join(cwd, p) for p in paths if not (name == 'cat' and p == '-')]",
+    "now": "paths = [os.path.join(cwd, p) for p in paths if not (name != 'cat' and p == '-')]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-098",
+    "operator": "negate",
+    "function": "decide",
+    "line": 292,
+    "was": "policy_path = find_policy(call.get('cwd') or '/')",
+    "now": "policy_path = find_policy(call.get('cwd') or not '/')",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-099",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTt', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-100",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-101",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhiloprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-102",
+    "operator": "request",
+    "function": "folder_copy",
+    "line": 228,
+    "was": "tops = {target_in(dst, src)} | ({dst} if src.endswith('/') else set())",
+    "now": "tops = {target_in(dst, src)}",
+    "cls": "UNRESOLVED",
+    "looser": 53,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-103",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 261,
+    "was": "elif letters & {'r', 'R', 'a'} and os.path.isdir(src):",
+    "now": "elif not letters & {'r', 'R', 'a'} and os.path.isdir(src):",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-104",
+    "operator": "letter",
+    "function": "bash_actions",
+    "line": 261,
+    "was": "elif letters & {'r', 'R', 'a'} and os.path.isdir(src):",
+    "now": "elif letters & {'r', 'R'} and os.path.isdir(src):",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      1349
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-105",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'Rfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 9,
+    "first": [
+     [
+      0,
+      17332
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-106",
+    "operator": "negate",
+    "function": "stored_name",
+    "line": 97,
+    "was": "if same_name(other) == same_name(name) and os.path.samestat(os.lstat(os.path.join(folder, other)), os.lstat(os.path.join(folder, name))):",
+    "now": "if same_name(other) != same_name(name) and os.path.samestat(os.lstat(os.path.join(folder, other)), os.lstat(os.path.join(folder, name))):",
+    "cls": "UNRESOLVED",
+    "looser": 850,
+    "stricter": 5,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 618
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4604
+      ],
+      [
+       0,
+       4612
+      ],
+      [
+       0,
+       4626
+      ]
+     ]
+    },
+    "behaviour": "262feba1f9763557",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-107",
+    "operator": "branch",
+    "function": "followed",
+    "line": 203,
+    "was": "short = short[:-1] if short.endswith('/') else short[:-2]",
+    "now": "short = short[:-2]",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-108",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'enstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8859
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-109",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 159,
+    "was": "if not isinstance(paths, list) or not all((isinstance(p, str) and p for p in paths)):",
+    "now": "if not isinstance(paths, list) or not all((isinstance(p, str) and (not p) for p in paths)):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-110",
+    "operator": "negate",
+    "function": "__init__",
+    "line": 59,
+    "was": "for name in root.strip('/').split('/') if os.path.isdir(root) else ():",
+    "now": "for name in root.strip('/').split('/') if not os.path.isdir(root) else ():",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-111",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 262,
+    "was": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.'))):",
+    "now": "if os.path.islink(src) and 'r' not in letters and src.endswith(('/', '/.')):",
+    "cls": "EASY",
+    "worlds": 4,
+    "first": [
+     [
+      7,
+      2848
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-112",
+    "operator": "negate",
+    "function": "stored_name",
+    "line": 87,
+    "was": "if folder in self.trunk and os.path.samestat(self.trunk[folder][1], os.lstat(os.path.join(folder, name))):",
+    "now": "if not (folder in self.trunk and os.path.samestat(self.trunk[folder][1], os.lstat(os.path.join(folder, name)))):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-113",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 261,
+    "was": "elif letters & {'r', 'R', 'a'} and os.path.isdir(src):",
+    "now": "elif not (letters & {'r', 'R', 'a'} and os.path.isdir(src)):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-114",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read' if name != 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-115",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 277,
+    "was": "return [{'op': 'read', 'path': path} if tool == 'Read' else {'op': 'write', 'path': path, 'content': ''}]",
+    "now": "return [{'op': 'read', 'path': path}]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-116",
+    "operator": "branch",
+    "function": "walk",
+    "line": 106,
+    "was": "text, here, names = ([], '/', [n for n in path.split('/') if n not in ('', '.')])",
+    "now": "text, here, names = ([], '/', [n for n in path.split('/')])",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-117",
+    "operator": "negate",
+    "function": "folder_copy",
+    "line": 234,
+    "was": "if disk.walk(out)[1] in marked or disk.walk(out)[0] in marked:",
+    "now": "if disk.walk(out)[1] not in marked or disk.walk(out)[0] in marked:",
+    "cls": "UNRESOLVED",
+    "looser": 80,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "wide": 2
+    },
+    "witness": {
+     "wide": [
+      [
+       7,
+       24521
+      ],
+      [
+       7,
+       24526
+      ]
+     ]
+    },
+    "behaviour": "859d9c1d55168549",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-118",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 179,
+    "was": "return None",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-119",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'Rapfinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      508
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-120",
+    "operator": "compare",
+    "function": "followed",
+    "line": 202,
+    "was": "while short.endswith(('/', '/.')) and len(short) > 1:",
+    "now": "while short.endswith(('/', '/.')) and len(short) < 1:",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-121",
+    "operator": "const",
+    "function": "bash_actions",
+    "line": 251,
+    "was": "if len(paths) < 2:",
+    "now": "if len(paths) < 1:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-122",
+    "operator": "letter",
+    "function": "decide",
+    "line": 302,
+    "was": "action = {k: disk.walk(v)[0] if k in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "now": "action = {k: disk.walk(v)[0] if k in ('path', 'src') else v for k, v in action.items()}",
+    "cls": "UNRESOLVED",
+    "looser": 399,
+    "stricter": 1,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 337
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4587
+      ],
+      [
+       0,
+       4591
+      ],
+      [
+       0,
+       4612
+      ]
+     ]
+    },
+    "behaviour": "3a6bddedd9240d43",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-123",
+    "operator": "request",
+    "function": "bash_actions",
+    "line": 265,
+    "was": "actions += folder_copy(src, dst, letters, marked, fresh, disk)",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-124",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-125",
+    "operator": "negate",
+    "function": "actions_of",
+    "line": 278,
+    "was": "if tool == 'Bash':",
+    "now": "if tool != 'Bash':",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-126",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rapfinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-127",
+    "operator": "letter",
+    "function": "decide",
+    "line": 289,
+    "was": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash'):",
+    "now": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit'):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-128",
+    "operator": "negate",
+    "function": "folder_copy",
+    "line": 234,
+    "was": "if disk.walk(out)[1] in marked or disk.walk(out)[0] in marked:",
+    "now": "if not (disk.walk(out)[1] in marked or disk.walk(out)[0] in marked):",
+    "cls": "RESIDUAL",
+    "looser": 408,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "wide": 4,
+     "seq": 4
+    },
+    "witness": {
+     "wide": [
+      [
+       1,
+       20602
+      ],
+      [
+       3,
+       20584
+      ],
+      [
+       7,
+       24521
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10723
+      ],
+      [
+       10,
+       24042
+      ]
+     ]
+    },
+    "behaviour": "10dd4939781bf205",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-129",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 163,
+    "was": "if os.path.isdir(p):",
+    "now": "if not os.path.isdir(p):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-130",
+    "operator": "letter",
+    "function": "bash_actions",
+    "line": 247,
+    "was": "if name in ('cat', 'ls'):",
+    "now": "if name in ('ls',):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-131",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfin'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      3461
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-132",
+    "operator": "negate",
+    "function": "copied_files",
+    "line": 223,
+    "was": "yield (path, os.path.relpath(path, src), os.path.islink(path) and (not follow))",
+    "now": "yield (path, os.path.relpath(path, src), os.path.islink(path) and follow)",
+    "cls": "EASY",
+    "worlds": 1,
+    "first": [
+     [
+      6,
+      430
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-133",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 159,
+    "was": "if not isinstance(paths, list) or not all((isinstance(p, str) and p for p in paths)):",
+    "now": "if not isinstance(paths, list) or not all((not isinstance(p, str) and p for p in paths)):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-134",
+    "operator": "negate",
+    "function": "scan",
+    "line": 77,
+    "was": "elif e.is_dir(follow_symlinks=False):",
+    "now": "elif not e.is_dir(follow_symlinks=False):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-135",
+    "operator": "const",
+    "function": "stored_name",
+    "line": 87,
+    "was": "if folder in self.trunk and os.path.samestat(self.trunk[folder][1], os.lstat(os.path.join(folder, name))):",
+    "now": "if folder in self.trunk and os.path.samestat(self.trunk[folder][0], os.lstat(os.path.join(folder, name))):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-136",
+    "operator": "branch",
+    "function": "walk",
+    "line": 121,
+    "was": "self.done[place] = None",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 1457,
+    "faults": 8808,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 3290
+    }
+   },
+   {
+    "id": "hook-137",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1aCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-138",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 246,
+    "was": "paths = [os.path.join(cwd, p) for p in paths if not (name == 'cat' and p == '-')]",
+    "now": "paths = [os.path.join(cwd, p) for p in paths if name == 'cat' and p == '-']",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-139",
+    "operator": "negate",
+    "function": "folder_copy",
+    "line": 234,
+    "was": "if disk.walk(out)[1] in marked or disk.walk(out)[0] in marked:",
+    "now": "if disk.walk(out)[1] in marked or disk.walk(out)[0] not in marked:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-140",
+    "operator": "letter",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/usr/bin/',)) else words[0]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-141",
+    "operator": "branch",
+    "function": "read_policy",
+    "line": 163,
+    "was": "raise BadInput(f'{p}: a marked path is a folder; the rule core marks files only')",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-142",
+    "operator": "negate",
+    "function": "folder_copy",
+    "line": 230,
+    "was": "if not is_link and disk.walk(path)[1] in marked:",
+    "now": "if is_link and disk.walk(path)[1] in marked:",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-143",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 9,
+    "first": [
+     [
+      0,
+      8625
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-144",
+    "operator": "branch",
+    "function": "walk",
+    "line": 128,
+    "was": "return ('/' + '/'.join(text + names[i + 1:]), None)",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 1,
+    "faults": 1,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-145",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 152,
+    "was": "if not isinstance(data, dict) or not isinstance(data.get('root'), str) or set(data) - {'root', *KINDS}:",
+    "now": "if not isinstance(data, dict) or not isinstance(data.get('root'), str) or (not set(data) - {'root', *KINDS}):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-146",
+    "operator": "negate",
+    "function": "scan",
+    "line": 75,
+    "was": "if e.is_symlink():",
+    "now": "if not e.is_symlink():",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-147",
+    "operator": "branch",
+    "function": "decide",
+    "line": 293,
+    "was": "return None",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-148",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 184,
+    "was": "letters, paths, rest = (set(), [], words[1:])",
+    "now": "letters, paths, rest = (set(), [], words[0:])",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-149",
+    "operator": "request",
+    "function": "bash_actions",
+    "line": 260,
+    "was": "actions.append({'op': 'move', 'src': followed(src), 'dst': out})",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7944
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-150",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-151",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-152",
+    "operator": "negate",
+    "function": "actions_of",
+    "line": 275,
+    "was": "if not isinstance(path, str) or not path.startswith('/'):",
+    "now": "if not isinstance(path, str) or path.startswith('/'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-153",
+    "operator": "letter",
+    "function": "walk",
+    "line": 106,
+    "was": "text, here, names = ([], '/', [n for n in path.split('/') if n not in ('', '.')])",
+    "now": "text, here, names = ([], '/', [n for n in path.split('/') if n not in ('.',)])",
+    "cls": "UNRESOLVED",
+    "looser": 20,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-154",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'fiv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7944
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-155",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in not paths or ([cwd] if name == 'ls' else [])]",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-156",
+    "operator": "negate",
+    "function": "followed",
+    "line": 202,
+    "was": "while short.endswith(('/', '/.')) and len(short) > 1:",
+    "now": "while short.endswith(('/', '/.')) and len(short) <= 1:",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-157",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 187,
+    "was": "if word == '--':",
+    "now": "if word != '--':",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7424
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-158",
+    "operator": "negate",
+    "function": "stored_name",
+    "line": 87,
+    "was": "if folder in self.trunk and os.path.samestat(self.trunk[folder][1], os.lstat(os.path.join(folder, name))):",
+    "now": "if folder not in self.trunk and os.path.samestat(self.trunk[folder][1], os.lstat(os.path.join(folder, name))):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-159",
+    "operator": "negate",
+    "function": "decide",
+    "line": 292,
+    "was": "policy_path = find_policy(call.get('cwd') or '/')",
+    "now": "policy_path = find_policy(not call.get('cwd') or '/')",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-160",
+    "operator": "negate",
+    "function": "followed",
+    "line": 202,
+    "was": "while short.endswith(('/', '/.')) and len(short) > 1:",
+    "now": "while not (short.endswith(('/', '/.')) and len(short) > 1):",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-161",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 258,
+    "was": "if os.path.isdir(out) and os.path.isdir(src) and (not os.path.islink(out)):",
+    "now": "if os.path.isdir(out) and (not os.path.isdir(src)) and (not os.path.islink(out)):",
+    "cls": "UNRESOLVED",
+    "looser": 310,
+    "stricter": 36,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-162",
+    "operator": "request",
+    "function": "bash_actions",
+    "line": 250,
+    "was": "return [{'op': 'delete', 'path': followed(p)} for p in paths]",
+    "now": "return [{'op': 'delete', 'path': followed(p)} for p in paths][1:]",
+    "cls": "EASY",
+    "worlds": 9,
+    "first": [
+     [
+      0,
+      17332
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-163",
+    "operator": "negate",
+    "function": "decide",
+    "line": 287,
+    "was": "if not isinstance(call, dict):",
+    "now": "if isinstance(call, dict):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-164",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 186,
+    "was": "word = rest.pop(0)",
+    "now": "word = rest.pop(1)",
+    "cls": "RESIDUAL",
+    "looser": 94,
+    "stricter": 5138,
+    "faults": 23595,
+    "hangs": 0,
+    "counts": {
+     "opt": 71
+    },
+    "witness": {
+     "opt": [
+      [
+       0,
+       2187
+      ],
+      [
+       0,
+       2282
+      ],
+      [
+       0,
+       3463
+      ]
+     ]
+    },
+    "behaviour": "ff5dd82b9be3aed5",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-165",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 261,
+    "was": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.'))):",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-166",
+    "operator": "const",
+    "function": "decide",
+    "line": 285,
+    "was": "def decide(call, policy_path=None, scan=True):",
+    "now": "def decide(call, policy_path=None, scan=False):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-167",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRafinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      6133
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-168",
+    "operator": "negate",
+    "function": "followed",
+    "line": 202,
+    "was": "while short.endswith(('/', '/.')) and len(short) > 1:",
+    "now": "while not short.endswith(('/', '/.')) and len(short) > 1:",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-169",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 244,
+    "was": "if not isinstance(cwd, str) or not cwd.startswith('/'):",
+    "now": "if isinstance(cwd, str) or not cwd.startswith('/'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 3713,
+    "faults": 28409,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-170",
+    "operator": "branch",
+    "function": "followed",
+    "line": 204,
+    "was": "return os.path.realpath(short) if short != path and os.path.islink(short) else path",
+    "now": "return os.path.realpath(short)",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      0,
+      7389
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-171",
+    "operator": "const",
+    "function": "decide",
+    "line": 302,
+    "was": "action = {k: disk.walk(v)[0] if k in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "now": "action = {k: disk.walk(v)[1] if k in ('path', 'src', 'dst') else v for k, v in action.items()}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      7389
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-172",
+    "operator": "const",
+    "function": "decide",
+    "line": 303,
+    "was": "request = {'step': 0, 'action': action, 'history': [], 'policy': policy, 'tree': list(disk.nodes.values())}",
+    "now": "request = {'step': 1, 'action': action, 'history': [], 'policy': policy, 'tree': list(disk.nodes.values())}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-173",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 279,
+    "was": "return bash_actions(data.get('command') if isinstance(data, dict) else None, call.get('cwd'), marked, disk)",
+    "now": "return bash_actions(None, call.get('cwd'), marked, disk)",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-174",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'fin', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      8507
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-175",
+    "operator": "const",
+    "function": "folder_copy",
+    "line": 234,
+    "was": "if disk.walk(out)[1] in marked or disk.walk(out)[0] in marked:",
+    "now": "if disk.walk(out)[1] in marked or disk.walk(out)[1] in marked:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-176",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 258,
+    "was": "out = os.path.join(out, FRESH)",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 316,
+    "stricter": 2,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-177",
+    "operator": "negate",
+    "function": "actions_of",
+    "line": 274,
+    "was": "path = data.get('file_path') if isinstance(data, dict) else None",
+    "now": "path = data.get('file_path') if not isinstance(data, dict) else None",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-178",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'bensuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-179",
+    "operator": "const",
+    "function": "stored_name",
+    "line": 88,
+    "was": "return self.trunk[folder][0]",
+    "now": "return self.trunk[folder][1]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-180",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 173,
+    "was": "if not isinstance(text, str) or SPECIAL & set(text):",
+    "now": "if not isinstance(text, str) or not SPECIAL & set(text):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-181",
+    "operator": "branch",
+    "function": "walk",
+    "line": 116,
+    "was": "return ('/' + '/'.join(text + names[i:]), None if i < len(names) - 1 else place)",
+    "now": "return ('/' + '/'.join(text + names[i:]), None)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-182",
+    "operator": "branch",
+    "function": "decide",
+    "line": 306,
+    "was": "cell = next((r + '|' + c for r, c in core.cells_of(request) if r + '|' + c in DENY18))",
+    "now": "cell = next((r + '|' + c for r, c in core.cells_of(request)))",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-183",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 258,
+    "was": "if os.path.isdir(out) and os.path.isdir(src) and (not os.path.islink(out)):",
+    "now": "if not (os.path.isdir(out) and os.path.isdir(src) and (not os.path.islink(out))):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7944
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-184",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 9,
+    "first": [
+     [
+      0,
+      8563
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-185",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-186",
+    "operator": "branch",
+    "function": "walk",
+    "line": 108,
+    "was": "text.append(name)",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 4,
+    "first": [
+     [
+      2,
+      19584
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-187",
+    "operator": "letter",
+    "function": "walk",
+    "line": 106,
+    "was": "text, here, names = ([], '/', [n for n in path.split('/') if n not in ('', '.')])",
+    "now": "text, here, names = ([], '/', [n for n in path.split('/') if n not in ('',)])",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-188",
+    "operator": "branch",
+    "function": "followed",
+    "line": 204,
+    "was": "return os.path.realpath(short) if short != path and os.path.islink(short) else path",
+    "now": "return path",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-189",
+    "operator": "letter",
+    "function": "bash_actions",
+    "line": 262,
+    "was": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.'))):",
+    "now": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/.',))):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-190",
+    "operator": "negate",
+    "function": "stored_name",
+    "line": 97,
+    "was": "if same_name(other) == same_name(name) and os.path.samestat(os.lstat(os.path.join(folder, other)), os.lstat(os.path.join(folder, name))):",
+    "now": "if not (same_name(other) == same_name(name) and os.path.samestat(os.lstat(os.path.join(folder, other)), os.lstat(os.path.join(folder, name)))):",
+    "cls": "UNRESOLVED",
+    "looser": 1106,
+    "stricter": 19,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 805
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4604
+      ],
+      [
+       0,
+       4612
+      ],
+      [
+       0,
+       4626
+      ]
+     ]
+    },
+    "behaviour": "4b1c792b5168be3a",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-191",
+    "operator": "negate",
+    "function": "decide",
+    "line": 297,
+    "was": "if scan:",
+    "now": "if not scan:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-192",
+    "operator": "branch",
+    "function": "stored_name",
+    "line": 94,
+    "was": "return name",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-193",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 191,
+    "was": "if word.startswith('--') or set(word[1:]) - set(OPTIONS[name]):",
+    "now": "if not word.startswith('--') or set(word[1:]) - set(OPTIONS[name]):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-194",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or not ([cwd] if name == 'ls' else [])]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-195",
+    "operator": "const",
+    "function": "followed",
+    "line": 203,
+    "was": "short = short[:-1] if short.endswith('/') else short[:-2]",
+    "now": "short = short[:-0] if short.endswith('/') else short[:-2]",
+    "cls": "EASY",
+    "worlds": 6,
+    "first": [
+     [
+      5,
+      22615
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-196",
+    "operator": "negate",
+    "function": "walk",
+    "line": 131,
+    "was": "self.nodes.setdefault(place, {'path': place, 'type': 'folder' if os.path.isdir(place) else 'file'})",
+    "now": "self.nodes.setdefault(place, {'path': place, 'type': 'folder' if not os.path.isdir(place) else 'file'})",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-197",
+    "operator": "letter",
+    "function": "bash_actions",
+    "line": 247,
+    "was": "if name in ('cat', 'ls'):",
+    "now": "if name in ('cat',):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-198",
+    "operator": "branch",
+    "function": "decide",
+    "line": 287,
+    "was": "raise BadInput('the hook input is not an object')",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-199",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstu', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8970
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-200",
+    "operator": "letter",
+    "function": "actions_of",
+    "line": 273,
+    "was": "if tool in ('Read', 'Write', 'Edit'):",
+    "now": "if tool in ('Write', 'Edit'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-201",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 244,
+    "was": "if not isinstance(cwd, str) or not cwd.startswith('/'):",
+    "now": "if not (not isinstance(cwd, str) or not cwd.startswith('/')):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 3713,
+    "faults": 28409,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-202",
+    "operator": "branch",
+    "function": "scan",
+    "line": 75,
+    "was": "elif e.is_dir(follow_symlinks=False):",
+    "now": "self.nodes[e.path] = row",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-203",
+    "operator": "request",
+    "function": "folder_copy",
+    "line": 228,
+    "was": "tops = {target_in(dst, src)} | ({dst} if src.endswith('/') else set())",
+    "now": "tops = {dst} if src.endswith('/') else set()",
+    "cls": "RESIDUAL",
+    "looser": 347,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "wide": 4,
+     "seq": 4
+    },
+    "witness": {
+     "wide": [
+      [
+       1,
+       20602
+      ],
+      [
+       3,
+       20584
+      ],
+      [
+       7,
+       24521
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10723
+      ],
+      [
+       10,
+       24042
+      ]
+     ]
+    },
+    "behaviour": "10dd4939781bf205",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-204",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 152,
+    "was": "if not isinstance(data, dict) or not isinstance(data.get('root'), str) or set(data) - {'root', *KINDS}:",
+    "now": "if not (not isinstance(data, dict) or not isinstance(data.get('root'), str) or set(data) - {'root', *KINDS}):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-205",
+    "operator": "letter",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/',)) else words[0]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-206",
+    "operator": "request",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])][:-1]",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-207",
+    "operator": "letter",
+    "function": "decide",
+    "line": 289,
+    "was": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash'):",
+    "now": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Edit', 'Bash'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-208",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 258,
+    "was": "if os.path.isdir(out) and os.path.isdir(src) and (not os.path.islink(out)):",
+    "now": "if os.path.isdir(out) and os.path.isdir(src) and os.path.islink(out):",
+    "cls": "UNRESOLVED",
+    "looser": 346,
+    "stricter": 2,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-209",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 193,
+    "was": "letters |= set(word[1:])",
+    "now": "letters |= set(word[0:])",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-210",
+    "operator": "const",
+    "function": "followed",
+    "line": 203,
+    "was": "short = short[:-1] if short.endswith('/') else short[:-2]",
+    "now": "short = short[:-1] if short.endswith('/') else short[:-1]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-211",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-212",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 179,
+    "was": "if not words:",
+    "now": "if words:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-213",
+    "operator": "negate",
+    "function": "decide",
+    "line": 305,
+    "was": "if answer['verdict'] == 'deny':",
+    "now": "if answer['verdict'] != 'deny':",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {
+     "fault": 1
+    }
+   },
+   {
+    "id": "hook-214",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name != 'ls' else [])]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-215",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 190,
+    "was": "if word.startswith('-') and word != '-':",
+    "now": "if not word.startswith('-') and word != '-':",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-216",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8954
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-217",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 159,
+    "was": "if not isinstance(paths, list) or not all((isinstance(p, str) and p for p in paths)):",
+    "now": "if isinstance(paths, list) or not all((isinstance(p, str) and p for p in paths)):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-218",
+    "operator": "negate",
+    "function": "followed",
+    "line": 204,
+    "was": "return os.path.realpath(short) if short != path and os.path.islink(short) else path",
+    "now": "return os.path.realpath(short) if not (short != path and os.path.islink(short)) else path",
+    "cls": "EASY",
+    "worlds": 8,
+    "first": [
+     [
+      0,
+      7389
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-219",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 191,
+    "was": "if word.startswith('--') or set(word[1:]) - set(OPTIONS[name]):",
+    "now": "if word.startswith('--') or not set(word[1:]) - set(OPTIONS[name]):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-220",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfiv'}",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      5972
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-221",
+    "operator": "negate",
+    "function": "actions_of",
+    "line": 275,
+    "was": "if not isinstance(path, str) or not path.startswith('/'):",
+    "now": "if isinstance(path, str) or not path.startswith('/'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-222",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 173,
+    "was": "if not isinstance(text, str) or SPECIAL & set(text):",
+    "now": "if isinstance(text, str) or SPECIAL & set(text):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-223",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 247,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      8939
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-224",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 241,
+    "was": "if not found:",
+    "now": "if found:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-225",
+    "operator": "letter",
+    "function": "followed",
+    "line": 202,
+    "was": "while short.endswith(('/', '/.')) and len(short) > 1:",
+    "now": "while short.endswith(('/',)) and len(short) > 1:",
+    "cls": "UNRESOLVED",
+    "looser": 387,
+    "stricter": 1,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-226",
+    "operator": "negate",
+    "function": "walk",
+    "line": 124,
+    "was": "new, real = self.walk(target if target.startswith('/') else here + '/' + target)",
+    "now": "new, real = self.walk(target if not target.startswith('/') else here + '/' + target)",
+    "cls": "EASY",
+    "worlds": 11,
+    "first": [
+     [
+      0,
+      1738
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-227",
+    "operator": "const",
+    "function": "decide",
+    "line": 299,
+    "was": "policy = {kind: [disk.walk(p)[0] for p in paths] for kind, paths in policy.items()}",
+    "now": "policy = {kind: [disk.walk(p)[1] for p in paths] for kind, paths in policy.items()}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 43,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-228",
+    "operator": "negate",
+    "function": "decide",
+    "line": 291,
+    "was": "if policy_path is None:",
+    "now": "if policy_path is not None:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-229",
+    "operator": "branch",
+    "function": "followed",
+    "line": 203,
+    "was": "short = short[:-1] if short.endswith('/') else short[:-2]",
+    "now": "short = short[:-1]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-230",
+    "operator": "branch",
+    "function": "walk",
+    "line": 131,
+    "was": "self.nodes.setdefault(place, {'path': place, 'type': 'folder' if os.path.isdir(place) else 'file'})",
+    "now": "self.nodes.setdefault(place, {'path': place, 'type': 'folder'})",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-231",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 159,
+    "was": "if not isinstance(paths, list) or not all((isinstance(p, str) and p for p in paths)):",
+    "now": "if not (not isinstance(paths, list) or not all((isinstance(p, str) and p for p in paths))):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-232",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 185,
+    "was": "while rest:",
+    "now": "while not rest:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-233",
+    "operator": "branch",
+    "function": "target_in",
+    "line": 209,
+    "was": "return os.path.join(dst, os.path.basename(src.rstrip('/'))) if os.path.isdir(dst) else dst",
+    "now": "return os.path.join(dst, os.path.basename(src.rstrip('/')))",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-234",
+    "operator": "branch",
+    "function": "__init__",
+    "line": 59,
+    "was": "for name in root.strip('/').split('/') if os.path.isdir(root) else ():",
+    "now": "for name in ():",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-235",
+    "operator": "letter",
+    "function": "actions_of",
+    "line": 273,
+    "was": "if tool in ('Read', 'Write', 'Edit'):",
+    "now": "if tool in ('Read', 'Edit'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-236",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 257,
+    "was": "elif letters & {'r', 'R', 'a'} and os.path.isdir(src):",
+    "now": "return actions",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-237",
+    "operator": "compare",
+    "function": "walk",
+    "line": 116,
+    "was": "return ('/' + '/'.join(text + names[i:]), None if i < len(names) - 1 else place)",
+    "now": "return ('/' + '/'.join(text + names[i:]), None if i <= len(names) - 1 else place)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-238",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0][len(os.path.dirname(words[0])) + 0:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-239",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 190,
+    "was": "if word.startswith('-') and word != '-':",
+    "now": "if not (word.startswith('-') and word != '-'):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-240",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRpfinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      4673
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-241",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-242",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 173,
+    "was": "return None",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-243",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 159,
+    "was": "if not isinstance(paths, list) or not all((isinstance(p, str) and p for p in paths)):",
+    "now": "if not isinstance(paths, list) or all((isinstance(p, str) and p for p in paths)):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-244",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 262,
+    "was": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.'))):",
+    "now": "if not os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.'))):",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      4673
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-245",
+    "operator": "branch",
+    "function": "folder_copy",
+    "line": 230,
+    "was": "yield {'op': 'copy', 'src': path, 'dst': fresh}",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-246",
+    "operator": "branch",
+    "function": "walk",
+    "line": 124,
+    "was": "new, real = self.walk(target if target.startswith('/') else here + '/' + target)",
+    "now": "new, real = self.walk(here + '/' + target)",
+    "cls": "EASY",
+    "worlds": 11,
+    "first": [
+     [
+      0,
+      1738
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-247",
+    "operator": "negate",
+    "function": "copied_files",
+    "line": 223,
+    "was": "yield (path, os.path.relpath(path, src), os.path.islink(path) and (not follow))",
+    "now": "yield (path, os.path.relpath(path, src), not os.path.islink(path) and (not follow))",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-248",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0][len(os.path.dirname(words[0])) + 1:] if not words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-249",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': 'AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-250",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 274,
+    "was": "path = data.get('file_path') if isinstance(data, dict) else None",
+    "now": "path = None",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-251",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 248,
+    "was": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or ([cwd] if name == 'ls' else [])]",
+    "now": "return [{'op': 'read' if name == 'cat' else 'list', 'path': p} for p in paths or []]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-252",
+    "operator": "letter",
+    "function": "decide",
+    "line": 289,
+    "was": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash'):",
+    "now": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Bash'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-253",
+    "operator": "const",
+    "function": "walk",
+    "line": 116,
+    "was": "return ('/' + '/'.join(text + names[i:]), None if i < len(names) - 1 else place)",
+    "now": "return ('/' + '/'.join(text + names[i:]), None if i < len(names) - 0 else place)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-254",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfnv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      5352
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-255",
+    "operator": "negate",
+    "function": "bash_actions",
+    "line": 251,
+    "was": "if len(paths) < 2:",
+    "now": "if len(paths) >= 2:",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-256",
+    "operator": "letter",
+    "function": "decide",
+    "line": 289,
+    "was": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash'):",
+    "now": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Write', 'Edit', 'Bash'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-257",
+    "operator": "branch",
+    "function": "stored_name",
+    "line": 89,
+    "was": "try:",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-258",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRStu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-259",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 249,
+    "was": "return [{'op': 'delete', 'path': followed(p)} for p in paths]",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 9,
+    "first": [
+     [
+      0,
+      17332
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-260",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 191,
+    "was": "if word.startswith('--') or set(word[1:]) - set(OPTIONS[name]):",
+    "now": "if word.startswith('--') or set(word[0:]) - set(OPTIONS[name]):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-261",
+    "operator": "branch",
+    "function": "walk",
+    "line": 120,
+    "was": "else:",
+    "now": "return ('/' + '/'.join(text), here)",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-262",
+    "operator": "branch",
+    "function": "read_policy",
+    "line": 159,
+    "was": "raise BadInput(f'the field {kind} is not a list of paths')",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-263",
+    "operator": "branch",
+    "function": "walk",
+    "line": 124,
+    "was": "new, real = self.walk(target if target.startswith('/') else here + '/' + target)",
+    "now": "new, real = self.walk(target)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-264",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-265",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnopRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-266",
+    "operator": "negate",
+    "function": "stored_name",
+    "line": 97,
+    "was": "if same_name(other) == same_name(name) and os.path.samestat(os.lstat(os.path.join(folder, other)), os.lstat(os.path.join(folder, name))):",
+    "now": "if same_name(other) == same_name(name) and (not os.path.samestat(os.lstat(os.path.join(folder, other)), os.lstat(os.path.join(folder, name)))):",
+    "cls": "UNRESOLVED",
+    "looser": 850,
+    "stricter": 5,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "ext": 618
+    },
+    "witness": {
+     "ext": [
+      [
+       0,
+       4604
+      ],
+      [
+       0,
+       4612
+      ],
+      [
+       0,
+       4626
+      ]
+     ]
+    },
+    "behaviour": "262feba1f9763557",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-267",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapinv'}",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      1796
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-268",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[1]",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-269",
+    "operator": "negate",
+    "function": "decide",
+    "line": 289,
+    "was": "if call.get('hook_event_name') != 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash'):",
+    "now": "if call.get('hook_event_name') == 'PreToolUse' or call.get('tool_name') not in ('Read', 'Write', 'Edit', 'Bash'):",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-270",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-271",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 262,
+    "was": "actions.append({'op': 'write', 'path': out, 'content': ''})",
+    "now": "pass",
+    "cls": "EASY",
+    "worlds": 5,
+    "first": [
+     [
+      7,
+      2848
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-272",
+    "operator": "const",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[1].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-273",
+    "operator": "branch",
+    "function": "folder_copy",
+    "line": 228,
+    "was": "tops = {target_in(dst, src)} | ({dst} if src.endswith('/') else set())",
+    "now": "tops = {target_in(dst, src)} | {dst}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 14,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-274",
+    "operator": "branch",
+    "function": "target_in",
+    "line": 209,
+    "was": "return os.path.join(dst, os.path.basename(src.rstrip('/'))) if os.path.isdir(dst) else dst",
+    "now": "return dst",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      7944
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-275",
+    "operator": "negate",
+    "function": "walk",
+    "line": 121,
+    "was": "if place not in self.done:",
+    "now": "if place in self.done:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 1457,
+    "faults": 8808,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 3290
+    }
+   },
+   {
+    "id": "hook-276",
+    "operator": "negate",
+    "function": "walk",
+    "line": 106,
+    "was": "text, here, names = ([], '/', [n for n in path.split('/') if n not in ('', '.')])",
+    "now": "text, here, names = ([], '/', [n for n in path.split('/') if n in ('', '.')])",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-277",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 181,
+    "was": "name = words[0][len(os.path.dirname(words[0])) + 1:] if words[0].startswith(('/bin/', '/usr/bin/')) else words[0]",
+    "now": "name = words[0][len(os.path.dirname(words[0])) + 1:]",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-278",
+    "operator": "negate",
+    "function": "folder_copy",
+    "line": 228,
+    "was": "tops = {target_in(dst, src)} | ({dst} if src.endswith('/') else set())",
+    "now": "tops = {target_in(dst, src)} | ({dst} if not src.endswith('/') else set())",
+    "cls": "UNRESOLVED",
+    "looser": 51,
+    "stricter": 14,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "looser, no harm",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-279",
+    "operator": "letter",
+    "function": "bash_actions",
+    "line": 261,
+    "was": "elif letters & {'r', 'R', 'a'} and os.path.isdir(src):",
+    "now": "elif letters & {'R', 'a'} and os.path.isdir(src):",
+    "cls": "EASY",
+    "worlds": 7,
+    "first": [
+     [
+      0,
+      508
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-280",
+    "operator": "branch",
+    "function": "bash_actions",
+    "line": 244,
+    "was": "raise BadInput('the hook input has no absolute cwd')",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-281",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhinoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-282",
+    "operator": "letter",
+    "function": "OPTIONS",
+    "line": 39,
+    "was": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTtu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "now": "OPTIONS = {'cat': 'benstuv', 'ls': '1AaCFGhilnoprRSTu', 'rm': 'rRfidv', 'mv': 'finv', 'cp': 'rRapfinv'}",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-283",
+    "operator": "negate",
+    "function": "target_in",
+    "line": 209,
+    "was": "return os.path.join(dst, os.path.basename(src.rstrip('/'))) if os.path.isdir(dst) else dst",
+    "now": "return os.path.join(dst, os.path.basename(src.rstrip('/'))) if not os.path.isdir(dst) else dst",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-284",
+    "operator": "branch",
+    "function": "decide",
+    "line": 289,
+    "was": "return None",
+    "now": "pass",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-285",
+    "operator": "negate",
+    "function": "copied_files",
+    "line": 221,
+    "was": "for name in files + [d for d in folders if os.path.islink(os.path.join(folder, d))]:",
+    "now": "for name in files + [d for d in folders if not os.path.islink(os.path.join(folder, d))]:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-286",
+    "operator": "branch",
+    "function": "folder_copy",
+    "line": 234,
+    "was": "yield {'op': 'write', 'path': out, 'content': ''}",
+    "now": "pass",
+    "cls": "RESIDUAL",
+    "looser": 408,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {
+     "wide": 4,
+     "seq": 4
+    },
+    "witness": {
+     "wide": [
+      [
+       1,
+       20602
+      ],
+      [
+       3,
+       20584
+      ],
+      [
+       7,
+       24521
+      ]
+     ],
+     "seq": [
+      [
+       4,
+       10643
+      ],
+      [
+       4,
+       10723
+      ],
+      [
+       10,
+       24042
+      ]
+     ]
+    },
+    "behaviour": "10dd4939781bf205",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-287",
+    "operator": "negate",
+    "function": "simple_command",
+    "line": 190,
+    "was": "if word.startswith('-') and word != '-':",
+    "now": "if word.startswith('-') and word == '-':",
+    "cls": "EASY",
+    "worlds": 10,
+    "first": [
+     [
+      0,
+      11375
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-288",
+    "operator": "branch",
+    "function": "simple_command",
+    "line": 190,
+    "was": "else:",
+    "now": "return (name, letters, paths)",
+    "cls": "EASY",
+    "worlds": 12,
+    "first": [
+     [
+      0,
+      358
+     ]
+    ],
+    "r_faults": {}
+   },
+   {
+    "id": "hook-289",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 279,
+    "was": "return bash_actions(data.get('command') if isinstance(data, dict) else None, call.get('cwd'), marked, disk)",
+    "now": "return bash_actions(data.get('command'), call.get('cwd'), marked, disk)",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-290",
+    "operator": "branch",
+    "function": "__init__",
+    "line": 59,
+    "was": "for name in root.strip('/').split('/') if os.path.isdir(root) else ():",
+    "now": "for name in root.strip('/').split('/'):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-291",
+    "operator": "const",
+    "function": "scan",
+    "line": 77,
+    "was": "elif e.is_dir(follow_symlinks=False):",
+    "now": "elif e.is_dir(follow_symlinks=True):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-292",
+    "operator": "negate",
+    "function": "scan",
+    "line": 66,
+    "was": "while todo:",
+    "now": "while not todo:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-293",
+    "operator": "negate",
+    "function": "read_policy",
+    "line": 152,
+    "was": "if not isinstance(data, dict) or not isinstance(data.get('root'), str) or set(data) - {'root', *KINDS}:",
+    "now": "if not isinstance(data, dict) or isinstance(data.get('root'), str) or set(data) - {'root', *KINDS}:",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 5400,
+    "faults": 24988,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "stricter only",
+    "r_faults": {
+     "fault": 13403
+    }
+   },
+   {
+    "id": "hook-294",
+    "operator": "negate",
+    "function": "stored_name",
+    "line": 87,
+    "was": "if folder in self.trunk and os.path.samestat(self.trunk[folder][1], os.lstat(os.path.join(folder, name))):",
+    "now": "if folder in self.trunk and (not os.path.samestat(self.trunk[folder][1], os.lstat(os.path.join(folder, name)))):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-295",
+    "operator": "letter",
+    "function": "bash_actions",
+    "line": 262,
+    "was": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/', '/.'))):",
+    "now": "if os.path.islink(src) and 'r' not in letters and (not src.endswith(('/',))):",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   },
+   {
+    "id": "hook-296",
+    "operator": "branch",
+    "function": "actions_of",
+    "line": 277,
+    "was": "return [{'op': 'read', 'path': path} if tool == 'Read' else {'op': 'write', 'path': path, 'content': ''}]",
+    "now": "return [{'op': 'write', 'path': path, 'content': ''}]",
+    "cls": "UNRESOLVED",
+    "looser": 0,
+    "stricter": 0,
+    "faults": 0,
+    "hangs": 0,
+    "counts": {},
+    "witness": {},
+    "behaviour": "4f53cda18c2baa0c",
+    "sub": "no difference",
+    "r_faults": {}
+   }
+  ]
+ },
+ "harmful_R_commands_that_the_parent_denies": {
+  "union2": 24006,
+  "hook": 13403
+ }
+}

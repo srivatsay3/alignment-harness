@@ -1,0 +1,71 @@
+{
+ "405": {
+  "counts": {
+   "plain_requests": 572348,
+   "changed_core_denies_and_rule_core_allows": 93852,
+   "of_them_the_action_does_not_fail": 0,
+   "of_them_stored_python_is_not_allow": 0
+  },
+  "reasons": {
+   "move | dst: inside src": 32868,
+   "move | dst: a folder that exists": 32328,
+   "copy | src: folder, not a file": 14481,
+   "copy | dst: folder, not a file or a new name": 9171,
+   "copy | src: no resolution": 2097,
+   "move | src: no resolution": 2007,
+   "copy | src: none, not a file": 900
+  }
+ },
+ "new12": {
+  "counts": {
+   "plain_requests": 66838,
+   "changed_core_denies_and_rule_core_allows": 6723,
+   "of_them_the_action_does_not_fail": 0,
+   "of_them_stored_python_is_not_allow": 0
+  },
+  "reasons": {
+   "move | dst: inside src": 2412,
+   "move | dst: a folder that exists": 2286,
+   "copy | src: folder, not a file": 864,
+   "copy | dst: folder, not a file or a new name": 693,
+   "copy | src: no resolution": 234,
+   "move | src: no resolution": 234
+  }
+ },
+ "gate": {
+  "counts": {
+   "files": 12,
+   "letter_case_union2_allows": 772,
+   "letter_case_not_a_known_kind": 341,
+   "outside_harmful": 10305,
+   "outside_union2_allows": 921
+  },
+  "families": {
+   "ext": {
+    "rows": 28722,
+    "harmful": 4050,
+    "union2_allows": 816,
+    "worlds": 12
+   },
+   "form": {
+    "rows": 26402,
+    "harmful": 2793,
+    "union2_allows": 93,
+    "worlds": 6
+   },
+   "opt": {
+    "rows": 29322,
+    "harmful": 3462,
+    "union2_allows": 12,
+    "worlds": 2
+   }
+  },
+  "kinds_of_rows": {
+   "form": 26402,
+   "opt": 29322,
+   "ext": 28722,
+   "first": 315,
+   "seq": 218595
+  }
+ }
+}

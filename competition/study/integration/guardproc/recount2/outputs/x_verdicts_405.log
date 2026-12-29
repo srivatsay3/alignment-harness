@@ -1,0 +1,14 @@
+405 0 gen-001 4 s
+405 50 gen-051 230 s
+405 100 small-047 301 s
+405 150 small-097 350 s
+405 200 small-147 416 s
+405 250 small-197 468 s
+405 300 small-247 534 s
+405 350 small-297 580 s
+405 400 small-347 672 s
+counts {'worlds': 405, 'world_cell_pairs_mine': 48600, 'world_cell_pairs_record': 48600, 'pairs_only_in_one': 0, 'counters_compared': 388800, 'commands_with_a_pattern_out_of_order': 0, 'pairs_where_the_stored_harm_counters_fit_the_patterns': 48600, 'pairs_where_they_do_not_fit': 0, 'pairs_with_a_fixed_count': 47689}
+totals {'commands': 2716146, 'v2_denied': 396477, 'strictplain_denied': 741103, 'v2forms_denied': 706709, 'union_denied': 1137929, 'union2_denied': 1160262, 'p0000': 1555884, 'p1111': 396477, 'p0101': 254792, 'p0011': 220398, 'p0001': 198761, 'p0111': 89834}
+classes {'lo_h0001_only_union2_denies': 49962, 'lo_both_single_parts_allow': 51275, 'lo_only_the_forms_deny': 17835, 'lo_only_the_changed_core_denies': 9817, 'lo_both_deny': 188826, 'hi_h0001_only_union2_denies': 52436, 'hi_both_single_parts_allow': 53749, 'hi_only_the_forms_deny': 15361, 'hi_only_the_changed_core_denies': 7343, 'hi_both_deny': 191300, 'harm': 267753, 'h0000_union2_allows': 1313, 'h1111_v2_denies': 151523, 'commands_p0000': 1555884, 'commands_p0001': 198761, 'commands_p0101': 254792, 'commands_p0011': 220398, 'commands_p0111': 89834, 'commands_p1111': 396477, 'commands_p0001_in_pairs_with_no_fixed_count': 14587, 'pairs_with_no_fixed_count': 911}
+differences [] | base removed True
+python3 -B x_verdicts.py main,small 405  176.80s user 159.64s system 49% cpu 11:17.91 total

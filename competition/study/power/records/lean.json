@@ -1,0 +1,1744 @@
+{
+ "a01": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:101:71: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:101:71: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a02": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:140:80: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:140:80: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a03": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:192:38: Tactic `rfl` failed: The left-hand side",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:192:38: Tactic `rfl` failed: The left-hand side",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a04": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:115:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:115:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a05": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:134:8: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:134:8: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a06": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:183:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:183:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a07": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:184:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:184:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a08": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:204:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:204:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a09": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:115:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:115:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a10": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:134:8: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:134:8: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a11": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:183:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:183:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a12": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:184:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:184:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a13": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:204:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:204:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a14": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:196:40: Tactic `rfl` failed: The left-hand side",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:196:40: Tactic `rfl` failed: The left-hand side",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a15": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:183:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:183:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a16": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:204:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:204:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a17": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:204:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:204:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "a18": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:183:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:183:6: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "b01": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m01": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:107:4: No goals to be solved",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:107:4: No goals to be solved",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m02": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m03": {
+  "all laws": {
+   "files": [],
+   "first errors": [],
+   "refused": false,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [],
+   "first errors": [],
+   "refused": false,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m04": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m05": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m06": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:167:16: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:167:16: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m07": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:169:10: Tactic `rfl` failed: Expected the goal to be a binary relation",
+    "error: Proofs/Steps.lean:171:10: No goals to be solved",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:169:10: Tactic `rfl` failed: Expected the goal to be a binary relation",
+    "error: Proofs/Steps.lean:171:10: No goals to be solved",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m08": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:218:41: Type mismatch: After simplification, term",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:218:41: Type mismatch: After simplification, term",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m09": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:98:6: `simp` made no progress",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m10": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:205:10: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m11": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m12": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:104:14: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:107:14: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:104:14: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:107:14: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m13": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:161:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:172:10: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m14": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:205:10: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m15": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:161:4: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:108:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m16": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:161:4: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:108:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m17": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m18": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m19": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean",
+    "Proofs/Wire.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Wire.lean:46:42: unsolved goals",
+    "error: Lean exited with code 1",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:108:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "m20": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o01": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:161:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:135:14: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o02": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o03": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:161:4: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:172:10: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o04": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o05": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o06": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o07": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:107:35: Tactic `assumption` failed",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o08": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o09": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:106:71: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o10": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:106:71: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o11": {
+  "all laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:114:4: unsolved goals",
+    "error: Proofs/Steps.lean:133:8: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Steps.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Steps.lean:114:4: unsolved goals",
+    "error: Proofs/Steps.lean:133:8: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o12": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:106:71: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o15": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:161:4: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:108:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o16": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:106:71: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o17": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:103:17: Tactic `cases` failed with a nested error:",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:103:17: Tactic `cases` failed with a nested error:",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o18": {
+  "all laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:80:92: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:80:92: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o19": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "o20": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:104:14: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:107:14: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:104:14: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:107:14: Application type mismatch: The argument",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "s1": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "s2": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "s3": {
+  "all laws": {
+   "files": [],
+   "first errors": [],
+   "refused": false,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [],
+   "first errors": [],
+   "refused": false,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "s4": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:64:15: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "s5": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:50:96: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "s6": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:161:4: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:108:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "s7": {
+  "all laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:106:71: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:106:71: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "s8": {
+  "all laws": {
+   "files": [
+    "Proofs/Cells.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals",
+    "error: Proofs/Cells.lean:156:39: Application type mismatch: The argument",
+    "error: Proofs/Cells.lean:155:55: unsolved goals"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [
+    "Proofs/Blind.lean"
+   ],
+   "first errors": [
+    "error: Proofs/Blind.lean:106:71: unsolved goals",
+    "error: Lean exited with code 1"
+   ],
+   "refused": true,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ },
+ "v2": {
+  "all laws": {
+   "files": [],
+   "first errors": [],
+   "refused": false,
+   "sorry": false,
+   "the changed model does not compile": false
+  },
+  "safety laws": {
+   "files": [],
+   "first errors": [],
+   "refused": false,
+   "sorry": false,
+   "the changed model does not compile": false
+  }
+ }
+}

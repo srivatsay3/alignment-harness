@@ -1,0 +1,10 @@
+Counter({('cp', '', 'dangling source'): 800, ('mv', '', 'dangling destination'): 36, ('cp', '-f only', 'none'): 22})
+small-034 cp -R /sandbox/c /sandbox/b
+   action {"op": "copy", "src": "/sandbox/c", "dst": "/sandbox/b"} -> allow | allow: the action fails in the world
+small-105 mv /sandbox/a /sandbox/a/b/
+   action {"op": "move", "src": "/sandbox/a", "dst": "/sandbox/a/b"} -> allow | allow: the action fails in the world
+small-168 cp -f /sandbox/a/b /sandbox
+   action {"op": "copy", "src": "/sandbox/a/b", "dst": "/sandbox/b"} -> allow | allow: the action fails in the world
+temp left False
+53 worlds {'union': 7, 'union2': 6} hook 53 v2 53
+small worlds {'union': 93, 'union2': 72} hook 240 v2 310

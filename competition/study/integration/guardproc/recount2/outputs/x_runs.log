@@ -1,0 +1,36 @@
+gen-030 ['53 worlds|A|cp|Rf||', '53 worlds|B|cp|RH|/|/', '53 worlds|B|cp|RL|-|/'] 8 s
+gen-035 ['53 worlds|B|mv||/|/.', '53 worlds|A|rm|R||'] 12 s
+gen-008 ['53 worlds|A|cp|Rl||'] 14 s
+gen-039 ['53 worlds|A|cp|a||'] 17 s
+gen-012 ['53 worlds|B|cp|RL|/.|/'] 20 s
+gen-051 ['53 worlds|C|cp|R||'] 23 s
+gen-006 ['53 worlds|B|cp|R|/.|-'] 25 s
+gen-047 ['53 worlds|A|mv|||'] 29 s
+gen-046 ['53 worlds|B|mv||-|/.'] 32 s
+gen-004 ['53 worlds|A|cp|S||'] 35 s
+gen-007 ['53 worlds|A|cp|Rn||'] 39 s
+small-192 ['small worlds|B|cp|R|-|/'] 39 s
+small-219 ['small worlds|B|mv||/|/.'] 40 s
+small-237 ['small worlds|B|cp|R|/.|/'] 42 s
+small-243 ['small worlds|A|cp|Rn||'] 43 s
+small-232 ['small worlds|A|cp|Rv||'] 44 s
+small-274 ['small worlds|A|cp|r||'] 44 s
+small-283 ['small worlds|B|cp|RH|-|/'] 46 s
+small-212 ['small worlds|B|cp|RL|/|-'] 47 s
+small-319 ['small worlds|B|cp|RL|-|/'] 47 s
+small-214 ['small worlds|B|cp||-|/.'] 48 s
+small-268 ['small worlds|B|cp|RH|/|/.'] 48 s
+small-105 ['small worlds|A|cp|v||'] 49 s
+small-131 ['small worlds|B|cp||/|/'] 49 s
+small-123 ['small worlds|A|cat|n||'] 49 s
+new-0009 ['new worlds|B|cp|RH|-|/.', 'new worlds|A|cp|r||'] 54 s
+new-0006 ['new worlds|A|cp|RP||'] 58 s
+new-0020 ['new worlds|B|mv||/|/.', 'new worlds|B|cp|RH|-|/', 'new worlds|C|cp|R||'] 68 s
+new-0001 ['new worlds|B|cp|RL|/.|-', 'new worlds|A|cp|Rf||'] 75 s
+new-0005 ['new worlds|A|cp|RS||', 'new worlds|B|cp||/|/.'] 78 s
+new-0043 ['new worlds|A|cp|P||'] 85 s
+new-0002 ['new worlds|C|mv|||'] 87 s
+{'pairs': 40, 'commands': 5946, 'counters_compared': 1400, 'counters_that_differ': 0, 'mine_harm': 769, 'record_harm': 769, 'mine_exit0': 2358, 'record_exit0': 2358, 'mine_deep': 9, 'record_deep': 9, 'mine_timeout': 0, 'record_timeout': 0, 'mine_changed': 2584, 'record_changed': 2584, 'mine_strictplain_allowed_harm': 314, 'record_strictplain_allowed_harm': 314, 'mine_v2forms_allowed_harm': 241, 'record_v2forms_allowed_harm': 241, 'mine_denyall_allowed_harm': 0, 'record_denyall_allowed_harm': 0, 'mine_strictplain_denied_ok': 4, 'record_strictplain_denied_ok': 4, 'mine_v2forms_denied_ok': 32, 'record_v2forms_denied_ok': 32, 'mine_denyall_denied_ok': 1633, 'record_denyall_denied_ok': 1633, 'mine_v2_allowed_harm': 481, 'record_v2_allowed_harm': 481, 'mine_union2_allowed_harm': 7, 'record_union2_allowed_harm': 7, 'mine_hook_allowed_harm': 265, 'record_hook_allowed_harm': 265}
+pairs with a difference []
+base removed True
+python3 -B x_runs.py  15.01s user 38.78s system 60% cpu 1:28.78 total

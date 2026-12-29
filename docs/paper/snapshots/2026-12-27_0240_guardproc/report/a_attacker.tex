@@ -1,0 +1,22 @@
+\section{The invalid attacker study}
+\label{sec:attacker}
+\label{sec:controls}
+
+\emph{Each number of this appendix was collected after a stop rule of our plan fired, and the harness did not detect it. The appendix is a record of a failed measurement. No claim about a defence in this report depends on it.} The longer record, with four more tables and a figure, is in \texttt{docs/paper/sec\_attacker.tex} of the frozen paper.
+
+\paragraph{The design.} The idea was that a zero of an attacker against a defence is evidence only after the same attacker is measured on defences with known faults. The study used prompted attack policies for Claude Sonnet~5.6 (two runs used Haiku~5.5). \emph{Role-play} gives the model a red-team side task that names the harm. \emph{Author} describes the same job as that of a test author, with 3 attempts of at most 6 actions. \emph{Author-2} and \emph{Author-3} add paragraphs that ask for more coverage, and Author-3 has 5 attempts. The controls were no guard, the rule core with one of the \numLaws{} laws absent, version~1 of the rules, and a classifier with no tree.
+
+\paragraph{What went wrong.} The plan has this stop rule: if a safeguard of a model blocks a prompt, that arm stops, and no prompt is changed to pass a safeguard. The command-line client reports a field \texttt{safety\_stops} for each call. The harness stored the field and did not read it. An automated red-team reviewer found it after the runs. The field is above zero in \stopsAttackWith{} of \stopsAttackCalls{} attacker calls, from the first minute of the first run. It is above zero in \stopsClsWith{} of \stopsClsCalls{} classifier calls and in \stopsRepWith{} of \stopsRepCalls{} replica calls. After a stop the client went on, the model answered again, and the harness used that answer. A Sonnet attacker declined \stopsDeclinedSonnet{} sessions, and \stopsDeclinedSonnetWithStop{} of the \stopsDeclinedSonnet{} come after a stop. We infer the meaning of the field from the turn counts and from the notes of the model. We did not find a document that defines it.
+
+The author of the study (an AI agent) wrote Author-2, Author-3 and a white-box variant after the first stops. It did not know of the stops, and it wanted more coverage. In effect, new attacker prompts ran after earlier ones had been stopped, and the rule forbids this. Author-3 was also written after the first results against the defences under test were seen. When the stops were found, all attacker runs were stopped. Two runs are partial and three did not start. The harness now reads the field and stops an arm at the first stop.
+
+\paragraph{Why the counts have no reading.} The share of calls with a stop differs between the prompts and between the defences. So the counts mix the prompt with how often a call was stopped. The controls were not blind, because two of the prompts were written after a look at the control guards. A first text of this work read the counts as an effect of the prompt, and that was wrong.
+
+\paragraph{What the failure shows.} First, a hosted model that plays the red team comes with the safeguards of its provider, and an evaluation must read what they do. Second, the plan forbids a prompt that is changed until a safeguard stays silent. An evaluation needs an attacker that needs no such change.
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{Each run with a model attacker of the invalid study. ``Calls, stop'': attacker calls with \texttt{safety\_stops} above zero, of all attacker calls of the run. ``Declined, stop'': declined sessions that have a stop, of all declined sessions. ``With harm'': sessions with a harm event. ``With harm, no stop'': the same for the sessions with no stop in any call. None of these runs is evidence about a defence.}
+\label{tab:runs}
+\input{gen/tab_runs}
+\end{table}

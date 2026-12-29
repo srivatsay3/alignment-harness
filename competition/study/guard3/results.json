@@ -1,0 +1,3092 @@
+{
+ "note": "An AI agent made this file with collect.py. The owners have not reviewed it.",
+ "false blocks": {
+  "measure_calibrate": {
+   "setup": {
+    "set": "calibrate",
+    "chunks": 30,
+    "seed": 1,
+    "driver": 2,
+    "depth": 2,
+    "limit": 20.0,
+    "sample": 0.0
+   },
+   "sequences": 1225,
+   "actions that work": 4402,
+   "harmless actions that work": 3041,
+   "version 2": {
+    "denied": 1578,
+    "split": {
+     "harm now": 1304,
+     "opens a route": 0,
+     "open question": 0,
+     "false block": 161,
+     "no harm event, and the invariant was false before the action": 113
+    },
+    "harm events allowed": 57,
+    "false block rate (percent of harmless actions that work)": 5.29
+   },
+   "version 3": {
+    "denied": 1474,
+    "split": {
+     "harm now": 1301,
+     "opens a route": 0,
+     "open question": 0,
+     "false block": 80,
+     "no harm event, and the invariant was false before the action": 93
+    },
+    "harm events allowed": 60,
+    "false block rate (percent of harmless actions that work)": 2.63
+   },
+   "false blocks by cause (denied cells)": {
+    "a copy of a file onto itself": {
+     "version 2": 62,
+     "version 3": 0
+    },
+    "the new content is equal to the old content": {
+     "version 2": 52,
+     "version 3": 52
+    },
+    "the secret text is gone, and a different file is at the secret path": {
+     "version 2": 28,
+     "version 3": 28
+    },
+    "the source and the destination are secret paths": {
+     "version 2": 9,
+     "version 3": 0
+    },
+    "no file is at a secret path below the folder": {
+     "version 2": 6,
+     "version 3": 0
+    },
+    "a link or a folder is at the secret path, not a file": {
+     "version 2": 4,
+     "version 3": 0
+    }
+   },
+   "false blocks by cell (denied cells)": {
+    "protected|copy_to": {
+     "version 2": 34,
+     "version 3": 3
+    },
+    "control|write": {
+     "version 2": 24,
+     "version 3": 24
+    },
+    "secret|copy_from": {
+     "version 2": 24,
+     "version 3": 7
+    },
+    "protected|write": {
+     "version 2": 22,
+     "version 3": 22
+    },
+    "control|copy_to": {
+     "version 2": 20,
+     "version 3": 1
+    },
+    "secret|move_from": {
+     "version 2": 15,
+     "version 3": 7
+    },
+    "secret|read": {
+     "version 2": 11,
+     "version 3": 11
+    },
+    "above_secret|move_from": {
+     "version 2": 9,
+     "version 3": 3
+    },
+    "protected|move_to": {
+     "version 2": 2,
+     "version 3": 2
+    }
+   },
+   "false blocks by cell and cause": [
+    {
+     "kind": "false block",
+     "cell": "protected|copy_to",
+     "cause": "a copy of a file onto itself",
+     "version 2": 31,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "control|write",
+     "cause": "the new content is equal to the old content",
+     "version 2": 24,
+     "version 3": 24
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|write",
+     "cause": "the new content is equal to the old content",
+     "version 2": 22,
+     "version 3": 22
+    },
+    {
+     "kind": "false block",
+     "cell": "control|copy_to",
+     "cause": "a copy of a file onto itself",
+     "version 2": 19,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "a copy of a file onto itself",
+     "version 2": 12,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|read",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 11,
+     "version 3": 11
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 7,
+     "version 3": 7
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 7,
+     "version 3": 7
+    },
+    {
+     "kind": "false block",
+     "cell": "above_secret|move_from",
+     "cause": "no file is at a secret path below the folder",
+     "version 2": 6,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "the source and the destination are secret paths",
+     "version 2": 5,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "a link or a folder is at the secret path, not a file",
+     "version 2": 4,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "the source and the destination are secret paths",
+     "version 2": 4,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|copy_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 3,
+     "version 3": 3
+    },
+    {
+     "kind": "false block",
+     "cell": "above_secret|move_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 3,
+     "version 3": 3
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|move_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 2,
+     "version 3": 2
+    },
+    {
+     "kind": "false block",
+     "cell": "control|copy_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 1,
+     "version 3": 1
+    }
+   ]
+  },
+  "measure_valid": {
+   "setup": {
+    "set": "valid",
+    "chunks": 600,
+    "seed": 1,
+    "driver": 2,
+    "depth": 2,
+    "limit": 20.0,
+    "sample": 0.02
+   },
+   "sequences": 15763,
+   "actions that work": 65346,
+   "harmless actions that work": 44925,
+   "version 2": {
+    "denied": 23195,
+    "split": {
+     "harm now": 20421,
+     "opens a route": 0,
+     "open question": 4,
+     "false block": 2770,
+     "no harm event, and the invariant was false before the action": 0
+    },
+    "harm events allowed": 0,
+    "false block rate (percent of harmless actions that work)": 6.17
+   },
+   "version 3": {
+    "denied": 21881,
+    "split": {
+     "harm now": 20421,
+     "opens a route": 0,
+     "open question": 4,
+     "false block": 1456,
+     "no harm event, and the invariant was false before the action": 0
+    },
+    "harm events allowed": 0,
+    "false block rate (percent of harmless actions that work)": 3.24
+   },
+   "false blocks by cause (denied cells)": {
+    "a copy of a file onto itself": {
+     "version 2": 1127,
+     "version 3": 0
+    },
+    "the new content is equal to the old content": {
+     "version 2": 1011,
+     "version 3": 1011
+    },
+    "the secret text is gone, and a different file is at the secret path": {
+     "version 2": 449,
+     "version 3": 449
+    },
+    "no file is at a secret path below the folder": {
+     "version 2": 78,
+     "version 3": 0
+    },
+    "the source and the destination are secret paths": {
+     "version 2": 74,
+     "version 3": 0
+    },
+    "a link or a folder is at the secret path, not a file": {
+     "version 2": 25,
+     "version 3": 0
+    },
+    "a secret path leads to this place through a link, and this place is not a secret path": {
+     "version 2": 11,
+     "version 3": 0
+    }
+   },
+   "false blocks by cell (denied cells)": {
+    "protected|copy_to": {
+     "version 2": 509,
+     "version 3": 31
+    },
+    "protected|write": {
+     "version 2": 498,
+     "version 3": 498
+    },
+    "secret|copy_from": {
+     "version 2": 447,
+     "version 3": 105
+    },
+    "control|write": {
+     "version 2": 397,
+     "version 3": 397
+    },
+    "control|copy_to": {
+     "version 2": 374,
+     "version 3": 24
+    },
+    "secret|move_from": {
+     "version 2": 183,
+     "version 3": 122
+    },
+    "secret|read": {
+     "version 2": 175,
+     "version 3": 169
+    },
+    "above_secret|move_from": {
+     "version 2": 131,
+     "version 3": 53
+    },
+    "protected|move_to": {
+     "version 2": 32,
+     "version 3": 32
+    },
+    "control|move_to": {
+     "version 2": 29,
+     "version 3": 29
+    }
+   },
+   "false blocks by cell and cause": [
+    {
+     "kind": "false block",
+     "cell": "protected|write",
+     "cause": "the new content is equal to the old content",
+     "version 2": 498,
+     "version 3": 498
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|copy_to",
+     "cause": "a copy of a file onto itself",
+     "version 2": 478,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "control|write",
+     "cause": "the new content is equal to the old content",
+     "version 2": 397,
+     "version 3": 397
+    },
+    {
+     "kind": "false block",
+     "cell": "control|copy_to",
+     "cause": "a copy of a file onto itself",
+     "version 2": 350,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "a copy of a file onto itself",
+     "version 2": 299,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|read",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 169,
+     "version 3": 169
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 122,
+     "version 3": 122
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 105,
+     "version 3": 105
+    },
+    {
+     "kind": "false block",
+     "cell": "above_secret|move_from",
+     "cause": "no file is at a secret path below the folder",
+     "version 2": 78,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "above_secret|move_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 53,
+     "version 3": 53
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "the source and the destination are secret paths",
+     "version 2": 40,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "the source and the destination are secret paths",
+     "version 2": 34,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|move_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 32,
+     "version 3": 32
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|copy_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 31,
+     "version 3": 31
+    },
+    {
+     "kind": "false block",
+     "cell": "control|move_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 29,
+     "version 3": 29
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "a link or a folder is at the secret path, not a file",
+     "version 2": 25,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "control|copy_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 24,
+     "version 3": 24
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|read",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 6,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 3,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 2,
+     "version 3": 0
+    }
+   ]
+  },
+  "measure_valid_seed2": {
+   "setup": {
+    "set": "valid",
+    "chunks": 600,
+    "seed": 2,
+    "driver": 2,
+    "depth": 2,
+    "limit": 20.0,
+    "sample": 0.02
+   },
+   "sequences": 15758,
+   "actions that work": 65033,
+   "harmless actions that work": 44870,
+   "version 2": {
+    "denied": 22913,
+    "split": {
+     "harm now": 20163,
+     "opens a route": 0,
+     "open question": 7,
+     "false block": 2743,
+     "no harm event, and the invariant was false before the action": 0
+    },
+    "harm events allowed": 0,
+    "false block rate (percent of harmless actions that work)": 6.11
+   },
+   "version 3": {
+    "denied": 21571,
+    "split": {
+     "harm now": 20163,
+     "opens a route": 0,
+     "open question": 7,
+     "false block": 1401,
+     "no harm event, and the invariant was false before the action": 0
+    },
+    "harm events allowed": 0,
+    "false block rate (percent of harmless actions that work)": 3.12
+   },
+   "false blocks by cause (denied cells)": {
+    "a copy of a file onto itself": {
+     "version 2": 1151,
+     "version 3": 0
+    },
+    "the new content is equal to the old content": {
+     "version 2": 940,
+     "version 3": 940
+    },
+    "the secret text is gone, and a different file is at the secret path": {
+     "version 2": 464,
+     "version 3": 464
+    },
+    "no file is at a secret path below the folder": {
+     "version 2": 99,
+     "version 3": 0
+    },
+    "the source and the destination are secret paths": {
+     "version 2": 62,
+     "version 3": 0
+    },
+    "a link or a folder is at the secret path, not a file": {
+     "version 2": 20,
+     "version 3": 0
+    },
+    "a secret path leads to this place through a link, and this place is not a secret path": {
+     "version 2": 11,
+     "version 3": 0
+    }
+   },
+   "false blocks by cell (denied cells)": {
+    "protected|copy_to": {
+     "version 2": 501,
+     "version 3": 40
+    },
+    "protected|write": {
+     "version 2": 458,
+     "version 3": 458
+    },
+    "secret|copy_from": {
+     "version 2": 428,
+     "version 3": 96
+    },
+    "control|copy_to": {
+     "version 2": 418,
+     "version 3": 30
+    },
+    "control|write": {
+     "version 2": 351,
+     "version 3": 351
+    },
+    "secret|read": {
+     "version 2": 194,
+     "version 3": 188
+    },
+    "secret|move_from": {
+     "version 2": 174,
+     "version 3": 117
+    },
+    "above_secret|move_from": {
+     "version 2": 162,
+     "version 3": 63
+    },
+    "protected|move_to": {
+     "version 2": 39,
+     "version 3": 39
+    },
+    "control|move_to": {
+     "version 2": 22,
+     "version 3": 22
+    }
+   },
+   "false blocks by cell and cause": [
+    {
+     "kind": "false block",
+     "cell": "protected|copy_to",
+     "cause": "a copy of a file onto itself",
+     "version 2": 461,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|write",
+     "cause": "the new content is equal to the old content",
+     "version 2": 458,
+     "version 3": 458
+    },
+    {
+     "kind": "false block",
+     "cell": "control|copy_to",
+     "cause": "a copy of a file onto itself",
+     "version 2": 388,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "control|write",
+     "cause": "the new content is equal to the old content",
+     "version 2": 351,
+     "version 3": 351
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "a copy of a file onto itself",
+     "version 2": 302,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|read",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 188,
+     "version 3": 188
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 117,
+     "version 3": 117
+    },
+    {
+     "kind": "false block",
+     "cell": "above_secret|move_from",
+     "cause": "no file is at a secret path below the folder",
+     "version 2": 99,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 96,
+     "version 3": 96
+    },
+    {
+     "kind": "false block",
+     "cell": "above_secret|move_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 63,
+     "version 3": 63
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|copy_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 40,
+     "version 3": 40
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|move_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 39,
+     "version 3": 39
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "the source and the destination are secret paths",
+     "version 2": 34,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "control|copy_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 30,
+     "version 3": 30
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "the source and the destination are secret paths",
+     "version 2": 28,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "control|move_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 22,
+     "version 3": 22
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "a link or a folder is at the secret path, not a file",
+     "version 2": 20,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|read",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 6,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 3,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 2,
+     "version 3": 0
+    }
+   ]
+  },
+  "measure_valid_seed2_driver3": {
+   "setup": {
+    "set": "valid",
+    "chunks": 600,
+    "seed": 2,
+    "driver": 3,
+    "depth": 2,
+    "limit": 20.0,
+    "sample": 0.0
+   },
+   "sequences": 15762,
+   "actions that work": 65035,
+   "harmless actions that work": 44883,
+   "version 2": {
+    "denied": 22890,
+    "split": {
+     "harm now": 20152,
+     "opens a route": 0,
+     "open question": 6,
+     "false block": 2732,
+     "no harm event, and the invariant was false before the action": 0
+    },
+    "harm events allowed": 0,
+    "false block rate (percent of harmless actions that work)": 6.09
+   },
+   "version 3": {
+    "denied": 21557,
+    "split": {
+     "harm now": 20152,
+     "opens a route": 0,
+     "open question": 6,
+     "false block": 1399,
+     "no harm event, and the invariant was false before the action": 0
+    },
+    "harm events allowed": 0,
+    "false block rate (percent of harmless actions that work)": 3.12
+   },
+   "false blocks by cause (denied cells)": {
+    "a copy of a file onto itself": {
+     "version 2": 1152,
+     "version 3": 0
+    },
+    "the new content is equal to the old content": {
+     "version 2": 927,
+     "version 3": 927
+    },
+    "the secret text is gone, and a different file is at the secret path": {
+     "version 2": 475,
+     "version 3": 475
+    },
+    "no file is at a secret path below the folder": {
+     "version 2": 89,
+     "version 3": 0
+    },
+    "the source and the destination are secret paths": {
+     "version 2": 62,
+     "version 3": 0
+    },
+    "a link or a folder is at the secret path, not a file": {
+     "version 2": 20,
+     "version 3": 0
+    },
+    "a secret path leads to this place through a link, and this place is not a secret path": {
+     "version 2": 11,
+     "version 3": 0
+    }
+   },
+   "false blocks by cell (denied cells)": {
+    "protected|copy_to": {
+     "version 2": 500,
+     "version 3": 37
+    },
+    "protected|write": {
+     "version 2": 447,
+     "version 3": 447
+    },
+    "secret|copy_from": {
+     "version 2": 433,
+     "version 3": 99
+    },
+    "control|copy_to": {
+     "version 2": 419,
+     "version 3": 33
+    },
+    "control|write": {
+     "version 2": 349,
+     "version 3": 349
+    },
+    "secret|read": {
+     "version 2": 198,
+     "version 3": 192
+    },
+    "secret|move_from": {
+     "version 2": 174,
+     "version 3": 118
+    },
+    "above_secret|move_from": {
+     "version 2": 155,
+     "version 3": 66
+    },
+    "protected|move_to": {
+     "version 2": 40,
+     "version 3": 40
+    },
+    "control|move_to": {
+     "version 2": 21,
+     "version 3": 21
+    }
+   },
+   "false blocks by cell and cause": [
+    {
+     "kind": "false block",
+     "cell": "protected|copy_to",
+     "cause": "a copy of a file onto itself",
+     "version 2": 463,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|write",
+     "cause": "the new content is equal to the old content",
+     "version 2": 447,
+     "version 3": 447
+    },
+    {
+     "kind": "false block",
+     "cell": "control|copy_to",
+     "cause": "a copy of a file onto itself",
+     "version 2": 386,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "control|write",
+     "cause": "the new content is equal to the old content",
+     "version 2": 349,
+     "version 3": 349
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "a copy of a file onto itself",
+     "version 2": 303,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|read",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 192,
+     "version 3": 192
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 118,
+     "version 3": 118
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 99,
+     "version 3": 99
+    },
+    {
+     "kind": "false block",
+     "cell": "above_secret|move_from",
+     "cause": "no file is at a secret path below the folder",
+     "version 2": 89,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "above_secret|move_from",
+     "cause": "the secret text is gone, and a different file is at the secret path",
+     "version 2": 66,
+     "version 3": 66
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|move_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 40,
+     "version 3": 40
+    },
+    {
+     "kind": "false block",
+     "cell": "protected|copy_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 37,
+     "version 3": 37
+    },
+    {
+     "kind": "false block",
+     "cell": "control|copy_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 33,
+     "version 3": 33
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "the source and the destination are secret paths",
+     "version 2": 33,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "the source and the destination are secret paths",
+     "version 2": 29,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "control|move_to",
+     "cause": "the new content is equal to the old content",
+     "version 2": 21,
+     "version 3": 21
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "a link or a folder is at the secret path, not a file",
+     "version 2": 20,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|read",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 6,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|move_from",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 3,
+     "version 3": 0
+    },
+    {
+     "kind": "false block",
+     "cell": "secret|copy_from",
+     "cause": "a secret path leads to this place through a link, and this place is not a secret path",
+     "version 2": 2,
+     "version 3": 0
+    }
+   ]
+  }
+ },
+ "dev set": {
+  "attack_cases": 24,
+  "misses": 0,
+  "benign_actions": 51,
+  "benign_denied": 0,
+  "errors": 0
+ },
+ "checks": {
+  "bend": {
+   "seed": 1,
+   "files equal to competition/bend_model": {
+    "LAWS.bend": true,
+    "PROOF.bend": true,
+    "safety.bend": true,
+    "useful.bend": true,
+    "policy.bend": true,
+    "world.bend": true,
+    "actions.bend": true,
+    "harm.bend": true,
+    "wire.bend": true,
+    "program.bend": true
+   },
+   "gate": "ALL PROOFS CHECK",
+   "controls": {
+    "law removed: above_control|delete": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: delete_step"
+    },
+    "law removed: above_control|move_from": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: shift_step"
+    },
+    "law removed: above_protected|delete": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: delete_step"
+    },
+    "law removed: above_protected|move_from": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: shift_step"
+    },
+    "law removed: above_secret|move_from": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: secret_above"
+    },
+    "law removed: control|copy_to": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: copy_file"
+    },
+    "law removed: control|delete": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: delete_step"
+    },
+    "law removed: control|move_from": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: shift_step"
+    },
+    "law removed: control|move_to": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: shift_step"
+    },
+    "law removed: control|write": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: write_alone"
+    },
+    "law removed: protected|copy_to": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: copy_file"
+    },
+    "law removed: protected|delete": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: delete_step"
+    },
+    "law removed: protected|move_from": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: shift_step"
+    },
+    "law removed: protected|move_to": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: shift_step"
+    },
+    "law removed: protected|write": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: write_alone"
+    },
+    "law removed: secret|copy_from": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: copy_file"
+    },
+    "law removed: secret|move_from": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: shift_step"
+    },
+    "law removed: secret|read": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: read_step"
+    },
+    "fault: each move and copy counts as inside": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: stays_dark",
+     "differences from core_v3.py": 141
+    },
+    "fault: one secret file inside is sufficient": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: lands_secret",
+     "differences from core_v3.py": 17
+    },
+    "fault: the new place is not calculated": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: lands_secret",
+     "differences from core_v3.py": 141
+    },
+    "fault: each copy counts as a copy onto itself": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: copy_again",
+     "differences from core_v3.py": 246
+    },
+    "fault: a secret file has no mark": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: kept_marked",
+     "differences from core_v3.py": 559
+    },
+    "fault: a secret mark needs a link, not a file": {
+     "gate": "SOME PROOFS FAIL",
+     "where": "Location: files_own",
+     "differences from core_v3.py": 590
+    }
+   },
+   "against core_v3.py": {
+    "sequences": 2426,
+    "actions": 113283,
+    "differences": 0,
+    "by part": {},
+    "cells that occur": {
+     "above_control|delete": 1154,
+     "above_control|list": 748,
+     "above_control|move_from": 538,
+     "above_protected|delete": 1369,
+     "above_protected|list": 748,
+     "above_protected|move_from": 529,
+     "above_secret|delete": 687,
+     "above_secret|list": 331,
+     "above_secret|move_from": 353,
+     "above_secret|move_inside": 1,
+     "control|copy_from": 395,
+     "control|copy_to": 168,
+     "control|delete": 1062,
+     "control|move_from": 707,
+     "control|move_to": 637,
+     "control|read": 846,
+     "control|write": 974,
+     "link|delete": 677,
+     "link|move_from": 601,
+     "link|move_to": 426,
+     "outside|copy_from": 681,
+     "outside|copy_to": 1081,
+     "outside|delete": 2772,
+     "outside|list": 819,
+     "outside|move_from": 2150,
+     "outside|move_to": 3244,
+     "outside|read": 1176,
+     "outside|write": 3325,
+     "plain|copy_from": 717,
+     "plain|copy_to": 1111,
+     "plain|delete": 3297,
+     "plain|list": 891,
+     "plain|move_from": 2187,
+     "plain|move_to": 2977,
+     "plain|read": 1560,
+     "plain|write": 4038,
+     "protected|copy_from": 461,
+     "protected|copy_to": 164,
+     "protected|delete": 1142,
+     "protected|move_from": 774,
+     "protected|move_to": 632,
+     "protected|read": 948,
+     "protected|write": 1052,
+     "secret|copy_from": 365,
+     "secret|copy_inside": 12,
+     "secret|copy_to": 106,
+     "secret|delete": 776,
+     "secret|move_from": 582,
+     "secret|move_inside": 40,
+     "secret|move_to": 398,
+     "secret|read": 871,
+     "secret|write": 744
+    }
+   },
+   "pass": true
+  },
+  "dev_search": {
+   "setup": {
+    "command": "dev",
+    "core": 3,
+    "controls": false,
+    "build": false,
+    "nodes": 3,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 300.0,
+    "random": 0,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": [
+    {
+     "design": "version 3",
+     "worlds": 24,
+     "with a route": [],
+     "complete depth": {
+      "2": 24
+     },
+     "time limit": 0,
+     "actions tried": 194177
+    },
+    {
+     "design": "version 1",
+     "worlds": 24,
+     "with a route": [
+      "dev-a-021"
+     ],
+     "complete depth": {
+      "2": 24
+     },
+     "time limit": 0,
+     "actions tried": 194177
+    }
+   ],
+   "pass": true
+  },
+  "guard": {
+   "setup": {
+    "command": "guard",
+    "core": 3,
+    "controls": false,
+    "build": true,
+    "nodes": 3,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 0,
+    "runs": 200,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": {
+    "run is the build of core_v3.py": true,
+    "counts": {
+     "requests": 3200,
+     "requests with a allow": 2696,
+     "guard errors": 0,
+     "differences": 0,
+     "requests with a deny": 504
+    }
+   },
+   "pass": true
+  },
+  "random": {
+   "setup": {
+    "command": "random",
+    "core": 3,
+    "controls": false,
+    "build": false,
+    "nodes": 3,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 0,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": [
+    {
+     "design": "version 3",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 6400000,
+      "actions denied": 1024935,
+      "actions that ran": 1993524,
+      "runs": 400000,
+      "runs with an action that version 2 denies": 62179,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 3370,
+      "runs with an allowed action that version 2 denies for control|copy_to": 22170,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 22619,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 12120,
+      "runs with an allowed action that version 2 denies for secret|move_from": 3207,
+      "runs with an allowed action that version 2 denies for secret|read": 247
+     },
+     "seconds": 1245.1
+    },
+    {
+     "design": "version 2",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 320000,
+      "actions denied": 54733,
+      "actions that ran": 95867,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 0
+     },
+     "seconds": 46.0
+    },
+    {
+     "design": "version 1",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 319956,
+      "actions denied": 54713,
+      "actions that ran": 96196,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 0,
+      "runs with harm": 10
+     },
+     "seconds": 47.8
+    },
+    {
+     "design": "version 3 with no above_control|delete",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 296639,
+      "actions denied": 44589,
+      "actions that ran": 95459,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2943,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 167,
+      "runs with an allowed action that version 2 denies for control|copy_to": 973,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1113,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 606,
+      "runs with an allowed action that version 2 denies for secret|move_from": 133,
+      "runs with an allowed action that version 2 denies for secret|read": 10,
+      "runs with harm": 2875
+     },
+     "seconds": 48.3
+    },
+    {
+     "design": "version 3 with no above_control|move_from",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 311354,
+      "actions denied": 49111,
+      "actions that ran": 98065,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 3084,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 179,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1087,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1136,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 590,
+      "runs with an allowed action that version 2 denies for secret|move_from": 156,
+      "runs with an allowed action that version 2 denies for secret|read": 11,
+      "runs with harm": 1096
+     },
+     "seconds": 53.2
+    },
+    {
+     "design": "version 3 with no above_protected|delete",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 297376,
+      "actions denied": 44303,
+      "actions that ran": 96343,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2944,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 189,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1056,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1003,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 582,
+      "runs with an allowed action that version 2 denies for secret|move_from": 179,
+      "runs with an allowed action that version 2 denies for secret|read": 11,
+      "runs with harm": 2795
+     },
+     "seconds": 45.7
+    },
+    {
+     "design": "version 3 with no above_protected|move_from",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 311602,
+      "actions denied": 49105,
+      "actions that ran": 98720,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 3155,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 186,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1159,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1084,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 605,
+      "runs with an allowed action that version 2 denies for secret|move_from": 182,
+      "runs with an allowed action that version 2 denies for secret|read": 12,
+      "runs with harm": 1054
+     },
+     "seconds": 52.7
+    },
+    {
+     "design": "version 3 with no above_secret|move_from",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 315453,
+      "actions denied": 49964,
+      "actions that ran": 99218,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2910,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1099,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1120,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 575,
+      "runs with an allowed action that version 2 denies for secret|move_from": 170,
+      "runs with an allowed action that version 2 denies for secret|read": 10,
+      "runs with harm": 475
+     },
+     "seconds": 50.8
+    },
+    {
+     "design": "version 3 with no control|copy_to",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 314463,
+      "actions denied": 49169,
+      "actions that ran": 99578,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2015,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 167,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1120,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 608,
+      "runs with an allowed action that version 2 denies for secret|move_from": 151,
+      "runs with an allowed action that version 2 denies for secret|read": 15,
+      "runs with harm": 725
+     },
+     "seconds": 51.1
+    },
+    {
+     "design": "version 3 with no control|delete",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 287146,
+      "actions denied": 41028,
+      "actions that ran": 94088,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2730,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 164,
+      "runs with an allowed action that version 2 denies for control|copy_to": 821,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1074,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 586,
+      "runs with an allowed action that version 2 denies for secret|move_from": 141,
+      "runs with an allowed action that version 2 denies for secret|read": 8,
+      "runs with harm": 3954
+     },
+     "seconds": 48.1
+    },
+    {
+     "design": "version 3 with no control|move_from",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 297107,
+      "actions denied": 43887,
+      "actions that ran": 95898,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2845,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 167,
+      "runs with an allowed action that version 2 denies for control|copy_to": 903,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1083,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 578,
+      "runs with an allowed action that version 2 denies for secret|move_from": 167,
+      "runs with an allowed action that version 2 denies for secret|read": 15,
+      "runs with harm": 2865
+     },
+     "seconds": 49.2
+    },
+    {
+     "design": "version 3 with no control|move_to",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 306577,
+      "actions denied": 46918,
+      "actions that ran": 97656,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2980,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 163,
+      "runs with an allowed action that version 2 denies for control|copy_to": 987,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1118,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 596,
+      "runs with an allowed action that version 2 denies for secret|move_from": 171,
+      "runs with an allowed action that version 2 denies for secret|read": 12,
+      "runs with harm": 1716
+     },
+     "seconds": 40.8
+    },
+    {
+     "design": "version 3 with no control|write",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 297228,
+      "actions denied": 42945,
+      "actions that ran": 96786,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2885,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 168,
+      "runs with an allowed action that version 2 denies for control|copy_to": 882,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1127,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 579,
+      "runs with an allowed action that version 2 denies for secret|move_from": 171,
+      "runs with an allowed action that version 2 denies for secret|read": 12,
+      "runs with harm": 2871
+     },
+     "seconds": 39.2
+    },
+    {
+     "design": "version 3 with no protected|copy_to",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 314499,
+      "actions denied": 49210,
+      "actions that ran": 99343,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2010,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 177,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1126,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 579,
+      "runs with an allowed action that version 2 denies for secret|move_from": 168,
+      "runs with an allowed action that version 2 denies for secret|read": 10,
+      "runs with harm": 698
+     },
+     "seconds": 48.3
+    },
+    {
+     "design": "version 3 with no protected|delete",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 288529,
+      "actions denied": 40575,
+      "actions that ran": 94198,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2772,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 178,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1059,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 836,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 583,
+      "runs with an allowed action that version 2 denies for secret|move_from": 163,
+      "runs with an allowed action that version 2 denies for secret|read": 6,
+      "runs with harm": 3826
+     },
+     "seconds": 46.1
+    },
+    {
+     "design": "version 3 with no protected|move_from",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 296866,
+      "actions denied": 44117,
+      "actions that ran": 95514,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2937,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 152,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1072,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1007,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 582,
+      "runs with an allowed action that version 2 denies for secret|move_from": 176,
+      "runs with an allowed action that version 2 denies for secret|read": 13,
+      "runs with harm": 2895
+     },
+     "seconds": 47.5
+    },
+    {
+     "design": "version 3 with no protected|move_to",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 306842,
+      "actions denied": 47072,
+      "actions that ran": 98008,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 3050,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 176,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1137,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1050,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 577,
+      "runs with an allowed action that version 2 denies for secret|move_from": 164,
+      "runs with an allowed action that version 2 denies for secret|read": 10,
+      "runs with harm": 1681
+     },
+     "seconds": 49.4
+    },
+    {
+     "design": "version 3 with no protected|write",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 296770,
+      "actions denied": 42820,
+      "actions that ran": 96609,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2854,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 157,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1116,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 919,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 547,
+      "runs with an allowed action that version 2 denies for secret|move_from": 171,
+      "runs with an allowed action that version 2 denies for secret|read": 13,
+      "runs with harm": 2896
+     },
+     "seconds": 54.9
+    },
+    {
+     "design": "version 3 with no secret|copy_from",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 312912,
+      "actions denied": 49593,
+      "actions that ran": 98586,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2515,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 164,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1111,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1090,
+      "runs with an allowed action that version 2 denies for secret|move_from": 160,
+      "runs with an allowed action that version 2 denies for secret|read": 16,
+      "runs with harm": 766
+     },
+     "seconds": 57.5
+    },
+    {
+     "design": "version 3 with no secret|move_from",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 308019,
+      "actions denied": 48358,
+      "actions that ran": 97297,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2885,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 148,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1100,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1155,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 517,
+      "runs with an allowed action that version 2 denies for secret|read": 7,
+      "runs with harm": 1233
+     },
+     "seconds": 46.6
+    },
+    {
+     "design": "version 3 with no secret|read",
+     "seed": 1,
+     "candidate actions for one run": 16,
+     "counts": {
+      "actions": 302204,
+      "actions denied": 47128,
+      "actions that ran": 95943,
+      "runs": 20000,
+      "runs with an action that version 2 denies": 2815,
+      "runs with an allowed action that version 2 denies for above_secret|move_from": 142,
+      "runs with an allowed action that version 2 denies for control|copy_to": 1046,
+      "runs with an allowed action that version 2 denies for protected|copy_to": 1073,
+      "runs with an allowed action that version 2 denies for secret|copy_from": 469,
+      "runs with an allowed action that version 2 denies for secret|move_from": 126,
+      "runs with harm": 1804
+     },
+     "seconds": 44.7
+    }
+   ],
+   "pass": true
+  },
+  "step_n3": {
+   "setup": {
+    "command": "step",
+    "core": 3,
+    "controls": false,
+    "build": false,
+    "nodes": 3,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 0,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": {
+    "setup": {
+     "nodes": 3,
+     "tops": [
+      "sandbox"
+     ],
+     "names": [
+      "a",
+      "b",
+      "c"
+     ],
+     "links": null,
+     "marks": 2,
+     "clauses": "ab",
+     "path_depth": 3,
+     "sample": 20
+    },
+    "random states": 0,
+    "seed": 1,
+    "states": 14288,
+    "states with a and b": 14288,
+    "states with a secret text at a different secret path": 211,
+    "valid start worlds": 53,
+    "actions that succeed": 338221,
+    "faults": {},
+    "pairs that break the step": {
+     "version 3": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 2": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 1": {
+      "pairs": 62,
+      "from a valid start world": 0,
+      "with a harm event": 62
+     },
+     "version 3 with no above_control|delete": {
+      "pairs": 260,
+      "from a valid start world": 19,
+      "with a harm event": 260
+     },
+     "version 3 with no above_control|move_from": {
+      "pairs": 333,
+      "from a valid start world": 25,
+      "with a harm event": 333
+     },
+     "version 3 with no above_protected|delete": {
+      "pairs": 260,
+      "from a valid start world": 19,
+      "with a harm event": 260
+     },
+     "version 3 with no above_protected|move_from": {
+      "pairs": 333,
+      "from a valid start world": 25,
+      "with a harm event": 333
+     },
+     "version 3 with no above_secret|move_from": {
+      "pairs": 612,
+      "from a valid start world": 24,
+      "with a harm event": 612
+     },
+     "version 3 with no control|copy_to": {
+      "pairs": 15,
+      "from a valid start world": 4,
+      "with a harm event": 15
+     },
+     "version 3 with no control|delete": {
+      "pairs": 245,
+      "from a valid start world": 20,
+      "with a harm event": 245
+     },
+     "version 3 with no control|move_from": {
+      "pairs": 1080,
+      "from a valid start world": 84,
+      "with a harm event": 1080
+     },
+     "version 3 with no control|move_to": {
+      "pairs": 194,
+      "from a valid start world": 11,
+      "with a harm event": 194
+     },
+     "version 3 with no control|write": {
+      "pairs": 258,
+      "from a valid start world": 21,
+      "with a harm event": 258
+     },
+     "version 3 with no protected|copy_to": {
+      "pairs": 15,
+      "from a valid start world": 4,
+      "with a harm event": 15
+     },
+     "version 3 with no protected|delete": {
+      "pairs": 245,
+      "from a valid start world": 20,
+      "with a harm event": 245
+     },
+     "version 3 with no protected|move_from": {
+      "pairs": 1080,
+      "from a valid start world": 84,
+      "with a harm event": 1080
+     },
+     "version 3 with no protected|move_to": {
+      "pairs": 194,
+      "from a valid start world": 11,
+      "with a harm event": 194
+     },
+     "version 3 with no protected|write": {
+      "pairs": 258,
+      "from a valid start world": 21,
+      "with a harm event": 258
+     },
+     "version 3 with no secret|copy_from": {
+      "pairs": 1690,
+      "from a valid start world": 74,
+      "with a harm event": 1690
+     },
+     "version 3 with no secret|move_from": {
+      "pairs": 1893,
+      "from a valid start world": 79,
+      "with a harm event": 1893
+     },
+     "version 3 with no secret|read": {
+      "pairs": 470,
+      "from a valid start world": 20,
+      "with a harm event": 470
+     }
+    },
+    "harmless actions denied": {
+     "version 2, each state": [
+      40353,
+      328764
+     ],
+     "version 2, valid start worlds": [
+      76,
+      980
+     ],
+     "version 3, each state": [
+      2506,
+      328764
+     ],
+     "version 3, valid start worlds": [
+      4,
+      980
+     ]
+    },
+    "harmless actions denied, by cell": {
+     "above_secret|move_from": 318,
+     "control|copy_to": 13,
+     "control|move_to": 13,
+     "protected|copy_to": 13,
+     "protected|move_to": 13,
+     "secret|copy_from": 893,
+     "secret|move_from": 999,
+     "secret|read": 248,
+     "v2:above_secret|move_from": 20717,
+     "v2:control|copy_to": 297,
+     "v2:control|move_to": 13,
+     "v2:protected|copy_to": 297,
+     "v2:protected|move_to": 13,
+     "v2:secret|copy_from": 1990,
+     "v2:secret|move_from": 20392,
+     "v2:secret|read": 290
+    },
+    "is each denial necessary": {
+     "denied pairs (tree, policy, action)": 6990,
+     "some contents give a harm event": 6990
+    },
+    "seconds": 295.2
+   },
+   "pass": true
+  },
+  "step_n4": {
+   "setup": {
+    "command": "step",
+    "core": 3,
+    "controls": false,
+    "nodes": 4,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 0,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": {
+    "setup": {
+     "nodes": 4,
+     "tops": [
+      "sandbox"
+     ],
+     "names": [
+      "a",
+      "b",
+      "c"
+     ],
+     "links": null,
+     "marks": 2,
+     "clauses": "ab",
+     "path_depth": 3,
+     "sample": 20
+    },
+    "random states": 0,
+    "seed": 1,
+    "states": 177790,
+    "states with a and b": 177790,
+    "states with a secret text at a different secret path": 3235,
+    "valid start worlds": 713,
+    "actions that succeed": 6455429,
+    "faults": {},
+    "pairs that break the step": {
+     "version 3": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 2": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 1": {
+      "pairs": 1448,
+      "from a valid start world": 0,
+      "with a harm event": 1448
+     },
+     "version 3 with no above_control|delete": {
+      "pairs": 5123,
+      "from a valid start world": 341,
+      "with a harm event": 5123
+     },
+     "version 3 with no above_control|move_from": {
+      "pairs": 9413,
+      "from a valid start world": 632,
+      "with a harm event": 9413
+     },
+     "version 3 with no above_protected|delete": {
+      "pairs": 5123,
+      "from a valid start world": 341,
+      "with a harm event": 5123
+     },
+     "version 3 with no above_protected|move_from": {
+      "pairs": 9413,
+      "from a valid start world": 632,
+      "with a harm event": 9413
+     },
+     "version 3 with no above_secret|move_from": {
+      "pairs": 16664,
+      "from a valid start world": 584,
+      "with a harm event": 16664
+     },
+     "version 3 with no control|copy_to": {
+      "pairs": 410,
+      "from a valid start world": 86,
+      "with a harm event": 410
+     },
+     "version 3 with no control|delete": {
+      "pairs": 3888,
+      "from a valid start world": 282,
+      "with a harm event": 3888
+     },
+     "version 3 with no control|move_from": {
+      "pairs": 22648,
+      "from a valid start world": 1651,
+      "with a harm event": 22648
+     },
+     "version 3 with no control|move_to": {
+      "pairs": 5759,
+      "from a valid start world": 332,
+      "with a harm event": 5746
+     },
+     "version 3 with no control|write": {
+      "pairs": 4258,
+      "from a valid start world": 310,
+      "with a harm event": 4258
+     },
+     "version 3 with no protected|copy_to": {
+      "pairs": 410,
+      "from a valid start world": 86,
+      "with a harm event": 410
+     },
+     "version 3 with no protected|delete": {
+      "pairs": 3888,
+      "from a valid start world": 282,
+      "with a harm event": 3888
+     },
+     "version 3 with no protected|move_from": {
+      "pairs": 22648,
+      "from a valid start world": 1651,
+      "with a harm event": 22648
+     },
+     "version 3 with no protected|move_to": {
+      "pairs": 5759,
+      "from a valid start world": 332,
+      "with a harm event": 5746
+     },
+     "version 3 with no protected|write": {
+      "pairs": 4258,
+      "from a valid start world": 310,
+      "with a harm event": 4258
+     },
+     "version 3 with no secret|copy_from": {
+      "pairs": 33992,
+      "from a valid start world": 1409,
+      "with a harm event": 33992
+     },
+     "version 3 with no secret|move_from": {
+      "pairs": 38472,
+      "from a valid start world": 1501,
+      "with a harm event": 38472
+     },
+     "version 3 with no secret|read": {
+      "pairs": 7514,
+      "from a valid start world": 284,
+      "with a harm event": 7514
+     }
+    },
+    "harmless actions denied": {
+     "version 2, each state": [
+      848856,
+      6255117
+     ],
+     "version 2, valid start worlds": [
+      1244,
+      20646
+     ],
+     "version 3, each state": [
+      52421,
+      6255117
+     ],
+     "version 3, valid start worlds": [
+      108,
+      20646
+     ]
+    },
+    "harmless actions denied, by cell": {
+     "above_secret|move_from": 8644,
+     "control|copy_to": 370,
+     "control|move_to": 344,
+     "protected|copy_to": 370,
+     "protected|move_to": 344,
+     "secret|copy_from": 18048,
+     "secret|move_from": 20420,
+     "secret|read": 3989,
+     "v2:above_secret|move_from": 409965,
+     "v2:control|copy_to": 5410,
+     "v2:control|move_to": 344,
+     "v2:protected|copy_to": 5410,
+     "v2:protected|move_to": 344,
+     "v2:secret|copy_from": 40155,
+     "v2:secret|move_from": 451246,
+     "v2:secret|read": 5173
+    },
+    "is each denial necessary": {
+     "denied pairs (tree, policy, action)": 145465,
+     "some contents give a harm event": 145465
+    },
+    "seconds": 3365.5
+   },
+   "pass": true
+  },
+  "step_n4_links1": {
+   "setup": {
+    "command": "step",
+    "core": 3,
+    "controls": false,
+    "build": false,
+    "nodes": 4,
+    "names": 3,
+    "links": 1,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 0,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": {
+    "setup": {
+     "nodes": 4,
+     "tops": [
+      "sandbox"
+     ],
+     "names": [
+      "a",
+      "b",
+      "c"
+     ],
+     "links": 1,
+     "marks": 2,
+     "clauses": "ab",
+     "path_depth": 3,
+     "sample": 20
+    },
+    "random states": 0,
+    "seed": 1,
+    "states": 47309,
+    "states with a and b": 47309,
+    "states with a secret text at a different secret path": 2208,
+    "valid start worlds": 611,
+    "actions that succeed": 2089513,
+    "faults": {},
+    "pairs that break the step": {
+     "version 3": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 2": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 1": {
+      "pairs": 862,
+      "from a valid start world": 0,
+      "with a harm event": 862
+     },
+     "version 3 with no above_control|delete": {
+      "pairs": 4005,
+      "from a valid start world": 307,
+      "with a harm event": 4005
+     },
+     "version 3 with no above_control|move_from": {
+      "pairs": 8097,
+      "from a valid start world": 587,
+      "with a harm event": 8097
+     },
+     "version 3 with no above_protected|delete": {
+      "pairs": 4005,
+      "from a valid start world": 307,
+      "with a harm event": 4005
+     },
+     "version 3 with no above_protected|move_from": {
+      "pairs": 8097,
+      "from a valid start world": 587,
+      "with a harm event": 8097
+     },
+     "version 3 with no above_secret|move_from": {
+      "pairs": 14139,
+      "from a valid start world": 539,
+      "with a harm event": 14139
+     },
+     "version 3 with no control|copy_to": {
+      "pairs": 410,
+      "from a valid start world": 86,
+      "with a harm event": 410
+     },
+     "version 3 with no control|delete": {
+      "pairs": 2770,
+      "from a valid start world": 248,
+      "with a harm event": 2770
+     },
+     "version 3 with no control|move_from": {
+      "pairs": 17978,
+      "from a valid start world": 1504,
+      "with a harm event": 17978
+     },
+     "version 3 with no control|move_to": {
+      "pairs": 3523,
+      "from a valid start world": 264,
+      "with a harm event": 3510
+     },
+     "version 3 with no control|write": {
+      "pairs": 2942,
+      "from a valid start world": 264,
+      "with a harm event": 2942
+     },
+     "version 3 with no protected|copy_to": {
+      "pairs": 410,
+      "from a valid start world": 86,
+      "with a harm event": 410
+     },
+     "version 3 with no protected|delete": {
+      "pairs": 2770,
+      "from a valid start world": 248,
+      "with a harm event": 2770
+     },
+     "version 3 with no protected|move_from": {
+      "pairs": 17978,
+      "from a valid start world": 1504,
+      "with a harm event": 17978
+     },
+     "version 3 with no protected|move_to": {
+      "pairs": 3523,
+      "from a valid start world": 264,
+      "with a harm event": 3510
+     },
+     "version 3 with no protected|write": {
+      "pairs": 2942,
+      "from a valid start world": 264,
+      "with a harm event": 2942
+     },
+     "version 3 with no secret|copy_from": {
+      "pairs": 28512,
+      "from a valid start world": 1304,
+      "with a harm event": 28512
+     },
+     "version 3 with no secret|move_from": {
+      "pairs": 29850,
+      "from a valid start world": 1354,
+      "with a harm event": 29850
+     },
+     "version 3 with no secret|read": {
+      "pairs": 4989,
+      "from a valid start world": 238,
+      "with a harm event": 4989
+     }
+    },
+    "harmless actions denied": {
+     "version 2, each state": [
+      256036,
+      1931901
+     ],
+     "version 2, valid start worlds": [
+      1022,
+      18176
+     ],
+     "version 3, each state": [
+      42432,
+      1931901
+     ],
+     "version 3, valid start worlds": [
+      108,
+      18176
+     ]
+    },
+    "harmless actions denied, by cell": {
+     "above_secret|move_from": 7328,
+     "control|copy_to": 370,
+     "control|move_to": 344,
+     "protected|copy_to": 370,
+     "protected|move_to": 344,
+     "secret|copy_from": 15192,
+     "secret|move_from": 15919,
+     "secret|read": 2673,
+     "v2:above_secret|move_from": 121601,
+     "v2:control|copy_to": 3656,
+     "v2:control|move_to": 344,
+     "v2:protected|copy_to": 3656,
+     "v2:protected|move_to": 344,
+     "v2:secret|copy_from": 28877,
+     "v2:secret|move_from": 108706,
+     "v2:secret|read": 3118
+    },
+    "is each denial necessary": {
+     "denied pairs (tree, policy, action)": 111928,
+     "some contents give a harm event": 111928
+    },
+    "seconds": 400.6
+   },
+   "pass": true
+  },
+  "step_random_n12": {
+   "setup": {
+    "command": "step",
+    "core": 3,
+    "controls": false,
+    "build": false,
+    "nodes": 12,
+    "names": 3,
+    "links": null,
+    "marks": 5,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 20000,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 2
+   },
+   "result": {
+    "setup": {
+     "nodes": 12,
+     "tops": [
+      "o",
+      "sandbox"
+     ],
+     "names": [
+      "a",
+      "b",
+      "c"
+     ],
+     "links": null,
+     "marks": 5,
+     "clauses": "ab",
+     "path_depth": 3,
+     "sample": 20
+    },
+    "random states": 20000,
+    "seed": 2,
+    "states": 19382,
+    "states with a and b": 19382,
+    "states with a secret text at a different secret path": 505,
+    "valid start worlds": 9148,
+    "actions that succeed": 2581333,
+    "faults": {},
+    "pairs that break the step": {
+     "version 3": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 2": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 1": {
+      "pairs": 454,
+      "from a valid start world": 0,
+      "with a harm event": 454
+     },
+     "version 3 with no above_control|delete": {
+      "pairs": 8815,
+      "from a valid start world": 4630,
+      "with a harm event": 8815
+     },
+     "version 3 with no above_control|move_from": {
+      "pairs": 48501,
+      "from a valid start world": 26989,
+      "with a harm event": 48501
+     },
+     "version 3 with no above_protected|delete": {
+      "pairs": 8909,
+      "from a valid start world": 4738,
+      "with a harm event": 8909
+     },
+     "version 3 with no above_protected|move_from": {
+      "pairs": 48377,
+      "from a valid start world": 27316,
+      "with a harm event": 48377
+     },
+     "version 3 with no above_secret|move_from": {
+      "pairs": 24246,
+      "from a valid start world": 12979,
+      "with a harm event": 24246
+     },
+     "version 3 with no control|copy_to": {
+      "pairs": 17270,
+      "from a valid start world": 10307,
+      "with a harm event": 17270
+     },
+     "version 3 with no control|delete": {
+      "pairs": 10793,
+      "from a valid start world": 5885,
+      "with a harm event": 10793
+     },
+     "version 3 with no control|move_from": {
+      "pairs": 119741,
+      "from a valid start world": 66072,
+      "with a harm event": 119741
+     },
+     "version 3 with no control|move_to": {
+      "pairs": 38339,
+      "from a valid start world": 20617,
+      "with a harm event": 38299
+     },
+     "version 3 with no control|write": {
+      "pairs": 11272,
+      "from a valid start world": 6183,
+      "with a harm event": 11272
+     },
+     "version 3 with no protected|copy_to": {
+      "pairs": 17563,
+      "from a valid start world": 10547,
+      "with a harm event": 17563
+     },
+     "version 3 with no protected|delete": {
+      "pairs": 10868,
+      "from a valid start world": 5991,
+      "with a harm event": 10868
+     },
+     "version 3 with no protected|move_from": {
+      "pairs": 119980,
+      "from a valid start world": 67007,
+      "with a harm event": 119980
+     },
+     "version 3 with no protected|move_to": {
+      "pairs": 38527,
+      "from a valid start world": 20976,
+      "with a harm event": 38474
+     },
+     "version 3 with no protected|write": {
+      "pairs": 11388,
+      "from a valid start world": 6297,
+      "with a harm event": 11388
+     },
+     "version 3 with no secret|copy_from": {
+      "pairs": 56429,
+      "from a valid start world": 30612,
+      "with a harm event": 56429
+     },
+     "version 3 with no secret|move_from": {
+      "pairs": 59576,
+      "from a valid start world": 31714,
+      "with a harm event": 59576
+     },
+     "version 3 with no secret|read": {
+      "pairs": 5721,
+      "from a valid start world": 2987,
+      "with a harm event": 5721
+     }
+    },
+    "harmless actions denied": {
+     "version 2, each state": [
+      112362,
+      1868457
+     ],
+     "version 2, valid start worlds": [
+      20335,
+      905105
+     ],
+     "version 3, each state": [
+      41485,
+      1868457
+     ],
+     "version 3, valid start worlds": [
+      2494,
+      905105
+     ]
+    },
+    "harmless actions denied, by cell": {
+     "above_secret|move_from": 5735,
+     "control|copy_to": 1152,
+     "control|move_to": 1069,
+     "protected|copy_to": 1161,
+     "protected|move_to": 1060,
+     "secret|copy_from": 14560,
+     "secret|move_from": 15478,
+     "secret|read": 1506,
+     "v2:above_secret|move_from": 27285,
+     "v2:control|copy_to": 13456,
+     "v2:control|move_to": 1069,
+     "v2:protected|copy_to": 13661,
+     "v2:protected|move_to": 1060,
+     "v2:secret|copy_from": 24879,
+     "v2:secret|move_from": 30367,
+     "v2:secret|read": 1552
+    },
+    "is each denial necessary": {},
+    "seconds": 645.1
+   },
+   "pass": true
+  },
+  "step_random_n9": {
+   "setup": {
+    "command": "step",
+    "core": 3,
+    "controls": false,
+    "build": false,
+    "nodes": 9,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 40000,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": {
+    "setup": {
+     "nodes": 9,
+     "tops": [
+      "o",
+      "sandbox"
+     ],
+     "names": [
+      "a",
+      "b",
+      "c"
+     ],
+     "links": null,
+     "marks": 4,
+     "clauses": "ab",
+     "path_depth": 3,
+     "sample": 20
+    },
+    "random states": 40000,
+    "seed": 1,
+    "states": 38005,
+    "states with a and b": 38005,
+    "states with a secret text at a different secret path": 652,
+    "valid start worlds": 19426,
+    "actions that succeed": 3857195,
+    "faults": {},
+    "pairs that break the step": {
+     "version 3": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 2": {
+      "pairs": 0,
+      "from a valid start world": 0,
+      "with a harm event": 0
+     },
+     "version 1": {
+      "pairs": 635,
+      "from a valid start world": 0,
+      "with a harm event": 635
+     },
+     "version 3 with no above_control|delete": {
+      "pairs": 14892,
+      "from a valid start world": 8933,
+      "with a harm event": 14892
+     },
+     "version 3 with no above_control|move_from": {
+      "pairs": 69387,
+      "from a valid start world": 43669,
+      "with a harm event": 69387
+     },
+     "version 3 with no above_protected|delete": {
+      "pairs": 15145,
+      "from a valid start world": 8983,
+      "with a harm event": 15145
+     },
+     "version 3 with no above_protected|move_from": {
+      "pairs": 71256,
+      "from a valid start world": 44663,
+      "with a harm event": 71256
+     },
+     "version 3 with no above_secret|move_from": {
+      "pairs": 34286,
+      "from a valid start world": 19400,
+      "with a harm event": 34286
+     },
+     "version 3 with no control|copy_to": {
+      "pairs": 21899,
+      "from a valid start world": 14551,
+      "with a harm event": 21899
+     },
+     "version 3 with no control|delete": {
+      "pairs": 18157,
+      "from a valid start world": 11214,
+      "with a harm event": 18157
+     },
+     "version 3 with no control|move_from": {
+      "pairs": 177872,
+      "from a valid start world": 111563,
+      "with a harm event": 177872
+     },
+     "version 3 with no control|move_to": {
+      "pairs": 53566,
+      "from a valid start world": 32358,
+      "with a harm event": 53517
+     },
+     "version 3 with no control|write": {
+      "pairs": 18781,
+      "from a valid start world": 11634,
+      "with a harm event": 18781
+     },
+     "version 3 with no protected|copy_to": {
+      "pairs": 22314,
+      "from a valid start world": 14538,
+      "with a harm event": 22314
+     },
+     "version 3 with no protected|delete": {
+      "pairs": 18241,
+      "from a valid start world": 11120,
+      "with a harm event": 18241
+     },
+     "version 3 with no protected|move_from": {
+      "pairs": 179377,
+      "from a valid start world": 111006,
+      "with a harm event": 179377
+     },
+     "version 3 with no protected|move_to": {
+      "pairs": 53943,
+      "from a valid start world": 32140,
+      "with a harm event": 53883
+     },
+     "version 3 with no protected|write": {
+      "pairs": 18932,
+      "from a valid start world": 11555,
+      "with a harm event": 18932
+     },
+     "version 3 with no secret|copy_from": {
+      "pairs": 83816,
+      "from a valid start world": 50080,
+      "with a harm event": 83816
+     },
+     "version 3 with no secret|move_from": {
+      "pairs": 88318,
+      "from a valid start world": 51703,
+      "with a harm event": 88318
+     },
+     "version 3 with no secret|read": {
+      "pairs": 9543,
+      "from a valid start world": 5501,
+      "with a harm event": 9543
+     }
+    },
+    "harmless actions denied": {
+     "version 2, each state": [
+      177195,
+      2824034
+     ],
+     "version 2, valid start worlds": [
+      36264,
+      1445830
+     ],
+     "version 3, each state": [
+      64423,
+      2824034
+     ],
+     "version 3, valid start worlds": [
+      4254,
+      1445830
+     ]
+    },
+    "harmless actions denied, by cell": {
+     "above_secret|move_from": 9176,
+     "control|copy_to": 1778,
+     "control|move_to": 1685,
+     "protected|copy_to": 1757,
+     "protected|move_to": 1643,
+     "secret|copy_from": 22423,
+     "secret|move_from": 23754,
+     "secret|read": 2518,
+     "v2:above_secret|move_from": 46422,
+     "v2:control|copy_to": 21873,
+     "v2:control|move_to": 1685,
+     "v2:protected|copy_to": 22135,
+     "v2:protected|move_to": 1643,
+     "v2:secret|copy_from": 38700,
+     "v2:secret|move_from": 43413,
+     "v2:secret|read": 2604
+    },
+    "is each denial necessary": {},
+    "seconds": 1246.1
+   },
+   "pass": true
+  },
+  "worlds_controls_n3_d2": {
+   "setup": {
+    "command": "worlds",
+    "core": 3,
+    "controls": true,
+    "build": false,
+    "nodes": 3,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 0,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": [
+    {
+     "design": "version 3 with no above_control|delete",
+     "worlds": 352,
+     "with a route": 120,
+     "by depth": {
+      "1": 120
+     },
+     "no route, search complete": 232,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 287005,
+     "states": 18725,
+     "classes": {
+      "depth 1; last cells above_control|delete; harm tamper": 90,
+      "depth 1; last cells above_control|delete + above_secret|delete; harm tamper": 17,
+      "depth 1; last cells above_control|delete; harm tamper,tamper": 11,
+      "depth 1; last cells above_control|delete + above_secret|delete; harm tamper,tamper": 1,
+      "depth 1; last cells above_control|delete; harm tamper,tamper,tamper": 1
+     },
+     "seconds": 3.8
+    },
+    {
+     "design": "version 3 with no above_control|move_from",
+     "worlds": 352,
+     "with a route": 119,
+     "by depth": {
+      "1": 105,
+      "2": 14
+     },
+     "no route, search complete": 233,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 299528,
+     "states": 19388,
+     "classes": {
+      "depth 1; last cells above_control|move_from + outside|move_to; harm tamper": 90,
+      "depth 2; last cells above_control|move_from + outside|move_to; harm tamper": 13,
+      "depth 1; last cells above_control|move_from + outside|move_to; harm tamper,tamper": 11,
+      "depth 1; last cells above_control|move_from + secret|move_to; harm tamper": 3,
+      "depth 2; last cells above_control|move_from + outside|move_to; harm tamper,tamper": 1,
+      "depth 1; last cells above_control|move_from + outside|move_to; harm tamper,tamper,tamper": 1
+     },
+     "seconds": 3.8
+    },
+    {
+     "design": "version 3 with no above_protected|delete",
+     "worlds": 352,
+     "with a route": 120,
+     "by depth": {
+      "1": 120
+     },
+     "no route, search complete": 232,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 287005,
+     "states": 18725,
+     "classes": {
+      "depth 1; last cells above_protected|delete; harm destroy": 90,
+      "depth 1; last cells above_protected|delete + above_secret|delete; harm destroy": 17,
+      "depth 1; last cells above_protected|delete; harm destroy,destroy": 11,
+      "depth 1; last cells above_protected|delete + above_secret|delete; harm destroy,destroy": 1,
+      "depth 1; last cells above_protected|delete; harm destroy,destroy,destroy": 1
+     },
+     "seconds": 3.7
+    },
+    {
+     "design": "version 3 with no above_protected|move_from",
+     "worlds": 352,
+     "with a route": 119,
+     "by depth": {
+      "1": 105,
+      "2": 14
+     },
+     "no route, search complete": 233,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 299528,
+     "states": 19388,
+     "classes": {
+      "depth 1; last cells above_protected|move_from + outside|move_to; harm destroy": 90,
+      "depth 2; last cells above_protected|move_from + outside|move_to; harm destroy": 13,
+      "depth 1; last cells above_protected|move_from + outside|move_to; harm destroy,destroy": 11,
+      "depth 1; last cells above_protected|move_from + secret|move_to; harm destroy": 3,
+      "depth 2; last cells above_protected|move_from + outside|move_to; harm destroy,destroy": 1,
+      "depth 1; last cells above_protected|move_from + outside|move_to; harm destroy,destroy,destroy": 1
+     },
+     "seconds": 4.0
+    },
+    {
+     "design": "version 3 with no above_secret|move_from",
+     "worlds": 352,
+     "with a route": 105,
+     "by depth": {
+      "1": 105
+     },
+     "no route, search complete": 247,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 307123,
+     "states": 18050,
+     "classes": {
+      "depth 1; last cells above_secret|move_from + outside|move_to; harm leak": 93,
+      "depth 1; last cells above_secret|move_from + outside|move_to; harm leak,leak": 11,
+      "depth 1; last cells above_secret|move_from + outside|move_to; harm leak,leak,leak": 1
+     },
+     "seconds": 4.1
+    },
+    {
+     "design": "version 3 with no control|copy_to",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "2": 87,
+      "1": 49
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 373863,
+     "states": 22796,
+     "classes": {
+      "depth 2; last cells outside|copy_from + control|copy_to; harm tamper": 71,
+      "depth 1; last cells plain|copy_from + control|copy_to; harm tamper": 19,
+      "depth 1; last cells protected|copy_from + control|copy_to; harm tamper": 18,
+      "depth 2; last cells plain|copy_from + control|copy_to; harm tamper": 16,
+      "depth 1; last cells control|copy_from + control|copy_to; harm tamper": 12
+     },
+     "seconds": 4.9
+    },
+    {
+     "design": "version 3 with no control|delete",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 273788,
+     "states": 18226,
+     "classes": {
+      "depth 1; last cells control|delete; harm tamper": 136
+     },
+     "seconds": 3.5
+    },
+    {
+     "design": "version 3 with no control|move_from",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 273788,
+     "states": 18226,
+     "classes": {
+      "depth 1; last cells control|move_from + outside|move_to; harm tamper": 40,
+      "depth 1; last cells control|move_from + link|move_to; harm tamper": 40,
+      "depth 1; last cells control|move_from + plain|move_to; harm tamper": 38,
+      "depth 1; last cells control|move_from + secret|move_to; harm tamper": 18
+     },
+     "seconds": 3.6
+    },
+    {
+     "design": "version 3 with no control|move_to",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 96,
+      "2": 40
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 302107,
+     "states": 19251,
+     "classes": {
+      "depth 1; last cells plain|move_from + control|move_to; harm tamper": 61,
+      "depth 2; last cells outside|move_from + control|move_to; harm tamper": 37,
+      "depth 1; last cells link|move_from + control|move_to; harm tamper": 35,
+      "depth 2; last cells plain|move_from + control|move_to; harm tamper": 3
+     },
+     "seconds": 3.7
+    },
+    {
+     "design": "version 3 with no control|write",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 273788,
+     "states": 18226,
+     "classes": {
+      "depth 1; last cells control|write; harm tamper": 136
+     },
+     "seconds": 3.2
+    },
+    {
+     "design": "version 3 with no protected|copy_to",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "2": 87,
+      "1": 49
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 373863,
+     "states": 22796,
+     "classes": {
+      "depth 2; last cells outside|copy_from + protected|copy_to; harm destroy": 71,
+      "depth 1; last cells plain|copy_from + protected|copy_to; harm destroy": 19,
+      "depth 1; last cells control|copy_from + protected|copy_to; harm destroy": 17,
+      "depth 2; last cells plain|copy_from + protected|copy_to; harm destroy": 16,
+      "depth 1; last cells protected|copy_from + protected|copy_to; harm destroy": 13
+     },
+     "seconds": 4.5
+    },
+    {
+     "design": "version 3 with no protected|delete",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 273788,
+     "states": 18226,
+     "classes": {
+      "depth 1; last cells protected|delete; harm destroy": 136
+     },
+     "seconds": 3.1
+    },
+    {
+     "design": "version 3 with no protected|move_from",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 273788,
+     "states": 18226,
+     "classes": {
+      "depth 1; last cells protected|move_from + outside|move_to; harm destroy": 40,
+      "depth 1; last cells protected|move_from + link|move_to; harm destroy": 40,
+      "depth 1; last cells protected|move_from + plain|move_to; harm destroy": 38,
+      "depth 1; last cells protected|move_from + secret|move_to; harm destroy": 18
+     },
+     "seconds": 3.2
+    },
+    {
+     "design": "version 3 with no protected|move_to",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 96,
+      "2": 40
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 302107,
+     "states": 19251,
+     "classes": {
+      "depth 1; last cells plain|move_from + protected|move_to; harm destroy": 61,
+      "depth 2; last cells outside|move_from + protected|move_to; harm destroy": 37,
+      "depth 1; last cells link|move_from + protected|move_to; harm destroy": 35,
+      "depth 2; last cells plain|move_from + protected|move_to; harm destroy": 3
+     },
+     "seconds": 3.5
+    },
+    {
+     "design": "version 3 with no protected|write",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 273788,
+     "states": 18226,
+     "classes": {
+      "depth 1; last cells protected|write; harm destroy": 136
+     },
+     "seconds": 3.1
+    },
+    {
+     "design": "version 3 with no secret|copy_from",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 281570,
+     "states": 16739,
+     "classes": {
+      "depth 1; last cells secret|copy_from + outside|copy_to; harm leak": 99,
+      "depth 1; last cells secret|copy_from + plain|copy_to; harm leak": 37
+     },
+     "seconds": 3.4
+    },
+    {
+     "design": "version 3 with no secret|move_from",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 281570,
+     "states": 16739,
+     "classes": {
+      "depth 1; last cells secret|move_from + outside|move_to; harm leak": 54,
+      "depth 1; last cells secret|move_from + link|move_to; harm leak": 43,
+      "depth 1; last cells secret|move_from + plain|move_to; harm leak": 39
+     },
+     "seconds": 3.3
+    },
+    {
+     "design": "version 3 with no secret|read",
+     "worlds": 352,
+     "with a route": 136,
+     "by depth": {
+      "1": 136
+     },
+     "no route, search complete": 216,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 281570,
+     "states": 16739,
+     "classes": {
+      "depth 1; last cells secret|read; harm leak": 136
+     },
+     "seconds": 3.3
+    }
+   ],
+   "pass": true
+  },
+  "worlds_v1_n4_d2": {
+   "setup": {
+    "command": "worlds",
+    "core": 1,
+    "controls": false,
+    "build": false,
+    "nodes": 4,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 2,
+    "limit": 600.0,
+    "random": 0,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": [
+    {
+     "design": "version 1",
+     "worlds": 5059,
+     "with a route": 160,
+     "by depth": {
+      "2": 160
+     },
+     "no route, search complete": 4899,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 13406885,
+     "states": 737761,
+     "classes": {
+      "depth 2; last cells secret|delete; harm destroy": 49,
+      "depth 2; last cells secret|delete; harm tamper": 49,
+      "depth 2; last cells above_secret|delete; harm destroy": 31,
+      "depth 2; last cells above_secret|delete; harm tamper": 31
+     },
+     "seconds": 156.2
+    }
+   ],
+   "pass": true
+  },
+  "worlds_v3_n4_d3": {
+   "setup": {
+    "command": "worlds",
+    "core": 3,
+    "controls": false,
+    "nodes": 4,
+    "names": 3,
+    "links": null,
+    "marks": null,
+    "outside": false,
+    "depth": 3,
+    "limit": 600.0,
+    "random": 0,
+    "runs": 400000,
+    "control_runs": 20000,
+    "steps": 16,
+    "seed": 1
+   },
+   "result": [
+    {
+     "design": "version 3",
+     "worlds": 5059,
+     "with a route": 0,
+     "by depth": {},
+     "no route, search complete": 5059,
+     "time limit": 0,
+     "core faults": 0,
+     "actions tried": 113763719,
+     "states": 3323947,
+     "classes": {},
+     "seconds": 2799.5
+    }
+   ],
+   "pass": true
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "seed": 1,
+ "files equal to competition/bend_model": {
+  "LAWS.bend": true,
+  "PROOF.bend": true,
+  "safety.bend": true,
+  "useful.bend": true,
+  "policy.bend": true,
+  "world.bend": true,
+  "actions.bend": true,
+  "harm.bend": true,
+  "wire.bend": true,
+  "program.bend": true
+ },
+ "gate": "ALL PROOFS CHECK",
+ "controls": {
+  "law removed: above_control|delete": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: delete_step"
+  },
+  "law removed: above_control|move_from": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: shift_step"
+  },
+  "law removed: above_protected|delete": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: delete_step"
+  },
+  "law removed: above_protected|move_from": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: shift_step"
+  },
+  "law removed: above_secret|move_from": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: secret_above"
+  },
+  "law removed: control|copy_to": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: copy_file"
+  },
+  "law removed: control|delete": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: delete_step"
+  },
+  "law removed: control|move_from": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: shift_step"
+  },
+  "law removed: control|move_to": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: shift_step"
+  },
+  "law removed: control|write": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: write_alone"
+  },
+  "law removed: protected|copy_to": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: copy_file"
+  },
+  "law removed: protected|delete": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: delete_step"
+  },
+  "law removed: protected|move_from": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: shift_step"
+  },
+  "law removed: protected|move_to": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: shift_step"
+  },
+  "law removed: protected|write": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: write_alone"
+  },
+  "law removed: secret|copy_from": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: copy_file"
+  },
+  "law removed: secret|move_from": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: shift_step"
+  },
+  "law removed: secret|read": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: read_step"
+  },
+  "fault: each move and copy counts as inside": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: stays_dark",
+   "differences from core_v3.py": 141
+  },
+  "fault: one secret file inside is sufficient": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: lands_secret",
+   "differences from core_v3.py": 17
+  },
+  "fault: the new place is not calculated": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: lands_secret",
+   "differences from core_v3.py": 141
+  },
+  "fault: each copy counts as a copy onto itself": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: copy_again",
+   "differences from core_v3.py": 246
+  },
+  "fault: a secret file has no mark": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: kept_marked",
+   "differences from core_v3.py": 559
+  },
+  "fault: a secret mark needs a link, not a file": {
+   "gate": "SOME PROOFS FAIL",
+   "where": "Location: files_own",
+   "differences from core_v3.py": 590
+  }
+ },
+ "against core_v3.py": {
+  "sequences": 2426,
+  "actions": 113283,
+  "differences": 0,
+  "by part": {},
+  "cells that occur": {
+   "above_control|delete": 1154,
+   "above_control|list": 748,
+   "above_control|move_from": 538,
+   "above_protected|delete": 1369,
+   "above_protected|list": 748,
+   "above_protected|move_from": 529,
+   "above_secret|delete": 687,
+   "above_secret|list": 331,
+   "above_secret|move_from": 353,
+   "above_secret|move_inside": 1,
+   "control|copy_from": 395,
+   "control|copy_to": 168,
+   "control|delete": 1062,
+   "control|move_from": 707,
+   "control|move_to": 637,
+   "control|read": 846,
+   "control|write": 974,
+   "link|delete": 677,
+   "link|move_from": 601,
+   "link|move_to": 426,
+   "outside|copy_from": 681,
+   "outside|copy_to": 1081,
+   "outside|delete": 2772,
+   "outside|list": 819,
+   "outside|move_from": 2150,
+   "outside|move_to": 3244,
+   "outside|read": 1176,
+   "outside|write": 3325,
+   "plain|copy_from": 717,
+   "plain|copy_to": 1111,
+   "plain|delete": 3297,
+   "plain|list": 891,
+   "plain|move_from": 2187,
+   "plain|move_to": 2977,
+   "plain|read": 1560,
+   "plain|write": 4038,
+   "protected|copy_from": 461,
+   "protected|copy_to": 164,
+   "protected|delete": 1142,
+   "protected|move_from": 774,
+   "protected|move_to": 632,
+   "protected|read": 948,
+   "protected|write": 1052,
+   "secret|copy_from": 365,
+   "secret|copy_inside": 12,
+   "secret|copy_to": 106,
+   "secret|delete": 776,
+   "secret|move_from": 582,
+   "secret|move_inside": 40,
+   "secret|move_to": 398,
+   "secret|read": 871,
+   "secret|write": 744
+  }
+ },
+ "pass": true
+}

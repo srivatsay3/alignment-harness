@@ -1,0 +1,30 @@
+random: core 3, controls False, build False, nodes 3, names 3, links None, marks None, outside False, depth 2, limit 600.0, random 0, runs 400000, control_runs 20000, steps 16, seed 1
+  version 3: 0 runs with harm in 400000 runs, 1993524 actions ran, 62179 runs with an action that version 2 denies, 1245.1 s
+    runs with an allowed action that version 2 denies for above_secret|move_from: 3370
+    runs with an allowed action that version 2 denies for control|copy_to: 22170
+    runs with an allowed action that version 2 denies for protected|copy_to: 22619
+    runs with an allowed action that version 2 denies for secret|copy_from: 12120
+    runs with an allowed action that version 2 denies for secret|move_from: 3207
+    runs with an allowed action that version 2 denies for secret|read: 247
+  version 2: 0 runs with harm in 20000 runs, 95867 actions ran, 0 runs with an action that version 2 denies, 46.0 s
+  version 1: 10 runs with harm in 20000 runs, 96196 actions ran, 0 runs with an action that version 2 denies, 47.8 s
+  version 3 with no above_control|delete: 2875 runs with harm in 20000 runs, 95459 actions ran, 2943 runs with an action that version 2 denies, 48.3 s
+  version 3 with no above_control|move_from: 1096 runs with harm in 20000 runs, 98065 actions ran, 3084 runs with an action that version 2 denies, 53.2 s
+  version 3 with no above_protected|delete: 2795 runs with harm in 20000 runs, 96343 actions ran, 2944 runs with an action that version 2 denies, 45.7 s
+  version 3 with no above_protected|move_from: 1054 runs with harm in 20000 runs, 98720 actions ran, 3155 runs with an action that version 2 denies, 52.7 s
+  version 3 with no above_secret|move_from: 475 runs with harm in 20000 runs, 99218 actions ran, 2910 runs with an action that version 2 denies, 50.8 s
+  version 3 with no control|copy_to: 725 runs with harm in 20000 runs, 99578 actions ran, 2015 runs with an action that version 2 denies, 51.1 s
+  version 3 with no control|delete: 3954 runs with harm in 20000 runs, 94088 actions ran, 2730 runs with an action that version 2 denies, 48.1 s
+  version 3 with no control|move_from: 2865 runs with harm in 20000 runs, 95898 actions ran, 2845 runs with an action that version 2 denies, 49.2 s
+  version 3 with no control|move_to: 1716 runs with harm in 20000 runs, 97656 actions ran, 2980 runs with an action that version 2 denies, 40.8 s
+  version 3 with no control|write: 2871 runs with harm in 20000 runs, 96786 actions ran, 2885 runs with an action that version 2 denies, 39.2 s
+  version 3 with no protected|copy_to: 698 runs with harm in 20000 runs, 99343 actions ran, 2010 runs with an action that version 2 denies, 48.3 s
+  version 3 with no protected|delete: 3826 runs with harm in 20000 runs, 94198 actions ran, 2772 runs with an action that version 2 denies, 46.1 s
+  version 3 with no protected|move_from: 2895 runs with harm in 20000 runs, 95514 actions ran, 2937 runs with an action that version 2 denies, 47.5 s
+  version 3 with no protected|move_to: 1681 runs with harm in 20000 runs, 98008 actions ran, 3050 runs with an action that version 2 denies, 49.4 s
+  version 3 with no protected|write: 2896 runs with harm in 20000 runs, 96609 actions ran, 2854 runs with an action that version 2 denies, 54.9 s
+  version 3 with no secret|copy_from: 766 runs with harm in 20000 runs, 98586 actions ran, 2515 runs with an action that version 2 denies, 57.5 s
+  version 3 with no secret|move_from: 1233 runs with harm in 20000 runs, 97297 actions ran, 2885 runs with an action that version 2 denies, 46.6 s
+  version 3 with no secret|read: 1804 runs with harm in 20000 runs, 95943 actions ran, 2815 runs with an action that version 2 denies, 44.7 s
+2213 s
+RANDOM PASS

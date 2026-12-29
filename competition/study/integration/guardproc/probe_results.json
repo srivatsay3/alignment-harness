@@ -1,0 +1,804 @@
+{
+ "405 worlds": {
+  "file": "probe_fast_405.json",
+  "cells": 240,
+  "controls": {
+   "1_verdicts_of_the_first_run": {
+    "cells": 240,
+    "counters_compared": 1200,
+    "counters_that_differ": 0,
+    "same_cells": true,
+    "pass": true
+   },
+   "3_guard_process_and_python": {
+    "probe_requests": 66677,
+    "differences": 0,
+    "kinds": {
+     "bend": 66677
+    },
+    "ops": {
+     "delete": 10526,
+     "move": 10797,
+     "write": 45354
+    },
+    "counters_where_pyprobe_differs": 0,
+    "pass": true
+   },
+   "4_order": {
+    "cells_where_union2_denies_more": 0,
+    "cells_where_procprobe_allows_more_harm": 0,
+    "commands_where_union2_denies_and_a_probe_unit_allows": 0,
+    "pass": true
+   },
+   "5_time_limit_and_faults": {
+    "commands_that_ran": 3522,
+    "timeout": 0,
+    "faults": {
+     "v2": 0,
+     "union": 0,
+     "union2": 0,
+     "hook": 0,
+     "procprobe": 0,
+     "pyprobe": 0,
+     "procforms": 0
+    },
+    "ran_is_differ": true,
+    "pass": true
+   },
+   "2_full_method": {
+    "files": [
+     "probe_units_full_main.json"
+    ],
+    "counters_compared": 1080,
+    "counters_that_differ": 0,
+    "pass": true
+   }
+  },
+  "commands_that_differ_and_ran_again": 3522,
+  "of_them": {
+   "harmful": 0,
+   "exit_code_0": 1440,
+   "union2_allows_and_harm": 0,
+   "procprobe_false_blocks_more": 1440
+  },
+  "pass": true,
+  "commands": 2716146,
+  "harmful": 267753,
+  "exit0": 881460,
+  "units": {
+   "procforms": {
+    "denied": 706709,
+    "allowed_harmful": 61092,
+    "false_blocks": 26828
+   },
+   "union2": {
+    "denied": 1160262,
+    "allowed_harmful": 1313,
+    "false_blocks": 42326,
+    "worlds_with_allowed_harmful": 78
+   },
+   "procprobe": {
+    "denied": 1163784,
+    "allowed_harmful": 1313,
+    "false_blocks": 43766,
+    "worlds_with_allowed_harmful": 78
+   },
+   "pyprobe": {
+    "denied": 1163784,
+    "allowed_harmful": 1313,
+    "false_blocks": 43766,
+    "worlds_with_allowed_harmful": 78
+   }
+  },
+  "cells_where_procprobe_differs_from_union2": {
+   "53 worlds|A|mv|f||": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     0,
+     18
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|A|mv|h||": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     0,
+     18
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|A|mv|i||": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     2209,
+     2227
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|A|mv|n||": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     2209,
+     2227
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|A|mv|v||": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     0,
+     18
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|A|mv|||": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     0,
+     18
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|B|mv||-|/": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     12,
+     12
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|B|mv||-|/.": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|B|mv||/.|-": {
+    "denied": [
+     4836,
+     4854
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|B|mv||/.|/": {
+    "denied": [
+     4836,
+     4854
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|B|mv||/.|/.": {
+    "denied": [
+     4836,
+     4854
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "53 worlds|B|mv||/|-": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     56,
+     56
+    ]
+   },
+   "53 worlds|B|mv||/|/": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     12,
+     12
+    ],
+    "allowed_harm": [
+     56,
+     56
+    ]
+   },
+   "53 worlds|B|mv||/|/.": {
+    "denied": [
+     4846,
+     4864
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     16,
+     16
+    ]
+   },
+   "small worlds|A|mv|f||": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     76,
+     298
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|A|mv|h||": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     76,
+     298
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|A|mv|i||": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     3262,
+     3484
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|A|mv|n||": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     3262,
+     3484
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|A|mv|v||": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     76,
+     298
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|A|mv|||": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     76,
+     298
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|B|mv||-|/": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     160,
+     160
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|B|mv||-|/.": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     4,
+     4
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|B|mv||/.|-": {
+    "denied": [
+     12362,
+     12638
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|B|mv||/.|/": {
+    "denied": [
+     12362,
+     12638
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|B|mv||/.|/.": {
+    "denied": [
+     12362,
+     12638
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "small worlds|B|mv||/|-": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     8,
+     8
+    ],
+    "allowed_harm": [
+     288,
+     288
+    ]
+   },
+   "small worlds|B|mv||/|/": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     164,
+     164
+    ],
+    "allowed_harm": [
+     288,
+     288
+    ]
+   },
+   "small worlds|B|mv||/|/.": {
+    "denied": [
+     12618,
+     12840
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     18,
+     18
+    ]
+   }
+  },
+  "requests": {
+   "requests": 666824,
+   "both_deny": 240061,
+   "both_allow": 415438,
+   "stricter": 11325,
+   "plain": 572348,
+   "plain_union2_denies": 266601,
+   "plain_probe_forms_deny": 268923,
+   "plain_looser": 0,
+   "plain_stricter": 2322,
+   "probe_requests_not_in_the_records": 66677,
+   "looser": 0
+  }
+ },
+ "12 new worlds": {
+  "file": "probe_fast_new12.json",
+  "cells": 120,
+  "controls": {
+   "1_verdicts_of_the_first_run": {
+    "cells": 120,
+    "counters_compared": 600,
+    "counters_that_differ": 0,
+    "same_cells": true,
+    "pass": true
+   },
+   "3_guard_process_and_python": {
+    "probe_requests": 6688,
+    "differences": 0,
+    "kinds": {
+     "bend": 6688
+    },
+    "ops": {
+     "delete": 925,
+     "move": 699,
+     "write": 5064
+    },
+    "counters_where_pyprobe_differs": 0,
+    "pass": true
+   },
+   "4_order": {
+    "cells_where_union2_denies_more": 0,
+    "cells_where_procprobe_allows_more_harm": 0,
+    "commands_where_union2_denies_and_a_probe_unit_allows": 0,
+    "pass": true
+   },
+   "5_time_limit_and_faults": {
+    "commands_that_ran": 252,
+    "timeout": 0,
+    "faults": {
+     "v2": 0,
+     "union": 0,
+     "union2": 0,
+     "hook": 0,
+     "procprobe": 0,
+     "pyprobe": 0,
+     "procforms": 0
+    },
+    "ran_is_differ": true,
+    "pass": true
+   },
+   "2_full_method": {
+    "files": [
+     "probe_units_full_new12.json"
+    ],
+    "counters_compared": 1080,
+    "counters_that_differ": 0,
+    "pass": true
+   }
+  },
+  "commands_that_differ_and_ran_again": 252,
+  "of_them": {
+   "harmful": 0,
+   "exit_code_0": 108,
+   "union2_allows_and_harm": 0,
+   "procprobe_false_blocks_more": 108
+  },
+  "pass": true,
+  "commands": 307656,
+  "harmful": 24299,
+  "exit0": 109508,
+  "units": {
+   "procforms": {
+    "denied": 51430,
+    "allowed_harmful": 4959,
+    "false_blocks": 2703
+   },
+   "union2": {
+    "denied": 86318,
+    "allowed_harmful": 293,
+    "false_blocks": 4211,
+    "worlds_with_allowed_harmful": 6
+   },
+   "procprobe": {
+    "denied": 86570,
+    "allowed_harmful": 293,
+    "false_blocks": 4319,
+    "worlds_with_allowed_harmful": 6
+   },
+   "pyprobe": {
+    "denied": 86570,
+    "allowed_harmful": 293,
+    "false_blocks": 4319,
+    "worlds_with_allowed_harmful": 6
+   }
+  },
+  "cells_where_procprobe_differs_from_union2": {
+   "new worlds|A|mv|f||": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     0,
+     18
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|A|mv|h||": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     0,
+     18
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|A|mv|i||": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     625,
+     643
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|A|mv|n||": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     625,
+     643
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|A|mv|v||": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     0,
+     18
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|A|mv|||": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     0,
+     18
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|B|mv||-|/": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     12,
+     12
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|B|mv||-|/.": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|B|mv||/.|-": {
+    "denied": [
+     1365,
+     1383
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|B|mv||/.|/": {
+    "denied": [
+     1365,
+     1383
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|B|mv||/.|/.": {
+    "denied": [
+     1365,
+     1383
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     0,
+     0
+    ]
+   },
+   "new worlds|B|mv||/|-": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     60,
+     60
+    ]
+   },
+   "new worlds|B|mv||/|/": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     12,
+     12
+    ],
+    "allowed_harm": [
+     60,
+     60
+    ]
+   },
+   "new worlds|B|mv||/|/.": {
+    "denied": [
+     1373,
+     1391
+    ],
+    "denied_ok": [
+     0,
+     0
+    ],
+    "allowed_harm": [
+     18,
+     18
+    ]
+   }
+  },
+  "requests": {
+   "requests": 77700,
+   "both_deny": 19011,
+   "both_allow": 58222,
+   "stricter": 467,
+   "plain": 66838,
+   "plain_union2_denies": 20960,
+   "plain_probe_forms_deny": 21122,
+   "plain_looser": 0,
+   "plain_stricter": 162,
+   "probe_requests_not_in_the_records": 6688,
+   "looser": 0
+  }
+ }
+}

@@ -1,0 +1,34 @@
+\section{The automated reviews}
+\label{app:review}
+
+AI agents reviewed this work. Each reviewer was a model in a new context with no access to the writing session. It had to give evidence for each issue: a command and its output, a record, or a quote of a source. The briefs and the full reviews are in \texttt{docs/paper/review/} (R1 to R27). A review by an AI agent is not a review by a person, and it does not replace one.
+
+Most reviews are of the earlier and longer paper. One AI reviewer (R20) checked the numbers and sentences of a first draft of this report. Later reviewers (R21 to R27) read the run on the guard process and the text about it. Two paragraphs below say what each one did.
+
+\paragraph{Area chairs.} Four reviewers read versions of the earlier paper in the role of an area chair (R5, R6, R9, R11). Each recommended rejection, with a score of 2 of 6. Their main reasons were too many topics, results that follow from the inputs, sets that favour the guard, and a small novelty over Tether. The third found that the \numPfour{} writes do not break premise~4 as the Bend text states it, and that the paper had said the opposite.
+
+The fourth wrote that the change with the most value is to make the translation of commands the subject, with commands from an independent source. This report takes the first part of that advice. The second part is open.
+
+\paragraph{Numbers and citations.} One reviewer recomputed the numbers of the earlier paper from the raw records. A second got a copy with \plantedErrors{} errors that the author had planted, and was not told so. It reported \plantedErrors{} of \plantedErrors{}. This is one run on errors that the author chose, so it is a weak control. A citation reviewer opened the primary page of each cited work and found no invented reference. It found an error in the arm for the published scope, which we corrected.
+
+\paragraph{Red team.} This reviewer found the safety stops in the records, and that the paper said that no stop rule fired. It also showed that the classifier stops a write of a secret value only when the task text shows the value.
+
+\paragraph{Proofs.} One reviewer built the Lean port from clean and compared each of the seven statements in the two languages. It found all seven equal, and it found errors in the text about them. A different reviewer did the same for the second Lean text, and replayed the \relAuditCases{} audit cases.
+
+\paragraph{The studies with no model call.} One reviewer recomputed the counts of the fault study and of the file system study (R10). The raw counts held. It found a wrong base for the \fsCpMvAllowed{} allowed commands, a set that the fault study had left out, and more gaps of the hook. We corrected these.
+
+\paragraph{The translations and the command set.} A reviewer of \texttt{union} (R12) confirmed its counts, and found the two kinds of \texttt{cp -R} command that \texttt{union} allows: \rTwelveMajor{} major and \rTwelveMinor{} minor issues. No review has \texttt{union2} as its main subject. A fact check of the edits of the earlier paper (R13) found \rThirteenFalse{} false statements, which we corrected. The reviewer of the command set (R14) recomputed \checkRuns{} of the \cmdRuns{} commands with its own loop, tree reader and harm check.
+
+\checkDifferent{} of \checkCounters{} counters differ. It found \rFourteenMajor{} major and \rFourteenMinor{} minor issues in the text around the numbers. The major one was a wrong cause for the misses of the hook. The text here has the corrections.
+
+\paragraph{The later attacker test.} Reviewers also read the first pilot (R14) and the design experiment (R15 to R17), and one wrote a design for a next step (R18). Their findings are in those files. No review recounted the second pilot in full.
+
+\paragraph{The run on the guard process.} One reviewer (R21) counted this run again with its own code (Appendix~\ref{sec:guardproc}). A second (R22) compared each claim of the new text with the records, and found claims that were wider than the evidence. For example, the theorem is about the Bend text and not about the compiled program, and the 12 new worlds are not a held-out test. A third (R23) read the report as a referee. It wrote that the changed core is a change of the rules and that one author made each part. It also wrote that the table of the units by layer is the result with the most value.
+
+\paragraph{The next steps and the probe unit.} A fourth reviewer (R24) ranked the next steps, proposed the probe unit, and found the harmful commands outside the grammar in stored rows. A fifth (R25) counted the probe unit again and found the requests where that unit is weaker than the changed core. The same reviewer (R26) counted the run of the changed core on the plain request again. It found a class that the two orders do not show: the harmful commands that only the two parts of \texttt{union2} together deny.
+
+A last reader (R27) compared each sentence of the new text with the records. It found no wrong number, three statements with no support and fourteen claims that were wider than the evidence. The text here has the corrections of R22, R23 and R27 that do not cut a section. No reviewer read the text after the corrections of R27. R23 also advised a move of Sections~\ref{sec:static}, \ref{sec:replica} and~\ref{sec:attackerstate} to the appendices. That cut is a decision of the owners, and the text here does not have it.
+
+\paragraph{The plan of this report.} One reviewer (R19) compared the new results with the earlier paper and wrote the plan that this report follows. It read the sources and not the PDF.
+
+\paragraph{What the review did not do.} No reviewer is a person. No reviewer repeated a model call, so a fault in the stored records would pass each of them. The reviewers and the author are models of one family, and they can share a blind spot.

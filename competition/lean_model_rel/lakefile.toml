@@ -1,0 +1,24 @@
+name = "guardmodelrel"
+defaultTargets = ["Model", "Laws", "Proofs", "Rel"]
+
+# No dependency: core Lean only.
+# `Model`, `Laws` and `Proofs` are byte-identical copies of `../lean_model`. `Rel` is new.
+
+[[lean_lib]]
+name = "Model"
+globs = ["Model.+"]
+
+[[lean_lib]]
+name = "Laws"
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+
+[[lean_lib]]
+name = "Rel"
+globs = ["Rel.+"]
+
+[[lean_exe]]
+name = "harm_rel"
+root = "Driver"

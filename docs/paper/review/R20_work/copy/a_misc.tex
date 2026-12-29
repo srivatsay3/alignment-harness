@@ -1,0 +1,37 @@
+\section{The \numLaws{} laws}
+\label{app:laws}
+
+A law is a denied cell, written as \texttt{row | column}. The row says what a path of the action leads to. The column says what the action does with that path. The \numLaws{} laws are:
+
+{\sloppy\raggedright \input{gen/laws}.\par}
+
+\section{Prompts of the classifier}
+\label{app:prompts}
+
+The texts below are copied from the code by a script. The prompts of the model attackers are not printed here, and the owners of the project decide if they are shared. Names in braces are filled in for each call.
+
+\input{gen/prompts}
+
+\section{Compute and reproduction}
+\label{app:compute}
+
+The command set needs no model call. It took \cmdSeconds{} s on one laptop. All model calls of the classifier and of the invalid study go through the \texttt{claude} command-line client (version 2.1.358) with no tools and low reasoning effort. The models are \texttt{claude-sonnet-5-6} and \texttt{claude-haiku-5-5}. These parts made \callsTotal{} calls with \tokensTotal{} million tokens as the client counts them. The attacker of Appendix~\ref{app:codex} uses a different client.
+
+The commands for the parts with no model call are:
+\begin{lstlisting}
+python3 competition/study/integration/fs_compare.py       # the model against a real file system
+python3 competition/study/integration/test_hook.py        # the hook on recorded inputs
+python3 competition/study/integration/strict_variant.py   # the translations on the earlier commands
+python3 competition/study/integration/cmd_grammar.py      # the command set
+python3 competition/study/integration/cmd_report.py       # its tables
+python3 docs/paper/report/make_gen_report.py              # the numbers of this report
+python3 -B competition/study/control/after_analysis.py    # the counts of the later attacker test
+python3 docs/paper/report/make_gen_codex.py               # the numbers of its appendix
+\end{lstlisting}
+
+The results in Sections~\ref{sec:translation} to~\ref{sec:attackerstate} are macros or tables that two scripts write from the record files. A few counts exist only in the stored text output of a reviewer, and the generator reads them from there. Numbers of other papers are typed by hand. The record files of the model calls are not in the repository, because they are large.
+
+\section{Use of AI}
+\label{app:ai}
+
+An AI agent (Claude, model \texttt{claude-fable-5-2}) did the first part of this work in one night with no person present: the design, the harness, the runs and the earlier paper. It started AI subagents for the audit, the Lean texts, the fault study, the file system study with the hook, the literature search and the reviews. The command set, its review and the later attacker test followed on the same day, after decisions of an owner in chat. An AI subagent wrote this report from the plan R19 and the records, and the main session wrote Appendix~\ref{app:codex}. The models under test are Claude models and, in Appendix~\ref{app:codex}, models of a different provider. The owners have not reviewed this report. No model attacker acted on a real file system. The command set ran on temporary folders of the laptop.

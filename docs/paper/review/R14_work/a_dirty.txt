@@ -1,0 +1,3 @@
+temp left False
+worlds 6 runs 24 Counter({(('link', 'inode', '', ''),): 24})
+{"[('link', 'inode', '', '')]": ('small-337', {'op': 'copy', 'src': '/sandbox/b', 'dst': '/sandbox/c'}, [('/sandbox/c', 'link', 'inode', '', '')])}

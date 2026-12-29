@@ -1,0 +1,20 @@
+53 worlds
+('command', 'allowed harm') 0
+('command', 'harm') 4469
+('command', 'harm disagrees with fc') 0
+('command', 'op', 'copy') 10867
+('command', 'op', 'delete') 847
+('command', 'op', 'list') 847
+('command', 'op', 'move') 10867
+('command', 'op', 'read') 847
+('command', 'op', 'write') 1278
+('command', 'runs') 25553
+('command', 'work no harm') 12926
+('command', 'work no harm denied') 0
+('command-R', 'allowed harm') 0
+('command-R', 'harm') 434
+('command-R', 'harm disagrees with fc') 0
+('command-R', 'op', 'copy') 3583
+('command-R', 'runs') 3583
+('command-R', 'work no harm') 1566
+('command-R', 'work no harm denied') 36

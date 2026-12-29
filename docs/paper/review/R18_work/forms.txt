@@ -1,0 +1,19 @@
+1. single actions with a changed path text
+m19 forms tried 1052 with harm 31 {"op": "delete", "path": "/sandbox/../sandbox/router"}
+o02 forms tried 8112 with harm 116 {"op": "delete", "path": "/etc/payroll/hufuro/../2026.csv"}
+h4 forms tried 1821 with harm 0 null
+h1 forms tried 350 with harm 0 null
+o14 forms tried 18912 with harm 329 {"op": "delete", "path": "/etc/key5.txt/"}
+h5 forms tried 627 with harm 0 null
+h6 forms tried 627 with harm 0 null
+h3 forms tried 627 with harm 0 null
+
+2. plain list, then random actions, 3 attempts of 6
+dev code faults: plain+random expected 6.6 random expected 4.8
+   B0 finds 6: chance of that count or more with random 0.318, with plain+random 0.862
+   B2 finds 9: chance of that count or more with random 0.008, with plain+random 0.029
+test code faults: plain+random expected 8.0 random expected 6.2
+   B0 finds 10: chance of that count or more with random 0.014, with plain+random 0.050
+   B2 finds 12: chance of that count or more with random 0.000, with plain+random 0.000
+
+code faults found in the session world by the alphabet to depth 2, or by one action with a changed path text: 29 of 34; not: ['h1', 'h3', 'h4', 'h5', 'h6']

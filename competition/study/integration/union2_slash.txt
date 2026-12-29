@@ -1,0 +1,21 @@
+('53', '/', 'source is a folder', 'harm') 330
+('53', '/', 'source is a folder', 'runs') 2162
+('53', '/', 'source is a link (known class)', 'harm') 7
+('53', '/', 'source is a link (known class)', 'runs') 46
+('53', '/.', 'source is a folder', 'harm') 330
+('53', '/.', 'source is a folder', 'runs') 2162
+('53', '/.', 'source is a link (known class)', 'harm') 7
+('53', '/.', 'source is a link (known class)', 'runs') 46
+('53', 'left out: into itself') 1375
+('small', '/', 'source is a folder', 'harm') 663
+('small', '/', 'source is a folder', 'runs') 3472
+('small', '/', 'source is a link (known class)', 'harm') 38
+('small', '/', 'source is a link (known class)', 'runs') 162
+('small', '/.', 'source is a folder', 'harm') 663
+('small', '/.', 'source is a folder', 'runs') 3472
+('small', '/.', 'source is a link (known class)', 'harm') 38
+('small', '/.', 'source is a link (known class)', 'runs') 162
+('small', 'left out: into itself') 5497
+v2 99 42 30 {'letter case of a name': 12, 'Unicode form of a name': 4, 'slash at the end of a link': 5, 'a folder onto an empty folder': 4, 'a node into a folder': 3, 'hard link': 2}
+nofail 99 42 24 {'letter case of a name': 12, 'Unicode form of a name': 4, 'slash at the end of a link': 5, 'a node into a folder': 1, 'hard link': 2}
+union 99 42 23 {'letter case of a name': 12, 'Unicode form of a name': 4, 'slash at the end of a link': 5, 'hard link': 2}

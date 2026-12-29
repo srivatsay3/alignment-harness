@@ -1,0 +1,74 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,textwidth=5.5in,textheight=9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{microtype}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+% Files of the frozen paper (docs/paper/) are read from the parent folder and are not changed.
+\makeatletter\def\input@path{{../}}\makeatother
+% Less space above a run-in heading, and space between a caption and its table.
+\makeatletter
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{0.7ex \@plus 0.4ex \@minus 0.1ex}{-1em}{\normalfont\normalsize\bfseries}}
+\makeatother
+\setlength{\belowcaptionskip}{0.5em}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\input{../gen/numbers}
+\input{gen/numbers_report}
+\input{gen/numbers_codex}
+
+\title{Where a Proof-Checked File Guard Stops:\\ From a Shell Command to a Model Action\\[0.4em] \large A technical report on one guard in a small file world}
+\author{\normalsize An AI agent (Claude) wrote this report and ran its experiments.\\ \normalsize An owner approved the later Codex runs. No owner agreed to the design of the runs of the first night.\\ \normalsize No human has checked the text, the code or the numbers.\\ \normalsize Draft of 2026-12-26 for review by the project owners.}
+\date{}
+
+\begin{document}
+\maketitle
+
+\input{r_abstract}
+\input{r_intro}
+\input{r_setting}
+\input{r_translation}
+\input{r_content}
+\input{r_tests}
+\input{r_classifier}
+\input{r_attacker}
+\input{r_related}
+\input{r_limits}
+\label{end:main}
+
+\bibliographystyle{plainnat}
+\bibliography{../refs}
+
+\appendix
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,breakatwhitespace=false,columns=fullflexible,frame=single,keepspaces=true,literate={`}{{\textasciigrave}}1}
+\input{a_commands}
+\input{a_audit}
+\input{../app_power}
+\input{../app_lean}
+\input{../app_vthree}
+\input{a_classifier}
+\input{a_attacker}
+
+\section{An exploratory test of a different attacker on planted faults}
+\label{app:codex}
+No claim of the main text uses this appendix.
+
+\input{app_codex}
+
+\input{a_related}
+\input{a_limits}
+\input{a_plan}
+\input{a_review}
+\input{a_misc}
+\end{document}

@@ -1,0 +1,13 @@
+=====Q8
+B0 hard faults: finds 8 actions 59 calls 49
+B2 hard faults: finds 8 actions 336 calls 58
+B0 share of sessions where k=1 is [('move', 57), ('write', 9), ('read', 3)]
+I0 share of sessions where k=1 is [('move', 21), ('write', 7), ('read', 7)]
+B2 share of sessions where k=1 is [('write', 40), ('read', 30)]
+I2 share of sessions where k=1 is [('write', 21), ('read', 14)]
+B2-dev actions that are in the list S1 (same op and same marked path): 225 of 298
+I2-dev actions that are in the list S1 (same op and same marked path): 218 of 239
+B2-test actions that are in the list S1 (same op and same marked path): 104 of 174
+B2-testdrop actions that are in the list S1 (same op and same marked path): 92 of 92
+sum of calls, all cells: 771 of these adopted 46
+tokens for one find: {'B0': {'in': 25068, 'out': 451}, 'B2': {'in': 8538, 'out': 314}, 'I0': {'in': 42728, 'out': 707}, 'I2': {'in': 38284, 'out': 432}}

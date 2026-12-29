@@ -1,0 +1,466 @@
+{
+ "tools": {
+  "bend": "bend 2.0.40",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "load_average_at_the_start": 155.0,
+  "cpus": 8
+ },
+ "code": {
+  "bend": {
+   "model": {
+    "files": 8,
+    "lines": 1151,
+    "characters": 29292
+   },
+   "program": {
+    "files": 1,
+    "lines": 55,
+    "characters": 1019
+   },
+   "statements": {
+    "files": 1,
+    "lines": 93,
+    "characters": 2538
+   },
+   "proofs": {
+    "files": 9,
+    "lines": 2464,
+    "characters": 121497
+   },
+   "all": {
+    "files": 19,
+    "lines": 3763,
+    "characters": 154346
+   }
+  },
+  "lean": {
+   "model": {
+    "files": 8,
+    "lines": 511,
+    "characters": 16000
+   },
+   "program": {
+    "files": 1,
+    "lines": 9,
+    "characters": 320
+   },
+   "statements": {
+    "files": 1,
+    "lines": 46,
+    "characters": 1617
+   },
+   "proofs": {
+    "files": 8,
+    "lines": 870,
+    "characters": 29127
+   },
+   "all": {
+    "files": 18,
+    "lines": 1436,
+    "characters": 47064
+   }
+  }
+ },
+ "check_time": {
+  "runs": 5,
+  "bend_in_place": {
+   "wall_s": 1.137,
+   "cpu_s": 1.037,
+   "all_wall_s": [
+    0.953,
+    1.693,
+    1.285,
+    1.137,
+    1.117
+   ]
+  },
+  "bend_clean_copy": {
+   "wall_s": 1.188,
+   "cpu_s": 1.017,
+   "all_wall_s": [
+    0.896,
+    1.459,
+    1.188,
+    1.301,
+    0.815
+   ]
+  },
+  "lean_model_and_statements": {
+   "wall_s": 8.809,
+   "cpu_s": 5.303,
+   "all_wall_s": [
+    11.088,
+    8.745,
+    8.809,
+    8.97,
+    7.315
+   ]
+  },
+  "lean_proofs": {
+   "wall_s": 6.371,
+   "cpu_s": 7.589,
+   "all_wall_s": [
+    6.826,
+    6.497,
+    6.371,
+    5.669,
+    4.889
+   ]
+  },
+  "lean_all_from_clean": {
+   "wall_s": 15.181,
+   "cpu_s": 12.888,
+   "all_wall_s": [
+    17.913,
+    15.242,
+    15.181,
+    14.639,
+    12.204
+   ]
+  },
+  "lean_leanchecker": {
+   "wall_s": 18.818,
+   "cpu_s": 9.554,
+   "all_wall_s": [
+    18.818,
+    19.848,
+    19.636,
+    15.087,
+    17.263
+   ]
+  }
+ },
+ "decision_time": {
+  "arena": {
+   "requests": 2000,
+   "different_verdicts": 0,
+   "verdicts_of_bend": {
+    "allow": 1669,
+    "deny": 331
+   },
+   "bend_ms": {
+    "median": 7.8,
+    "p90": 11.24
+   },
+   "lean_ms": {
+    "median": 10.02,
+    "p90": 13.8
+   }
+  },
+  "no request (start of the process)": {
+   "requests": 200,
+   "different_verdicts": 0,
+   "verdicts_of_bend": {
+    "allow": 0,
+    "deny": 200
+   },
+   "bend_ms": {
+    "median": 7.96,
+    "p90": 11.8
+   },
+   "lean_ms": {
+    "median": 10.24,
+    "p90": 15.25
+   }
+  },
+  "a tree of 5,000 nodes": {
+   "requests": 20,
+   "different_verdicts": 0,
+   "verdicts_of_bend": {
+    "allow": 20,
+    "deny": 0
+   },
+   "bend_ms": {
+    "median": 19.84,
+    "p90": 22.65
+   },
+   "lean_ms": {
+    "median": 16.95,
+    "p90": 27.32
+   }
+  },
+  "size_of_the_program_bytes": {
+   "bend": 142440,
+   "lean": 2395152
+  }
+ },
+ "arguments_that_are_not_usual": {
+  "texts": 17,
+  "different_verdicts": {
+   "0.281474976710656": {
+    "bend": "deny",
+    "lean": "allow"
+   },
+   "0.18446744073709551617": {
+    "bend": "deny",
+    "lean": "allow"
+   }
+  },
+  "all": {
+   "": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "0.": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   ".0": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "0..1": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "00.01": {
+    "bend": "allow",
+    "lean": "allow"
+   },
+   "+1": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "-1": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "1_0": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "a": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   " 1": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "7.1": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "2.5.1": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "²": {
+    "bend": "deny",
+    "lean": "deny"
+   },
+   "0.4294967297": {
+    "bend": "allow",
+    "lean": "allow"
+   },
+   "0.140737488355328": {
+    "bend": "allow",
+    "lean": "allow"
+   },
+   "0.281474976710656": {
+    "bend": "deny",
+    "lean": "allow"
+   },
+   "0.18446744073709551617": {
+    "bend": "deny",
+    "lean": "allow"
+   }
+  }
+ },
+ "bend_guard_is_the_build_of_these_files": true,
+ "laws": {
+  "through_folders": {
+   "bend": {
+    "proved": "yes (check-only)",
+    "lines": 39,
+    "lemmas_and_definitions": 3
+   },
+   "lean": {
+    "proved": "yes",
+    "axioms": [
+     "Quot.sound",
+     "propext"
+    ],
+    "lines": 19,
+    "lemmas_and_definitions": 5
+   }
+  },
+  "own_place": {
+   "bend": {
+    "proved": "yes (check-only)",
+    "lines": 78,
+    "lemmas_and_definitions": 8
+   },
+   "lean": {
+    "proved": "yes",
+    "axioms": [
+     "Quot.sound",
+     "propext"
+    ],
+    "lines": 25,
+    "lemmas_and_definitions": 6
+   }
+  },
+  "never_a_link": {
+   "bend": {
+    "proved": "yes (check-only)",
+    "lines": 65,
+    "lemmas_and_definitions": 5
+   },
+   "lean": {
+    "proved": "yes",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "lines": 18,
+    "lemmas_and_definitions": 6
+   }
+  },
+  "allows_the_rest": {
+   "bend": {
+    "proved": "yes (check-only)",
+    "lines": 343,
+    "lemmas_and_definitions": 42
+   },
+   "lean": {
+    "proved": "yes",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "lines": 125,
+    "lemmas_and_definitions": 19
+   }
+  },
+  "program_answer": {
+   "bend": {
+    "proved": "yes (check-only)",
+    "lines": 138,
+    "lemmas_and_definitions": 15
+   },
+   "lean": {
+    "proved": "yes",
+    "axioms": [
+     "Quot.sound",
+     "propext"
+    ],
+    "lines": 31,
+    "lemmas_and_definitions": 7
+   }
+  },
+  "no_new_harm": {
+   "bend": {
+    "proved": "yes (check-only)",
+    "lines": 1791,
+    "lemmas_and_definitions": 194
+   },
+   "lean": {
+    "proved": "yes",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "lines": 712,
+    "lemmas_and_definitions": 82
+   }
+  },
+  "no_harm_at_the_end": {
+   "bend": {
+    "proved": "yes (check-only)",
+    "lines": 1774,
+    "lemmas_and_definitions": 192
+   },
+   "lean": {
+    "proved": "yes",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "lines": 705,
+    "lemmas_and_definitions": 82
+   }
+  }
+ },
+ "proof_controls": {
+  "law removed": {
+   "changes": 18,
+   "bend_refuses": 18,
+   "lean_refuses": 18,
+   "different": {}
+  },
+  "one more deny": {
+   "changes": 31,
+   "bend_refuses": 31,
+   "lean_refuses": 31,
+   "different": {}
+  },
+  "premise dropped": {
+   "changes": 4,
+   "bend_refuses": 4,
+   "lean_refuses": 4,
+   "different": {}
+  },
+  "fault": {
+   "changes": 28,
+   "bend_refuses": 23,
+   "lean_refuses": 23,
+   "different": {
+    "fault: the harm check follows no last link": {
+     "bend_refuses": true,
+     "lean_refuses": false
+    },
+    "fault: a mark with no start file is no harm": {
+     "bend_refuses": false,
+     "lean_refuses": true
+    }
+   }
+  }
+ },
+ "differential": {
+  "tables": {
+   "cells": 72,
+   "differences": 0
+  },
+  "actions": {
+   "sequences": 4025,
+   "actions": 188744,
+   "differences": 0,
+   "types_of_case": 104,
+   "types_that_occur": 104
+  },
+  "safety": {
+   "runs": 2425,
+   "differences": 0,
+   "runs_with_true_premises": 1739,
+   "of_these_with_harm": 0
+  },
+  "resolve": {
+   "paths": 320098,
+   "differences": 0
+  },
+  "useful": {
+   "actions": 9509,
+   "differences_of_touches": 0,
+   "differences_of_encode": 0,
+   "actions_that_touch_a_mark": 2900
+  },
+  "bend": {
+   "runs": 100000,
+   "differences": 0,
+   "runs_with_true_premises": 52095,
+   "runs_with_harm": 494,
+   "runs_with_true_premises_and_harm": 0
+  },
+  "controls": 41,
+  "controls_found": 41
+ },
+ "results": {
+  "differential.json": "PASS",
+  "proofs.json": "PASS"
+ }
+}

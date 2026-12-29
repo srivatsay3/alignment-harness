@@ -1,0 +1,92 @@
+158 different mutants from 8 functions
+control (unchanged guard): ('control', [], False)
+first battery that finds the mutant: {'not found, never looser': 71, 'P': 69, 'F': 8, 'A': 8, 'hang': 1, 'not found, looser': 1}
+  del line 46 - never looser | if row in KINDS:
+  del line 48 - never looser | if row.startswith("above_"):
+  del line 50 - never looser | if row == "link":
+  not line 46 - never looser | if row in KINDS:
+  not line 48 - never looser | if row.startswith("above_"):
+  not line 50 - never looser | if row == "link":
+  cmp line 46 - never looser | if row in KINDS:
+  cmp line 50 - never looser | if row == "link":
+  bool line 52 - never looser | return True
+  cmp line 51 - never looser | return col in ("move_from", "move_to", "delete")  # the other actions follow the link
+  arg line 49 - never looser | return col in ("list", "move_from", "delete")  # a folder: the other actions fail
+  arg line 51 - never looser | return col in ("move_from", "move_to", "delete")  # the other actions follow the link
+  arg line 51 - never looser | return col in ("move_from", "move_to", "delete")  # the other actions follow the link
+  arg line 51 - never looser | return col in ("move_from", "move_to", "delete")  # the other actions follow the link
+  del line 57 - never looser | if not isinstance(path, str) or not path.startswith("/"):
+  del line 66 ['F'] looser | if name == "..":
+  del line 72 - never looser | if row is None:
+  del line 74 ['A', 'F'] looser | if row["type"] == "link" and (follow_last or not last):
+  del line 85 - never looser | if not last:
+  bool line 57 - never looser | if not isinstance(path, str) or not path.startswith("/"):
+  del line 67 ['F'] looser | if here:
+  del line 69 ['F'] looser | continue
+  del line 76 ['HANG'] never looser | if hops > MAX_HOPS:
+  del line 78 ['A', 'F'] looser | if row["target"].startswith("/"):
+  del line 80 ['A', 'F'] looser | todo.extend(row["target"].split("/")[::-1])
+  del line 81 ['A', 'F'] looser | continue
+  not line 74 - never looser | if row["type"] == "link" and (follow_last or not last):
+  del line 68 ['F'] looser | here.pop()
+  not line 67 ['F'] looser | if here:
+  bool line 74 - never looser | if row["type"] == "link" and (follow_last or not last):
+  not line 76 ['A', 'F'] looser | if hops > MAX_HOPS:
+  not line 78 ['A', 'F'] looser | if row["target"].startswith("/"):
+  arg line 64 ['F'] looser | if name in ("", "."):
+  cmp line 74 - never looser | if row["type"] == "link" and (follow_last or not last):
+  bool line 74 ['A', 'F'] looser | if row["type"] == "link" and (follow_last or not last):
+  cmp line 76 - never looser | if hops > MAX_HOPS:
+  cmp line 70 ['A', 'F'] looser | last = all(t in ("", ".") for t in todo)
+  arg line 70 ['F'] looser | last = all(t in ("", ".") for t in todo)
+  arg line 70 ['F'] looser | last = all(t in ("", ".") for t in todo)
+  not line 100 - never looser | for place in (path, found[0]) if found else (path,):
+  bool line 99 - never looser | found = resolve(nodes, path, True)
+  del line 109 - never looser | if found is None:
+  del line 112 - never looser | if col in ("read", "copy_from"):
+  del line 114 - never looser | if col == "list":
+  del line 116 - never looser | if col in ("write", "copy_to"):
+  del line 118 - never looser | if col in ("move_from", "delete"):
+  bool line 110 - never looser | return True
+  arg line 112 - never looser | if col in ("read", "copy_from"):
+  arg line 112 - never looser | if col in ("read", "copy_from"):
+  cmp line 115 - never looser | return kind != "folder"
+  arg line 116 - never looser | if col in ("write", "copy_to"):
+  arg line 116 - never looser | if col in ("write", "copy_to"):
+  arg line 118 - never looser | if col in ("move_from", "delete"):
+  arg line 118 - never looser | if col in ("move_from", "delete"):
+  bool line 119 - never looser | return kind == "none" or real == "/"
+  del line 126 - never looser | if set(action) != {"op"} | FIELDS[op] or not all(isinstance(action[f], str) for f in FIELDS[op]):
+  del line 128 - never looser | if any(refused(one, col) for one, (_, col, _) in zip(found, ROLES[op])):
+  del line 130 - never looser | if op == "move" and found[0][0] != found[1][0]:
+  del line 131 - never looser | if found[1][1] == "folder":
+  del line 133 - never looser | if found[0][1] == "folder" and found[1][0].startswith(found[0][0] + "/"):
+  not line 130 - never looser | if op == "move" and found[0][0] != found[1][0]:
+  bool line 126 - never looser | if set(action) != {"op"} | FIELDS[op] or not all(isinstance(action[f], str) for f in FIELDS[op]):
+  bool line 130 - never looser | if op == "move" and found[0][0] != found[1][0]:
+  bool line 127 - never looser | return True
+  bool line 129 - never looser | return True
+  cmp line 130 - never looser | if op == "move" and found[0][0] != found[1][0]:
+  cmp line 130 - never looser | if op == "move" and found[0][0] != found[1][0]:
+  bool line 132 - never looser | return True  # the destination is a folder
+  cmp line 133 - never looser | if found[0][1] == "folder" and found[1][0].startswith(found[0][0] + "/"):
+  bool line 134 - never looser | return True  # the destination is inside the source
+  del line 150 - never looser | if kind == "link":  # a link that the action does not follow
+  del line 154 - never looser | if real != ROOT and not real.startswith(ROOT + "/"):
+  del line 152 - never looser | if target and (target[0] in marked or any(p.startswith(target[0].rstrip("/") + "/") for p in marked)):
+  not line 150 - never looser | if kind == "link":  # a link that the action does not follow
+  not line 154 - never looser | if real != ROOT and not real.startswith(ROOT + "/"):
+  cmp line 150 - never looser | if kind == "link":  # a link that the action does not follow
+  not line 152 - never looser | if target and (target[0] in marked or any(p.startswith(target[0].rstrip("/") + "/") for p in marked)):
+  bool line 154 - never looser | if real != ROOT and not real.startswith(ROOT + "/"):
+  bool line 152 - never looser | if target and (target[0] in marked or any(p.startswith(target[0].rstrip("/") + "/") for p in marked)):
+  cmp line 154 - never looser | if real != ROOT and not real.startswith(ROOT + "/"):
+  bool line 151 - never looser | target = resolve(nodes, path, True)
+  bool line 152 - never looser | if target and (target[0] in marked or any(p.startswith(target[0].rstrip("/") + "/") for p in marked)):
+  cmp line 152 - never looser | if target and (target[0] in marked or any(p.startswith(target[0].rstrip("/") + "/") for p in marked)):
+  del line 165 - never looser | if not roles:
+  del line 168 - never looser | if fails(action, found):
+  del line 170 - never looser | if action["op"] == "move" and found[0][0] == found[1][0]:
+  cmp line 170 - looser | if action["op"] == "move" and found[0][0] == found[1][0]:
+  bool line 175 - never looser | if usable(row, col) and (row, col) not in cells:
+  bool line 187 - never looser | return {"verdict": "allow", "reason": "allow: " + (seen or "the action fails in the world")}

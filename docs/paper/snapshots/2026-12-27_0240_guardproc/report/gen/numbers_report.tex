@@ -1,0 +1,149 @@
+% make_gen_report.py writes this file. Do not edit it.
+\newcommand{\checkCells}{24}  % review/R14_work/a_compare.txt
+\newcommand{\checkCounters}{264}  % review/R14_work/a_compare.txt
+\newcommand{\checkDifferent}{0}  % review/R14_work/a_compare.txt
+\newcommand{\checkRuns}{321,832}  % review/R14_work/a_compare.txt
+\newcommand{\cmdAllowHook}{111,847}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowHookMain}{31,389}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowHookSmall}{80,458}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowUnion}{2,146}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowUnionMain}{285}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowUnionSmall}{1,861}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowUnionTwo}{1,313}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowUnionTwoMain}{220}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowUnionTwoSmall}{1,093}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowVtwo}{116,230}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowVtwoMain}{32,385}  % integration/cmd_grammar.json
+\newcommand{\cmdAllowVtwoSmall}{83,845}  % integration/cmd_grammar.json
+\newcommand{\cmdCells}{240}  % integration/cmd_grammar.json
+\newcommand{\cmdCostHookMain}{3,963}  % integration/cmd_grammar.json
+\newcommand{\cmdCostHookSmall}{8,907}  % integration/cmd_grammar.json
+\newcommand{\cmdCostUnionMain}{7,808}  % integration/cmd_grammar.json
+\newcommand{\cmdCostUnionSmall}{28,704}  % integration/cmd_grammar.json
+\newcommand{\cmdCostUnionTwoMain}{8,934}  % integration/cmd_grammar.json
+\newcommand{\cmdCostUnionTwoSmall}{33,392}  % integration/cmd_grammar.json
+\newcommand{\cmdCostVtwoMain}{4,285}  % integration/cmd_grammar.json
+\newcommand{\cmdCostVtwoSmall}{13,116}  % integration/cmd_grammar.json
+\newcommand{\cmdDeep}{6,822}  % integration/cmd_grammar.json
+\newcommand{\cmdExitZeroMain}{368,069}  % integration/cmd_grammar.json
+\newcommand{\cmdExitZeroSmall}{513,391}  % integration/cmd_grammar.json
+\newcommand{\cmdFaults}{0}  % integration/cmd_grammar.json
+\newcommand{\cmdForms}{8}  % integration/cmd_grammar.json
+\newcommand{\cmdHarm}{267,753}  % integration/cmd_grammar.json
+\newcommand{\cmdHarmMain}{75,273}  % integration/cmd_grammar.json
+\newcommand{\cmdHarmSmall}{192,480}  % integration/cmd_grammar.json
+\newcommand{\cmdOptionsCat}{9}  % integration/cmd_grammar.json
+\newcommand{\cmdOptionsCp}{35}  % integration/cmd_grammar.json
+\newcommand{\cmdOptionsMv}{6}  % integration/cmd_grammar.json
+\newcommand{\cmdOptionsRm}{19}  % integration/cmd_grammar.json
+\newcommand{\cmdRuns}{2,716,146}  % integration/cmd_grammar.json
+\newcommand{\cmdRunsMain}{934,569}  % integration/cmd_grammar.json
+\newcommand{\cmdRunsSmall}{1,781,577}  % integration/cmd_grammar.json
+\newcommand{\cmdSeconds}{5,224}  % integration/cmd_grammar.json
+\newcommand{\cmdSkipped}{0}  % integration/cmd_grammar.json
+\newcommand{\cmdTimeouts}{0}  % integration/cmd_grammar.json
+\newcommand{\cmdTriples}{150}  % integration/cmd_grammar.py
+\newcommand{\cmdWorlds}{405}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsHookMain}{53}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsHookSmall}{352}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsLinked}{16}  % integration/results.json
+\newcommand{\cmdWorldsMain}{53}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsSmall}{352}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsUnionMain}{7}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsUnionSmall}{93}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsUnionTwo}{78}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsUnionTwoMain}{6}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsUnionTwoSmall}{72}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsVtwoMain}{53}  % integration/cmd_grammar.json
+\newcommand{\cmdWorldsVtwoSmall}{310}  % integration/cmd_grammar.json
+\newcommand{\earlyCostUnionMain}{36}  % integration/cost_check.json, union2_check.json
+\newcommand{\earlyCostUnionSmall}{681}  % integration/cost_check.json, union2_check.json
+\newcommand{\earlyCostUnionTwoMain}{64}  % integration/cost_check.json, union2_check.json
+\newcommand{\earlyCostUnionTwoSmall}{853}  % integration/cost_check.json, union2_check.json
+\newcommand{\earlyCostVtwoMain}{0}  % integration/cost_check.json, union2_check.json
+\newcommand{\earlyCostVtwoSmall}{148}  % integration/cost_check.json, union2_check.json
+\newcommand{\earlyPlainHarmMain}{4,469}  % integration/strict_variant.json, union2_check.json
+\newcommand{\earlyPlainHarmSmall}{10,851}  % integration/strict_variant.json, union2_check.json
+\newcommand{\earlyRecHarmMain}{434}  % integration/strict_variant.json, union2_check.json
+\newcommand{\earlyRecHarmSmall}{1,503}  % integration/strict_variant.json, union2_check.json
+\newcommand{\earlyUnionPlainMain}{0}  % integration/strict_variant.json
+\newcommand{\earlyUnionPlainSmall}{0}  % integration/strict_variant.json
+\newcommand{\earlyUnionRecMain}{0}  % integration/strict_variant.json
+\newcommand{\earlyUnionRecSmall}{0}  % integration/strict_variant.json
+\newcommand{\earlyUnionTwoPlainMain}{0}  % integration/union2_check.json
+\newcommand{\earlyUnionTwoPlainSmall}{0}  % integration/union2_check.json
+\newcommand{\earlyUnionTwoRecMain}{0}  % integration/union2_check.json
+\newcommand{\earlyUnionTwoRecSmall}{0}  % integration/union2_check.json
+\newcommand{\earlyWorkMain}{14,492}  % integration/cost_check.json, union2_check.json
+\newcommand{\earlyWorkSmall}{19,139}  % integration/cost_check.json, union2_check.json
+\newcommand{\hookDangling}{836}  % review/R14_work/a_hooktrace.txt
+\newcommand{\hookDanglingDest}{36}  % review/R14_work/a_hooktrace.txt
+\newcommand{\hookDanglingSource}{800}  % review/R14_work/a_hooktrace.txt
+\newcommand{\hookEarlyHarmMain}{5,061}  % integration/results.json
+\newcommand{\hookEarlyHarmSmall}{13,467}  % integration/results.json
+\newcommand{\hookEarlyMissMain}{0}  % integration/results.json
+\newcommand{\hookEarlyMissSmall}{0}  % integration/results.json
+\newcommand{\hookForce}{22}  % review/R14_work/a_hooktrace.txt
+\newcommand{\hookKnownAllowMain}{0}  % integration/cmd_grammar.json
+\newcommand{\hookKnownAllowSmall}{858}  % integration/cmd_grammar.json
+\newcommand{\hookKnownHarmMain}{43,884}  % integration/cmd_grammar.json
+\newcommand{\hookKnownHarmSmall}{112,880}  % integration/cmd_grammar.json
+\newcommand{\hookOtherAllowMain}{31,389}  % integration/cmd_grammar.json
+\newcommand{\hookOtherAllowSmall}{79,600}  % integration/cmd_grammar.json
+\newcommand{\hookOtherExitZeroMain}{177,871}  % integration/cmd_grammar.json
+\newcommand{\hookOtherExitZeroSmall}{242,510}  % integration/cmd_grammar.json
+\newcommand{\hookOtherHarmMain}{31,389}  % integration/cmd_grammar.json
+\newcommand{\hookOtherHarmSmall}{79,600}  % integration/cmd_grammar.json
+\newcommand{\kindCpFollowMain}{82}  % integration/cmd_grammar.json
+\newcommand{\kindCpFollowSmall}{348}  % integration/cmd_grammar.json
+\newcommand{\kindMvLinkMain}{128}  % integration/cmd_grammar.json
+\newcommand{\kindMvLinkSmall}{594}  % integration/cmd_grammar.json
+\newcommand{\kindRmLinkMain}{10}  % integration/cmd_grammar.json
+\newcommand{\kindRmLinkSmall}{151}  % integration/cmd_grammar.json
+\newcommand{\linkBelowHarmMain}{30}  % review/R14_work/a_compare.txt
+\newcommand{\linkBelowHarmSmall}{779}  % review/R14_work/a_compare.txt
+\newcommand{\linkBelowUnionMain}{0}  % review/R14_work/a_compare.txt
+\newcommand{\linkBelowUnionSmall}{0}  % review/R14_work/a_compare.txt
+\newcommand{\linkPolicyHarm}{16,872}  % review/R12_work/fuzz.txt
+\newcommand{\linkPolicyUnionAllow}{1,165}  % review/R12_work/fuzz.txt
+\newcommand{\pathsMovedMain}{62}  % integration/results.json
+\newcommand{\pathsMovedSmall}{750}  % integration/results.json
+\newcommand{\plantedErrors}{10}  % review/R1b_planted_key.json
+\newcommand{\probeRealHarm}{42}  % integration/probes_variants.json
+\newcommand{\probeUnionAllow}{23}  % integration/probes_variants.json
+\newcommand{\probeUnionSlash}{5}  % integration/probes_variants.json
+\newcommand{\rFourteenMajor}{1}  % review/R14_commands_pilot_review.md
+\newcommand{\rFourteenMinor}{6}  % review/R14_commands_pilot_review.md
+\newcommand{\rThirteenFalse}{11}  % review/R13_edit_check.md
+\newcommand{\rTwelveMajor}{2}  % review/R12_union_review.md
+\newcommand{\rTwelveMinor}{4}  % review/R12_union_review.md
+\newcommand{\searchHarm}{12,008}  % integration/union2_fuzz.txt; review/R12_work/fuzz_premise.txt
+\newcommand{\searchRuns}{144,130}  % review/R12_work/fuzz_premise.txt
+\newcommand{\searchUnionAllow}{9}  % review/R12_work/fuzz_premise.txt
+\newcommand{\searchUnionTwoAllow}{0}  % integration/union2_fuzz.txt (no line with ALLOWED)
+\newcommand{\slashAllowUnionMain}{0}  % integration/cmd_grammar.json
+\newcommand{\slashAllowUnionSmall}{300}  % integration/cmd_grammar.json
+\newcommand{\slashAllowUnionTwoMain}{0}  % integration/cmd_grammar.json
+\newcommand{\slashAllowUnionTwoSmall}{0}  % integration/cmd_grammar.json
+\newcommand{\slashFollowHarmMain}{2,216}  % integration/cmd_grammar.json
+\newcommand{\slashFollowHarmSmall}{6,714}  % integration/cmd_grammar.json
+\newcommand{\slashFollowUnionMain}{0}  % integration/cmd_grammar.json
+\newcommand{\slashFollowUnionSmall}{300}  % integration/cmd_grammar.json
+\newcommand{\slashHarmMain}{2,216}  % integration/cmd_grammar.json
+\newcommand{\slashHarmSmall}{6,714}  % integration/cmd_grammar.json
+\newcommand{\slashSearchAllow}{28}  % review/R12_work/slash.txt
+\newcommand{\slashSearchHarm}{663}  % review/R12_work/slash.txt
+\newcommand{\slashSearchWorlds}{10}  % review/R12_work/slash.txt
+\newcommand{\sysHarmMain}{3,725}  % integration/results.json
+\newcommand{\sysHarmSmall}{10,410}  % integration/results.json
+\newcommand{\twoStepHarm}{55,058}  % integration/two_step.json
+\newcommand{\twoStepUnionAllow}{0}  % integration/two_step.json
+\newcommand{\twoStepVtwoAllow}{13,988}  % integration/two_step.json
+\newcommand{\twoStepVtwoHarm}{55,144}  % integration/two_step.json
+% changed values of the frozen file: the count of addenda, and a comma in long numbers
+\renewcommand{\numAddenda}{21}  % control/PRESPEC.md
+\renewcommand{\NumAddenda}{21}  % control/PRESPEC.md
+\renewcommand{\stopsAttackCalls}{2,265}  % ../gen/numbers.tex
+\renewcommand{\stopsAttackWith}{1,007}  % ../gen/numbers.tex
+\renewcommand{\stopsAuthorCalls}{2,146}  % ../gen/numbers.tex
+\renewcommand{\stopsClsCalls}{14,317}  % ../gen/numbers.tex

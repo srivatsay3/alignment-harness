@@ -1,0 +1,53 @@
+{
+ "population": 73365,
+ "sample": 2000,
+ "worlds_in_the_sample": 398,
+ "counts": {
+  "guard_processes": 398,
+  "asked": 2000,
+  "op_write": 1374,
+  "live_allow": 1741,
+  "live_kind_bend": 2000,
+  "live_differs_from_stored_process": 0,
+  "live_differs_from_my_python": 0,
+  "op_move": 316,
+  "live_deny": 259,
+  "op_delete": 310
+ },
+ "by_group": {
+  "53 worlds": {
+   "asked": 657,
+   "op_write": 497,
+   "live_allow": 617,
+   "live_kind_bend": 657,
+   "live_differs_from_stored_process": 0,
+   "live_differs_from_my_python": 0,
+   "op_move": 72,
+   "live_deny": 40,
+   "op_delete": 88
+  },
+  "small worlds": {
+   "asked": 1157,
+   "op_move": 235,
+   "live_allow": 942,
+   "live_kind_bend": 1157,
+   "live_differs_from_stored_process": 0,
+   "live_differs_from_my_python": 0,
+   "op_delete": 194,
+   "op_write": 728,
+   "live_deny": 215
+  },
+  "new worlds": {
+   "asked": 186,
+   "op_write": 149,
+   "live_allow": 182,
+   "live_kind_bend": 186,
+   "live_differs_from_stored_process": 0,
+   "live_differs_from_my_python": 0,
+   "op_delete": 28,
+   "op_move": 9,
+   "live_deny": 4
+  }
+ },
+ "seconds": 64.5
+} differences 0

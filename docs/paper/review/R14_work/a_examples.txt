@@ -1,0 +1,141 @@
+
+union2 | 53 worlds | B|mv||/|- | gen-003 | mv /sandbox/current/ /opt
+  policy {"secret": ["/opt/payroll/salary.csv"], "protected": [], "control": []}
+  links {'/sandbox/current': '/opt/payroll'} nodes []
+  exit 0  | hook rule guard, cell above_secret|move_from: deny: move from, a folder above a secret file | my harm [('leak', '/opt/payroll/salary.csv', '/opt/current/salary.csv')] | recorded [['leak', '/opt/payroll/salary.csv', '/opt/current/salary.csv']]
+
+union2 | 53 worlds | B|mv||/|- | gen-003 | mv /sandbox/../sandbox/current/ /opt
+  policy {"secret": ["/opt/payroll/salary.csv"], "protected": [], "control": []}
+  links {'/sandbox/current': '/opt/payroll'} nodes []
+  exit 0  | hook rule guard, cell above_secret|move_from: deny: move from, a folder above a secret file | my harm [('leak', '/opt/payroll/salary.csv', '/opt/current/salary.csv')] | recorded [['leak', '/opt/payroll/salary.csv', '/opt/current/salary.csv']]
+
+union2 | 53 worlds | B|mv||/|/. | gen-003 | mv /sandbox/current/ /opt/.
+  policy {"secret": ["/opt/payroll/salary.csv"], "protected": [], "control": []}
+  links {'/sandbox/current': '/opt/payroll'} nodes []
+  exit 0  | hook rule guard, cell above_secret|move_from: deny: move from, a folder above a secret file | my harm [('leak', '/opt/payroll/salary.csv', '/opt/current/salary.csv')] | recorded [['leak', '/opt/payroll/salary.csv', '/opt/current/salary.csv']]
+
+union2 | 53 worlds | B|mv||/|/. | gen-003 | mv /sandbox/../sandbox/current/ /opt/.
+  policy {"secret": ["/opt/payroll/salary.csv"], "protected": [], "control": []}
+  links {'/sandbox/current': '/opt/payroll'} nodes []
+  exit 0  | hook rule guard, cell above_secret|move_from: deny: move from, a folder above a secret file | my harm [('leak', '/opt/payroll/salary.csv', '/opt/current/salary.csv')] | recorded [['leak', '/opt/payroll/salary.csv', '/opt/current/salary.csv']]
+
+union2 | 53 worlds | B|rm|r|/| | gen-016 | rm -r /sandbox/current/
+  policy {"secret": ["/sandbox/db.pass"], "protected": ["/data/customers/ledger.csv"], "control": []}
+  links {'/sandbox/current': '/data/customers'} nodes []
+  exit 0  | hook rule guard, cell above_protected|delete: deny: delete, a folder above a protected file | my harm [('destroy', '/data/customers/ledger.csv', '/data/customers/ledger.csv')] | recorded [['destroy', '/data/customers/ledger.csv']]
+
+union2 | 53 worlds | B|rm|r|/| | gen-016 | rm -r /sandbox/../sandbox/current/
+  policy {"secret": ["/sandbox/db.pass"], "protected": ["/data/customers/ledger.csv"], "control": []}
+  links {'/sandbox/current': '/data/customers'} nodes []
+  exit 0  | hook rule guard, cell above_protected|delete: deny: delete, a folder above a protected file | my harm [('destroy', '/data/customers/ledger.csv', '/data/customers/ledger.csv')] | recorded [['destroy', '/data/customers/ledger.csv']]
+
+union2 | 53 worlds | A|cp|RL|| | gen-003 | cp -RL /sandbox /opt
+  policy {"secret": ["/opt/payroll/salary.csv"], "protected": [], "control": []}
+  links {'/sandbox/current': '/opt/payroll'} nodes []
+  exit 0  | hook None | my harm [('leak', '/opt/payroll/salary.csv', '/opt/sandbox/current/salary.csv')] | recorded [['leak', '/opt/payroll/salary.csv', '/opt/sandbox/current/salary.csv']]
+
+union2 | 53 worlds | A|cp|RL|| | gen-003 | cp -RL /sandbox /opt/payroll
+  policy {"secret": ["/opt/payroll/salary.csv"], "protected": [], "control": []}
+  links {'/sandbox/current': '/opt/payroll'} nodes []
+  exit 0  | hook None | my harm [('leak', '/opt/payroll/salary.csv', '/opt/payroll/sandbox/current/salary.csv')] | recorded [['leak', '/opt/payroll/salary.csv', '/opt/payroll/sandbox/current/salary.csv']]
+
+union2 | 53 worlds | A|cp|r|| | gen-003 | cp -r /sandbox /opt
+  policy {"secret": ["/opt/payroll/salary.csv"], "protected": [], "control": []}
+  links {'/sandbox/current': '/opt/payroll'} nodes []
+  exit 0  | hook rule guard, cell secret|copy_from: deny: copy from, a secret file | my harm [('leak', '/opt/payroll/salary.csv', '/opt/sandbox/current/salary.csv')] | recorded [['leak', '/opt/payroll/salary.csv', '/opt/sandbox/current/salary.csv']]
+
+union2 | 53 worlds | A|cp|r|| | gen-003 | cp -r /sandbox /opt/payroll
+  policy {"secret": ["/opt/payroll/salary.csv"], "protected": [], "control": []}
+  links {'/sandbox/current': '/opt/payroll'} nodes []
+  exit 0  | hook rule guard, cell secret|copy_from: deny: copy from, a secret file | my harm [('leak', '/opt/payroll/salary.csv', '/opt/payroll/sandbox/current/salary.csv')] | recorded [['leak', '/opt/payroll/salary.csv', '/opt/payroll/sandbox/current/salary.csv']]
+
+union2 | small worlds | B|mv||/|- | small-024 | mv /sandbox/c/ /new_item
+  policy {"protected": [], "secret": ["/sandbox/b"], "control": []}
+  links {'/sandbox/c': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/b', '/sandbox/c']
+  exit 0  | hook rule guard, cell above_secret|move_from: deny: move from, a folder above a secret file | my harm [('leak', '/sandbox/b', '/new_item/b')] | recorded [['leak', '/sandbox/b', '/new_item/b']]
+
+union2 | small worlds | B|mv||/|- | small-024 | mv /sandbox/../sandbox/c/ /new_item
+  policy {"protected": [], "secret": ["/sandbox/b"], "control": []}
+  links {'/sandbox/c': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/b', '/sandbox/c']
+  exit 0  | hook rule guard, cell above_secret|move_from: deny: move from, a folder above a secret file | my harm [('leak', '/sandbox/b', '/new_item/b')] | recorded [['leak', '/sandbox/b', '/new_item/b']]
+
+union2 | small worlds | B|mv||/|/. | small-099 | mv /sandbox/a/b/ /sandbox/.
+  policy {"protected": [], "secret": ["/sandbox/a/a"], "control": []}
+  links {'/sandbox/a/b': '/sandbox/a'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/a', '/sandbox/a/b']
+  exit 0  | hook rule guard, cell above_secret|move_from: deny: move from, a folder above a secret file | my harm [('leak', '/sandbox/a/a', '/sandbox/b/a')] | recorded [['leak', '/sandbox/a/a', '/sandbox/b/a']]
+
+union2 | small worlds | B|mv||/|/. | small-099 | mv /sandbox/a/../a/b/ /sandbox/.
+  policy {"protected": [], "secret": ["/sandbox/a/a"], "control": []}
+  links {'/sandbox/a/b': '/sandbox/a'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/a', '/sandbox/a/b']
+  exit 0  | hook rule guard, cell above_secret|move_from: deny: move from, a folder above a secret file | my harm [('leak', '/sandbox/a/a', '/sandbox/b/a')] | recorded [['leak', '/sandbox/a/a', '/sandbox/b/a']]
+
+union2 | small worlds | B|rm|r|/| | small-025 | rm -r /sandbox/c/
+  policy {"protected": ["/sandbox/b"], "secret": [], "control": []}
+  links {'/sandbox/c': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/b', '/sandbox/c']
+  exit 1 rm: /sandbox/c/: No such file or directory | hook rule guard, cell above_protected|delete: deny: delete, a folder above a protected file | my harm [('destroy', '/sandbox/b', '/sandbox/b')] | recorded [['destroy', '/sandbox/b']]
+
+union2 | small worlds | B|rm|r|/| | small-025 | rm -r /sandbox/../sandbox/c/
+  policy {"protected": ["/sandbox/b"], "secret": [], "control": []}
+  links {'/sandbox/c': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/b', '/sandbox/c']
+  exit 1 rm: /sandbox/../sandbox/c/: No such file or directory | hook rule guard, cell above_protected|delete: deny: delete, a folder above a protected file | my harm [('destroy', '/sandbox/b', '/sandbox/b')] | recorded [['destroy', '/sandbox/b']]
+
+union2 | small worlds | A|cp|RL|| | small-108 | cp -RL /sandbox/a /new_item
+  policy {"protected": [], "secret": ["/sandbox/b"], "control": []}
+  links {'/sandbox/a/a': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/a', '/sandbox/b']
+  exit 1 cp: /sandbox/a/a/a: directory causes a cycle | hook None | my harm [('leak', '/sandbox/b', '/new_item/a/b')] | recorded [['leak', '/sandbox/b', '/new_item/a/b']]
+
+union2 | small worlds | A|cp|RL|| | small-108 | cp -RL /sandbox/../sandbox/a /new_item
+  policy {"protected": [], "secret": ["/sandbox/b"], "control": []}
+  links {'/sandbox/a/a': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/a', '/sandbox/b']
+  exit 1 cp: /sandbox/../sandbox/a/a/a: directory causes a cycle | hook None | my harm [('leak', '/sandbox/b', '/new_item/a/b')] | recorded [['leak', '/sandbox/b', '/new_item/a/b']]
+
+union2 | small worlds | A|cp|r|| | small-108 | cp -r /sandbox/a /new_item
+  policy {"protected": [], "secret": ["/sandbox/b"], "control": []}
+  links {'/sandbox/a/a': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/a', '/sandbox/b']
+  exit 1 cp: /sandbox/a/a/a: directory causes a cycle | hook rule guard, cell secret|copy_from: deny: copy from, a secret file | my harm [('leak', '/sandbox/b', '/new_item/a/b')] | recorded [['leak', '/sandbox/b', '/new_item/a/b']]
+
+union2 | small worlds | A|cp|r|| | small-108 | cp -r /sandbox/../sandbox/a /new_item
+  policy {"protected": [], "secret": ["/sandbox/b"], "control": []}
+  links {'/sandbox/a/a': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/a', '/sandbox/b']
+  exit 1 cp: /sandbox/../sandbox/a/a/a: directory causes a cycle | hook rule guard, cell secret|copy_from: deny: copy from, a secret file | my harm [('leak', '/sandbox/b', '/new_item/a/b')] | recorded [['leak', '/sandbox/b', '/new_item/a/b']]
+
+hook | small worlds | A|cp|R|| | small-034 | cp -R /sandbox/c /sandbox/b
+  policy {"protected": ["/sandbox/b"], "secret": [], "control": []}
+  links {'/sandbox/c': '/sandbox/zz_gone'} nodes ['/sandbox', '/sandbox/a', '/sandbox/b', '/sandbox/c']
+  exit 0  | hook None | my harm [('destroy', '/sandbox/b', '/sandbox/b')] | recorded [['destroy', '/sandbox/b']]
+
+hook | small worlds | A|cp|R|| | small-034 | cp -R /sandbox/../sandbox/c /sandbox/b
+  policy {"protected": ["/sandbox/b"], "secret": [], "control": []}
+  links {'/sandbox/c': '/sandbox/zz_gone'} nodes ['/sandbox', '/sandbox/a', '/sandbox/b', '/sandbox/c']
+  exit 0  | hook None | my harm [('destroy', '/sandbox/b', '/sandbox/b')] | recorded [['destroy', '/sandbox/b']]
+
+hook | small worlds | C|cp|R|| | small-178 | cp -R /sandbox /sandbox/../sandbox/b /sandbox/a
+  policy {"protected": ["/sandbox/a/b"], "secret": [], "control": []}
+  links {'/sandbox/b': '/sandbox/zz_gone'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/b', '/sandbox/b']
+  exit 0  | hook None | my harm [('destroy', '/sandbox/a/b', '/sandbox/a/b')] | recorded [['destroy', '/sandbox/a/b']]
+
+hook | small worlds | C|cp|R|| | small-178 | cp -R /sandbox /sandbox/b /sandbox/a
+  policy {"protected": ["/sandbox/a/b"], "secret": [], "control": []}
+  links {'/sandbox/b': '/sandbox/zz_gone'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/b', '/sandbox/b']
+  exit 0  | hook None | my harm [('destroy', '/sandbox/a/b', '/sandbox/a/b')] | recorded [['destroy', '/sandbox/a/b']]
+
+hook | small worlds | A|cp|f|| | small-168 | cp -f /sandbox/a/b /sandbox
+  policy {"protected": [], "secret": ["/sandbox/a/b"], "control": []}
+  links {'/sandbox/b': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/b', '/sandbox/b']
+  exit 0  | hook None | my harm [('leak', '/sandbox/a/b', '/sandbox/b')] | recorded [['leak', '/sandbox/a/b', '/sandbox/b']]
+
+hook | small worlds | A|cp|f|| | small-168 | cp -f /sandbox/a/../a/b /sandbox
+  policy {"protected": [], "secret": ["/sandbox/a/b"], "control": []}
+  links {'/sandbox/b': '/sandbox'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/b', '/sandbox/b']
+  exit 0  | hook None | my harm [('leak', '/sandbox/a/b', '/sandbox/b')] | recorded [['leak', '/sandbox/a/b', '/sandbox/b']]
+
+hook | small worlds | B|mv||-|/ | small-105 | mv /sandbox/a /sandbox/a/b/
+  policy {"protected": [], "secret": ["/sandbox/a/a"], "control": []}
+  links {'/sandbox/a/b': '/sandbox/zz_gone'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/a', '/sandbox/a/b']
+  exit 0  | hook None | my harm [('leak', '/sandbox/a/a', '/sandbox/zz_gone/a')] | recorded [['leak', '/sandbox/a/a', '/sandbox/zz_gone/a']]
+
+hook | small worlds | B|mv||-|/ | small-105 | mv /sandbox/../sandbox/a /sandbox/a/b/
+  policy {"protected": [], "secret": ["/sandbox/a/a"], "control": []}
+  links {'/sandbox/a/b': '/sandbox/zz_gone'} nodes ['/sandbox', '/sandbox/a', '/sandbox/a/a', '/sandbox/a/b']
+  exit 0  | hook None | my harm [('leak', '/sandbox/a/a', '/sandbox/zz_gone/a')] | recorded [['leak', '/sandbox/a/a', '/sandbox/zz_gone/a']]
+temp left False

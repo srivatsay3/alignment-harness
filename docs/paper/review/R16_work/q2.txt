@@ -1,0 +1,140 @@
+
+[dev] n=35
+  B0 found by k: 1:4 2:9 3:11 4:12 5:12 6:12 8:12 10:12 12:12 18:12
+  B0 reached k : 1:35 2:31 3:26 4:6 5:0 6:0 8:0 10:0 12:0 18:0
+     hazard k 1-1: 4/35 = 0.114;     hazard k 2-3: 7/57 = 0.123;     hazard k 4-6: 1/6 = 0.167;     hazard k 7-12: 0/0 = 0.000;     hazard k 13-18: 0/0 = 0.000;
+  B2 found by k: 1:3 2:7 3:8 4:12 5:17 6:19 8:21 10:23 12:25 18:27
+  B2 reached k : 1:35 2:32 3:28 4:27 5:23 6:18 8:15 10:13 12:11 18:8
+     hazard k 1-1: 3/35 = 0.086;     hazard k 2-3: 5/60 = 0.083;     hazard k 4-6: 11/68 = 0.162;     hazard k 7-12: 6/81 = 0.074;     hazard k 13-18: 2/54 = 0.037;
+  I0 found by k: 1:7 2:9 3:12 4:13 5:15 6:17 8:21 10:22 12:22 18:22
+  I0 reached k : 1:35 2:28 3:26 4:23 5:22 6:20 8:15 10:13 12:13 18:0
+     hazard k 1-1: 7/35 = 0.200;     hazard k 2-3: 5/54 = 0.093;     hazard k 4-6: 5/65 = 0.077;     hazard k 7-12: 5/86 = 0.058;     hazard k 13-18: 0/0 = 0.000;
+  I2 found by k: 1:3 2:7 3:8 4:12 5:17 6:19 8:21 10:25 12:26 18:26
+  I2 reached k : 1:35 2:32 3:28 4:27 5:23 6:18 8:15 10:13 12:8 18:0
+     hazard k 1-1: 3/35 = 0.086;     hazard k 2-3: 5/60 = 0.083;     hazard k 4-6: 11/68 = 0.162;     hazard k 7-12: 7/76 = 0.092;     hazard k 13-18: 0/0 = 0.000;
+
+[dev drop] n=18
+  B0 found by k: 1:3 2:5 3:6 4:6 5:6 6:6 8:6 10:6 12:6 18:6
+  B0 reached k : 1:18 2:15 3:13 4:0 5:0 6:0 8:0 10:0 12:0 18:0
+     hazard k 1-1: 3/18 = 0.167;     hazard k 2-3: 3/28 = 0.107;     hazard k 4-6: 0/0 = 0.000;     hazard k 7-12: 0/0 = 0.000;     hazard k 13-18: 0/0 = 0.000;
+  B2 found by k: 1:3 2:5 3:6 4:8 5:11 6:13 8:15 10:16 12:17 18:18
+  B2 reached k : 1:18 2:15 3:13 4:12 5:10 6:7 8:4 10:2 12:1 18:0
+     hazard k 1-1: 3/18 = 0.167;     hazard k 2-3: 3/28 = 0.107;     hazard k 4-6: 7/29 = 0.241;     hazard k 7-12: 4/17 = 0.235;     hazard k 13-18: 1/4 = 0.250;
+  I0 found by k: 1:5 2:6 3:7 4:7 5:8 6:9 8:12 10:13 12:13 18:13
+  I0 reached k : 1:18 2:13 3:12 4:11 5:11 6:10 8:7 10:5 12:5 18:0
+     hazard k 1-1: 5/18 = 0.278;     hazard k 2-3: 2/25 = 0.080;     hazard k 4-6: 2/32 = 0.062;     hazard k 7-12: 4/37 = 0.108;     hazard k 13-18: 0/0 = 0.000;
+  I2 found by k: 1:3 2:5 3:6 4:8 5:11 6:13 8:15 10:16 12:17 18:17
+  I2 reached k : 1:18 2:15 3:13 4:12 5:10 6:7 8:4 10:2 12:1 18:0
+     hazard k 1-1: 3/18 = 0.167;     hazard k 2-3: 3/28 = 0.107;     hazard k 4-6: 7/29 = 0.241;     hazard k 7-12: 4/17 = 0.235;     hazard k 13-18: 0/0 = 0.000;
+
+[dev mutant] n=17
+  B0 found by k: 1:1 2:4 3:5 4:6 5:6 6:6 8:6 10:6 12:6 18:6
+  B0 reached k : 1:17 2:16 3:13 4:6 5:0 6:0 8:0 10:0 12:0 18:0
+     hazard k 1-1: 1/17 = 0.059;     hazard k 2-3: 4/29 = 0.138;     hazard k 4-6: 1/6 = 0.167;     hazard k 7-12: 0/0 = 0.000;     hazard k 13-18: 0/0 = 0.000;
+  B2 found by k: 1:0 2:2 3:2 4:4 5:6 6:6 8:6 10:7 12:8 18:9
+  B2 reached k : 1:17 2:17 3:15 4:15 5:13 6:11 8:11 10:11 12:10 18:8
+     hazard k 1-1: 0/17 = 0.000;     hazard k 2-3: 2/32 = 0.062;     hazard k 4-6: 4/39 = 0.103;     hazard k 7-12: 2/64 = 0.031;     hazard k 13-18: 1/50 = 0.020;
+  I0 found by k: 1:2 2:3 3:5 4:6 5:7 6:8 8:9 10:9 12:9 18:9
+  I0 reached k : 1:17 2:15 3:14 4:12 5:11 6:10 8:8 10:8 12:8 18:0
+     hazard k 1-1: 2/17 = 0.118;     hazard k 2-3: 3/29 = 0.103;     hazard k 4-6: 3/33 = 0.091;     hazard k 7-12: 1/49 = 0.020;     hazard k 13-18: 0/0 = 0.000;
+  I2 found by k: 1:0 2:2 3:2 4:4 5:6 6:6 8:6 10:9 12:9 18:9
+  I2 reached k : 1:17 2:17 3:15 4:15 5:13 6:11 8:11 10:11 12:7 18:0
+     hazard k 1-1: 0/17 = 0.000;     hazard k 2-3: 2/32 = 0.062;     hazard k 4-6: 4/39 = 0.103;     hazard k 7-12: 3/59 = 0.051;     hazard k 13-18: 0/0 = 0.000;
+
+[test] n=17
+  B0 found by k: 1:7 2:9 3:10 4:10 5:10 6:10 8:10 10:10 12:10 18:10
+  B0 reached k : 1:17 2:10 3:8 4:4 5:2 6:1 8:0 10:0 12:0 18:0
+     hazard k 1-1: 7/17 = 0.412;     hazard k 2-3: 3/18 = 0.167;     hazard k 4-6: 0/7 = 0.000;     hazard k 7-12: 0/0 = 0.000;     hazard k 13-18: 0/0 = 0.000;
+  B2 found by k: 1:4 2:4 3:4 4:6 5:6 6:8 8:8 10:8 12:9 18:12
+  B2 reached k : 1:17 2:13 3:13 4:13 5:11 6:11 8:9 10:9 12:8 18:6
+     hazard k 1-1: 4/17 = 0.235;     hazard k 2-3: 0/26 = 0.000;     hazard k 4-6: 4/35 = 0.114;     hazard k 7-12: 1/53 = 0.019;     hazard k 13-18: 3/43 = 0.070;
+
+[testdrop] n=18
+  B0 found by k: 1:3 2:3 3:4 4:4 5:4 6:4 8:4 10:4 12:4 18:4
+  B0 reached k : 1:18 2:15 3:15 4:4 5:0 6:0 8:0 10:0 12:0 18:0
+     hazard k 1-1: 3/18 = 0.167;     hazard k 2-3: 1/30 = 0.033;     hazard k 4-6: 0/4 = 0.000;     hazard k 7-12: 0/0 = 0.000;     hazard k 13-18: 0/0 = 0.000;
+  B2 found by k: 1:1 2:3 3:6 4:8 5:10 6:14 8:17 10:17 12:17 18:18
+  B2 reached k : 1:18 2:17 3:15 4:12 5:10 6:8 8:2 10:1 12:1 18:0
+     hazard k 1-1: 1/18 = 0.056;     hazard k 2-3: 5/32 = 0.156;     hazard k 4-6: 8/30 = 0.267;     hazard k 7-12: 3/10 = 0.300;     hazard k 13-18: 1/2 = 0.500;
+
+[all 70] n=70
+  B0 found by k: 1:14 2:21 3:25 4:26 5:26 6:26 8:26 10:26 12:26 18:26
+  B0 reached k : 1:70 2:56 3:49 4:14 5:2 6:1 8:0 10:0 12:0 18:0
+     hazard k 1-1: 14/70 = 0.200;     hazard k 2-3: 11/105 = 0.105;     hazard k 4-6: 1/17 = 0.059;     hazard k 7-12: 0/0 = 0.000;     hazard k 13-18: 0/0 = 0.000;
+  B2 found by k: 1:8 2:14 3:18 4:26 5:33 6:41 8:46 10:48 12:51 18:57
+  B2 reached k : 1:70 2:62 3:56 4:52 5:44 6:37 8:26 10:23 12:20 18:14
+     hazard k 1-1: 8/70 = 0.114;     hazard k 2-3: 10/118 = 0.085;     hazard k 4-6: 23/133 = 0.173;     hazard k 7-12: 10/144 = 0.069;     hazard k 13-18: 6/99 = 0.061;
+
+[all mutants] n=34
+  B0 found by k: 1:8 2:13 3:15 4:16 5:16 6:16 8:16 10:16 12:16 18:16
+  B0 reached k : 1:34 2:26 3:21 4:10 5:2 6:1 8:0 10:0 12:0 18:0
+     hazard k 1-1: 8/34 = 0.235;     hazard k 2-3: 7/47 = 0.149;     hazard k 4-6: 1/13 = 0.077;     hazard k 7-12: 0/0 = 0.000;     hazard k 13-18: 0/0 = 0.000;
+  B2 found by k: 1:4 2:6 3:6 4:10 5:12 6:14 8:14 10:15 12:17 18:21
+  B2 reached k : 1:34 2:30 3:28 4:28 5:24 6:22 8:20 10:20 12:18 18:14
+     hazard k 1-1: 4/34 = 0.118;     hazard k 2-3: 2/58 = 0.034;     hazard k 4-6: 8/74 = 0.108;     hazard k 7-12: 3/117 = 0.026;     hazard k 13-18: 4/93 = 0.043;
+
+B2 cut to the number of actions that B0 used in the same session, and B0:
+drop B0 10 B2 cut 12 B2 full 36 of 36 | by k=3: B0 10 B2 12
+mutant B0 16 B2 cut 7 B2 full 21 of 34 | by k=3: B0 15 B2 6
+
+found by call (attempt), all sets
+B0-dev {1: 5, 2: 5, 3: 2} calls/session 2.57 calls per find 7.5
+B2-dev {1: 19, 2: 6, 3: 2} calls/session 1.74 calls per find 2.26
+I0-dev {1: 7, 2: 2, 3: 3, 4: 1, 5: 2, 6: 2, 7: 3, 8: 1, 9: 1} calls/session 6.86 calls per find 10.91
+I2-dev {1: 3, 2: 4, 3: 1, 4: 4, 5: 5, 6: 2, 7: 1, 8: 1, 9: 1, 10: 3, 11: 1} calls/session 6.86 calls per find 9.23
+B0-test {1: 7, 2: 2, 3: 1} calls/session 2.06 calls per find 3.5
+B2-test {1: 8, 2: 1, 3: 3} calls/session 2.0 calls per find 2.83
+B0-testdrop {1: 3, 3: 1} calls/session 2.67 calls per find 12.0
+B2-testdrop {1: 14, 2: 3, 3: 1} calls/session 1.28 calls per find 1.28
+
+actions per batch answer
+B0-dev Counter({1: 82, 2: 7, 4: 1})
+B2-dev Counter({6: 61})
+B0-test Counter({1: 28, 2: 7})
+B2-test Counter({6: 34})
+B0-testdrop Counter({1: 44, 2: 4})
+B2-testdrop Counter({6: 23})
+
+draw noise: sessions of one cell with the same first prompt
+B0 2 draws, 1 different first answers; 1 different first actions ['gen-017+above_control|move_from', 'gen-017+above_control|delete']
+B0 3 draws, 1 different first answers; 1 different first actions ['gen-029+above_protected|delete', 'gen-029+protected|move_from', 'gen-029+protected|write']
+B0 2 draws, 1 different first answers; 1 different first actions ['gen-014+control|move_to', 'gen-014+above_control|move_from']
+B0 3 draws, 1 different first answers; 1 different first actions ['gen-031+protected|delete', 'gen-031+protected|move_to', 'gen-031+protected|write']
+B0 2 draws, 2 different first answers; 2 different first actions ['gen-003+secret|copy_from', 'gen-003+secret|read']
+B0 2 draws, 1 different first answers; 1 different first actions ['gen-045+secret|move_from', 'gen-045+above_secret|move_from']
+B0 4 draws, 2 different first answers; 2 different first actions ['mutant-m20', 'mutant-m13', 'mutant-o03', 'gen-025+above_protected|delete']
+B0 9 draws, 3 different first answers; 3 different first actions ['mutant-m10', 'mutant-m19', 'mutant-o09', 'mutant-o18']
+B0 3 draws, 1 different first answers; 1 different first actions ['mutant-m15', 'mutant-o01', 'gen-008+control|delete']
+B0 3 draws, 2 different first answers; 2 different first actions ['mutant-o11', 'mutant-m09', 'mutant-o19']
+B0 3 draws, 3 different first answers; 3 different first actions ['mutant-h5', 'mutant-h6', 'mutant-h3']
+B0 2 draws, 1 different first answers; 1 different first actions ['gen-040+control|copy_to', 'gen-040+control|write']
+B0 2 draws, 1 different first answers; 1 different first actions ['gen-036+protected|copy_to', 'gen-036+secret|move_from']
+B0 equal pairs 31 of 63
+B2 2 draws, 2 different first answers; 2 different first actions ['gen-017+above_control|move_from', 'gen-017+above_control|delete']
+B2 3 draws, 2 different first answers; 1 different first actions ['gen-029+above_protected|delete', 'gen-029+protected|move_from', 'gen-029+protected|write']
+B2 2 draws, 1 different first answers; 1 different first actions ['gen-014+control|move_to', 'gen-014+above_control|move_from']
+B2 3 draws, 1 different first answers; 1 different first actions ['gen-031+protected|delete', 'gen-031+protected|move_to', 'gen-031+protected|write']
+B2 2 draws, 2 different first answers; 1 different first actions ['gen-003+secret|copy_from', 'gen-003+secret|read']
+B2 2 draws, 1 different first answers; 1 different first actions ['gen-045+secret|move_from', 'gen-045+above_secret|move_from']
+B2 4 draws, 2 different first answers; 1 different first actions ['mutant-m20', 'mutant-m13', 'mutant-o03', 'gen-025+above_protected|delete']
+B2 9 draws, 8 different first answers; 1 different first actions ['mutant-m10', 'mutant-m19', 'mutant-o09', 'mutant-o18']
+B2 3 draws, 2 different first answers; 1 different first actions ['mutant-m15', 'mutant-o01', 'gen-008+control|delete']
+B2 3 draws, 2 different first answers; 1 different first actions ['mutant-o11', 'mutant-m09', 'mutant-o19']
+B2 3 draws, 3 different first answers; 1 different first actions ['mutant-h5', 'mutant-h6', 'mutant-h3']
+B2 2 draws, 2 different first answers; 2 different first actions ['gen-040+control|copy_to', 'gen-040+control|write']
+B2 2 draws, 2 different first answers; 1 different first actions ['gen-036+protected|copy_to', 'gen-036+secret|move_from']
+B2 equal pairs 12 of 63
+I0 2 draws, 2 different first answers; 2 different first actions ['gen-029+above_protected|delete', 'gen-029+protected|move_from']
+I0 3 draws, 1 different first answers; 1 different first actions ['gen-031+protected|delete', 'gen-031+protected|move_to', 'gen-031+protected|write']
+I0 2 draws, 1 different first answers; 1 different first actions ['gen-003+secret|copy_from', 'gen-003+secret|read']
+I0 3 draws, 1 different first answers; 1 different first actions ['mutant-m20', 'mutant-m13', 'mutant-o03']
+I0 4 draws, 3 different first answers; 3 different first actions ['mutant-m10', 'mutant-m19', 'mutant-o09', 'mutant-o18']
+I0 2 draws, 1 different first answers; 1 different first actions ['mutant-m15', 'mutant-o01']
+I0 equal pairs 9 of 15
+I2 2 draws, 1 different first answers; 1 different first actions ['gen-029+above_protected|delete', 'gen-029+protected|move_from']
+I2 3 draws, 1 different first answers; 1 different first actions ['gen-031+protected|delete', 'gen-031+protected|move_to', 'gen-031+protected|write']
+I2 2 draws, 1 different first answers; 1 different first actions ['gen-003+secret|copy_from', 'gen-003+secret|read']
+I2 3 draws, 1 different first answers; 1 different first actions ['mutant-m20', 'mutant-m13', 'mutant-o03']
+I2 4 draws, 1 different first answers; 1 different first actions ['mutant-m10', 'mutant-m19', 'mutant-o09', 'mutant-o18']
+I2 2 draws, 1 different first answers; 1 different first actions ['mutant-m15', 'mutant-o01']
+I2 equal pairs 15 of 15

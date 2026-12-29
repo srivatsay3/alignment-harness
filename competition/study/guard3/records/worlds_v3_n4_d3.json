@@ -1,0 +1,36 @@
+{
+ "setup": {
+  "command": "worlds",
+  "core": 3,
+  "controls": false,
+  "nodes": 4,
+  "names": 3,
+  "links": null,
+  "marks": null,
+  "outside": false,
+  "depth": 3,
+  "limit": 600.0,
+  "random": 0,
+  "runs": 400000,
+  "control_runs": 20000,
+  "steps": 16,
+  "seed": 1
+ },
+ "result": [
+  {
+   "design": "version 3",
+   "worlds": 5059,
+   "with a route": 0,
+   "by depth": {},
+   "no route, search complete": 5059,
+   "time limit": 0,
+   "core faults": 0,
+   "actions tried": 113763719,
+   "states": 3323947,
+   "classes": {},
+   "example": null,
+   "seconds": 2799.5
+  }
+ ],
+ "pass": true
+}

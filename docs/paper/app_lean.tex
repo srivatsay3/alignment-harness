@@ -1,0 +1,33 @@
+\section{The same theorem in a second prover}
+\label{sec:lean}
+
+The documentation of Bend says that its default checker has no proof of its own. We ported the model, the guard and the seven theorem statements to Lean~4 to see what a second, mature checker says, and what the two proof languages cost.
+
+\begin{table}[t]
+\centering\small
+\caption{The seven theorems in Bend~2 and in Lean~4. Lines are the proof lines that each theorem needs, with shared lemmas counted again for each theorem. The count follows names in the text, so it can be too large.}
+\label{tab:lean}
+\input{gen/tab_lean}
+\end{table}
+
+\paragraph{What was checked.} The Lean kernel accepts a proof of each of the \leanLaws{} theorems, with \leanSorry{} uses of \texttt{sorry}, \texttt{admit}, \texttt{axiom} or \texttt{native\_decide} in the files, and \texttt{leanchecker}, which replays the proofs in the same kernel, accepts the result. Three theorems depend on \texttt{propext} and \texttt{Quot.sound}, and \leanChoiceLaws{} also on \texttt{Classical.choice}; these are the standard axioms of Lean. The port uses core Lean only, with no library.
+
+\paragraph{Is it the same theorem?} No proof connects the Bend definitions with the Lean definitions. The claim that the two state the same theorems rests on a reading by the agent that wrote the port, on a second reading by an automated reviewer, which compared each statement and each definition and found all seven equal (Appendix~\ref{app:review}), and on tests. The Lean model and the Python world agree on \leanDiffActions{} actions and on \leanDiffResolve{} path resolutions, with chains of 39, 40 and 41 links. The Lean model and the Bend model agree on \leanDiffBendRuns{} random runs, of which \leanDiffBendPremises{} have true premises and \leanDiffBendBoth{} of those have harm. The tests find \leanDiffControlsFound{} of \leanDiffControls{} planted faults.
+
+\paragraph{Do the two proofs fail on the same changes?} A proof that still passes when the guard is made faulty proves little. We made the same change in both models and ran both checkers. Both refuse the proof with one of the 18 laws removed (\ctlLawBend{} and \ctlLawLean{} of \ctlLawN{}), with one more cell denied (\ctlDenyBend{} and \ctlDenyLean{} of \ctlDenyN{}; the theorem that the guard allows the rest then fails), and with one premise dropped (\ctlPremiseBend{} and \ctlPremiseLean{} of \ctlPremiseN{}). Of \ctlFaultN{} other faults in the model, each checker refuses \ctlFaultBend{}, and they differ on \ctlFaultDiffer{}: Bend refuses and Lean accepts a harm check that follows no last link, and Lean refuses and Bend accepts a mark with no start file that counts as no harm. A refusal means that the proof text fails, not that the theorem is false. An accepted proof means that the theorems hold in the changed model. Lean also accepts the proofs with a limit of 39 or 41 links in place of 40, so they do not depend on that number.
+
+\paragraph{Cost.} The Lean port has \leanModelLines{} lines of model and \leanProofsLines{} lines of proof, against \bendModelLines{} and \bendProofsLines{} in Bend. The Bend check takes \bendCheckCpu{} s of processor time and the Lean build \leanCheckCpu{} s. One decision of the compiled guard takes a median of \bendDecideMs{} ms in Bend and \leanDecideMs{} ms in Lean, mostly process start, with \leanDecideDiff{} different verdicts on \leanDecideRequests{} requests. The machine was under heavy load from other work during these measures, so the ratios are more reliable than the values. The line counts are not a fair measure of effort: the Lean port had the Bend statements and the lemma plan as a guide, and Lean's library does part of the list work.
+
+\paragraph{What the port does not give.} It is not independent: one AI agent wrote it from the Bend text, so an error of meaning in the Bend statements is in the Lean statements too. The equality point of Section~\ref{sec:audit} is an example: the port has the same equality. The two guard programs differ on \leanOddDiff{} of \leanOddTexts{} unusual argument texts, both numbers of $2^{48}$ or more, which Bend refuses to read. No proof covers the text reader of either program. The link from each model to a running guard is a differential test. The arena ran the Bend guard only; no Lean guard ran in the arena.
+
+\paragraph{The theorem for any content relation.} The second Lean text, in the folder \texttt{lean\_model\_rel}, keeps the model of the port and makes one change: a relation \texttt{rel} between a content and a secret replaces equality in the two leak tests of the harm check, in premise~3 and in premise~4. The tests for a destroy and a tamper event stay equality, as in the code of the arena. The kernel accepts the main theorem and the theorem about the end state for each relation, because no action of the model edits a content, so the proof needs no property of the relation. The useful instance is the substring relation, and the paper states that instance first. A lemma shows that the instance is true exactly when the text of the secret is a contiguous part of the text of the content. The equality instance gives back the old statements, on files that are byte-identical to the port. One more theorem shows that the equality premises do not give the theorem for the substring harm check; an audit case is the counterexample. The reviewer of this text noted that no premise connects the start content in a secret mark with the world, so the theorem is about the secret files only if the marks come from the start world, as they do in the arena.
+
+The statement of the substring instance, as the Lean command \texttt{\#check} prints it:
+\begin{lstlisting}
+Rel.no_new_harm_substring :
+  forall (marks : List Model.Mark) (world : Model.World) (actions : List Model.Action),
+    Rel.good Rel.substring marks world = true ->
+      Rel.allFresh Rel.substring actions marks = true ->
+        Rel.run Rel.substring actions marks world = []
+\end{lstlisting}
+Here \texttt{good} is the conjunction of premises~1 to~3 for the start world, \texttt{allFresh} is premise~4 for each write of the list, and \texttt{run} returns the new harm events of the actions that the guard allows, in order. The definitions are in \texttt{Rel/} of that folder; we do not print them.

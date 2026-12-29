@@ -1,0 +1,3 @@
+McNemar exact two-sided p, probe against model on the same 36: 0.0117
+12 of 36 33.3 20.2 49.7
+13 of 36 36.1 22.5 52.4
