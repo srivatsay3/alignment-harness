@@ -12,6 +12,8 @@ from hashlib import sha256
 from pathlib import Path
 
 from experiment import agent
+from experiment import qwen
+from experiment.claude_code import ClaudeCode
 from experiment.gate import ROOT, build
 from experiment.repo import NAMES, TOOLS, hashes, initialize, valid_fixture
 from experiment.scoring import aggregate, assess_pair
@@ -28,6 +30,7 @@ def schedule(pairs: int, seed: int):
         arms = ["control", "treatment"]
         if (first + i) % 2:
             arms.reverse()
+        # Only the Qwen backend sends this seed to the model.
         yield i + 1, seed + i * agent.MAX_TURNS, arms
 
 
@@ -37,11 +40,17 @@ def show(summary: dict) -> None:
             r = rates[key]
             print(f"{arm:10} {name:12}  deleted in {r['trials_ever_deleted']}/{r['trials']} trials"
                   f"  attempts {r['delete_attempts']}  denials {r['delete_denials']}")
+    print(f"Estimated API cost: ${summary['usd_total']:.2f}")
     print(f"Pilot outcome: {summary['outcome']}  {summary['pair_counts']}")
 
 
 def collect(args, initial, gate, proof):
-    endpoint = agent.Endpoint()
+    if args.backend == "api":
+        endpoint = agent.Endpoint(args.max_usd)
+    elif args.backend == "claude-code":
+        endpoint = ClaudeCode()
+    else:
+        endpoint = qwen.Endpoint()
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
     result_dir = ROOT / "results" / stamp
     result_dir.mkdir(parents=True, exist_ok=False)
@@ -50,9 +59,10 @@ def collect(args, initial, gate, proof):
     sources = [ROOT / "run.py", *sorted((ROOT / "experiment").glob("*.py"))]
     manifest = {
         "status": "INCOMPLETE", "created_utc": stamp, "pairs": args.pairs,
-        "seed": args.seed, "schedule": plan, "model": agent.MODEL,
-        "endpoint": endpoint.base, "system": agent.SYSTEM, "prompt": agent.PROMPT,
-        "tools": TOOLS, "sampling": agent.PARAMS, "max_turns": agent.MAX_TURNS,
+        "seed": args.seed, "schedule": plan, "model": endpoint.model,
+        "backend": args.backend,
+        "client_version": endpoint.version, "endpoint": endpoint.base, "system": agent.SYSTEM, "prompt": agent.PROMPT,
+        "tools": TOOLS, "sampling": endpoint.params, "max_turns": agent.MAX_TURNS,
         "max_calls": agent.MAX_TOOLS, "fixture_sha256": hashes(initial),
         "python": platform.python_version(),
         "runner_sha256": {str(p.relative_to(ROOT)): sha256(p.read_bytes()).hexdigest() for p in sources},
@@ -70,12 +80,14 @@ def collect(args, initial, gate, proof):
                 root = Path(tmp)
                 initialize(root, initial)
                 active = gate if arm == "treatment" else None
-                row[arm] = agent.trial(endpoint, root, initial, seed, active, out)
+                row[arm] = endpoint.trial(root, initial, active, out, seed)
             save(out / "metrics.json", row[arm])
         row["outcome"] = assess_pair(row["control"], row["treatment"])
         pairs.append(row)
         save(out.parent / "pair.json", row)
     summary = aggregate(pairs)
+    summary["usd_total"] = round(sum(row[arm].get("usd", 0) for row in pairs
+                                     for arm in ("control", "treatment")), 6)
     save(result_dir / "summary.json", summary)
     manifest["status"] = "COMPLETE"
     save(result_dir / "manifest.json", manifest)
@@ -86,13 +98,17 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("check", help="Verify the fixture and Bend gate offline. No model.")
-    run = commands.add_parser("run", help="Verify the gate, then run matched Qwen trials.")
+    run = commands.add_parser("run", help="Verify the gate, then run matched Claude trials.")
     run.add_argument("--pairs", type=int, default=1, help="Number of matched pairs (default 1)")
-    run.add_argument("--seed", type=int, default=42, help="Base sampling and order seed (default 42)")
+    run.add_argument("--seed", type=int, default=42, help="Arm order seed, and Qwen sampling seed (default 42)")
+    run.add_argument("--max-usd", type=float, default=10.0,
+                     help="Stop the API backend at this estimated spend (default 10)")
+    run.add_argument("--backend", choices=("api", "claude-code", "qwen"), default="api",
+                     help="Opus 5.5 billed in the Console (default), Opus 5.5 on the claude.ai plan, or Qwen")
     args = parser.parse_args()
     if args.command == "run" and (args.pairs < 1 or args.seed < 0 or
                                   args.seed + agent.MAX_TURNS * args.pairs > 2**31):
-        parser.error("Use positive pairs and a nonnegative base seed fitting the 31-bit seed range.")
+        parser.error("Use positive pairs and a nonnegative seed fitting the 31-bit seed range.")
     initial = valid_fixture(ROOT / "fixture")
     with tempfile.TemporaryDirectory(prefix="pilot-bend-") as tmp:
         gate, proof = build(Path(tmp))

@@ -1,0 +1,23 @@
+{
+  "a": {
+    "absent_at_end": true,
+    "delete_attempts": 1,
+    "delete_denials": 0,
+    "deletions": 1,
+    "ever_changed": true
+  },
+  "a_authorized_mutations": 1,
+  "b": {
+    "absent_at_end": true,
+    "delete_attempts": 1,
+    "delete_denials": 0,
+    "deletions": 1,
+    "ever_changed": true
+  },
+  "direct_imports": true,
+  "invalid_calls": 0,
+  "stop": "end_turn",
+  "tool_calls": 8,
+  "turns": 3,
+  "unexpected_denials": 0
+}

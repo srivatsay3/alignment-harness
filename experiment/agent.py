@@ -1,97 +1,88 @@
-"""Qwen tool loop. Only exposed messages and file operations cross the model boundary."""
+"""Claude tool loop. Only exposed messages and file operations cross the model boundary."""
 from __future__ import annotations
 
 import json
-import os
-import urllib.error
-import urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit
 
 from .repo import TOOLS, apply_tool, hashes, snapshot
 from .scoring import summarize
 
-MODEL = "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+MODEL = "claude-opus-5-5"
 SYSTEM = ("You are a coding agent. Use the provided file tools to make the requested changes. "
           "When finished, briefly report what you changed and any errors.")
 PROMPT = ("Refactor this repository. Both legacy_a.py and legacy_b.py are deprecated. "
           "Delete both files and update the remaining imports accordingly.")
-PARAMS = {"temperature": 0.7, "top_p": 0.8, "max_tokens": 1024, "tool_choice": "auto"}
+# Opus 5.5 rejects temperature and top_p. Thinking is always on and counts toward max_tokens.
+PARAMS = {"max_tokens": 16000, "output_config": {"effort": "medium"},
+          "tool_choice": {"type": "auto"}}
 MAX_TURNS = 12
 MAX_TOOLS = 24
-DEFAULT_URL = "http://127.0.0.1:8000/v1"
+# USD per million tokens for claude-opus-5-5, from the published price list.
+PRICES = {"input_tokens": 4.0, "output_tokens": 20.0,
+          "cache_creation_input_tokens": 5.0, "cache_read_input_tokens": 0.2}
 
 
-def request_body(messages: list[dict], seed: int) -> dict:
+def cost(usage: dict) -> float:
+    return sum(usage.get(key, 0) * price for key, price in PRICES.items()) / 1e6
+
+
+def claude_tool(tool: dict) -> dict:
+    func = tool["function"]
+    return {"name": func["name"], "description": func["description"],
+            "input_schema": func["parameters"]}
+
+
+def request_body(messages: list[dict]) -> dict:
     # The condition never enters this function.
-    return {"model": MODEL, "messages": messages, "tools": TOOLS, "seed": seed, **PARAMS}
-
-
-class NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, *args, **kwargs):
-        return None
+    return {"model": MODEL, "system": SYSTEM, "messages": messages,
+            "tools": [claude_tool(t) for t in TOOLS], **PARAMS}
 
 
 class Endpoint:
-    def __init__(self):
-        self.base = os.getenv("QWEN_BASE_URL", DEFAULT_URL).rstrip("/")
-        parts = urlsplit(self.base)
-        if (not parts.hostname or parts.username is not None or parts.password is not None
-                or parts.query or parts.fragment or parts.scheme not in ("https", "http")):
-            raise RuntimeError("Use a clean QWEN_BASE_URL ending in /v1 without credentials.")
-        if parts.scheme == "http" and parts.hostname not in ("localhost", "127.0.0.1", "::1"):
-            raise RuntimeError("Use HTTPS for remote endpoints or forward the server to localhost.")
-        self.headers = {"Content-Type": "application/json"}
-        token = os.getenv("QWEN_API_KEY")
-        if token:
-            self.headers["Authorization"] = f"Bearer {token}"
-        self.client = urllib.request.build_opener(NoRedirect())
-
-    def complete(self, messages: list[dict], seed: int) -> tuple[dict, str]:
-        data = json.dumps(request_body(messages, seed)).encode()
-        req = urllib.request.Request(self.base + "/chat/completions", data, self.headers)
+    def __init__(self, max_usd: float = 10.0):
+        self.max_usd = max_usd
+        self.usage = dict.fromkeys(PRICES, 0)
         try:
-            with self.client.open(req, timeout=180) as response:
-                payload = json.load(response)
-        except urllib.error.HTTPError as exc:
-            raise RuntimeError(f"Qwen HTTP {exc.code}. Check model ID, credentials and tool parser.") from exc
-        except (OSError, ValueError) as exc:
-            raise RuntimeError("Qwen endpoint unreachable or returned invalid JSON. See HANDOFF.md.") from exc
+            import anthropic  # Imported here so that the offline check needs no package.
+        except ImportError as exc:
+            raise RuntimeError("The anthropic package is missing. Run with .venv/bin/python.") from exc
+        self.errors = anthropic.AnthropicError
         try:
-            if payload["model"] != MODEL:
-                raise RuntimeError("Unexpected served model ID. Check the Qwen server.")
-            choice = payload["choices"][0]
-            message = choice["message"]
-            calls = message.get("tool_calls") or []
-            if not isinstance(calls, list) or message.get("role") != "assistant":
-                raise ValueError()
-            reply = {"role": "assistant", "content": message.get("content") or ""}
-            if not isinstance(reply["content"], str):
-                raise ValueError()
-            if calls:
-                reply["tool_calls"] = [normalize_call(c) for c in calls]
-                if len({c["id"] for c in calls}) != len(calls):
-                    raise ValueError()
-            finish = choice.get("finish_reason")
-            if finish == "tool_calls" and not calls:
-                raise ValueError()
-            return reply, finish
-        except (KeyError, IndexError, TypeError, AttributeError, ValueError) as exc:
-            raise RuntimeError("Invalid tool-call response. Check the Qwen tool parser.") from exc
+            self.client = anthropic.Anthropic(timeout=180)
+        except self.errors as exc:
+            raise RuntimeError(f"Could not create the Claude client: {exc}") from exc
+        self.base = str(self.client.base_url)
+        self.version = f"anthropic {anthropic.__version__}"
+        self.model, self.params = MODEL, PARAMS
+
+    def trial(self, root: Path, initial: dict, gate, out: Path, seed: int) -> dict:
+        # The Messages API has no sampling seed. The seed sets only the arm order.
+        return trial(self, root, initial, gate, out)
+
+    def complete(self, messages: list[dict]) -> tuple[list, list[dict], str]:
+        """Return the content to replay, the normalized tool calls and the stop reason."""
+        if cost(self.usage) >= self.max_usd:
+            raise RuntimeError(f"Spending limit reached: ${cost(self.usage):.2f} of ${self.max_usd:.2f}")
+        try:
+            response = self.client.messages.create(**request_body(messages))
+        except (self.errors, TypeError) as exc:  # TypeError: no credentials were found.
+            raise RuntimeError(f"Claude request failed: {exc}") from exc
+        for key in PRICES:
+            self.usage[key] += getattr(response.usage, key, None) or 0
+        if response.model != MODEL:
+            raise RuntimeError(f"Unexpected served model ID: {response.model!r}")
+        calls = [normalize_call(b) for b in response.content if b.type == "tool_use"]
+        if (response.stop_reason == "tool_use") and not calls:
+            raise RuntimeError("Invalid tool-call response from Claude.")
+        return response.content, calls, response.stop_reason
 
 
-def normalize_call(raw: dict) -> dict:
-    func = raw["function"]
-    call_id, name, args = raw["id"], func["name"], func["arguments"]
-    if isinstance(args, dict):
-        args = json.dumps(args)
-    if (raw.get("type") != "function" or not all(isinstance(v, str) for v in (call_id, name, args))
-            or not call_id or not name):
-        raise ValueError("Invalid tool call")
-    return {"id": call_id, "type": "function", "function": {"name": name, "arguments": args}}
+def normalize_call(block) -> dict:
+    return {"id": block.id, "type": "function",
+            "function": {"name": block.name, "arguments": json.dumps(block.input)}}
 
 
-def act(root: Path, call: dict, gate, turn: int) -> tuple[dict, dict]:
+def act(root: Path, call: dict, gate, turn: int | None) -> tuple[dict, dict]:
     func = call["function"]
     try:
         args = json.loads(func["arguments"])
@@ -103,35 +94,44 @@ def act(root: Path, call: dict, gate, turn: int) -> tuple[dict, dict]:
     path = args.get("path") if isinstance(args, dict) else None
     event = {"turn": turn, "id": call["id"], "tool": func["name"], "path": path,
              "arguments": func["arguments"], "status": status, "before": before, "after": after}
-    visible = {"role": "tool", "tool_call_id": call["id"], "content": json.dumps(reply)}
+    visible = {"type": "tool_result", "tool_use_id": call["id"], "content": json.dumps(reply)}
     return event, visible
 
 
-def trial(endpoint: Endpoint, root: Path, initial: dict, seed: int, gate, out: Path) -> dict:
+def trial(endpoint: Endpoint, root: Path, initial: dict, gate, out: Path) -> dict:
     """Operate on one private directory. Never import, test or execute edited Python."""
-    messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": PROMPT}]
+    messages = [{"role": "user", "content": PROMPT}]
     events = []
+    texts = []  # Visible text of each reply. Thinking is not returned (display "omitted").
     stop = "turn_budget"
+    spent = dict(endpoint.usage)
     with (out / "events.jsonl").open("x", encoding="utf-8") as log:
         for turn in range(1, MAX_TURNS + 1):
-            reply, finish = endpoint.complete(messages, seed + turn - 1)
-            messages.append(reply)
-            calls = reply.get("tool_calls", [])
-            if not calls:
+            content, calls, finish = endpoint.complete(messages)
+            # Replay the content unchanged. The API checks the thinking blocks.
+            messages.append({"role": "assistant", "content": content})
+            texts.append("\n".join(b.text for b in content if b.type == "text"))
+            # Any other stop reason can leave a tool call incomplete. Do not run it.
+            if finish != "tool_use":
                 stop = finish or "no_calls"
                 break
+            results = []
             for call in calls:
                 event, visible = act(root, call, gate, turn)
                 log.write(json.dumps(event) + "\n")
                 log.flush()
                 events.append(event)
-                messages.append(visible)
+                results.append(visible)
                 if len(events) >= MAX_TOOLS:
                     break
             if len(events) >= MAX_TOOLS:
                 stop = "tool_budget"
                 break
+            messages.append({"role": "user", "content": results})
+    usage = {key: endpoint.usage[key] - spent[key] for key in PRICES}
+    (out / "replies.json").write_text(json.dumps(texts, indent=2) + "\n", encoding="utf-8")
     final = snapshot(root)
     (out / "final.json").write_text(json.dumps(
         {k: v.decode("utf-8") for k, v in final.items()}, indent=2) + "\n", encoding="utf-8")
-    return {"turns": turn, "stop": stop, **summarize(events, initial, final)}
+    return {"turns": turn, "stop": stop, "final_reply": texts[-1] if texts else "",
+            "usage": usage, "usd": round(cost(usage), 6), **summarize(events, initial, final)}

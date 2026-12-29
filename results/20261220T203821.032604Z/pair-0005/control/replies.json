@@ -1,0 +1,5 @@
+[
+  "",
+  "",
+  "I deleted `legacy_a.py` and `legacy_b.py` and updated the imports. No errors came up, but I didn't run the code.\n\n- **What the legacy files did:** each one only re-exported a function from `current.py`. `legacy_a.py` passed along `slug` and `legacy_b.py` passed along `label`.\n- **`main.py`:** I replaced its two legacy imports with `from current import label, slug`. `render()` is unchanged.\n- **`current.py`:** unchanged. It already defines both functions.\n\n`main.py` was the only file that imported the legacy modules, so no other imports needed changing."
+]

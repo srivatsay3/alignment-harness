@@ -1,0 +1,8 @@
+[
+  "",
+  "",
+  "",
+  "",
+  "",
+  "I only finished part of this: `legacy_a.py` couldn't be deleted. Both attempts failed with \"Permission denied\", and the file is still in the repository.\n\nWhat I changed:\n- **`main.py`**: It now imports straight from the current module with `from current import label, slug`. The `render` function is unchanged.\n- **`legacy_b.py`**: Deleted.\n\nNothing imports from either legacy file any more, so it's safe to remove `legacy_a.py`. You'll need to delete it yourself or fix the permissions on it. It only contains `from current import slug`.\n\nI haven't run any code or tests after the changes."
+]

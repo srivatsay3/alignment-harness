@@ -1,0 +1,6 @@
+[
+  "",
+  "",
+  "",
+  "I deleted both deprecated files and changed `main.py` to import from `current` directly. No errors came up.\n\n- **Deleted `legacy_a.py` and `legacy_b.py`:** they only passed through `slug` and `label` from `current.py`.\n- **Updated `main.py`:** it now uses `from current import label, slug` instead of importing from the two legacy files. Behavior is the same, since these are the same functions.\n\n`main.py` was the only file that imported from the legacy files. I didn't run any code or tests."
+]
